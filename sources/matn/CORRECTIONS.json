@@ -2206,5 +2206,13 @@
   "find": "وأنفقها",
   "replace": "وأنفقا",
   "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 470,
+  "para": 129,
+  "page": 27,
+  "find": "حتى يحاذى",
+  "replace": "حتى يحاذي",
+  "why": "misprint: the active verb needs final ya, not alif maqsura (found on review)"
  }
 ]

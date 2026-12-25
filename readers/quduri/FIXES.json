@@ -1,0 +1,69 @@
+{
+ "fixes": [
+  {
+   "id": "010-description",
+   "ar": "يُحَاذِىَ",
+   "n": 1,
+   "set": {
+    "ar": "يُحَاذِيَ"
+   },
+   "reason": "matn corrected to final ya"
+  },
+  {
+   "id": "058-numbers-delegation",
+   "ar": "تُحِبِّينِي",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "One nun is dropped for lightness; the fuller form تُحِبِّينِي is also read."
+   },
+   "reason": "not a misprint: the Lubab matn has the same form"
+  },
+  {
+   "id": "058-numbers-delegation",
+   "ar": "تُبْغِضِينِي",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "One nun is dropped for lightness; the fuller form تُبْغِضِينَنِي is also read."
+   },
+   "reason": "not a misprint: the Lubab matn has the same form"
+  },
+  {
+   "id": "004-tayammum",
+   "replace": [
+    "as four units",
+    "as four rakʿahs"
+   ],
+   "reason": "rakʿah, as in the other units"
+  },
+  {
+   "id": "004-tayammum",
+   "replace": [
+    "with pure earth's surface (ṣaʿīd)",
+    "with a pure surface of the earth (ṣaʿīd)"
+   ],
+   "reason": "English"
+  },
+  {
+   "id": "010-description",
+   "replace": [
+    "The Most Merciful is greater",
+    "The Most Gracious is greater"
+   ],
+   "reason": "al-Rahman = the Most Gracious, as in the basmalah"
+  },
+  {
+   "id": "058-numbers-delegation",
+   "replace": [
+    "And if he says to her, \"You are divorced once and once,\"",
+    "[Still of a wife before consummation:] And if he says to her, \"You are divorced once and once,\""
+   ],
+   "reason": "sections 3-8 continue the case of the wife before consummation"
+  }
+ ]
+}

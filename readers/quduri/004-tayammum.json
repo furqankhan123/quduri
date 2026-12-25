@@ -179,7 +179,7 @@
      "sentenceRole": "حرف شرط"
     },
     {
-     "ar": "اِسْتَعْمَلَ",
+     "ar": "اسْتَعْمَلَ",
      "gloss": "he uses",
      "irab": "fiʿl al-sharṭ, māḍī mabnī ʿalā al-fatḥ in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
@@ -193,7 +193,7 @@
      "sentenceRole": "مفعول به"
     },
     {
-     "ar": "اِشْتَدَّ",
+     "ar": "اشْتَدَّ",
      "gloss": "will worsen",
      "irab": "jawāb al-sharṭ, māḍī mabnī ʿalā al-fatḥ in the position of jazm. The conditional sentence serves as the mafʿūl of خَافَ.",
      "punct": false,
@@ -235,7 +235,7 @@
      "sentenceRole": "حرف شرط"
     },
     {
-     "ar": "اِغْتَسَلَ",
+     "ar": "اغْتَسَلَ",
      "gloss": "he bathes",
      "irab": "fiʿl al-sharṭ, māḍī in the position of jazm; fāʿil a suppressed هُوَ referring to الْجُنُبُ.",
      "punct": false,
@@ -816,7 +816,7 @@
      "sentenceRole": "جار"
     },
     {
-     "ar": "اِسْتِعْمَالِهِ",
+     "ar": "اسْتِعْمَالِهِ",
      "gloss": "using it",
      "irab": "majrūr by kasra, muḍāf; mutaʿalliq bi- قَدَرَ; the hāʾ is muḍāf ilayhi.",
      "punct": false,
@@ -831,7 +831,7 @@
    ]
   },
   {
-   "translation": "Tayammum is not permissible except with pure earth's surface (ṣaʿīd).",
+   "translation": "Tayammum is not permissible except with a pure surface of the earth (ṣaʿīd).",
    "words": [
     {
      "ar": "وَلَا",
@@ -1212,7 +1212,7 @@
      "sentenceRole": "حرف شرط"
     },
     {
-     "ar": "اِشْتَغَلَ",
+     "ar": "اشْتَغَلَ",
      "gloss": "he occupies himself",
      "irab": "fiʿl al-sharṭ, māḍī in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
@@ -1318,7 +1318,7 @@
      "sentenceRole": "حرف شرط"
     },
     {
-     "ar": "اِشْتَغَلَ",
+     "ar": "اشْتَغَلَ",
      "gloss": "he occupies himself",
      "irab": "fiʿl al-sharṭ, māḍī in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
@@ -1384,7 +1384,7 @@
    ]
   },
   {
-   "translation": "But if one who attends the Friday prayer fears that if he occupies himself with purification (ṭahārah) he will miss the Friday prayer, he does not perform tayammum; rather, he performs wuḍūʾ, and if he catches the Friday prayer he prays it, and if not, he prays ẓuhr as four units.",
+   "translation": "But if one who attends the Friday prayer fears that if he occupies himself with purification (ṭahārah) he will miss the Friday prayer, he does not perform tayammum; rather, he performs wuḍūʾ, and if he catches the Friday prayer he prays it, and if not, he prays ẓuhr as four rakʿahs.",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -1428,7 +1428,7 @@
      "sentenceRole": "حرف شرط"
     },
     {
-     "ar": "اِشْتَغَلَ",
+     "ar": "اشْتَغَلَ",
      "gloss": "he occupies himself",
      "irab": "fiʿl al-sharṭ, māḍī in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
@@ -1544,7 +1544,7 @@
     },
     {
      "ar": "أَرْبَعًا",
-     "gloss": "as four units",
+     "gloss": "as four rakʿahs",
      "irab": "ḥāl from الظُّهْرَ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "حال"

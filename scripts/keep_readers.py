@@ -3,7 +3,7 @@ and role tags, then apply the hand fixes in readers/quduri/FIXES.json (so a rege
 
 Fixes: {"id", "ar", "n": occurrence or "all", "set": {...}, "unset": [...], "reason"} for a word, or
 {"id", "replace": [old, new], "reason"} for translations and glosses."""
-import json, pathlib, sys
+import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DST = ROOT / "readers" / "quduri"
@@ -25,7 +25,9 @@ def main():
         d.pop("_run", None)
         words = []
         for s in d.get("sections", []):
-            for w in s.get("words", []):
+            for i, w in enumerate(s.get("words", [])):
+                if i and re.match("ا[\u064E-\u0650]", w.get("ar", "")):
+                    w["ar"] = "ا" + w["ar"][2:]  # hamzat al-wasl inside a sentence
                 w.pop("role", None)
                 w.pop("partRoles", None)
                 if not w.get("punct"):
