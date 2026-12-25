@@ -2,6 +2,7 @@
  "_note": "One English rendering per fiqh term. 'use' = the rendering; 'ban' = regex of misleading words in English (readers, lessons, quizzes). 'overrides' replace or add entries for one kitab, where a term changes sense. Arabic names are kept as names: fard, wajib, sunnah, makruh, wudu, ghusl, tayammum, zakah, itikaf, ihram, tawaf, say, qiran, tamattu, ila, zihar, lian, khul, iddah.",
  "allow": "",
  "terms": [
+  {"ar": "اللَّه", "use": "Allah", "ban": "\\bGod\\b"},
   {"ar": "فَرْض / فَرَائِض", "use": "farḍ (obligatory)", "ban": "compulsory"},
   {"ar": "وَاجِب / يَجِب / وَاجِبَة", "use": "wājib (necessary); the verb: 'is wājib'", "ban": "", "note": "in the Hanafi scheme wājib is below farḍ: do not render it 'farḍ'"},
   {"ar": "سُنَّة / سُنَن", "use": "sunnah", "ban": "traditions?\\b"},

@@ -18,7 +18,7 @@ def main(uid):
     (out / f"{uid}.terms.json").write_text(json.dumps({"terms": list(terms.values())}, ensure_ascii=False, indent=1), encoding="utf-8")
     where = u["kitab"] + (f", {u['bab']}" if u["bab"] else "")
     print(f"Mukhtasar al-Quduri, the matn of Hanafi fiqh (worship and family law), {where}: {u['title']}. "
-          "Translate legal terms in their technical fiqh sense. This book is not Hidayat al-Nahw: never mention that book "
+          "Translate legal terms in their technical fiqh sense. Write 'Allah', never 'God'. This book is not Hidayat al-Nahw: never mention that book "
           "in a note. Where the text reports a difference between Abu Hanifah and his companions, keep each view with its owner.")
 
 
