@@ -202,7 +202,7 @@
     {
      "ar": "مَرَضُهُ",
      "gloss": "his sickness",
-     "irab": "fāʿil of اِشْتَدَّ, marfūʿ by ḍamma; muḍāf, the hāʾ muḍāf ilayhi.",
+     "irab": "fāʿil of اشْتَدَّ, marfūʿ by ḍamma; muḍāf, the hāʾ muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
@@ -244,7 +244,7 @@
     {
      "ar": "بِالْمَاءِ",
      "gloss": "with the water",
-     "irab": "bāʾ is ḥarf jarr; الْمَاءِ is majrūr by kasra; mutaʿalliq bi- اِغْتَسَلَ.",
+     "irab": "bāʾ is ḥarf jarr; الْمَاءِ is majrūr by kasra; mutaʿalliq bi- اغْتَسَلَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -435,7 +435,7 @@
    ]
   },
   {
-   "translation": "According to Abu Hanifah and Muhammad, tayammum is permissible with everything that is of the category of earth, such as soil, sand, stone, gypsum, lime, kohl and arsenic.",
+   "translation": "According to Abu Hanifah and Muhammad, tayammum is valid with everything that is of the category of earth, such as soil, sand, stone, gypsum, lime, kohl and arsenic.",
    "words": [
     {
      "ar": "وَيَجُوزُ",
@@ -574,7 +574,7 @@
    ]
   },
   {
-   "translation": "Abu Yusuf, may Allah have mercy on him, said: \"It is not permissible except with soil and sand specifically.\"",
+   "translation": "Abu Yusuf, may Allah have mercy on him, said: \"It is not valid except with soil and sand specifically.\"",
    "words": [
     {
      "ar": "وَقَالَ",
@@ -623,7 +623,7 @@
     },
     {
      "ar": "يَجُوزُ",
-     "gloss": "is permissible",
+     "gloss": "is valid",
      "irab": "muḍāriʿ marfūʿ by ḍamma; fāʿil a suppressed هُوَ referring to التَّيَمُّمُ.",
      "punct": false
     },
@@ -831,7 +831,7 @@
    ]
   },
   {
-   "translation": "Tayammum is not permissible except with a pure surface of the earth (ṣaʿīd).",
+   "translation": "Tayammum is not valid except with a pure surface of the earth (ṣaʿīd).",
    "words": [
     {
      "ar": "وَلَا",
@@ -842,7 +842,7 @@
     },
     {
      "ar": "يَجُوزُ",
-     "gloss": "is permissible",
+     "gloss": "is valid",
      "irab": "muḍāriʿ marfūʿ by ḍamma.",
      "punct": false
     },
@@ -1125,7 +1125,7 @@
    ]
   },
   {
-   "translation": "Tayammum is permissible for a healthy person in the town when a funeral bier is present and the guardian (walī) is someone other than he, and he fears that if he occupies himself with purification (ṭahārah) he will miss the prayer: he performs tayammum and prays.",
+   "translation": "Tayammum is valid for a healthy person in the town when a funeral bier is present and the guardian (walī) is someone other than he, and he fears that if he occupies himself with purification (ṭahārah) he will miss the prayer: he performs tayammum and prays.",
    "words": [
     {
      "ar": "وَيَجُوزُ",
@@ -1221,7 +1221,7 @@
     {
      "ar": "بِالطَّهَارَةِ",
      "gloss": "with purification",
-     "irab": "bāʾ is ḥarf jarr; الطَّهَارَةِ is majrūr by kasra; mutaʿalliq bi- اِشْتَغَلَ.",
+     "irab": "bāʾ is ḥarf jarr; الطَّهَارَةِ is majrūr by kasra; mutaʿalliq bi- اشْتَغَلَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -1327,7 +1327,7 @@
     {
      "ar": "بِالطَّهَارَةِ",
      "gloss": "with purification",
-     "irab": "bāʾ is ḥarf jarr; الطَّهَارَةِ is majrūr by kasra; mutaʿalliq bi- اِشْتَغَلَ.",
+     "irab": "bāʾ is ḥarf jarr; الطَّهَارَةِ is majrūr by kasra; mutaʿalliq bi- اشْتَغَلَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -1437,7 +1437,7 @@
     {
      "ar": "بِالطَّهَارَةِ",
      "gloss": "with purification",
-     "irab": "bāʾ is ḥarf jarr; الطَّهَارَةِ is majrūr by kasra; mutaʿalliq bi- اِشْتَغَلَ.",
+     "irab": "bāʾ is ḥarf jarr; الطَّهَارَةِ is majrūr by kasra; mutaʿalliq bi- اشْتَغَلَ.",
      "punct": false,
      "sentenceRole": "جار"
     },

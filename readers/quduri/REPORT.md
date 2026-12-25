@@ -35,5 +35,5 @@ Totals: 3 readers, 1025 words, 0 flag, 25 alt, 0 note, 0 leak, 0 term.
 - alt إِذَا: It may be a pure ẓarf of future time, mutaʿalliq bi- طَالِقٌ.
 - alt ذَلِكَ: It may be badal of مَجْلِسِهَا.
 - alt خَاصَّةً: It may be a mafʿūl muṭlaq of a suppressed أَخُصُّ.
-- alt تُحِبِّينِي: One nun is dropped for lightness; the fuller form تُحِبِّينِي is also read.
-- alt تُبْغِضِينِي: One nun is dropped for lightness; the fuller form تُبْغِضِينَنِي is also read.
+- alt تُحِبِّينِي: One nun is dropped for lightness; the fuller form is تُحِبِّينَنِي.
+- alt تُبْغِضِينِي: One nun is dropped for lightness; the fuller form is تُبْغِضِينَنِي.

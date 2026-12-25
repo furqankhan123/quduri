@@ -358,7 +358,7 @@
    ]
   },
   {
-   "translation": "If he says to her, \"You are divorced once before once,\" one takes effect.",
+   "translation": "[Before consummation:] If he says to her, \"You are divorced once before once,\" one takes effect.",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -438,7 +438,7 @@
    ]
   },
   {
-   "translation": "But if he says to her, \"Once, before which is once,\" two take effect.",
+   "translation": "[Before consummation:] But if he says to her, \"Once, before which is once,\" two take effect.",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -505,7 +505,7 @@
    ]
   },
   {
-   "translation": "If he says, \"Once, after which is once,\" one takes effect.",
+   "translation": "[Before consummation:] If he says, \"Once, after which is once,\" one takes effect.",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -565,7 +565,7 @@
    ]
   },
   {
-   "translation": "And if he says, \"Once after once,\" or \"with once,\" or \"with which is once,\" two take effect.",
+   "translation": "[Before consummation:] And if he says, \"Once after once,\" or \"with once,\" or \"with which is once,\" two take effect.",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -665,7 +665,7 @@
    ]
   },
   {
-   "translation": "If he says to her, \"If you enter the house, then you are divorced once and once,\" and she enters the house, one takes effect on her according to Abu Hanifah.",
+   "translation": "[Before consummation:] If he says to her, \"If you enter the house, then you are divorced once and once,\" and she enters the house, one takes effect on her according to Abu Hanifah.",
    "words": [
     {
      "ar": "وَإِذَا",
@@ -2130,7 +2130,7 @@
      "gloss": "love me",
      "irab": "Muḍāriʿ marfūʿ; yāʾ al-mukhāṭaba is fāʿil, final yāʾ mafʿūl bihi; one nūn is dropped for lightness; the clause is khabar of كُنْتِ.",
      "punct": false,
-     "alt": "One nun is dropped for lightness; the fuller form تُحِبِّينِي is also read."
+     "alt": "One nun is dropped for lightness; the fuller form is تُحِبِّينَنِي."
     },
     {
      "ar": "أَوْ",
@@ -2144,7 +2144,7 @@
      "gloss": "hate me",
      "irab": "Muḍāriʿ marfūʿ with the same structure; maʿṭūf on the clause of تُحِبِّينِي.",
      "punct": false,
-     "alt": "One nun is dropped for lightness; the fuller form تُبْغِضِينَنِي is also read."
+     "alt": "One nun is dropped for lightness; the fuller form is تُبْغِضِينَنِي."
     },
     {
      "ar": "فَأَنْتِ",

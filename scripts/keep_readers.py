@@ -28,6 +28,9 @@ def main():
             for i, w in enumerate(s.get("words", [])):
                 if i and re.match("ا[\u064E-\u0650]", w.get("ar", "")):
                     w["ar"] = "ا" + w["ar"][2:]  # hamzat al-wasl inside a sentence
+                for key in ("irab", "alt"):
+                    if key in w:
+                        w[key] = re.sub("(?<![\u0621-\u0652])\u0627[\u064E-\u0650]", "\u0627", w[key])
                 w.pop("role", None)
                 w.pop("partRoles", None)
                 if not w.get("punct"):

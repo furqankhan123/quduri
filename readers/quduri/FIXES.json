@@ -17,7 +17,7 @@
     "flag"
    ],
    "set": {
-    "alt": "One nun is dropped for lightness; the fuller form تُحِبِّينِي is also read."
+    "alt": "One nun is dropped for lightness; the fuller form is تُحِبِّينَنِي."
    },
    "reason": "not a misprint: the Lubab matn has the same form"
   },
@@ -29,7 +29,7 @@
     "flag"
    ],
    "set": {
-    "alt": "One nun is dropped for lightness; the fuller form تُبْغِضِينَنِي is also read."
+    "alt": "One nun is dropped for lightness; the fuller form is تُبْغِضِينَنِي."
    },
    "reason": "not a misprint: the Lubab matn has the same form"
   },
@@ -90,6 +90,113 @@
     "or \"mightier,\""
    ],
    "reason": "a'zam and akbar are different wordings"
+  },
+  {
+   "id": "004-tayammum",
+   "replace": [
+    "According to Abu Hanifah and Muhammad, tayammum is permissible with everything that is of the category of earth, such as soil, sand, stone, gypsum, lime, kohl and arsenic.",
+    "According to Abu Hanifah and Muhammad, tayammum is valid with everything that is of the category of earth, such as soil, sand, stone, gypsum, lime, kohl and arsenic."
+   ],
+   "reason": "validity: same word on both sides"
+  },
+  {
+   "id": "004-tayammum",
+   "replace": [
+    "Abu Yusuf, may Allah have mercy on him, said: \"It is not permissible except with soil and sand specifically.\"",
+    "Abu Yusuf, may Allah have mercy on him, said: \"It is not valid except with soil and sand specifically.\""
+   ],
+   "reason": "validity: same word on both sides"
+  },
+  {
+   "id": "004-tayammum",
+   "replace": [
+    "Tayammum is not permissible except with a pure surface of the earth (ṣaʿīd).",
+    "Tayammum is not valid except with a pure surface of the earth (ṣaʿīd)."
+   ],
+   "reason": "validity: same word on both sides"
+  },
+  {
+   "id": "004-tayammum",
+   "replace": [
+    "Tayammum is permissible for a healthy person in the town when a funeral bier is present and the guardian (walī) is someone other than he, and he fears that if he occupies himself with purification (ṭahārah) he will miss the prayer: he performs tayammum and prays.",
+    "Tayammum is valid for a healthy person in the town when a funeral bier is present and the guardian (walī) is someone other than he, and he fears that if he occupies himself with purification (ṭahārah) he will miss the prayer: he performs tayammum and prays."
+   ],
+   "reason": "validity: same word on both sides"
+  },
+  {
+   "id": "004-tayammum",
+   "ar": "يَجُوزُ",
+   "n": 1,
+   "set": {
+    "gloss": "is valid"
+   },
+   "reason": "validity, not permission"
+  },
+  {
+   "id": "004-tayammum",
+   "ar": "يَجُوزُ",
+   "n": 2,
+   "set": {
+    "gloss": "is valid"
+   },
+   "reason": "validity, not permission"
+  },
+  {
+   "id": "010-description",
+   "replace": [
+    "If he limits himself to one of the two, it is valid according to Abu Hanifah. Abu Yusuf and Muhammad said: Limiting oneself to the nose is not permissible except owing to an excuse.",
+    "If he limits himself to one of the two, it is valid according to Abu Hanifah. Abu Yusuf and Muhammad said: Limiting oneself to the nose is not valid except owing to an excuse."
+   ],
+   "reason": "validity: same word on both sides"
+  },
+  {
+   "id": "010-description",
+   "ar": "يَجُوزُ",
+   "n": 1,
+   "set": {
+    "gloss": "is valid"
+   },
+   "reason": "validity, not permission"
+  },
+  {
+   "id": "058-numbers-delegation",
+   "replace": [
+    "If he says to her, \"You are divorced once before once,\" one takes effect.",
+    "[Before consummation:] If he says to her, \"You are divorced once before once,\" one takes effect."
+   ],
+   "reason": "still the wife before consummation"
+  },
+  {
+   "id": "058-numbers-delegation",
+   "replace": [
+    "But if he says to her, \"Once, before which is once,\" two take effect.",
+    "[Before consummation:] But if he says to her, \"Once, before which is once,\" two take effect."
+   ],
+   "reason": "still the wife before consummation"
+  },
+  {
+   "id": "058-numbers-delegation",
+   "replace": [
+    "If he says, \"Once, after which is once,\" one takes effect.",
+    "[Before consummation:] If he says, \"Once, after which is once,\" one takes effect."
+   ],
+   "reason": "still the wife before consummation"
+  },
+  {
+   "id": "058-numbers-delegation",
+   "replace": [
+    "And if he says, \"Once after once,\" or \"with once,\" or \"with which is once,\" two take effect.",
+    "[Before consummation:] And if he says, \"Once after once,\" or \"with once,\" or \"with which is once,\" two take effect."
+   ],
+   "reason": "still the wife before consummation"
+  },
+  {
+   "id": "058-numbers-delegation",
+   "replace": [
+    "If he says to her, \"If you enter the house, then you are divorced once and once,\" and she enters the house, one takes effect on her according to Abu Hanifah.",
+    "[Before consummation:] If he says to her, \"If you enter the house, then you are divorced once and once,\" and she enters the house, one takes effect on her according to Abu Hanifah."
+   ],
+   "reason": "still the wife before consummation"
   }
  ]
 }
