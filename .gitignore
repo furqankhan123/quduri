@@ -1,0 +1,11 @@
+*.pdf
+sources/raw/
+sources/digests/
+sources/readers-out/
+sources/matn/*
+!sources/matn/CORRECTIONS.json
+.remember/
+desktop.ini
+__pycache__/
+.playwright-mcp/
+*.log

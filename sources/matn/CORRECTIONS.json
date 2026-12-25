@@ -1,0 +1,2210 @@
+[
+ {
+  "id": 7,
+  "para": 13,
+  "page": 12,
+  "find": "المغتسل",
+  "replace": "المغتسل فيغسل",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 8,
+  "para": 13,
+  "page": 12,
+  "find": "فيغتسل",
+  "replace": "فيغسل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 10,
+  "para": 22,
+  "page": 12,
+  "find": "خالطة",
+  "replace": "خالطه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 11,
+  "para": 23,
+  "page": 12,
+  "find": "اوضوء",
+  "replace": "الوضوء",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 14,
+  "para": 26,
+  "page": 13,
+  "find": "أثر",
+  "replace": "أثر لأنها",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 15,
+  "para": 31,
+  "page": 13,
+  "find": "ظهر",
+  "replace": "طهر",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 19,
+  "para": 42,
+  "page": 14,
+  "find": "تنزح",
+  "replace": "تنزح ووجب نزح",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 25,
+  "para": 48,
+  "page": 15,
+  "find": "غسل",
+  "replace": "اغتسل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 27,
+  "para": 58,
+  "page": 16,
+  "find": "قات",
+  "replace": "فات",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 32,
+  "para": 68,
+  "page": 17,
+  "find": "ونقض",
+  "replace": "وينقض",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 33,
+  "para": 68,
+  "page": 17,
+  "find": "عيه",
+  "replace": "عليه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 2x)"
+ },
+ {
+  "id": 34,
+  "para": 68,
+  "page": 17,
+  "find": "بقيه",
+  "replace": "بقية",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 40,
+  "para": 76,
+  "page": 19,
+  "find": "نقض",
+  "replace": "نقص",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 41,
+  "para": 79,
+  "page": 19,
+  "find": "تضي",
+  "replace": "تقضي",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 43,
+  "para": 87,
+  "page": 20,
+  "find": "فيحضها",
+  "replace": "فحيضها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 44,
+  "para": 88,
+  "page": 20,
+  "find": "يزقلأ",
+  "replace": "يرقأ",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 45,
+  "para": 89,
+  "page": 20,
+  "find": "تره",
+  "replace": "تراه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 4x, Jawharah 1x)"
+ },
+ {
+  "id": 46,
+  "para": 90,
+  "page": 20,
+  "find": "وإن لم",
+  "replace": "وإن تكن",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 47,
+  "para": 90,
+  "page": 20,
+  "find": "فابتدأ",
+  "replace": "فابتداء",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 51,
+  "para": 102,
+  "page": 21,
+  "find": "منها",
+  "replace": "منها عين",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 52,
+  "para": 102,
+  "page": 21,
+  "find": "منها مرئية",
+  "replace": "منها مرئية فطهارتها",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 53,
+  "para": 102,
+  "page": 21,
+  "find": "عني",
+  "replace": "عين",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 54,
+  "para": 103,
+  "page": 21,
+  "find": "ينقه",
+  "replace": "ينقيه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 56,
+  "para": 105,
+  "page": 23,
+  "find": "لت تتطلع",
+  "replace": "لم تطلع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 57,
+  "para": 108,
+  "page": 23,
+  "find": "فربت",
+  "replace": "غربت",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 58,
+  "para": 108,
+  "page": 23,
+  "find": "الذي ف",
+  "replace": "الذي في",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 62,
+  "para": 121,
+  "page": 26,
+  "find": "عروة",
+  "replace": "عورة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 63,
+  "para": 122,
+  "page": 26,
+  "find": "يزل",
+  "replace": "يزيل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 67,
+  "para": 128,
+  "page": 27,
+  "find": "والقرءة",
+  "replace": "والقراءة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 68,
+  "para": 130,
+  "page": 27,
+  "find": "وتعلى",
+  "replace": "وتعالى",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 70,
+  "para": 130,
+  "page": 27,
+  "find": "ويقولها",
+  "replace": "ويقولها المؤتم",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 71,
+  "para": 131,
+  "page": 27,
+  "find": "أذناه",
+  "replace": "أدناه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 72,
+  "para": 131,
+  "page": 27,
+  "find": "رأسه ويقول",
+  "replace": "رأسه ويقول سمع الله لمن حمده ويقول المؤتم ربنا لك الحمد فإذا استوى قائما كبر",
+  "why": "words dropped in this print; Jawharah also has سمع الله لمن حمده"
+ },
+ {
+  "id": 73,
+  "para": 132,
+  "page": 27,
+  "find": "القبله",
+  "replace": "القبلة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 74,
+  "para": 134,
+  "page": 28,
+  "find": "التكبير",
+  "replace": "التكبيرة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 75,
+  "para": 135,
+  "page": 28,
+  "find": "القبله",
+  "replace": "القبلة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 76,
+  "para": 135,
+  "page": 28,
+  "find": "أصابعة",
+  "replace": "أصابعه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 77,
+  "para": 137,
+  "page": 28,
+  "find": "الأخريين",
+  "replace": "الأخريين فاتحة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 78,
+  "para": 137,
+  "page": 28,
+  "find": "والأدعيه",
+  "replace": "والأدعية",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 0x, Jawharah 0x)"
+ },
+ {
+  "id": 79,
+  "para": 138,
+  "page": 28,
+  "find": "ويجهز بالقرءة",
+  "replace": "ويجهر بالقراءة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 80,
+  "para": 139,
+  "page": 29,
+  "find": "القرءة",
+  "replace": "القراءة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 82,
+  "para": 142,
+  "page": 29,
+  "find": "الثالثه",
+  "replace": "الثالثة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 83,
+  "para": 146,
+  "page": 29,
+  "find": "وقال",
+  "replace": "وقال أبو",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 84,
+  "para": 151,
+  "page": 29,
+  "find": "تساووا فأقرهم",
+  "replace": "تساووا فأقرؤهم",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 85,
+  "para": 156,
+  "page": 29,
+  "find": "كان",
+  "replace": "كانا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 89,
+  "para": 161,
+  "page": 30,
+  "find": "خلف المتنقل",
+  "replace": "خلف المتنفل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 90,
+  "para": 161,
+  "page": 30,
+  "find": "ويصلي المتنقل",
+  "replace": "ويصلي المتنفل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 91,
+  "para": 164,
+  "page": 30,
+  "find": "بجسدهن",
+  "replace": "بجسده",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 93,
+  "para": 170,
+  "page": 30,
+  "find": "بطلب",
+  "replace": "بطلت",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 94,
+  "para": 171,
+  "page": 30,
+  "find": "حفيه",
+  "replace": "خفيه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 95,
+  "para": 171,
+  "page": 30,
+  "find": "الصلاة أو",
+  "replace": "الصلاة أو أحدث الإمام القارئ فاستخلف أميا أو طلعت الشمس في صلاة الفجر أو دخل",
+  "why": "four of the twelve cases dropped in this print"
+ },
+ {
+  "id": 98,
+  "para": 177,
+  "page": 32,
+  "find": "أن يتنقل",
+  "replace": "أن يتنفل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 3x, Jawharah 2x)"
+ },
+ {
+  "id": 99,
+  "para": 177,
+  "page": 32,
+  "find": "ولا يتنقل",
+  "replace": "ولا يتنفل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 101,
+  "para": 182,
+  "page": 33,
+  "find": "جميل",
+  "replace": "جميع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 103,
+  "para": 186,
+  "page": 33,
+  "find": "ينتقل",
+  "replace": "يتنفل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 105,
+  "para": 187,
+  "page": 34,
+  "find": "يشهد",
+  "replace": "يتشهد",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 106,
+  "para": 188,
+  "page": 34,
+  "find": "راد",
+  "replace": "زاد",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 3x)"
+ },
+ {
+  "id": 107,
+  "para": 188,
+  "page": 34,
+  "find": "جهز",
+  "replace": "جهر",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 108,
+  "para": 189,
+  "page": 34,
+  "find": "السجودن",
+  "replace": "السجود",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 113,
+  "para": 197,
+  "page": 36,
+  "find": "رجله",
+  "replace": "رجليه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 114,
+  "para": 197,
+  "page": 36,
+  "find": "بعينه",
+  "replace": "بعينيه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 115,
+  "para": 199,
+  "page": 36,
+  "find": "القعود",
+  "replace": "القعود ومن صلى قاعدا يركع ويسجد لمرض به ثم صح بنى على صلاته قائما",
+  "why": "a whole ruling dropped in this print; Jawharah quotes it"
+ },
+ {
+  "id": 116,
+  "para": 199,
+  "page": 36,
+  "find": "صلى",
+  "replace": "صلى بعض صلاته",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 121,
+  "para": 202,
+  "page": 37,
+  "find": "و {إذا",
+  "replace": "والنجم و {إذا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 123,
+  "para": 203,
+  "page": 37,
+  "find": "أولم",
+  "replace": "أو لم",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 124,
+  "para": 205,
+  "page": 37,
+  "find": "فسد",
+  "replace": "تفسد",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 126,
+  "para": 206,
+  "page": 37,
+  "find": "ولت",
+  "replace": "ولم",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 128,
+  "para": 209,
+  "page": 38,
+  "find": "موضا",
+  "replace": "موضعا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 129,
+  "para": 211,
+  "page": 38,
+  "find": "وكعتين",
+  "replace": "ركعتين",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 130,
+  "para": 216,
+  "page": 38,
+  "find": "مصرة",
+  "replace": "مصره",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 133,
+  "para": 222,
+  "page": 39,
+  "find": "بالسطان",
+  "replace": "بالسلطان",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 134,
+  "para": 223,
+  "page": 39,
+  "find": "في الوقت",
+  "replace": "في وقت الظهر",
+  "why": "الظهر dropped; Jawharah agrees"
+ },
+ {
+  "id": 136,
+  "para": 230,
+  "page": 40,
+  "find": "بطلب",
+  "replace": "بطلت",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 138,
+  "para": 236,
+  "page": 41,
+  "find": "وعندها",
+  "replace": "وعندهما",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 139,
+  "para": 237,
+  "page": 41,
+  "find": "يتنقل",
+  "replace": "يتنفل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 140,
+  "para": 238,
+  "page": 41,
+  "find": "بالقراءة",
+  "replace": "بالقراءة فإذا فرغ من القراءة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 141,
+  "para": 242,
+  "page": 41,
+  "find": "خطبيتن",
+  "replace": "خطبتين",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 145,
+  "para": 251,
+  "page": 44,
+  "find": "لم",
+  "replace": "ثم",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 147,
+  "para": 253,
+  "page": 45,
+  "find": "ترويحه",
+  "replace": "ترويحة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 148,
+  "para": 253,
+  "page": 45,
+  "find": "بن",
+  "replace": "بين",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 150,
+  "para": 257,
+  "page": 46,
+  "find": "مقميا",
+  "replace": "مقيما",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 153,
+  "para": 259,
+  "page": 47,
+  "find": "شقة",
+  "replace": "شقه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 4x, Jawharah 2x)"
+ },
+ {
+  "id": 154,
+  "para": 259,
+  "page": 47,
+  "find": "لحييته",
+  "replace": "لحييه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 155,
+  "para": 260,
+  "page": 47,
+  "find": "ووضئوة",
+  "replace": "ووضئوه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 156,
+  "para": 260,
+  "page": 47,
+  "find": "ويغتسل",
+  "replace": "ويغسل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 157,
+  "para": 261,
+  "page": 47,
+  "find": "الأيسر فيغتسل",
+  "replace": "الأيسر فيغسل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 0x, Jawharah 0x)"
+ },
+ {
+  "id": 158,
+  "para": 261,
+  "page": 47,
+  "find": "شقة",
+  "replace": "شقه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 4x, Jawharah 2x)"
+ },
+ {
+  "id": 159,
+  "para": 261,
+  "page": 47,
+  "find": "الأيمن فيغتسل",
+  "replace": "الأيمن فيغسل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 160,
+  "para": 262,
+  "page": 47,
+  "find": "وفيقا",
+  "replace": "رفيقا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 162,
+  "para": 266,
+  "page": 47,
+  "find": "ابتداءوا",
+  "replace": "ابتدءوا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 163,
+  "para": 266,
+  "page": 47,
+  "find": "ينشر",
+  "replace": "ينتشر",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 164,
+  "para": 268,
+  "page": 48,
+  "find": "ليحته",
+  "replace": "لحيته",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 166,
+  "para": 271,
+  "page": 48,
+  "find": "وللمسليمن",
+  "replace": "وللمسلمين",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 167,
+  "para": 274,
+  "page": 48,
+  "find": "ينهال",
+  "replace": "يهال",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 168,
+  "para": 274,
+  "page": 48,
+  "find": "خرقه",
+  "replace": "خرقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 170,
+  "para": 276,
+  "page": 49,
+  "find": "عيه",
+  "replace": "عليه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 171,
+  "para": 276,
+  "page": 49,
+  "find": "عيه ولا يغتسل",
+  "replace": "عيه ولا يغسل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 172,
+  "para": 276,
+  "page": 49,
+  "find": "يغسلان ولا يغتسل",
+  "replace": "يغسلان ولا يغسل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 173,
+  "para": 276,
+  "page": 49,
+  "find": "والحف",
+  "replace": "والخف",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 175,
+  "para": 279,
+  "page": 50,
+  "find": "بعضهم ظهره",
+  "replace": "بعضهم ظهره إلى ظهر",
+  "why": "Jawharah quotes ظهره إلى ظهر الإمام; neither other text reads ours"
+ },
+ {
+  "id": 177,
+  "para": 283,
+  "page": 51,
+  "find": "وال",
+  "replace": "ولا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 178,
+  "para": 284,
+  "page": 51,
+  "find": "يحيط",
+  "replace": "يحيط بماله",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 179,
+  "para": 286,
+  "page": 51,
+  "find": "بينة",
+  "replace": "بنية",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 183,
+  "para": 291,
+  "page": 52,
+  "find": "فيكنون",
+  "replace": "فيكون",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 3x, Jawharah 0x)"
+ },
+ {
+  "id": 184,
+  "para": 291,
+  "page": 52,
+  "find": "والخميسين",
+  "replace": "والخمسين",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 186,
+  "para": 293,
+  "page": 53,
+  "find": "الأربع عشر",
+  "replace": "الأربع عشر مسنة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 187,
+  "para": 294,
+  "page": 53,
+  "find": "والجوامس",
+  "replace": "وعلى هذا يتغير الفرض في كل عشرة من تبيع إلى مسنة والجواميس",
+  "why": "sentence dropped in this print; Jawharah quotes it"
+ },
+ {
+  "id": 190,
+  "para": 302,
+  "page": 55,
+  "find": "القيم",
+  "replace": "القيمة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 192,
+  "para": 308,
+  "page": 56,
+  "find": "فيمتها",
+  "replace": "قيمتها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 194,
+  "para": 309,
+  "page": 56,
+  "find": "مثفالا",
+  "replace": "مثقالا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 196,
+  "para": 311,
+  "page": 57,
+  "find": "قميتها",
+  "replace": "قيمتها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 198,
+  "para": 314,
+  "page": 58,
+  "find": "وكثير",
+  "replace": "وكثيره",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 199,
+  "para": 314,
+  "page": 58,
+  "find": "الحشيش",
+  "replace": "والحشيش",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 206,
+  "para": 330,
+  "page": 60,
+  "find": "عنده",
+  "replace": "عبده",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 3x)"
+ },
+ {
+  "id": 207,
+  "para": 332,
+  "page": 60,
+  "find": "ثوم",
+  "replace": "قوم",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 210,
+  "para": 334,
+  "page": 61,
+  "find": "ولاعن",
+  "replace": "ولا عن",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 211,
+  "para": 336,
+  "page": 61,
+  "find": "حنيفه",
+  "replace": "حنيفة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 79x, Jawharah 52x)"
+ },
+ {
+  "id": 213,
+  "para": 340,
+  "page": 62,
+  "find": "بزمام",
+  "replace": "بزمان",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 214,
+  "para": 340,
+  "page": 62,
+  "find": "بينة",
+  "replace": "بنية",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 215,
+  "para": 340,
+  "page": 62,
+  "find": "أصبح",
+  "replace": "أصبح أجزأته النية ما بينه وبين الزوال",
+  "why": "the ruling of the sentence was dropped, leaving it broken"
+ },
+ {
+  "id": 217,
+  "para": 343,
+  "page": 62,
+  "find": "عله",
+  "replace": "علة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 6x, Jawharah 3x)"
+ },
+ {
+  "id": 218,
+  "para": 346,
+  "page": 62,
+  "find": "واشرب",
+  "replace": "والشرب",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 219,
+  "para": 346,
+  "page": 62,
+  "find": "أو اكتحل أو",
+  "replace": "أو",
+  "why": "words repeated by the printer"
+ },
+ {
+  "id": 220,
+  "para": 346,
+  "page": 62,
+  "find": "يفطره",
+  "replace": "يفطر",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 2x)"
+ },
+ {
+  "id": 221,
+  "para": 349,
+  "page": 63,
+  "find": "عليه",
+  "replace": "عليه وليس",
+  "why": "وليس dropped: our reading stated the opposite ruling"
+ },
+ {
+  "id": 222,
+  "para": 349,
+  "page": 63,
+  "find": "أوقطر",
+  "replace": "أو قطر",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 224,
+  "para": 354,
+  "page": 63,
+  "find": "والمريض",
+  "replace": "والمرضع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 225,
+  "para": 359,
+  "page": 64,
+  "find": "السافر",
+  "replace": "المسافر",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 226,
+  "para": 363,
+  "page": 64,
+  "find": "العام",
+  "replace": "العلم",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 3x, Jawharah 2x)"
+ },
+ {
+  "id": 228,
+  "para": 365,
+  "page": 65,
+  "find": "الوط",
+  "replace": "الوطء",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 229,
+  "para": 366,
+  "page": 65,
+  "find": "يتكام",
+  "replace": "يتكلم",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 232,
+  "para": 369,
+  "page": 66,
+  "find": "يجزيهما",
+  "replace": "يجزهما",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 235,
+  "para": 376,
+  "page": 66,
+  "find": "بشي",
+  "replace": "بشيء",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 237,
+  "para": 379,
+  "page": 67,
+  "find": "زعفران",
+  "replace": "ولا زعفران",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 0x, Jawharah 0x)"
+ },
+ {
+  "id": 238,
+  "para": 380,
+  "page": 67,
+  "find": "والمخمل",
+  "replace": "والمحمل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 239,
+  "para": 381,
+  "page": 67,
+  "find": "يغتسل",
+  "replace": "يغسل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 241,
+  "para": 382,
+  "page": 67,
+  "find": "يؤدي",
+  "replace": "يؤذي",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 248,
+  "para": 391,
+  "page": 68,
+  "find": "ةإقامتين",
+  "replace": "وإقامتين",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 251,
+  "para": 396,
+  "page": 68,
+  "find": "مثل",
+  "replace": "مثل حصى",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 252,
+  "para": 399,
+  "page": 68,
+  "find": "ستعة",
+  "replace": "سبعة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 258,
+  "para": 408,
+  "page": 70,
+  "find": "يهمل",
+  "replace": "يهل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 259,
+  "para": 408,
+  "page": 70,
+  "find": "الميقيات",
+  "replace": "الميقات",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 260,
+  "para": 409,
+  "page": 70,
+  "find": "يعدها",
+  "replace": "بعدها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 261,
+  "para": 410,
+  "page": 70,
+  "find": "أوسبع",
+  "replace": "أو سبع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 262,
+  "para": 412,
+  "page": 70,
+  "find": "وتوجه مكة وتوجه",
+  "replace": "وتوجه",
+  "why": "words repeated by the printer"
+ },
+ {
+  "id": 264,
+  "para": 415,
+  "page": 71,
+  "find": "ومتمتع يسوق",
+  "replace": "متمتع يسوق",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 265,
+  "para": 415,
+  "page": 71,
+  "find": "بسوق",
+  "replace": "يسوق",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 3x)"
+ },
+ {
+  "id": 268,
+  "para": 422,
+  "page": 71,
+  "find": "التمتع",
+  "replace": "المتمتع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 269,
+  "para": 427,
+  "page": 71,
+  "find": "يصنعة",
+  "replace": "يصنعه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 272,
+  "para": 435,
+  "page": 72,
+  "find": "يقبل",
+  "replace": "قبل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 273,
+  "para": 435,
+  "page": 72,
+  "find": "يطوق",
+  "replace": "يطوف",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 276,
+  "para": 436,
+  "page": 72,
+  "find": "صدقه",
+  "replace": "صدقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 6x, Jawharah 4x)"
+ },
+ {
+  "id": 278,
+  "para": 437,
+  "page": 73,
+  "find": "فلعيه",
+  "replace": "فعليه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 279,
+  "para": 440,
+  "page": 73,
+  "find": "أقاض",
+  "replace": "أفاض",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 280,
+  "para": 440,
+  "page": 73,
+  "find": "عرفه",
+  "replace": "عرفة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 282,
+  "para": 443,
+  "page": 73,
+  "find": "الحلف",
+  "replace": "الحلق",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 284,
+  "para": 444,
+  "page": 73,
+  "find": "ابتاع بها",
+  "replace": "ابتاع بها هديا فذبح إن بلغت",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 285,
+  "para": 444,
+  "page": 73,
+  "find": "نصيف",
+  "replace": "نصف",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 5x, Jawharah 2x)"
+ },
+ {
+  "id": 286,
+  "para": 444,
+  "page": 73,
+  "find": "أوشعير",
+  "replace": "أو شعير",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 287,
+  "para": 445,
+  "page": 73,
+  "find": "فلعيه قيمته كاملة ومن كسر بيض صيد فعليه قيمته فإن خرج من البيض فرخ",
+  "replace": "",
+  "why": "passage repeated by the printer"
+ },
+ {
+  "id": 289,
+  "para": 452,
+  "page": 74,
+  "find": "يأحل",
+  "replace": "يأكل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 290,
+  "para": 452,
+  "page": 74,
+  "find": "اصطاده",
+  "replace": "اصطاده حلال",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 293,
+  "para": 459,
+  "page": 75,
+  "find": "أيذبحوه",
+  "replace": "أن يذبحوه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 294,
+  "para": 460,
+  "page": 75,
+  "find": "أحضر",
+  "replace": "أحصر",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 298,
+  "para": 466,
+  "page": 76,
+  "find": "نوع",
+  "replace": "أنواع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 299,
+  "para": 466,
+  "page": 76,
+  "find": "المسك",
+  "replace": "المنسك",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 0x, Jawharah 0x)"
+ },
+ {
+  "id": 300,
+  "para": 474,
+  "page": 77,
+  "find": "بالمغيب",
+  "replace": "بالمعيب",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 301,
+  "para": 475,
+  "page": 145,
+  "find": "زوجتي",
+  "replace": "زوجني",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 303,
+  "para": 477,
+  "page": 145,
+  "find": "غيرا",
+  "replace": "أو غير",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 304,
+  "para": 478,
+  "page": 145,
+  "find": "بعمته وال",
+  "replace": "بعمته ولا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 305,
+  "para": 478,
+  "page": 145,
+  "find": "بخالته ولا بأم",
+  "replace": "بخالته ولا بأم امرأته",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 306,
+  "para": 478,
+  "page": 145,
+  "find": "بأخيه",
+  "replace": "بأخته",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 307,
+  "para": 481,
+  "page": 145,
+  "find": "الجل",
+  "replace": "الرجل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 19x, Jawharah 7x)"
+ },
+ {
+  "id": 308,
+  "para": 486,
+  "page": 146,
+  "find": "بكر",
+  "replace": "بكرا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 310,
+  "para": 487,
+  "page": 146,
+  "find": "جراح",
+  "replace": "جراحة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 311,
+  "para": 488,
+  "page": 146,
+  "find": "فسكت وقال",
+  "replace": "فسكت وقالت",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 312,
+  "para": 490,
+  "page": 146,
+  "find": "نكاح الصغير",
+  "replace": "نكاح الصغير والصغيرة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 314,
+  "para": 494,
+  "page": 146,
+  "find": "غيبة",
+  "replace": "غيبة منقطعة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 315,
+  "para": 500,
+  "page": 147,
+  "find": "تزوج",
+  "replace": "زوج",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 316,
+  "para": 500,
+  "page": 147,
+  "find": "ابنيه",
+  "replace": "ابنته",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 317,
+  "para": 500,
+  "page": 147,
+  "find": "في مهر",
+  "replace": "في مهر امرأته",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 318,
+  "para": 507,
+  "page": 147,
+  "find": "يسلم",
+  "replace": "يسم",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 8x, Jawharah 8x)"
+ },
+ {
+  "id": 319,
+  "para": 507,
+  "page": 147,
+  "find": "الدخول لها",
+  "replace": "الدخول فلها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 320,
+  "para": 509,
+  "page": 147,
+  "find": "ولي",
+  "replace": "وليس",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 321,
+  "para": 512,
+  "page": 147,
+  "find": "تزوج",
+  "replace": "زوج",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 3x)"
+ },
+ {
+  "id": 322,
+  "para": 514,
+  "page": 147,
+  "find": "اجمع",
+  "replace": "اجتمع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 4x, Jawharah 2x)"
+ },
+ {
+  "id": 324,
+  "para": 520,
+  "page": 148,
+  "find": "مثلهاز",
+  "replace": "مثلها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 325,
+  "para": 522,
+  "page": 149,
+  "find": "زوج",
+  "replace": "زوج رجل",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 326,
+  "para": 523,
+  "page": 149,
+  "find": "فقعد",
+  "replace": "فعقد",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 327,
+  "para": 526,
+  "page": 149,
+  "find": "وبنا",
+  "replace": "وبنات",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 328,
+  "para": 528,
+  "page": 149,
+  "find": "حرة ويجوز",
+  "replace": "حرة ويجوز تزويج",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 329,
+  "para": 534,
+  "page": 150,
+  "find": "أمه",
+  "replace": "أمة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 330,
+  "para": 537,
+  "page": 150,
+  "find": "تطليقه",
+  "replace": "تطليقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 331,
+  "para": 538,
+  "page": 150,
+  "find": "مجنونا",
+  "replace": "مجبوبا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 332,
+  "para": 539,
+  "page": 150,
+  "find": "سلمت",
+  "replace": "أسلمت",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 4x, Jawharah 2x)"
+ },
+ {
+  "id": 333,
+  "para": 540,
+  "page": 150,
+  "find": "دخل لها",
+  "replace": "دخل بها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 7x, Jawharah 7x)"
+ },
+ {
+  "id": 335,
+  "para": 544,
+  "page": 150,
+  "find": "أحدهما",
+  "replace": "أحدهما وقعت",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 337,
+  "para": 550,
+  "page": 151,
+  "find": "جائ",
+  "replace": "جائز",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 339,
+  "para": 551,
+  "page": 151,
+  "find": "يعد",
+  "replace": "يعدل",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 341,
+  "para": 552,
+  "page": 151,
+  "find": "إحداهما",
+  "replace": "إحداهما حرة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 342,
+  "para": 553,
+  "page": 151,
+  "find": "يفرغ",
+  "replace": "يقرع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 343,
+  "para": 553,
+  "page": 151,
+  "find": "رضيت",
+  "replace": "رضيت إحدى",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 345,
+  "para": 556,
+  "page": 152,
+  "find": "الرضاع يجوز أن يتزوجها ولا يجوز",
+  "replace": "الرضاع يجوز أن يتزوجها ولا يجوز أن يتزوج",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 347,
+  "para": 558,
+  "page": 152,
+  "find": "يتزوجهل",
+  "replace": "يتزوجها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 349,
+  "para": 565,
+  "page": 153,
+  "find": "شاو",
+  "replace": "شاة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 351,
+  "para": 571,
+  "page": 154,
+  "find": "تطليقه",
+  "replace": "تطليقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 352,
+  "para": 573,
+  "page": 154,
+  "find": "والسنة ي",
+  "replace": "والسنة في",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 354,
+  "para": 573,
+  "page": 154,
+  "find": "وجهين: سنة",
+  "replace": "وجهين: سنة في الوقت وسنة",
+  "why": "في الوقت وسنة dropped; the sentence says there are two aspects"
+ },
+ {
+  "id": 357,
+  "para": 579,
+  "page": 155,
+  "find": "تزود",
+  "replace": "تزوج",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 6x, Jawharah 3x)"
+ },
+ {
+  "id": 358,
+  "para": 580,
+  "page": 155,
+  "find": "ومطلقه",
+  "replace": "ومطلقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 360,
+  "para": 582,
+  "page": 155,
+  "find": "بينة",
+  "replace": "بنية",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 361,
+  "para": 582,
+  "page": 155,
+  "find": "دلاله",
+  "replace": "دلالة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 362,
+  "para": 582,
+  "page": 155,
+  "find": "ألفاظ",
+  "replace": "ألفاظ يقع",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 363,
+  "para": 583,
+  "page": 155,
+  "find": "وبقيه",
+  "replace": "وبقية",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 365,
+  "para": 584,
+  "page": 156,
+  "find": "ثلاثا كانت",
+  "replace": "ثلاثا كانت ثلاثا",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 367,
+  "para": 584,
+  "page": 156,
+  "find": "ولايقع",
+  "replace": "ولا يقع",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 368,
+  "para": 585,
+  "page": 156,
+  "find": "والشتيمه",
+  "replace": "والشتيمة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 369,
+  "para": 587,
+  "page": 156,
+  "find": "جملها",
+  "replace": "جملتها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 370,
+  "para": 588,
+  "page": 156,
+  "find": "رقبتلك",
+  "replace": "رقبتك",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 371,
+  "para": 594,
+  "page": 156,
+  "find": "عقب",
+  "replace": "عقيب",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 372,
+  "para": 595,
+  "page": 156,
+  "find": "الطالق",
+  "replace": "الطلاق",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 374,
+  "para": 601,
+  "page": 157,
+  "find": "الملك",
+  "replace": "ملكه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 375,
+  "para": 602,
+  "page": 157,
+  "find": "وجهتها",
+  "replace": "جهتها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 376,
+  "para": 604,
+  "page": 157,
+  "find": "حرل",
+  "replace": "حرا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 377,
+  "para": 605,
+  "page": 157,
+  "find": "طالق",
+  "replace": "طالق واحدة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 378,
+  "para": 606,
+  "page": 157,
+  "find": "طالق واحدة",
+  "replace": "طالق واحدة قبل واحدة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 380,
+  "para": 607,
+  "page": 157,
+  "find": "بعدها",
+  "replace": "بعدها واحدة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 383,
+  "para": 608,
+  "page": 157,
+  "find": "طالق واحدة",
+  "replace": "طالق واحدة وواحدة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 385,
+  "para": 613,
+  "page": 158,
+  "find": "كنا",
+  "replace": "كنت",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 4x)"
+ },
+ {
+  "id": 386,
+  "para": 614,
+  "page": 158,
+  "find": "بائنا",
+  "replace": "بائنا فمات",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 388,
+  "para": 620,
+  "page": 159,
+  "find": "يلمسها شهوة",
+  "replace": "يلمسها بشهوة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 393,
+  "para": 628,
+  "page": 159,
+  "find": "والمطقة",
+  "replace": "والمطلقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 398,
+  "para": 633,
+  "page": 160,
+  "find": "تطليقه",
+  "replace": "تطليقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 400,
+  "para": 636,
+  "page": 161,
+  "find": "أشهرفهو",
+  "replace": "أشهر فهو",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 2x)"
+ },
+ {
+  "id": 401,
+  "para": 638,
+  "page": 161,
+  "find": "خلف",
+  "replace": "حلف",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 4x, Jawharah 1x)"
+ },
+ {
+  "id": 402,
+  "para": 638,
+  "page": 161,
+  "find": "وقعت بمضي أربعة أشهر تطليقه",
+  "replace": "وقعت بمضي أربعة أشهر تطليقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 403,
+  "para": 638,
+  "page": 161,
+  "find": "ووقع بمضي أربعة أشهر تطليقه",
+  "replace": "ووقع بمضي أربعة أشهر تطليقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 404,
+  "para": 640,
+  "page": 162,
+  "find": "أوصدقة",
+  "replace": "أو صدقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 406,
+  "para": 642,
+  "page": 162,
+  "find": "مريضة أو كانت",
+  "replace": "مريضة أو كان",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 3x, Jawharah 1x)"
+ },
+ {
+  "id": 407,
+  "para": 642,
+  "page": 162,
+  "find": "سقطر",
+  "replace": "سقط",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 409,
+  "para": 645,
+  "page": 163,
+  "find": "اشتاق",
+  "replace": "تشاق",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 410,
+  "para": 645,
+  "page": 163,
+  "find": "فإذ",
+  "replace": "فإذا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 412,
+  "para": 646,
+  "page": 163,
+  "find": "أيأخذ",
+  "replace": "أن يأخذ",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 4x, Jawharah 3x)"
+ },
+ {
+  "id": 414,
+  "para": 650,
+  "page": 163,
+  "find": "فخالها",
+  "replace": "فخالعها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 417,
+  "para": 652,
+  "page": 164,
+  "find": "كالمبارأة",
+  "replace": "والمبارأة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 420,
+  "para": 656,
+  "page": 165,
+  "find": "النظر",
+  "replace": "النظر إليها",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 421,
+  "para": 656,
+  "page": 165,
+  "find": "التأييد",
+  "replace": "التأبيد",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 424,
+  "para": 660,
+  "page": 165,
+  "find": "فإطعام",
+  "replace": "فإطعام ستين",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 426,
+  "para": 663,
+  "page": 166,
+  "find": "قيمة باقية",
+  "replace": "قيمة باقيه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 427,
+  "para": 663,
+  "page": 166,
+  "find": "أعتق باقية",
+  "replace": "أعتق باقيه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 428,
+  "para": 664,
+  "page": 166,
+  "find": "باقية",
+  "replace": "باقيه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 429,
+  "para": 664,
+  "page": 166,
+  "find": "أب",
+  "replace": "أبي",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 421x, Jawharah 693x)"
+ },
+ {
+  "id": 432,
+  "para": 669,
+  "page": 166,
+  "find": "أربعة كفارتا ظهار فأعتق رقبتين لا ينوي عن إحداهما بعينها جاز عنهما وكذلك إن صام أربعة",
+  "replace": "أربعة",
+  "why": "passage repeated by the printer"
+ },
+ {
+  "id": 433,
+  "para": 669,
+  "page": 166,
+  "find": "أشهر",
+  "replace": "أشهر أو",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 435,
+  "para": 672,
+  "page": 167,
+  "find": "وإذا كان",
+  "replace": "وإذا كان الزوج عبدا أو كافرا أو محدودا في قذف فقذف امرأته فعليه الحد وإن كان",
+  "why": "a whole ruling dropped in this print"
+ },
+ {
+  "id": 436,
+  "para": 672,
+  "page": 167,
+  "find": "كافر",
+  "replace": "كافرة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 437,
+  "para": 674,
+  "page": 167,
+  "find": "الكاذبين فيما رماني به من الزن",
+  "replace": "الكاذبين فيما رماني به من الزنا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 438,
+  "para": 674,
+  "page": 167,
+  "find": "تطليقه",
+  "replace": "تطليقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 2x)"
+ },
+ {
+  "id": 440,
+  "para": 687,
+  "page": 169,
+  "find": "عنه",
+  "replace": "عنها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 441,
+  "para": 688,
+  "page": 169,
+  "find": "الفرفة",
+  "replace": "الفرقة",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 5x)"
+ },
+ {
+  "id": 442,
+  "para": 689,
+  "page": 169,
+  "find": "عنه",
+  "replace": "عنها",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 1x)"
+ },
+ {
+  "id": 447,
+  "para": 711,
+  "page": 171,
+  "find": "أول",
+  "replace": "أو",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 6x)"
+ },
+ {
+  "id": 448,
+  "para": 713,
+  "page": 171,
+  "find": "فصاعدا ثبت",
+  "replace": "فصاعدا ثبت نسبه",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 450,
+  "para": 717,
+  "page": 172,
+  "find": "واجبة",
+  "replace": "واجبة للزوجة",
+  "why": "omission in this print; Lubab matn has it"
+ },
+ {
+  "id": 451,
+  "para": 717,
+  "page": 172,
+  "find": "سملت",
+  "replace": "سلمت",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 3x, Jawharah 2x)"
+ },
+ {
+  "id": 452,
+  "para": 718,
+  "page": 172,
+  "find": "لحالهما",
+  "replace": "بحالهما",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 453,
+  "para": 720,
+  "page": 172,
+  "find": "فالا",
+  "replace": "فلا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 457,
+  "para": 733,
+  "page": 173,
+  "find": "يعرف",
+  "replace": "يعترف",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 458,
+  "para": 735,
+  "page": 173,
+  "find": "ما مض",
+  "replace": "ما مضى",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 0x, Jawharah 0x)"
+ },
+ {
+  "id": 459,
+  "para": 736,
+  "page": 173,
+  "find": "مات",
+  "replace": "مات لم",
+  "why": "لم dropped: our reading stated the opposite ruling"
+ },
+ {
+  "id": 461,
+  "para": 741,
+  "page": 173,
+  "find": "وضيعا",
+  "replace": "رضيعا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 2x, Jawharah 0x)"
+ },
+ {
+  "id": 462,
+  "para": 746,
+  "page": 173,
+  "find": "فلأخوات",
+  "replace": "فالأخوات",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 464,
+  "para": 748,
+  "page": 174,
+  "find": "تعصبيا",
+  "replace": "تعصيبا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 0x, Jawharah 0x)"
+ },
+ {
+  "id": 467,
+  "para": 757,
+  "page": 174,
+  "find": "فضي عليه",
+  "replace": "قضي عليه",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ },
+ {
+  "id": 468,
+  "para": 762,
+  "page": 174,
+  "find": "وكن",
+  "replace": "وكان",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 1x)"
+ },
+ {
+  "id": 469,
+  "para": 762,
+  "page": 174,
+  "find": "وأنفقها",
+  "replace": "وأنفقا",
+  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+ }
+]
