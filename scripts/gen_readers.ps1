@@ -25,6 +25,9 @@ foreach ($u in $units) {
   Pop-Location
   $lines | Tee-Object -Append $log
   "exit $code  $(Get-Date -Format s)" | Tee-Object -Append $log
+  # the generator writes the .json even when checks fail: set it aside so it is neither kept nor skipped as done
+  $json = Join-Path $out "$id.json"
+  if ($code -ne 0 -and (Test-Path $json)) { Move-Item -Force $json (Join-Path $out "$id.failed.json") }
   if ($code -ne 0 -and ($lines -join "`n") -match "usage/rate limit") {
     "STOPPED: usage limit. Run again after it resets." | Tee-Object -Append $log
     break
