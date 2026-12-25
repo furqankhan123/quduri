@@ -1,0 +1,12 @@
+{
+ "lessons": [
+  {
+   "id": "004-tayammum",
+   "book": "quduri",
+   "kitab": "كتاب الطهارة",
+   "title": "Tayammum",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/004-tayammum.json"
+  }
+ ]
+}
