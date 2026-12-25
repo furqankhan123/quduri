@@ -273,7 +273,7 @@
    ]
   },
   {
-   "translation": "If, instead of the takbīr, he says \"Allah is more majestic,\" or \"greater,\" or \"The Most Gracious is greater,\" it suffices him according to Abu Hanifah and Muhammad.",
+   "translation": "If, instead of the takbīr, he says \"Allah is more majestic,\" or \"mightier,\" or \"The Most Gracious is greater,\" it suffices him according to Abu Hanifah and Muhammad.",
    "words": [
     {
      "ar": "فَإِنْ",
@@ -340,7 +340,7 @@
     },
     {
      "ar": "أَعْظَمُ",
-     "gloss": "greater",
+     "gloss": "mightier",
      "irab": "maʿṭūf on the word أَجَلُّ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -354,7 +354,7 @@
     },
     {
      "ar": "الرَّحْمَنُ",
-     "gloss": "the Most Merciful",
+     "gloss": "the Most Gracious",
      "irab": "mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "مبتدأ"

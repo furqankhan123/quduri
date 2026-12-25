@@ -64,6 +64,32 @@
     "[Still of a wife before consummation:] And if he says to her, \"You are divorced once and once,\""
    ],
    "reason": "sections 3-8 continue the case of the wife before consummation"
+  },
+  {
+   "id": "010-description",
+   "ar": "أَعْظَمُ",
+   "n": 1,
+   "set": {
+    "gloss": "mightier"
+   },
+   "reason": "keep the alternative wordings distinct"
+  },
+  {
+   "id": "010-description",
+   "ar": "الرَّحْمَنُ",
+   "n": 1,
+   "set": {
+    "gloss": "the Most Gracious"
+   },
+   "reason": "keep the alternative wordings distinct"
+  },
+  {
+   "id": "010-description",
+   "replace": [
+    "or \"greater,\"",
+    "or \"mightier,\""
+   ],
+   "reason": "a'zam and akbar are different wordings"
   }
  ]
 }
