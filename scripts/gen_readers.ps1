@@ -20,7 +20,7 @@ foreach ($u in $units) {
   $ctx = (python (Join-Path $root "scripts\reader_run.py") $id) -join " "
   "=== $id  $(Get-Date -Format s)  $($u.words) words" | Tee-Object -Append $log
   Push-Location $gen
-  $lines = node generate.js (Join-Path $root "sources\matn\units\$id.txt") -o (Join-Path $out "$id.html") --quality $Quality --chunk-words 400 --no-clean --context $ctx --terms (Join-Path $out "$id.terms.json") 2>&1 | ForEach-Object { "$_" }
+  $lines = node generate.js (Join-Path $root "sources\matn\units\$id.txt") -o (Join-Path $out "$id.html") --quality $Quality --chunk-words 400 --no-clean --no-book-rules --context $ctx --terms (Join-Path $out "$id.terms.json") 2>&1 | ForEach-Object { "$_" }
   $code = $LASTEXITCODE
   Pop-Location
   $lines | Tee-Object -Append $log
