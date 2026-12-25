@@ -16,7 +16,7 @@ allow = re.compile(tm.get("allow") or r"(?!x)x", re.I)  # everyday-English uses 
 bans = [(t["ar"], re.compile(t["ban"], re.I)) for t in tm["terms"] if t["ban"]]
 FN = re.compile(r"\^\[(?:[^\[\]]|\[[^\]]*\])*\]")  # ^[...] footnotes, same pattern as web/app.js
 EXLABEL = re.compile(r"\b(?:(?:Exercise|Ex\.|Tamr[iī]n|Su[ʾ']?[āa]l|Question)(?: item)?|Item) ?[A-Z]?\d+[a-z]?\s*:", re.I)  # labels the footnote already carries
-BOOKS = re.compile(r"\b(?:al-)?Bushra\b|\bNaw[āa]dir\b|\b(?:Bu|Naw|HN)\b|Ḥ ?pp?\. ?\d|\bRec \d")
+BOOKS = re.compile(r"\b(?:al-)?(?:Lub[āa]b|Jawharah)\b|\b(?:Lub|Jaw)\b|\bQ ?pp?\. ?\d")
 ATTRIB = re.compile(r"\b[Tt]he (?:matn|ḥāshiyah|khulāṣah|notes?|books?|author|commentar(?:y|ies)|teacher)(?:'s)? "
                     r"(?:says|answers|adds|gives|explains|states|notes|lists|defines|mentions|counts|calls|uses|"
                     r"describes|prefers|holds|points out|stresses|insists|warns|remarks|clarifies|offers|cites|quotes)\b"

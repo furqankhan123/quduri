@@ -7,6 +7,7 @@ man = root / "quizzes" / "manifest.json"
 if not man.exists():
     sys.exit("manifest.json missing (run build_manifest.py)")
 for e in json.loads(man.read_text(encoding="utf-8"))["lessons"]:
+    if "quiz" not in e: continue  # reader only, no lesson yet
     for k in ("lesson", "quiz"):
         if not (root / e[k]).exists(): err(e["id"], f"{k} file missing: {e[k]}")
     qp = root / e["quiz"]
