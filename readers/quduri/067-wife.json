@@ -1,0 +1,1759 @@
+{
+ "version": 1,
+ "title": "كِتَابُ النَّفَقَاتِ: نَفَقَةُ الزَّوْجَةِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "Maintenance (nafaqah) is wājib (necessary) for the wife against her husband, whether she is a Muslim or a disbeliever. When she surrenders herself in his house, he owes her maintenance (nafaqah), her clothing and her lodging.",
+   "words": [
+    {
+     "ar": "النَّفَقَةُ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "وَاجِبَةٌ",
+     "gloss": "wājib (necessary)",
+     "irab": "Khabar of النَّفَقَةُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "لِلزَّوْجَةِ",
+     "gloss": "for the wife",
+     "irab": "The lām is ḥarf jarr; الزَّوْجَةِ is majrūr by kasra. Mutaʿalliq bi- وَاجِبَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "against, upon",
+     "irab": "Ḥarf jarr, mabnī ʿalā al-sukūn; with زَوْجِهَا it is mutaʿalliq bi- وَاجِبَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "زَوْجِهَا",
+     "gloss": "her husband",
+     "irab": "زَوْجِ is majrūr by kasra after عَلَى, and muḍāf; هَا is muḍāf ilayhi, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مُسْلِمَةً",
+     "gloss": "a Muslim",
+     "irab": "Khabar kānat brought forward, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "Fiʿl nāqiṣ, past; the tāʾ marks the feminine. Its ism is a suppressed pronoun هِيَ referring to الزَّوْجَةِ. The clause carries a conditional sense (whether she is …).",
+     "punct": false
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "Ḥarf ʿaṭf, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَافِرَةً",
+     "gloss": "a disbeliever",
+     "irab": "Maʿṭūf on the word مُسْلِمَةً, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "when",
+     "irab": "Ḥarf sharṭ (ghayr jāzim), mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "alt": "As commonly parsed, it is a ẓarf for future time, manṣūb in position by its jawāb.",
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "سَلَّمَتْ",
+     "gloss": "she surrenders",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ; the tāʾ marks the feminine. The fāʿil is suppressed هِيَ, referring to الزَّوْجَةِ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "نَفْسَهَا",
+     "gloss": "herself",
+     "irab": "نَفْسَ is mafʿūl bihi, manṣūb by fatḥa, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "Ḥarf jarr; with مَنْزِلِهِ it is mutaʿalliq bi- سَلَّمَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مَنْزِلِهِ",
+     "gloss": "his house",
+     "irab": "مَنْزِلِ is majrūr by kasra, and muḍāf; the hāʾ is muḍāf ilayhi, referring to the husband.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "فَعَلَيْهِ",
+     "gloss": "then on him",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); عَلَى is ḥarf jarr and the hāʾ is majrūr in position. The phrase is khabar muqaddam.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "نَفَقَتُهَا",
+     "gloss": "her maintenance",
+     "irab": "نَفَقَةُ is mubtadaʾ muʾakhkhar, marfūʿ by ḍamma, and muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "وَكِسْوَتُهَا",
+     "gloss": "and her clothing",
+     "irab": "The wāw is ḥarf ʿaṭf; كِسْوَةُ is maʿṭūf on the word نَفَقَتُهَا, marfūʿ, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَسُكْنَاهَا",
+     "gloss": "and her lodging",
+     "irab": "The wāw is ḥarf ʿaṭf; سُكْنَى is maʿṭūf on نَفَقَتُهَا, marfūʿ by ḍamma muqaddara, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "In this, the circumstances of both of them together are taken into account, whether the husband is well-off or in hardship.",
+   "words": [
+    {
+     "ar": "يُعْتَبَرُ",
+     "gloss": "is taken into account",
+     "irab": "Fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "Nāʾib al-fāʿil, ism ishāra mabnī, in the position of rafʿ; the lām marks distance and the kāf is ḥarf khiṭāb. It refers to the maintenance.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "بِحَالِهِمَا",
+     "gloss": "by their circumstances",
+     "irab": "The bāʾ is ḥarf jarr; حَالِ is majrūr by kasra and muḍāf; هُمَا is muḍāf ilayhi. Mutaʿalliq bi- يُعْتَبَرُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "جَمِيعًا",
+     "gloss": "both together",
+     "irab": "Ḥāl of the word هُمَا (ṣāḥib al-ḥāl), manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "مُوسِرًا",
+     "gloss": "well-off",
+     "irab": "Khabar kāna brought forward, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر كان"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "Fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ; the clause carries a conditional sense.",
+     "punct": false
+    },
+    {
+     "ar": "الزَّوْجُ",
+     "gloss": "the husband",
+     "irab": "Ism kāna, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "Ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مُعْسِرًا",
+     "gloss": "in hardship",
+     "irab": "Maʿṭūf on the word مُوسِرًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she refuses to surrender herself until he gives her her dower (mahr), she is entitled to maintenance (nafaqah).",
+   "words": [
+    {
+     "ar": "فَإِنِ",
+     "gloss": "so if",
+     "irab": "The fāʾ is ḥarf istiʾnāf, as it opens a new sentence after a full stop; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف استئناف"
+    },
+    {
+     "ar": "امْتَنَعَتْ",
+     "gloss": "she refuses",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; the tāʾ marks the feminine. The fāʿil is suppressed هِيَ, the wife.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; with تَسْلِيمِ it is mutaʿalliq bi- امْتَنَعَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَسْلِيمِ",
+     "gloss": "surrendering",
+     "irab": "Majrūr by kasra after مِنْ, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "نَفْسِهَا",
+     "gloss": "herself",
+     "irab": "نَفْسِ is muḍāf ilayhi, majrūr, and in meaning the mafʿūl of تَسْلِيمِ; it is muḍāf to هَا.",
+     "punct": false
+    },
+    {
+     "ar": "حَتَّى",
+     "gloss": "until",
+     "irab": "Ḥarf jarr denoting the end point; the following verb is manṣūb by a suppressed أَنْ. Mutaʿalliq bi- امْتَنَعَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "يُعْطِيَهَا",
+     "gloss": "he gives her",
+     "irab": "Muḍāriʿ manṣūb by أَنْ muḍmara, sign fatḥa; the fāʿil is suppressed هُوَ, the husband; هَا is the first mafʿūl bihi.",
+     "punct": false
+    },
+    {
+     "ar": "مَهْرَهَا",
+     "gloss": "her dower (mahr)",
+     "irab": "مَهْرَ is the second mafʿūl bihi, manṣūb, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "فَلَهَا",
+     "gloss": "then she has",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); the lām is ḥarf jarr and هَا majrūr in position. The phrase is khabar muqaddam.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "النَّفَقَةُ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she commits rebellion (nushūz), she has no maintenance (nafaqah) until she returns to his house.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "The wāw is ḥarf ʿaṭf, joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "نَشَزَتْ",
+     "gloss": "she rebels (nushūz)",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; the fāʿil is suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فَلَا",
+     "gloss": "then no",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); لَا is al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "نَفَقَةَ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "لَهَا",
+     "gloss": "for her",
+     "irab": "The lām is ḥarf jarr and هَا majrūr in position; khabar of لَا. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "حَتَّى",
+     "gloss": "until",
+     "irab": "Ḥarf jarr denoting the end point, with أَنْ suppressed after it; mutaʿalliq bi- the khabar of لَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَعُودَ",
+     "gloss": "she returns",
+     "irab": "Muḍāriʿ manṣūb by أَنْ muḍmara, sign fatḥa; the fāʿil is suppressed هِيَ.",
+     "punct": false
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "Ḥarf jarr; with مَنْزِلِهِ it is mutaʿalliq bi- تَعُودَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مَنْزِلِهِ",
+     "gloss": "his house",
+     "irab": "مَنْزِلِ is majrūr by kasra and muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she is a minor with whom enjoyment is not possible, she has no maintenance (nafaqah), even if she surrenders herself to him.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "The wāw is ḥarf ʿaṭf, joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "Fiʿl nāqiṣ and fiʿl al-sharṭ, in the position of jazm; its ism is suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "صَغِيرَةً",
+     "gloss": "a minor",
+     "irab": "Khabar kānat, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "Ḥarf nafy (lā al-nāfiya).",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُسْتَمْتَعُ",
+     "gloss": "enjoyment is had",
+     "irab": "Fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma. The clause is naʿt of the word صَغِيرَةً, in the position of naṣb.",
+     "punct": false
+    },
+    {
+     "ar": "بِهَا",
+     "gloss": "with her",
+     "irab": "The bāʾ is ḥarf jarr; هَا is majrūr in position. The phrase is nāʾib al-fāʿil.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فَلَا",
+     "gloss": "then no",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); لَا is al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "نَفَقَةَ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "لَهَا",
+     "gloss": "for her",
+     "irab": "The lām is ḥarf jarr and هَا majrūr; khabar of لَا. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَإِنْ",
+     "gloss": "even if",
+     "irab": "The wāw is wāw al-ḥāl; إِنْ is waṣliyya, a ḥarf sharṭ whose jawāb is dispensed with because of what precedes.",
+     "punct": false,
+     "alt": "The wāw may be ḥarf ʿaṭf on a suppressed opposite condition.",
+     "sentenceRole": "حرف الحال"
+    },
+    {
+     "ar": "سَلَّمَتْ",
+     "gloss": "she surrenders",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; the fāʿil is suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "نَفْسَهَا",
+     "gloss": "herself",
+     "irab": "نَفْسَ is mafʿūl bihi, manṣūb, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "إِلَيْهِ",
+     "gloss": "to him",
+     "irab": "إِلَى is ḥarf jarr and the hāʾ majrūr in position; mutaʿalliq bi- سَلَّمَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the husband is a minor who is unable to have intercourse and the woman is an adult, she is entitled to maintenance (nafaqah) from his property.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "The wāw is ḥarf ʿaṭf, joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "Fiʿl nāqiṣ and fiʿl al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الزَّوْجُ",
+     "gloss": "the husband",
+     "irab": "Ism kāna, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
+    },
+    {
+     "ar": "صَغِيرًا",
+     "gloss": "a minor",
+     "irab": "Khabar kāna, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر كان"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "Ḥarf nafy (lā al-nāfiya).",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَقْدِرُ",
+     "gloss": "able",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; the fāʿil is suppressed هُوَ. The clause is naʿt of the word صَغِيرًا.",
+     "punct": false,
+     "alt": "The clause may be a second khabar of كَانَ."
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "to do",
+     "irab": "Ḥarf jarr; with الْوَطْءِ it is mutaʿalliq bi- يَقْدِرُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْوَطْءِ",
+     "gloss": "intercourse",
+     "irab": "Majrūr by kasra after عَلَى.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَالْمَرْأَةُ",
+     "gloss": "while the woman",
+     "irab": "The wāw is wāw al-ḥāl; الْمَرْأَةُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف الحال"
+    },
+    {
+     "ar": "كَبِيرَةٌ",
+     "gloss": "is an adult",
+     "irab": "Khabar, marfūʿ. The clause is ḥāl, with الزَّوْجُ and his wife as its setting; the wāw alone links it.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَلَهَا",
+     "gloss": "then she has",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); the lām is ḥarf jarr and هَا majrūr; khabar muqaddam.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "النَّفَقَةُ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Mubtadaʾ muʾakhkhar, marfūʿ; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; with مَالِهِ it is mutaʿalliq bi- the suppressed khabar كَائِنَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مَالِهِ",
+     "gloss": "his property",
+     "irab": "مَالِ is majrūr by kasra and muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a man divorces his wife, she is entitled to maintenance (nafaqah) and lodging during her waiting period, whether it is revocable or irrevocable.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding conditional; إِذَا is ḥarf sharṭ (ghayr jāzim).",
+     "punct": false,
+     "alt": "Commonly parsed as a ẓarf for future time, manṣūb in position by its jawāb.",
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "طَلَّقَ",
+     "gloss": "divorces",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الرَّجُلُ",
+     "gloss": "a man",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "امْرَأَتَهُ",
+     "gloss": "his wife",
+     "irab": "امْرَأَةَ is mafʿūl bihi, manṣūb, and muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "فَلَهَا",
+     "gloss": "then she has",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); the lām is ḥarf jarr and هَا majrūr; khabar muqaddam.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "النَّفَقَةُ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Mubtadaʾ muʾakhkhar, marfūʿ; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "وَالسُّكْنَى",
+     "gloss": "and lodging",
+     "irab": "The wāw is ḥarf ʿaṭf; السُّكْنَى is maʿṭūf on the word النَّفَقَةُ, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "during",
+     "irab": "Ḥarf jarr; with عِدَّتِهَا it is mutaʿalliq bi- the suppressed khabar كَائِنَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِدَّتِهَا",
+     "gloss": "her waiting period",
+     "irab": "عِدَّةِ is majrūr by kasra and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "رَجْعِيًّا",
+     "gloss": "revocable",
+     "irab": "Khabar kāna brought forward, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر كان"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "it is",
+     "irab": "Fiʿl nāqiṣ, past; its ism is suppressed هُوَ, referring to the ṭalāq understood from طَلَّقَ.",
+     "punct": false
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "Ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بَائِنًا",
+     "gloss": "irrevocable",
+     "irab": "Maʿṭūf on the word رَجْعِيًّا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "There is no maintenance (nafaqah) for a woman whose husband has died.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and no",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; لَا is al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "نَفَقَةَ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "لِلْمُتَوَفَّى",
+     "gloss": "for the widow",
+     "irab": "The lām is ḥarf jarr; الْمُتَوَفَّى is ism mafʿūl, majrūr by kasra muqaddara. The phrase is khabar of لَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عَنْهَا",
+     "gloss": "leaving her",
+     "irab": "عَنْ is ḥarf jarr and هَا majrūr in position; mutaʿalliq bi- الْمُتَوَفَّى. هَا is the ʿāʾid to ال.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "زَوْجُهَا",
+     "gloss": "her deceased husband",
+     "irab": "زَوْجُ is nāʾib al-fāʿil of الْمُتَوَفَّى, marfūʿ by ḍamma, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "In every separation that comes from the woman's side through a sinful act, she has no maintenance (nafaqah).",
+   "words": [
+    {
+     "ar": "وَكُلُّ",
+     "gloss": "and every",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; كُلُّ is mubtadaʾ, marfūʿ by ḍamma, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "فُرْقَةٍ",
+     "gloss": "separation",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "جَاءَتْ",
+     "gloss": "that comes",
+     "irab": "Past verb; the fāʿil is suppressed هِيَ, referring to فُرْقَةٍ. The clause is naʿt of the word فُرْقَةٍ, in the position of jarr.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; with قِبَلِ it is mutaʿalliq bi- جَاءَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "قِبَلِ",
+     "gloss": "the side of",
+     "irab": "Majrūr by kasra after مِنْ, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْمَرْأَةِ",
+     "gloss": "the woman",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "بِمَعْصِيَةٍ",
+     "gloss": "through a sin",
+     "irab": "The bāʾ is ḥarf jarr (sababiyya); مَعْصِيَةٍ is majrūr by kasra. Mutaʿalliq bi- جَاءَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فَلَا",
+     "gloss": "then no",
+     "irab": "The fāʾ is zāʾida in the khabar because the mubtadaʾ resembles a sharṭ; لَا is al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "زائدة"
+    },
+    {
+     "ar": "نَفَقَةَ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "لَهَا",
+     "gloss": "for her",
+     "irab": "The lām is ḥarf jarr and هَا majrūr; khabar of لَا. The whole clause is khabar of كُلُّ, in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If he divorces her and she then apostatises, her maintenance (nafaqah) lapses.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "طَلَّقَهَا",
+     "gloss": "he divorces her",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; the fāʿil is suppressed هُوَ, the husband; هَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "ثُمَّ",
+     "gloss": "then",
+     "irab": "Ḥarf ʿaṭf showing sequence with an interval.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "ارْتَدَّتْ",
+     "gloss": "she apostatises",
+     "irab": "Fiʿl al-sharṭ, maʿṭūf on the clause of طَلَّقَهَا; the fāʿil is suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "سَقَطَتْ",
+     "gloss": "lapses",
+     "irab": "Jawāb al-sharṭ, past, in the position of jazm; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "نَفَقَتُهَا",
+     "gloss": "her maintenance",
+     "irab": "نَفَقَةُ is fāʿil, marfūʿ by ḍamma, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she allows her husband's son to have access to her: if that is after the divorce, she is entitled to maintenance (nafaqah).",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَمْكَنَتِ",
+     "gloss": "she gives access",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; the fāʿil is suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "ابْنَ",
+     "gloss": "the son",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "زَوْجِهَا",
+     "gloss": "of her husband",
+     "irab": "زَوْجِ is muḍāf ilayhi, majrūr, and muḍāf to هَا.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "to",
+     "irab": "Ḥarf jarr; with نَفْسِهَا it is mutaʿalliq bi- أَمْكَنَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "نَفْسِهَا",
+     "gloss": "herself",
+     "irab": "نَفْسِ is majrūr by kasra and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِنْ",
+     "gloss": "if",
+     "irab": "Ḥarf sharṭ jāzim. This second conditional, with its answer, is the jawāb of the first إِنْ.",
+     "punct": false,
+     "alt": "A fāʾ would be expected before this jawāb; it is understood as suppressed.",
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "it is",
+     "irab": "Fiʿl nāqiṣ and fiʿl al-sharṭ, in the position of jazm; its ism is suppressed هُوَ, referring to the giving of access.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بَعْدَ",
+     "gloss": "after",
+     "irab": "Ẓarf zamān, manṣūb by fatḥa, and muḍāf; mutaʿalliq bi- the suppressed khabar of كَانَ (كَائِنًا).",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الطَّلَاقِ",
+     "gloss": "the divorce (ṭalāq)",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَلَهَا",
+     "gloss": "then she has",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); the lām is ḥarf jarr and هَا majrūr; khabar muqaddam.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "النَّفَقَةُ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Mubtadaʾ muʾakhkhar, marfūʿ; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "But if it is before the divorce, she has no maintenance (nafaqah).",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "but if",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "it is",
+     "irab": "Fiʿl nāqiṣ and fiʿl al-sharṭ; its ism is suppressed هُوَ, the giving of access.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "قَبْلَ",
+     "gloss": "before",
+     "irab": "Ẓarf zamān, manṣūb by fatḥa, and muḍāf; mutaʿalliq bi- the suppressed khabar كَائِنًا.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الطَّلَاقِ",
+     "gloss": "the divorce (ṭalāq)",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَلَا",
+     "gloss": "then no",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); لَا is al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "نَفَقَةَ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "لَهَا",
+     "gloss": "for her",
+     "irab": "The lām is ḥarf jarr and هَا majrūr; khabar of لَا. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the woman is imprisoned for a debt, or a man seizes her by force and takes her away, or she performs ḥajj with a maḥram (unmarriageable relative), she has no maintenance (nafaqah).",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; إِذَا is ḥarf sharṭ (ghayr jāzim).",
+     "punct": false,
+     "alt": "Commonly parsed as a ẓarf for future time, manṣūb in position by its jawāb.",
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "حُبِسَتِ",
+     "gloss": "is imprisoned",
+     "irab": "Fiʿl majhūl and fiʿl al-sharṭ, past; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمَرْأَةُ",
+     "gloss": "the woman",
+     "irab": "Nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "for",
+     "irab": "Ḥarf jarr (sababiyya); with دَيْنٍ it is mutaʿalliq bi- حُبِسَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دَيْنٍ",
+     "gloss": "a debt",
+     "irab": "Majrūr by kasra after فِي.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "Ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "غَصَبَهَا",
+     "gloss": "seizes her",
+     "irab": "Fiʿl al-sharṭ, past, maʿṭūf on the clause of حُبِسَتْ; هَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "رَجُلٌ",
+     "gloss": "a man",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "كَرْهًا",
+     "gloss": "by force",
+     "irab": "Ḥāl of the fāʿil رَجُلٌ in the sense of مُكْرِهًا, manṣūb by fatḥa.",
+     "punct": false,
+     "alt": "It may be a mafʿūl muṭlaq describing the manner of the seizing.",
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "فَذَهَبَ",
+     "gloss": "and goes",
+     "irab": "The fāʾ is ḥarf ʿaṭf; ذَهَبَ is fiʿl al-sharṭ, maʿṭūf on the clause of غَصَبَهَا; the fāʿil is suppressed هُوَ, the man.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِهَا",
+     "gloss": "with her",
+     "irab": "The bāʾ is ḥarf jarr (for transitivity); هَا is majrūr in position, mutaʿalliq bi- ذَهَبَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "Ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "حَجَّتْ",
+     "gloss": "she performs ḥajj",
+     "irab": "Fiʿl al-sharṭ, maʿṭūf on the clause of حُبِسَتْ; the fāʿil is suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مَعَ",
+     "gloss": "with",
+     "irab": "Ẓarf denoting accompaniment, manṣūb by fatḥa, and muḍāf; mutaʿalliq bi- حَجَّتْ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "مَحْرَمٍ",
+     "gloss": "a maḥram (unmarriageable relative)",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَلَا",
+     "gloss": "then no",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); لَا is al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "نَفَقَةَ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "لَهَا",
+     "gloss": "for her",
+     "irab": "The lām is ḥarf jarr and هَا majrūr; khabar of لَا. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she falls ill in the husband's house, she is entitled to maintenance (nafaqah).",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مَرِضَتْ",
+     "gloss": "she falls ill",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; the fāʿil is suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "Ḥarf jarr; with مَنْزِلِ it is mutaʿalliq bi- مَرِضَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مَنْزِلِ",
+     "gloss": "the house",
+     "irab": "Majrūr by kasra after فِي, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الزَّوْجِ",
+     "gloss": "the husband",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَلَهَا",
+     "gloss": "then she has",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); the lām is ḥarf jarr and هَا majrūr; khabar muqaddam.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "النَّفَقَةُ",
+     "gloss": "maintenance (nafaqah)",
+     "irab": "Mubtadaʾ muʾakhkhar, marfūʿ; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The maintenance (nafaqah) of her servant is imposed on the husband if he is well-off, but it is not imposed for more than one servant.",
+   "words": [
+    {
+     "ar": "وَتُفْرَضُ",
+     "gloss": "and is imposed",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; تُفْرَضُ is fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "on",
+     "irab": "Ḥarf jarr; with الزَّوْجِ it is mutaʿalliq bi- تُفْرَضُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الزَّوْجِ",
+     "gloss": "the husband",
+     "irab": "Majrūr by kasra after عَلَى.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "نَفَقَةُ",
+     "gloss": "the maintenance (nafaqah)",
+     "irab": "Nāʾib al-fāʿil, marfūʿ by ḍamma, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "خَادِمِهَا",
+     "gloss": "of her servant",
+     "irab": "خَادِمِ is muḍāf ilayhi, majrūr, and muḍāf to هَا.",
+     "punct": false
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "if",
+     "irab": "Ḥarf sharṭ (ghayr jāzim); its jawāb is suppressed, indicated by what precedes.",
+     "punct": false,
+     "alt": "It may be a ẓarf without conditional force, mutaʿalliq bi- تُفْرَضُ.",
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "he is",
+     "irab": "Fiʿl nāqiṣ and fiʿl al-sharṭ; its ism is suppressed هُوَ, the husband.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مُوسِرًا",
+     "gloss": "well-off",
+     "irab": "Khabar kāna, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر كان"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "The wāw is ḥarf ʿaṭf on the clause of تُفْرَضُ; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "تُفْرَضُ",
+     "gloss": "it is imposed",
+     "irab": "Fiʿl majhūl, muḍāriʿ, marfūʿ; the nāʾib al-fāʿil is suppressed هِيَ, the maintenance.",
+     "punct": false
+    },
+    {
+     "ar": "لِأَكْثَرَ",
+     "gloss": "for more",
+     "irab": "The lām is ḥarf jarr; أَكْثَرَ is majrūr by fatḥa as it is mamnūʿ min al-ṣarf. Mutaʿalliq bi- تُفْرَضُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "than",
+     "irab": "Ḥarf jarr; with خَادِمٍ it is mutaʿalliq bi- أَكْثَرَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "خَادِمٍ",
+     "gloss": "servant",
+     "irab": "Majrūr by kasra after مِنْ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَاحِدٍ",
+     "gloss": "one",
+     "irab": "Naʿt of the word خَادِمٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "He must house her in a separate dwelling in which there is none of his family, unless she chooses that.",
+   "words": [
+    {
+     "ar": "وَعَلَيْهِ",
+     "gloss": "and it is due on him",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; عَلَى is ḥarf jarr and the hāʾ majrūr; khabar muqaddam.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يُسْكِنَهَا",
+     "gloss": "he house her",
+     "irab": "Muḍāriʿ manṣūb by أَنْ, sign fatḥa; fāʿil suppressed هُوَ; هَا is mafʿūl bihi. The maṣdar muʾawwal is mubtadaʾ muʾakhkhar.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "Ḥarf jarr; with دَارٍ it is mutaʿalliq bi- يُسْكِنَهَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دَارٍ",
+     "gloss": "a dwelling",
+     "irab": "Majrūr by kasra after فِي.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مُنْفَرِدَةٍ",
+     "gloss": "separate",
+     "irab": "Naʿt of the word دَارٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "لَيْسَ",
+     "gloss": "there is not",
+     "irab": "Fiʿl nāqiṣ, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "فِيهَا",
+     "gloss": "in it",
+     "irab": "فِي is ḥarf jarr and هَا majrūr; khabar laysa brought forward.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَحَدٌ",
+     "gloss": "anyone",
+     "irab": "Ism laysa, marfūʿ by ḍamma. The clause is a second naʿt of دَارٍ.",
+     "punct": false,
+     "sentenceRole": "اسم ليس"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "of",
+     "irab": "Ḥarf jarr; with أَهْلِهِ it is mutaʿalliq bi- a suppressed naʿt of أَحَدٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَهْلِهِ",
+     "gloss": "his family",
+     "irab": "أَهْلِ is majrūr by kasra and muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِلَّا",
+     "gloss": "unless",
+     "irab": "Ḥarf istithnāʾ.",
+     "punct": false,
+     "sentenceRole": "حرف الاستثناء"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is mustathnā, in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَخْتَارَ",
+     "gloss": "she chooses",
+     "irab": "Muḍāriʿ manṣūb by أَنْ, sign fatḥa; the fāʿil is suppressed هِيَ.",
+     "punct": false
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "Mafʿūl bihi, ism ishāra in the position of naṣb; it refers to living with his family.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If he has a child by another woman, he has no right to house it with her.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "there is",
+     "irab": "Fiʿl nāqiṣ and fiʿl al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَهُ",
+     "gloss": "to him",
+     "irab": "The lām is ḥarf jarr and the hāʾ majrūr; khabar kāna brought forward.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَلَدٌ",
+     "gloss": "a child",
+     "irab": "Ism kāna, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; with غَيْرِهَا it is mutaʿalliq bi- a suppressed naʿt of وَلَدٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "غَيْرِهَا",
+     "gloss": "another than her",
+     "irab": "غَيْرِ is majrūr by kasra and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "فَلَيْسَ",
+     "gloss": "then there is not",
+     "irab": "The fāʾ is ḥarf jazāʾ (rābiṭa); لَيْسَ is fiʿl nāqiṣ, and its clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "لَهُ",
+     "gloss": "for him",
+     "irab": "The lām is ḥarf jarr and the hāʾ majrūr; khabar laysa brought forward.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يُسْكِنَهُ",
+     "gloss": "he house it",
+     "irab": "Muḍāriʿ manṣūb by أَنْ, sign fatḥa; fāʿil suppressed هُوَ; the hāʾ is mafʿūl bihi. The maṣdar muʾawwal is ism laysa.",
+     "punct": false
+    },
+    {
+     "ar": "مَعَهَا",
+     "gloss": "with her",
+     "irab": "مَعَ is ẓarf, manṣūb, and muḍāf; هَا is muḍāf ilayhi. Mutaʿalliq bi- يُسْكِنَهُ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The husband may prevent her parents, her child by another man and her relatives from coming in to her, but he may not prevent them from looking at her and speaking to her at whatever time they choose.",
+   "words": [
+    {
+     "ar": "لِلزَّوْجِ",
+     "gloss": "the husband may",
+     "irab": "The lām is ḥarf jarr; الزَّوْجِ is majrūr. The phrase is khabar muqaddam.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَمْنَعَ",
+     "gloss": "he prevent",
+     "irab": "Muḍāriʿ manṣūb by أَنْ, sign fatḥa; fāʿil suppressed هُوَ. The maṣdar muʾawwal is mubtadaʾ muʾakhkhar.",
+     "punct": false
+    },
+    {
+     "ar": "وَالِدَيْهَا",
+     "gloss": "her parents",
+     "irab": "وَالِدَيْ is mafʿūl bihi, manṣūb by yāʾ as a dual, its nūn dropped for iḍāfa; muḍāf, and هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَوَلَدَهَا",
+     "gloss": "and her child",
+     "irab": "The wāw is ḥarf ʿaṭf; وَلَدَ is maʿṭūf on the word وَالِدَيْهَا, manṣūb, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "by",
+     "irab": "Ḥarf jarr; with غَيْرِهِ it is mutaʿalliq bi- a suppressed ḥāl of وَلَدَهَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "غَيْرِهِ",
+     "gloss": "another than him",
+     "irab": "غَيْرِ is majrūr by kasra and muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَأَهْلَهَا",
+     "gloss": "and her relatives",
+     "irab": "The wāw is ḥarf ʿaṭf; أَهْلَ is maʿṭūf on the word وَالِدَيْهَا, manṣūb, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; with الدُّخُولِ it is mutaʿalliq bi- يَمْنَعَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الدُّخُولِ",
+     "gloss": "entering",
+     "irab": "Majrūr by kasra after مِنْ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "in to her",
+     "irab": "عَلَى is ḥarf jarr and هَا majrūr in position; mutaʿalliq bi- الدُّخُولِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "but not",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "يَمْنَعُهُمْ",
+     "gloss": "he prevents them",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; fāʿil suppressed هُوَ, the husband; هُمْ is mafʿūl bihi.",
+     "punct": false,
+     "alt": "It may be read يَمْنَعَهُمْ, manṣūb and maʿṭūf on يَمْنَعَ."
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; with النَّظَرِ it is mutaʿalliq bi- يَمْنَعُهُمْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "النَّظَرِ",
+     "gloss": "looking",
+     "irab": "Majrūr by kasra after مِنْ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِلَيْهَا",
+     "gloss": "at her",
+     "irab": "إِلَى is ḥarf jarr and هَا majrūr in position; mutaʿalliq bi- النَّظَرِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَكَلَامِهَا",
+     "gloss": "and speaking to her",
+     "irab": "The wāw is ḥarf ʿaṭf; كَلَامِ is maʿṭūf on the word النَّظَرِ, majrūr, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَيَّ",
+     "gloss": "whatever",
+     "irab": "Ẓarf zamān (by iḍāfa to وَقْتٍ), manṣūb by fatḥa, and muḍāf; mutaʿalliq bi- the النَّظَرِ and كَلَامِهَا.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "وَقْتٍ",
+     "gloss": "time",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "اخْتَارُوا",
+     "gloss": "they choose",
+     "irab": "Past verb, mabnī ʿalā al-ḍamm; the wāw is fāʿil. The clause is naʿt of وَقْتٍ; the ʿāʾid is suppressed (اخْتَارُوهُ).",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whoever is unable through hardship to provide his wife's maintenance (nafaqah), the two are not separated; rather, she is told, \"Borrow on his account.\"",
+   "words": [
+    {
+     "ar": "وَمَنْ",
+     "gloss": "and whoever",
+     "irab": "The wāw is ḥarf ʿaṭf on the preceding sentence; مَنْ is mubtadaʾ, ism sharṭ jāzim, in the position of rafʿ. Its khabar is the clause of أَعْسَرَ with its jawāb لَمْ يُفَرَّقْ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَعْسَرَ",
+     "gloss": "is in hardship",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; the fāʿil is suppressed هُوَ, referring to مَنْ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بِنَفَقَةِ",
+     "gloss": "over the maintenance",
+     "irab": "The bāʾ is ḥarf jarr; نَفَقَةِ is majrūr and muḍāf. Mutaʿalliq bi- أَعْسَرَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "امْرَأَتِهِ",
+     "gloss": "of his wife",
+     "irab": "امْرَأَةِ is muḍāf ilayhi, majrūr, and muḍāf to the hāʾ.",
+     "punct": false
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُفَرَّقْ",
+     "gloss": "separation is made",
+     "irab": "Fiʿl majhūl and jawāb al-sharṭ, majzūm by لَمْ with sukūn.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بَيْنَهُمَا",
+     "gloss": "between them",
+     "irab": "بَيْنَ is ẓarf, manṣūb by fatḥa, and muḍāf; هُمَا is muḍāf ilayhi. The ẓarf stands as nāʾib al-fāʿil.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "وَيُقَالُ",
+     "gloss": "and it is said",
+     "irab": "The wāw is ḥarf ʿaṭf on the jawāb clause; يُقَالُ is fiʿl majhūl, the fiʿl al-qawl, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "لَهَا",
+     "gloss": "to her",
+     "irab": "The lām is ḥarf jarr and هَا majrūr in position; mutaʿalliq bi- يُقَالُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "اسْتَدِينِي",
+     "gloss": "borrow",
+     "irab": "Maqūl al-qawl (the whole clause), nāʾib al-fāʿil of يُقَالُ. Imperative mabnī on deletion of the nūn; the yāʾ is fāʿil.",
+     "punct": false,
+     "sentenceRole": "مقول القول"
+    },
+    {
+     "ar": "عَلَيْهِ",
+     "gloss": "on his account",
+     "irab": "عَلَى is ḥarf jarr and the hāʾ majrūr, referring to the husband; mutaʿalliq bi- اسْتَدِينِي.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

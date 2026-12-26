@@ -265,12 +265,300 @@
    "reader": "readers/quduri/033-fitr.json"
   },
   {
+   "id": "034-intention-moon",
+   "book": "quduri",
+   "kitab": "كتاب الصوم",
+   "title": "Kinds of fasting, intention and the new moon",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/034-intention-moon.json"
+  },
+  {
+   "id": "035-breaking-fast",
+   "book": "quduri",
+   "kitab": "كتاب الصوم",
+   "title": "What breaks the fast and what does not",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/035-breaking-fast.json"
+  },
+  {
+   "id": "036-excuses-itikaf",
+   "book": "quduri",
+   "kitab": "كتاب الصوم",
+   "title": "Excuses, making up, and itikaf",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/036-excuses-itikaf.json"
+  },
+  {
+   "id": "037-ihram",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Obligation of Hajj, miqats and ihram",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/037-ihram.json"
+  },
+  {
+   "id": "038-tawaf-say",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Restrictions of ihram, tawaf and say",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/038-tawaf-say.json"
+  },
+  {
+   "id": "039-arafah",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Mina, Arafah and Muzdalifah",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/039-arafah.json"
+  },
+  {
+   "id": "040-completion",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "The rites after Muzdalifah",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/040-completion.json"
+  },
+  {
+   "id": "041-qiran",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Qiran",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/041-qiran.json"
+  },
+  {
+   "id": "042-tamattu",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Tamattu",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/042-tamattu.json"
+  },
+  {
+   "id": "043-violations-body",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Violations: scent, clothing, hair, intercourse",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/043-violations-body.json"
+  },
+  {
+   "id": "044-violations-rites",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Violations in tawaf and the other rites",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/044-violations-rites.json"
+  },
+  {
+   "id": "045-game",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Hunting in ihram and the Haram",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/045-game.json"
+  },
+  {
+   "id": "046-ihsar-fawat",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "Being prevented; missing the Hajj",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/046-ihsar-fawat.json"
+  },
+  {
+   "id": "047-hady",
+   "book": "quduri",
+   "kitab": "كتاب الحج",
+   "title": "The sacrificial offering",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/047-hady.json"
+  },
+  {
+   "id": "048-mahram",
+   "book": "quduri",
+   "kitab": "كتاب النكاح",
+   "title": "The contract and whom one may not marry",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/048-mahram.json"
+  },
+  {
+   "id": "049-wali-kafaah",
+   "book": "quduri",
+   "kitab": "كتاب النكاح",
+   "title": "Guardians and suitability",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/049-wali-kafaah.json"
+  },
+  {
+   "id": "050-mahr",
+   "book": "quduri",
+   "kitab": "كتاب النكاح",
+   "title": "The dower",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/050-mahr.json"
+  },
+  {
+   "id": "051-invalid-slaves",
+   "book": "quduri",
+   "kitab": "كتاب النكاح",
+   "title": "Invalid contracts, slaves and conditions",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/051-invalid-slaves.json"
+  },
+  {
+   "id": "052-number-defects",
+   "book": "quduri",
+   "kitab": "كتاب النكاح",
+   "title": "How many wives; defects",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/052-number-defects.json"
+  },
+  {
+   "id": "053-conversion-equity",
+   "book": "quduri",
+   "kitab": "كتاب النكاح",
+   "title": "Conversion, apostasy and fairness between wives",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/053-conversion-equity.json"
+  },
+  {
+   "id": "054-rada",
+   "book": "quduri",
+   "kitab": "كتاب الرضاع",
+   "title": "Suckling",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/054-rada.json"
+  },
+  {
+   "id": "055-sunnah-talaq",
+   "book": "quduri",
+   "kitab": "كتاب الطلاق",
+   "title": "Sunnah and innovated divorce",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/055-sunnah-talaq.json"
+  },
+  {
+   "id": "056-wording",
+   "book": "quduri",
+   "kitab": "كتاب الطلاق",
+   "title": "Plain and indirect divorce",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/056-wording.json"
+  },
+  {
+   "id": "057-conditional",
+   "book": "quduri",
+   "kitab": "كتاب الطلاق",
+   "title": "Divorce tied to a condition",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/057-conditional.json"
+  },
+  {
    "id": "058-numbers-delegation",
    "book": "quduri",
    "kitab": "كتاب الطلاق",
    "title": "Number, delegation and final illness",
    "year": "Thanawiyyah Ammah 2",
    "reader": "readers/quduri/058-numbers-delegation.json"
+  },
+  {
+   "id": "059-rajah",
+   "book": "quduri",
+   "kitab": "كتاب الطلاق",
+   "title": "Taking back the wife",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/059-rajah.json"
+  },
+  {
+   "id": "060-ila",
+   "book": "quduri",
+   "kitab": "كتاب الإيلاء",
+   "title": "Ila",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/060-ila.json"
+  },
+  {
+   "id": "061-khul",
+   "book": "quduri",
+   "kitab": "كتاب الإيلاء",
+   "title": "Khul",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/061-khul.json"
+  },
+  {
+   "id": "062-zihar",
+   "book": "quduri",
+   "kitab": "كتاب الظهار",
+   "title": "Zihar",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/062-zihar.json"
+  },
+  {
+   "id": "063-zihar-kaffarah",
+   "book": "quduri",
+   "kitab": "كتاب الظهار",
+   "title": "The expiation for zihar",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/063-zihar-kaffarah.json"
+  },
+  {
+   "id": "064-lian",
+   "book": "quduri",
+   "kitab": "كتاب الظهار",
+   "title": "Lian",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/064-lian.json"
+  },
+  {
+   "id": "065-iddah",
+   "book": "quduri",
+   "kitab": "كتاب الظهار",
+   "title": "The waiting period and mourning",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/065-iddah.json"
+  },
+  {
+   "id": "066-lineage",
+   "book": "quduri",
+   "kitab": "كتاب الظهار",
+   "title": "Establishing lineage",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/066-lineage.json"
+  },
+  {
+   "id": "067-wife",
+   "book": "quduri",
+   "kitab": "كتاب النفقات",
+   "title": "The wife's maintenance",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/067-wife.json"
+  },
+  {
+   "id": "068-absent-children",
+   "book": "quduri",
+   "kitab": "كتاب النفقات",
+   "title": "Claims, the absent husband and small children",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/068-absent-children.json"
+  },
+  {
+   "id": "069-custody",
+   "book": "quduri",
+   "kitab": "كتاب النفقات",
+   "title": "Custody of the child",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/069-custody.json"
+  },
+  {
+   "id": "070-relatives",
+   "book": "quduri",
+   "kitab": "كتاب النفقات",
+   "title": "Maintenance of relatives",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/070-relatives.json"
   }
  ]
 }

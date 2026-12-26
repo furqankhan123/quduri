@@ -1,106 +1,107 @@
 {
  "version": 1,
- "title": "أَحْكَامُ الْآبَارِ وَالْأَسْآرِ",
+ "title": "كِتَابُ الطَّهَارَةِ: مَسَائِلُ الْآبَارِ وَالْأَسْآرِ",
  "eyebrow": "",
  "subtitle": "",
  "sections": [
   {
-   "translation": "When filth (najāsah) falls into a well, it is to be drained, and draining the water in it is a purification for it.",
+   "translation": "When filth falls into a well, it is to be drained, and draining the water in it is a purification for it.",
    "words": [
     {
      "ar": "وَإِذَا",
      "gloss": "and when",
      "irab": "wāw is ḥarf istiʾnāf; إِذَا is ḥarf sharṭ (ghayr jāzim), mabnī ʿalā al-sukūn.",
      "punct": false,
-     "alt": "In the manuals' usual analysis إِذَا is a ẓarf for future time, containing the meaning of sharṭ, manṣūb by its jawāb.",
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "وَقَعَتْ",
      "gloss": "falls",
-     "irab": "Fiʿl māḍī, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ; the tāʾ is ḥarf taʾnīth.",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ; the tāʾ marks the feminine.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "فِي",
      "gloss": "into",
-     "irab": "Ḥarf jarr; the jār-majrūr is mutaʿalliq bi- وَقَعَتْ.",
+     "irab": "ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْبِئْرِ",
      "gloss": "the well",
-     "irab": "Ism majrūr by kasra.",
+     "irab": "majrūr by kasra; the phrase is mutaʿalliq bi- وَقَعَتْ.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "نَجَاسَةٌ",
-     "gloss": "filth (najāsah)",
-     "irab": "Fāʿil of وَقَعَتْ, marfūʿ by ḍamma.",
+     "gloss": "filth",
+     "irab": "fāʿil of وَقَعَتْ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "نُزِحَتْ",
      "gloss": "it is drained",
-     "irab": "Fiʿl majhūl, māḍī, jawāb al-sharṭ; the tāʾ is ḥarf taʾnīth; the nāʾib al-fāʿil is a suppressed pronoun هِيَ referring to الْبِئْرِ.",
+     "irab": "fiʿl majhūl, past, jawāb al-sharṭ; nāʾib al-fāʿil is a suppressed هِيَ referring to الْبِئْرِ, meaning its water.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "وَكَانَ",
      "gloss": "and is",
-     "irab": "wāw is ḥarf ʿaṭf; كَانَ is fiʿl nāqiṣ, māḍī mabnī ʿalā al-fatḥ; its clause is maʿṭūf on the whole clause of نُزِحَتْ.",
-     "punct": false
+     "irab": "wāw is ḥarf ʿaṭf, joining the clause to the preceding conditional sentence; كَانَ is fiʿl nāqiṣ, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "نَزْحُ",
-     "gloss": "draining",
-     "irab": "Ism كَانَ, marfūʿ by ḍamma; muḍāf.",
-     "punct": false
+     "gloss": "the draining of",
+     "irab": "ism كَانَ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "مَا",
      "gloss": "what",
-     "irab": "Ism mawṣūl, mabnī ʿalā al-sukūn, in the position of jarr as muḍāf ilayhi.",
+     "irab": "ism mawṣūl, muḍāf ilayhi, mabnī in the position of jarr.",
      "punct": false,
      "sentenceRole": "اسم موصول"
     },
     {
      "ar": "فِيهَا",
      "gloss": "is in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr. The phrase is the ṣila of مَا, mutaʿalliq bi- a suppressed اسْتَقَرَّ.",
+     "irab": "فِي is ḥarf jarr, mutaʿalliq bi- a suppressed اسْتَقَرَّ (the ṣila); هَا is in the position of jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "مِنَ",
      "gloss": "of",
-     "irab": "Ḥarf jarr (bayāniyya), explaining مَا.",
+     "irab": "ḥarf jarr explaining مَا.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْمَاءِ",
-     "gloss": "the water",
-     "irab": "Ism majrūr by kasra; the phrase is mutaʿalliq bi- a suppressed ḥāl from مَا.",
+     "gloss": "water",
+     "irab": "majrūr by kasra; the phrase is mutaʿalliq bi- a suppressed ḥāl of مَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "طَهَارَةً",
      "gloss": "a purification",
-     "irab": "Khabar كَانَ, manṣūb by fatḥa.",
+     "irab": "khabar of كَانَ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "خبر"
     },
     {
      "ar": "لَهَا",
      "gloss": "for it",
-     "irab": "lām is ḥarf jarr; هَا is in the position of jarr, referring to the well; mutaʿalliq bi- طَهَارَةً.",
+     "irab": "lām is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- طَهَارَةً.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -113,103 +114,102 @@
    ]
   },
   {
-   "translation": "If a mouse, a sparrow, a wagtail, a sūdāniyya bird or a gecko dies in it, between twenty and thirty bucketfuls are drawn from it, according to the largeness or smallness of the animal.",
+   "translation": "If a mouse, a sparrow, a wagtail, a small black bird or a gecko dies in it, between twenty and thirty bucketfuls are drawn from it, according to the largeness or smallness of the animal.",
    "words": [
     {
      "ar": "فَإِنْ",
      "gloss": "so if",
-     "irab": "fāʾ is ḥarf ʿaṭf (for detailing), joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "fāʾ is ḥarf ʿaṭf (detailing the ruling), joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "مَاتَتْ",
      "gloss": "dies",
-     "irab": "Fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; the tāʾ is ḥarf taʾnīth.",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ, in the position of jazm; tāʾ marks the feminine.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "فِيهَا",
      "gloss": "in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- مَاتَتْ.",
+     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr, referring to the well; mutaʿalliq bi- مَاتَتْ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "فَأْرَةٌ",
      "gloss": "a mouse",
-     "irab": "Fāʿil of مَاتَتْ, marfūʿ by ḍamma.",
+     "irab": "fāʿil of مَاتَتْ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "عُصْفُورَةٌ",
      "gloss": "a sparrow",
-     "irab": "Maʿṭūf on the word فَأْرَةٌ, marfūʿ by ḍamma.",
+     "irab": "maʿṭūf on the word فَأْرَةٌ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "صَعْوَةٌ",
      "gloss": "a wagtail",
-     "irab": "Maʿṭūf on فَأْرَةٌ, marfūʿ by ḍamma.",
+     "irab": "maʿṭūf on the word فَأْرَةٌ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
-     "ar": "سَوَادِنِيَّةٌ",
-     "gloss": "a sūdāniyya bird",
-     "irab": "Maʿṭūf on فَأْرَةٌ, marfūʿ by ḍamma.",
+     "ar": "سُودَانِيَّةٌ",
+     "gloss": "a small blackbird",
+     "irab": "maʿṭūf on the word فَأْرَةٌ, marfūʿ by ḍamma.",
      "punct": false,
-     "flag": "Probably a copying error for سُودَانِيَّةٌ, the name of a small bird.",
      "sentenceRole": "معطوف"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "سَامُّ",
      "gloss": "a gecko",
-     "irab": "Maʿṭūf on فَأْرَةٌ, marfūʿ by ḍamma; muḍāf (first part of the name سَامُّ أَبْرَصَ).",
+     "irab": "maʿṭūf on the word فَأْرَةٌ, marfūʿ by ḍamma; muḍāf (first part of the name سَامُّ أَبْرَصَ).",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "أَبْرَصَ",
-     "gloss": "(of) gecko",
-     "irab": "Muḍāf ilayhi, majrūr by fatḥa as mamnūʿ min al-ṣarf.",
+     "gloss": "(gecko, second part)",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "نُزِحَ",
-     "gloss": "are drawn",
-     "irab": "Fiʿl majhūl, māḍī mabnī ʿalā al-fatḥ, jawāb al-sharṭ, in the position of jazm.",
+     "gloss": "is drawn",
+     "irab": "fiʿl majhūl, past, jawāb al-sharṭ, in the position of jazm.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
@@ -222,69 +222,69 @@
     },
     {
      "ar": "مَا",
-     "gloss": "what [is]",
-     "irab": "Ism mawṣūl, mabnī ʿalā al-sukūn, in the position of rafʿ as nāʾib al-fāʿil of نُزِحَ.",
+     "gloss": "what is",
+     "irab": "ism mawṣūl, nāʾib al-fāʿil, in the position of rafʿ.",
      "punct": false,
      "sentenceRole": "اسم موصول"
     },
     {
      "ar": "بَيْنَ",
      "gloss": "between",
-     "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the suppressed ṣila of مَا.",
+     "irab": "ẓarf makān (mafʿūl fīhi), manṣūb by fatḥa; muḍāf; mutaʿalliq bi- the suppressed ṣila.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "عِشْرِينَ",
      "gloss": "twenty",
-     "irab": "Muḍāf ilayhi, majrūr by yāʾ as it is attached to the sound masculine plural.",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ (sound masculine plural pattern).",
      "punct": false
     },
     {
      "ar": "دَلْوًا",
      "gloss": "bucketfuls",
-     "irab": "Tamyīz of عِشْرِينَ, manṣūb by fatḥa.",
+     "irab": "tamyīz of عِشْرِينَ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "تمييز"
     },
     {
      "ar": "إِلَى",
      "gloss": "up to",
-     "irab": "Ḥarf jarr denoting the limit.",
+     "irab": "ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "ثَلَاثِينَ",
      "gloss": "thirty",
-     "irab": "Ism majrūr by yāʾ (attached to the sound masculine plural); mutaʿalliq bi- a suppressed ḥāl.",
+     "irab": "majrūr by yāʾ; mutaʿalliq bi- a suppressed ḥāl of مَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "دَلْوًا",
      "gloss": "bucketfuls",
-     "irab": "Tamyīz of ثَلَاثِينَ, manṣūb by fatḥa.",
+     "irab": "tamyīz of ثَلَاثِينَ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "تمييز"
     },
     {
      "ar": "بِحَسَبِ",
      "gloss": "according to",
-     "irab": "bāʾ is ḥarf jarr; حَسَبِ is ism majrūr by kasra, muḍāf; mutaʿalliq bi- نُزِحَ.",
+     "irab": "bāʾ is ḥarf jarr; حَسَبِ is majrūr by kasra and muḍāf; mutaʿalliq bi- نُزِحَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "كِبَرِ",
-     "gloss": "the largeness",
-     "irab": "Muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "gloss": "the largeness of",
+     "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf.",
      "punct": false
     },
     {
      "ar": "الْحَيَوَانِ",
-     "gloss": "of the animal",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "the animal",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
@@ -308,111 +308,111 @@
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf, joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "مَاتَتْ",
      "gloss": "dies",
-     "irab": "Fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; the tāʾ is ḥarf taʾnīth.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "فِيهَا",
      "gloss": "in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- مَاتَتْ.",
+     "irab": "فِي is ḥarf jarr; هَا in the position of jarr; mutaʿalliq bi- مَاتَتْ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "حَمَامَةٌ",
      "gloss": "a pigeon",
-     "irab": "Fāʿil of مَاتَتْ, marfūʿ by ḍamma.",
+     "irab": "fāʿil of مَاتَتْ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "دَجَاجَةٌ",
      "gloss": "a hen",
-     "irab": "Maʿṭūf on the word حَمَامَةٌ, marfūʿ by ḍamma.",
+     "irab": "maʿṭūf on the word حَمَامَةٌ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "سِنَّوْرٌ",
      "gloss": "a cat",
-     "irab": "Maʿṭūf on حَمَامَةٌ, marfūʿ by ḍamma.",
+     "irab": "maʿṭūf on the word حَمَامَةٌ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "نُزِحَ",
-     "gloss": "are drawn",
-     "irab": "Fiʿl majhūl, māḍī, jawāb al-sharṭ, in the position of jazm.",
+     "gloss": "is drawn",
+     "irab": "fiʿl majhūl, past, jawāb al-sharṭ, in the position of jazm.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "مِنْهَا",
      "gloss": "from it",
-     "irab": "مِنْ is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- نُزِحَ.",
+     "irab": "مِنْ is ḥarf jarr; هَا in the position of jarr; mutaʿalliq bi- نُزِحَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "مَا",
-     "gloss": "what [is]",
-     "irab": "Ism mawṣūl, in the position of rafʿ as nāʾib al-fāʿil.",
+     "gloss": "what is",
+     "irab": "ism mawṣūl, nāʾib al-fāʿil, in the position of rafʿ.",
      "punct": false,
      "sentenceRole": "اسم موصول"
     },
     {
      "ar": "بَيْنَ",
      "gloss": "between",
-     "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the suppressed ṣila of مَا.",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the suppressed ṣila.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "أَرْبَعِينَ",
      "gloss": "forty",
-     "irab": "Muḍāf ilayhi, majrūr by yāʾ (attached to the sound masculine plural).",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ.",
      "punct": false
     },
     {
      "ar": "دَلْوًا",
      "gloss": "bucketfuls",
-     "irab": "Tamyīz of أَرْبَعِينَ, manṣūb by fatḥa.",
+     "irab": "tamyīz of أَرْبَعِينَ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "تمييز"
     },
     {
      "ar": "إِلَى",
      "gloss": "up to",
-     "irab": "Ḥarf jarr denoting the limit.",
+     "irab": "ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "سِتِّينَ",
      "gloss": "sixty",
-     "irab": "Ism majrūr by yāʾ (attached to the sound masculine plural); mutaʿalliq bi- a suppressed ḥāl.",
+     "irab": "majrūr by yāʾ; mutaʿalliq bi- a suppressed ḥāl of مَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
@@ -430,98 +430,98 @@
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf, joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "مَاتَ",
      "gloss": "dies",
-     "irab": "Fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm.",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ, in the position of jazm.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "فِيهَا",
      "gloss": "in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- مَاتَ.",
+     "irab": "فِي is ḥarf jarr; هَا in the position of jarr; mutaʿalliq bi- مَاتَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "كَلْبٌ",
      "gloss": "a dog",
-     "irab": "Fāʿil of مَاتَ, marfūʿ by ḍamma.",
+     "irab": "fāʿil of مَاتَ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "شَاةٌ",
      "gloss": "a sheep",
-     "irab": "Maʿṭūf on the word كَلْبٌ, marfūʿ by ḍamma.",
+     "irab": "maʿṭūf on the word كَلْبٌ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "آدَمِيٌّ",
      "gloss": "a human",
-     "irab": "Maʿṭūf on كَلْبٌ, marfūʿ by ḍamma.",
+     "irab": "maʿṭūf on the word كَلْبٌ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "نُزِحَ",
-     "gloss": "is drawn out",
-     "irab": "Fiʿl majhūl, māḍī, jawāb al-sharṭ, in the position of jazm.",
+     "gloss": "is drawn",
+     "irab": "fiʿl majhūl, past, jawāb al-sharṭ, in the position of jazm.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "جَمِيعُ",
-     "gloss": "all",
-     "irab": "Nāʾib al-fāʿil of نُزِحَ, marfūʿ by ḍamma; muḍāf.",
+     "gloss": "all of",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma; muḍāf.",
      "punct": false,
      "sentenceRole": "نائب الفاعل"
     },
     {
      "ar": "مَا",
      "gloss": "what",
-     "irab": "Ism mawṣūl, in the position of jarr as muḍāf ilayhi.",
+     "irab": "ism mawṣūl, muḍāf ilayhi, in the position of jarr.",
      "punct": false,
      "sentenceRole": "اسم موصول"
     },
     {
      "ar": "فِيهَا",
      "gloss": "is in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr; the phrase is the ṣila of مَا, mutaʿalliq bi- a suppressed اسْتَقَرَّ.",
+     "irab": "فِي is ḥarf jarr, mutaʿalliq bi- a suppressed اسْتَقَرَّ (the ṣila); هَا in the position of jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "مِنَ",
      "gloss": "of",
-     "irab": "Ḥarf jarr (bayāniyya).",
+     "irab": "ḥarf jarr explaining مَا.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْمَاءِ",
-     "gloss": "the water",
-     "irab": "Ism majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl from مَا.",
+     "gloss": "water",
+     "irab": "majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl of مَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
@@ -539,440 +539,182 @@
     {
      "ar": "وَإِنِ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf, joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim, with a connecting kasra.",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding conditional; إِنِ is ḥarf sharṭ jāzim, with a kasra for the joining.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "انْتَفَخَ",
      "gloss": "swells up",
-     "irab": "Fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "الْحَيَوَانُ",
      "gloss": "the animal",
-     "irab": "Fāʿil of انْتَفَخَ, marfūʿ by ḍamma.",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "فِيهَا",
      "gloss": "in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- انْتَفَخَ.",
+     "irab": "فِي is ḥarf jarr; هَا in the position of jarr; mutaʿalliq bi- انْتَفَخَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "تَفَسَّخَ",
      "gloss": "disintegrates",
-     "irab": "Fiʿl māḍī, fiʿl al-sharṭ, maʿṭūf on the clause of انْتَفَخَ; the fāʿil is a suppressed هُوَ referring to الْحَيَوَانُ.",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the clause of انْتَفَخَ; the fāʿil is a suppressed هُوَ referring to الْحَيَوَانُ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "نُزِحَ",
-     "gloss": "is drawn out",
-     "irab": "Fiʿl majhūl, māḍī, jawāb al-sharṭ, in the position of jazm.",
+     "gloss": "is drawn",
+     "irab": "fiʿl majhūl, past, jawāb al-sharṭ, in the position of jazm.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "جَمِيعُ",
-     "gloss": "all",
-     "irab": "Nāʾib al-fāʿil, marfūʿ by ḍamma; muḍāf.",
+     "gloss": "all of",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma; muḍāf.",
      "punct": false,
      "sentenceRole": "نائب الفاعل"
     },
     {
      "ar": "مَا",
      "gloss": "what",
-     "irab": "Ism mawṣūl, in the position of jarr as muḍāf ilayhi.",
+     "irab": "ism mawṣūl, muḍāf ilayhi, in the position of jarr.",
      "punct": false,
      "sentenceRole": "اسم موصول"
     },
     {
      "ar": "فِيهَا",
      "gloss": "is in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr; the phrase is the ṣila of مَا, mutaʿalliq bi- a suppressed اسْتَقَرَّ.",
+     "irab": "فِي is ḥarf jarr, mutaʿalliq bi- a suppressed اسْتَقَرَّ (the ṣila); هَا in the position of jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "مِنَ",
      "gloss": "of",
-     "irab": "Ḥarf jarr (bayāniyya).",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "الْمَاءِ",
-     "gloss": "the water",
-     "irab": "Ism majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl from مَا.",
-     "punct": false,
-     "sentenceRole": "مجرور"
-    },
-    {
-     "ar": "صَغُرَ",
-     "gloss": "be it small",
-     "irab": "Fiʿl māḍī mabnī ʿalā al-fatḥ; the clause is ḥāl from الْحَيَوَانُ, implying ‘whether … or’.",
-     "punct": false
-    },
-    {
-     "ar": "الْحَيَوَانُ",
-     "gloss": "the animal",
-     "irab": "Fāʿil of صَغُرَ, marfūʿ by ḍamma.",
-     "punct": false,
-     "sentenceRole": "فاعل"
-    },
-    {
-     "ar": "أَوْ",
-     "gloss": "or",
-     "irab": "Ḥarf ʿaṭf (taswiya).",
-     "punct": false,
-     "sentenceRole": "حرف العطف"
-    },
-    {
-     "ar": "كَبُرَ",
-     "gloss": "large",
-     "irab": "Fiʿl māḍī, maʿṭūf on the whole clause of صَغُرَ; the fāʿil is a suppressed هُوَ referring to الْحَيَوَانُ.",
-     "punct": false
-    },
-    {
-     "ar": ".",
-     "gloss": "",
-     "irab": "",
-     "punct": true
-    }
-   ]
-  },
-  {
-   "translation": "The number of bucketfuls is reckoned by the medium-sized bucket used for wells in the towns.",
-   "words": [
-    {
-     "ar": "وَعَدَدُ",
-     "gloss": "and the number",
-     "irab": "wāw is ḥarf ʿaṭf, joining this clause to the preceding rulings; عَدَدُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
-     "punct": false,
-     "sentenceRole": "حرف العطف"
-    },
-    {
-     "ar": "الدِّلَاءِ",
-     "gloss": "of buckets",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
-     "punct": false
-    },
-    {
-     "ar": "يُعْتَبَرُ",
-     "gloss": "is reckoned",
-     "irab": "Fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma; nāʾib al-fāʿil is a suppressed هُوَ referring to عَدَدُ. The clause is khabar, in the position of rafʿ.",
-     "punct": false
-    },
-    {
-     "ar": "بِالدَّلْوِ",
-     "gloss": "by the bucket",
-     "irab": "bāʾ is ḥarf jarr; الدَّلْوِ is ism majrūr by kasra; mutaʿalliq bi- يُعْتَبَرُ.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "الْوَسَطِ",
-     "gloss": "medium-sized",
-     "irab": "Naʿt of الدَّلْوِ, majrūr by kasra.",
-     "punct": false,
-     "sentenceRole": "صفة"
-    },
-    {
-     "ar": "الْمُسْتَعْمَلِ",
-     "gloss": "used",
-     "irab": "Second naʿt of الدَّلْوِ, majrūr by kasra; ism mafʿūl whose nāʾib al-fāʿil is a suppressed هُوَ.",
-     "punct": false,
-     "sentenceRole": "صفة"
-    },
-    {
-     "ar": "لِلْآبَارِ",
-     "gloss": "for wells",
-     "irab": "lām is ḥarf jarr; الْآبَارِ is ism majrūr by kasra; mutaʿalliq bi- الْمُسْتَعْمَلِ.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "فِي",
-     "gloss": "in",
-     "irab": "Ḥarf jarr.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "الْبُلْدَانِ",
-     "gloss": "the towns",
-     "irab": "Ism majrūr by kasra; mutaʿalliq bi- الْمُسْتَعْمَلِ.",
-     "punct": false,
-     "sentenceRole": "مجرور"
-    },
-    {
-     "ar": ".",
-     "gloss": "",
-     "irab": "",
-     "punct": true
-    }
-   ]
-  },
-  {
-   "translation": "If, using a huge bucket, an amount is drawn from it equal to what holds twenty medium bucketfuls, it is counted as that.",
-   "words": [
-    {
-     "ar": "فَإِنْ",
-     "gloss": "so if",
-     "irab": "fāʾ is ḥarf ʿaṭf (for branching a ruling); إِنْ is ḥarf sharṭ jāzim.",
-     "punct": false,
-     "sentenceRole": "حرف العطف"
-    },
-    {
-     "ar": "نُزِحَ",
-     "gloss": "is drawn",
-     "irab": "Fiʿl majhūl, māḍī, fiʿl al-sharṭ, in the position of jazm.",
-     "punct": false,
-     "sentenceRole": "فعل الشرط"
-    },
-    {
-     "ar": "مِنْهَا",
-     "gloss": "from it",
-     "irab": "مِنْ is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- نُزِحَ.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "بِدَلْوٍ",
-     "gloss": "with a bucket",
-     "irab": "bāʾ is ḥarf jarr (instrumental); دَلْوٍ is ism majrūr by kasra; mutaʿalliq bi- نُزِحَ.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "عَظِيمٍ",
-     "gloss": "huge",
-     "irab": "Naʿt of دَلْوٍ, majrūr by kasra.",
-     "punct": false,
-     "sentenceRole": "صفة"
-    },
-    {
-     "ar": "قَدْرُ",
-     "gloss": "the amount",
-     "irab": "Nāʾib al-fāʿil of نُزِحَ, marfūʿ by ḍamma; muḍāf.",
-     "punct": false,
-     "sentenceRole": "نائب الفاعل"
-    },
-    {
-     "ar": "مَا",
-     "gloss": "of what",
-     "irab": "Ism mawṣūl, in the position of jarr as muḍāf ilayhi.",
-     "punct": false,
-     "sentenceRole": "اسم موصول"
-    },
-    {
-     "ar": "يَسَعُ",
-     "gloss": "holds",
-     "irab": "Fiʿl muḍāriʿ marfūʿ by ḍamma; the fāʿil is a suppressed هُوَ referring to مَا; the clause is the ṣila.",
-     "punct": false
-    },
-    {
-     "ar": "عِشْرِينَ",
-     "gloss": "twenty",
-     "irab": "Mafʿūl bihi of يَسَعُ, manṣūb by yāʾ (attached to the sound masculine plural).",
-     "punct": false,
-     "sentenceRole": "مفعول به"
-    },
-    {
-     "ar": "دَلْوًا",
-     "gloss": "bucketfuls",
-     "irab": "Tamyīz of عِشْرِينَ, manṣūb by fatḥa.",
-     "punct": false,
-     "sentenceRole": "تمييز"
-    },
-    {
-     "ar": "مِنَ",
-     "gloss": "of",
-     "irab": "Ḥarf jarr (bayāniyya).",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "الدَّلْوِ",
-     "gloss": "the bucket",
-     "irab": "Ism majrūr by kasra; mutaʿalliq bi- a suppressed naʿt of دَلْوًا.",
-     "punct": false,
-     "sentenceRole": "مجرور"
-    },
-    {
-     "ar": "الْوَسَطِ",
-     "gloss": "medium-sized",
-     "irab": "Naʿt of الدَّلْوِ, majrūr by kasra.",
-     "punct": false,
-     "sentenceRole": "صفة"
-    },
-    {
-     "ar": "احْتُسِبَ",
-     "gloss": "it is counted",
-     "irab": "Fiʿl majhūl, māḍī, jawāb al-sharṭ, in the position of jazm.",
-     "punct": false,
-     "sentenceRole": "جواب الشرط"
-    },
-    {
-     "ar": "بِهِ",
-     "gloss": "as that",
-     "irab": "bāʾ is ḥarf jarr; the hāʾ is in the position of jarr, and the phrase stands as nāʾib al-fāʿil of احْتُسِبَ.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": ".",
-     "gloss": "",
-     "irab": "",
-     "punct": true
-    }
-   ]
-  },
-  {
-   "translation": "If the well is spring-fed, so that it cannot be drained dry, and draining the water in it has become obligatory, they are to draw out the amount of water that was in it.",
-   "words": [
-    {
-     "ar": "وَإِنْ",
-     "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf, joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
-     "punct": false,
-     "sentenceRole": "حرف العطف"
-    },
-    {
-     "ar": "كَانَتِ",
-     "gloss": "is",
-     "irab": "Fiʿl nāqiṣ, māḍī, fiʿl al-sharṭ, in the position of jazm; the tāʾ is ḥarf taʾnīth, with a connecting kasra.",
-     "punct": false,
-     "sentenceRole": "فعل الشرط"
-    },
-    {
-     "ar": "الْبِئْرُ",
-     "gloss": "the well",
-     "irab": "Ism كَانَتْ, marfūʿ by ḍamma.",
-     "punct": false
-    },
-    {
-     "ar": "مَعِينًا",
-     "gloss": "spring-fed",
-     "irab": "Khabar كَانَتْ, manṣūb by fatḥa.",
-     "punct": false,
-     "sentenceRole": "خبر"
-    },
-    {
-     "ar": "لَا",
-     "gloss": "not",
-     "irab": "Lā al-nāfiya.",
-     "punct": false,
-     "sentenceRole": "حرف نفي"
-    },
-    {
-     "ar": "تُنْزَحُ",
-     "gloss": "be drained dry",
-     "irab": "Fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma; nāʾib al-fāʿil is a suppressed هِيَ. The clause is a second khabar of كَانَتْ.",
-     "punct": false,
-     "alt": "The clause may be a naʿt of مَعِينًا."
-    },
-    {
-     "ar": "وَوَجَبَ",
-     "gloss": "and is obligatory",
-     "irab": "wāw is ḥarf ʿaṭf; وَجَبَ is fiʿl māḍī, fiʿl al-sharṭ, maʿṭūf on the clause of كَانَتْ.",
-     "punct": false,
-     "alt": "The wāw may be ḥāliyya, the clause being ḥāl from الْبِئْرُ.",
-     "sentenceRole": "فعل الشرط"
-    },
-    {
-     "ar": "نَزْحُ",
-     "gloss": "draining",
-     "irab": "Fāʿil of وَجَبَ, marfūʿ by ḍamma; muḍāf.",
-     "punct": false,
-     "sentenceRole": "فاعل"
-    },
-    {
-     "ar": "مَا",
-     "gloss": "what",
-     "irab": "Ism mawṣūl, in the position of jarr as muḍāf ilayhi.",
-     "punct": false,
-     "sentenceRole": "اسم موصول"
-    },
-    {
-     "ar": "فِيهَا",
-     "gloss": "is in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr; the phrase is the ṣila, mutaʿalliq bi- a suppressed اسْتَقَرَّ.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "مِنَ",
-     "gloss": "of",
-     "irab": "Ḥarf jarr (bayāniyya).",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "الْمَاءِ",
-     "gloss": "the water",
-     "irab": "Ism majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl from مَا.",
-     "punct": false,
-     "sentenceRole": "مجرور"
-    },
-    {
-     "ar": "أَخْرَجُوا",
-     "gloss": "they draw out",
-     "irab": "Fiʿl māḍī, jawāb al-sharṭ, mabnī ʿalā al-ḍamm, in the position of jazm; the wāw is fāʿil (the people concerned).",
-     "punct": false,
-     "sentenceRole": "جواب الشرط"
-    },
-    {
-     "ar": "مِقْدَارَ",
-     "gloss": "the amount",
-     "irab": "Mafʿūl bihi of أَخْرَجُوا, manṣūb by fatḥa; muḍāf.",
-     "punct": false,
-     "sentenceRole": "مفعول به"
-    },
-    {
-     "ar": "مَا",
-     "gloss": "of what",
-     "irab": "Ism mawṣūl, in the position of jarr as muḍāf ilayhi.",
-     "punct": false,
-     "sentenceRole": "اسم موصول"
-    },
-    {
-     "ar": "كَانَ",
-     "gloss": "was",
-     "irab": "Fiʿl nāqiṣ, māḍī; its ism is a suppressed هُوَ referring to مَا; the clause is the ṣila.",
-     "punct": false
-    },
-    {
-     "ar": "فِيهَا",
-     "gloss": "in it",
-     "irab": "فِي is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- the suppressed khabar كَائِنًا.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "مِنَ",
-     "gloss": "of",
-     "irab": "Ḥarf jarr (bayāniyya).",
+     "irab": "ḥarf jarr explaining مَا.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْمَاءِ",
      "gloss": "water",
-     "irab": "Ism majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl from مَا.",
+     "irab": "majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl of مَا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "صَغُرَ",
+     "gloss": "be it small",
+     "irab": "fiʿl māḍī; the clause is a ḥāl of الْحَيَوَانُ in the sense of 'whether … or'.",
+     "punct": false
+    },
+    {
+     "ar": "الْحَيَوَانُ",
+     "gloss": "the animal",
+     "irab": "fāʿil of صَغُرَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَبُرَ",
+     "gloss": "large",
+     "irab": "fiʿl māḍī, maʿṭūf on the clause of صَغُرَ; the fāʿil is a suppressed هُوَ referring to الْحَيَوَانُ.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The number of bucketfuls is reckoned by the medium-sized bucket used for wells in the various towns.",
+   "words": [
+    {
+     "ar": "وَعَدَدُ",
+     "gloss": "and the number of",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding ruling; عَدَدُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الدِّلَاءِ",
+     "gloss": "the buckets",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "يُعْتَبَرُ",
+     "gloss": "is reckoned",
+     "irab": "fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma; nāʾib al-fāʿil is a suppressed هُوَ referring to عَدَدُ; the clause is khabar, in the position of rafʿ.",
+     "punct": false
+    },
+    {
+     "ar": "بِالدَّلْوِ",
+     "gloss": "by the bucket",
+     "irab": "bāʾ is ḥarf jarr; الدَّلْوِ is majrūr by kasra; mutaʿalliq bi- يُعْتَبَرُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْوَسَطِ",
+     "gloss": "medium",
+     "irab": "naʿt of the word الدَّلْوِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "الْمُسْتَعْمَلِ",
+     "gloss": "used",
+     "irab": "second naʿt of الدَّلْوِ, majrūr by kasra; ism mafʿūl whose nāʾib al-fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "لِلْآبَارِ",
+     "gloss": "for wells",
+     "irab": "lām is ḥarf jarr; الْآبَارِ is majrūr by kasra; mutaʿalliq bi- الْمُسْتَعْمَلِ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْبُلْدَانِ",
+     "gloss": "the towns",
+     "irab": "majrūr by kasra; mutaʿalliq bi- الْمُسْتَعْمَلِ.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
@@ -985,80 +727,340 @@
    ]
   },
   {
-   "translation": "It has been narrated from Muḥammad ibn al-Ḥasan, may Allah have mercy on him, that he said: ‘From two hundred to three hundred bucketfuls are drawn from it.’",
+   "translation": "If, using a huge bucket, an amount equal to what twenty medium buckets hold is drawn from it, it is counted accordingly.",
    "words": [
     {
-     "ar": "وَقَدْ",
-     "gloss": "and indeed",
-     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding ruling; قَدْ is ḥarf taḥqīq.",
+     "ar": "فَإِنْ",
+     "gloss": "so if",
+     "irab": "fāʾ is ḥarf ʿaṭf (detailing), joining to the preceding sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
+     "ar": "نُزِحَ",
+     "gloss": "is drawn",
+     "irab": "fiʿl majhūl, fiʿl al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مِنْهَا",
+     "gloss": "from it",
+     "irab": "مِنْ is ḥarf jarr; هَا in the position of jarr; mutaʿalliq bi- نُزِحَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "بِدَلْوٍ",
+     "gloss": "with a bucket",
+     "irab": "bāʾ is ḥarf jarr; دَلْوٍ is majrūr by kasra; mutaʿalliq bi- نُزِحَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عَظِيمٍ",
+     "gloss": "huge",
+     "irab": "naʿt of the word دَلْوٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "قَدْرُ",
+     "gloss": "the amount of",
+     "irab": "nāʾib al-fāʿil of نُزِحَ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "مَا",
+     "gloss": "what",
+     "irab": "ism mawṣūl, muḍāf ilayhi, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "يَسَعُ",
+     "gloss": "holds",
+     "irab": "muḍāriʿ, marfūʿ by ḍamma; its fāʿil is a suppressed هُوَ, the ʿāʾid to مَا is suppressed (يَسَعُهُ); the clause is the ṣila.",
+     "punct": false,
+     "alt": "مَا may be the object, with the fāʿil a suppressed هُوَ referring to the bucket."
+    },
+    {
+     "ar": "عِشْرِينَ",
+     "gloss": "twenty",
+     "irab": "mafʿūl bihi of يَسَعُ, manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "دَلْوًا",
+     "gloss": "bucketfuls",
+     "irab": "tamyīz of عِشْرِينَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "تمييز"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "of",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الدَّلْوِ",
+     "gloss": "the bucket",
+     "irab": "majrūr by kasra; mutaʿalliq bi- a suppressed naʿt of دَلْوًا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْوَسَطِ",
+     "gloss": "medium",
+     "irab": "naʿt of the word الدَّلْوِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "احْتُسِبَ",
+     "gloss": "it is counted",
+     "irab": "fiʿl majhūl, past, jawāb al-sharṭ, in the position of jazm; nāʾib al-fāʿil is the phrase بِهِ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "accordingly",
+     "irab": "bāʾ is ḥarf jarr; the hāʾ is in the position of jarr and stands as nāʾib al-fāʿil, referring to the amount drawn.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the well is spring-fed and cannot be drained, while draining the water in it is obligatory, they take out the amount of water that was in it.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding rulings; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَتِ",
+     "gloss": "is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْبِئْرُ",
+     "gloss": "the well",
+     "irab": "ism كَانَتْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
+    },
+    {
+     "ar": "مَعِينًا",
+     "gloss": "spring-fed",
+     "irab": "khabar of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تُنْزَحُ",
+     "gloss": "can be drained",
+     "irab": "fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma; nāʾib al-fāʿil is a suppressed هِيَ; the clause is a second khabar of كَانَتْ or a naʿt of مَعِينًا.",
+     "punct": false
+    },
+    {
+     "ar": "وَوَجَبَ",
+     "gloss": "and is obligatory",
+     "irab": "wāw is ḥāliyya; وَجَبَ is past, mabnī ʿalā al-fatḥ; the clause is ḥāl, its ṣāḥib al-ḥāl being الْبِئْرُ.",
+     "punct": false,
+     "alt": "The wāw may be ḥarf ʿaṭf joining the clause to كَانَتْ, making وَجَبَ a fiʿl al-sharṭ."
+    },
+    {
+     "ar": "نَزْحُ",
+     "gloss": "the draining of",
+     "irab": "fāʿil of وَجَبَ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "مَا",
+     "gloss": "what",
+     "irab": "ism mawṣūl, muḍāf ilayhi, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "فِيهَا",
+     "gloss": "is in it",
+     "irab": "فِي is ḥarf jarr, mutaʿalliq bi- a suppressed اسْتَقَرَّ (the ṣila); هَا in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "of",
+     "irab": "ḥarf jarr explaining مَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمَاءِ",
+     "gloss": "water",
+     "irab": "majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl of مَا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَخْرَجُوا",
+     "gloss": "they take out",
+     "irab": "past, jawāb al-sharṭ, mabnī ʿalā al-ḍamm; the wāw is fāʿil, referring to the people concerned.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "مِقْدَارَ",
+     "gloss": "the amount of",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "مَا",
+     "gloss": "what",
+     "irab": "ism mawṣūl, muḍāf ilayhi, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "was",
+     "irab": "fiʿl nāqiṣ, past; its ism is a suppressed هُوَ referring to مَا; the clause is the ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "فِيهَا",
+     "gloss": "in it",
+     "irab": "فِي is ḥarf jarr; هَا in the position of jarr; mutaʿalliq bi- a suppressed khabar of كَانَ (كَائِنًا).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "of",
+     "irab": "ḥarf jarr explaining مَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمَاءِ",
+     "gloss": "water",
+     "irab": "majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl of مَا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "It has been narrated from Muhammad ibn al-Hasan, may Allah's mercy be upon him, that he said: \"Two hundred to three hundred bucketfuls are drawn from it.\"",
+   "words": [
+    {
+     "ar": "وَقَدْ",
+     "gloss": "and indeed",
+     "irab": "wāw is ḥarf istiʾnāf (opening a new report); قَدْ is ḥarf taḥqīq.",
+     "punct": false,
+     "sentenceRole": "حرف استئناف"
+    },
+    {
      "ar": "رُوِيَ",
      "gloss": "it is narrated",
-     "irab": "Fiʿl majhūl, māḍī mabnī ʿalā al-fatḥ.",
+     "irab": "fiʿl majhūl, past; nāʾib al-fāʿil is the maṣdar muʾawwal from أَنَّ and its sentence.",
      "punct": false
     },
     {
      "ar": "عَنْ",
      "gloss": "from",
-     "irab": "Ḥarf jarr; mutaʿalliq bi- رُوِيَ.",
+     "irab": "ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "مُحَمَّدِ",
-     "gloss": "Muḥammad",
-     "irab": "Ism majrūr by kasra.",
+     "gloss": "Muhammad",
+     "irab": "majrūr by kasra; mutaʿalliq bi- رُوِيَ.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "بْنِ",
      "gloss": "son of",
-     "irab": "Naʿt of مُحَمَّدِ, majrūr by kasra; muḍāf.",
+     "irab": "naʿt of مُحَمَّدِ, majrūr by kasra; muḍāf.",
      "punct": false,
      "sentenceRole": "صفة"
     },
     {
      "ar": "الْحَسَنِ",
-     "gloss": "al-Ḥasan",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "al-Hasan",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "رَحِمَهُ",
-     "gloss": "may have mercy on him",
-     "irab": "Fiʿl māḍī used for supplication; the hāʾ is mafʿūl bihi. The clause is muʿtariḍa.",
+     "gloss": "may (He) have mercy",
+     "irab": "past in a duʿāʾ sense; the hāʾ is mafʿūl bihi; a parenthetical clause (inshāʾiyya).",
      "punct": false,
-     "flag": "The wording رحمه الله عليه is irregular; probably a copying error for رَحْمَةُ (رَحْمَةُ اللَّهِ عَلَيْهِ)."
+     "flag": "probably a copying error for رَحْمَةُ (اللَّهِ عَلَيْهِ), since عَلَيْهِ follows"
     },
     {
      "ar": "اللَّهُ",
      "gloss": "Allah",
-     "irab": "Fāʿil of رَحِمَ, marfūʿ by ḍamma.",
+     "irab": "fāʿil of رَحِمَ, marfūʿ by ḍamma.",
      "punct": false,
+     "alt": "If read رَحْمَةُ اللَّهِ, it is muḍāf ilayhi, majrūr.",
      "sentenceRole": "فاعل"
     },
     {
      "ar": "عَلَيْهِ",
      "gloss": "upon him",
-     "irab": "عَلَى is ḥarf jarr; the hāʾ is in the position of jarr; mutaʿalliq bi- رَحِمَ.",
+     "irab": "عَلَى is ḥarf jarr; the hāʾ in the position of jarr; in the wording as printed it is mutaʿalliq bi- رَحِمَهُ.",
      "punct": false,
+     "alt": "With رَحْمَةُ اللَّهِ as mubtadaʾ, the phrase is mutaʿalliq bi- its suppressed khabar (كَائِنَةٌ).",
      "sentenceRole": "جار"
     },
     {
      "ar": "أَنَّهُ",
      "gloss": "that he",
-     "irab": "أَنَّ is ḥarf tawkīd wa-naṣb; the hāʾ is ism أَنَّ. The maṣdar muʾawwal is nāʾib al-fāʿil of رُوِيَ.",
+     "irab": "أَنَّ is ḥarf tawkīd wa-naṣb; the hāʾ is ism أَنَّ, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "حرف مشبه بالفعل"
     },
     {
      "ar": "قَالَ",
      "gloss": "said",
-     "irab": "Fiʿl al-qawl, māḍī; the fāʿil is a suppressed هُوَ referring to Muḥammad. The clause is khabar أَنَّ.",
+     "irab": "fiʿl al-qawl, past; fāʿil is a suppressed هُوَ referring to مُحَمَّدِ; the clause is khabar of أَنَّ.",
      "punct": false
     },
     {
@@ -1070,47 +1072,48 @@
     {
      "ar": "يُنْزَحُ",
      "gloss": "are drawn",
-     "irab": "Fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma; maqūl al-qawl for the whole quoted clause.",
-     "punct": false
+     "irab": "maqūl al-qawl (the whole quoted clause); fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مقول القول"
     },
     {
      "ar": "مِنْهَا",
      "gloss": "from it",
-     "irab": "مِنْ is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- يُنْزَحُ.",
+     "irab": "مِنْ is ḥarf jarr; هَا in the position of jarr; mutaʿalliq bi- يُنْزَحُ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "مِائَتَا",
      "gloss": "two hundred",
-     "irab": "Nāʾib al-fāʿil, marfūʿ by alif as a dual; muḍāf, its nūn dropped.",
+     "irab": "nāʾib al-fāʿil, marfūʿ by alif (dual); muḍāf, its nūn deleted.",
      "punct": false,
      "sentenceRole": "نائب الفاعل"
     },
     {
      "ar": "دَلْوٍ",
      "gloss": "bucketfuls",
-     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
+     "irab": "muḍāf ilayhi (tamyīz in meaning), majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "إِلَى",
      "gloss": "up to",
-     "irab": "Ḥarf jarr denoting the limit.",
+     "irab": "ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "ثَلَاثِمِائَةِ",
      "gloss": "three hundred",
-     "irab": "Ism majrūr by kasra; muḍāf; mutaʿalliq bi- a suppressed ḥāl.",
+     "irab": "majrūr by kasra; muḍāf; mutaʿalliq bi- a suppressed ḥāl of the number drawn.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "دَلْوٍ",
      "gloss": "bucketfuls",
-     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
@@ -1122,123 +1125,127 @@
    ]
   },
   {
-   "translation": "When [a dead animal] is found in the well or elsewhere, and they do not know when it fell in, and it has neither swollen nor disintegrated, they are to repeat the prayers of a day and a night if they had performed ablution from it, and they are to have washed everything that its water touched.",
+   "translation": "When a mouse or something else is found in the well, and they do not know when it fell in, and it has neither swollen nor disintegrated, they repeat the prayers of a day and a night, if they had performed ablution from it, and they wash everything that its water touched.",
    "words": [
     {
      "ar": "وَإِذَا",
      "gloss": "and when",
-     "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ (ghayr jāzim).",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding rulings; إِذَا is ḥarf sharṭ (ghayr jāzim).",
      "punct": false,
-     "alt": "In the manuals' usual analysis إِذَا is a ẓarf containing the meaning of sharṭ.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "وُجِدَ",
      "gloss": "is found",
-     "irab": "Fiʿl majhūl, māḍī, fiʿl al-sharṭ; its nāʾib al-fāʿil is not expressed and is understood as the dead animal (هُوَ).",
+     "irab": "fiʿl majhūl, past, fiʿl al-sharṭ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "فِي",
      "gloss": "in",
-     "irab": "Ḥarf jarr; mutaʿalliq bi- وُجِدَ.",
+     "irab": "ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْبِئْرِ",
      "gloss": "the well",
-     "irab": "Ism majrūr by kasra.",
+     "irab": "majrūr by kasra; mutaʿalliq bi- وُجِدَ.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
+     "ar": "فَأْرَةٌ",
+     "gloss": "a mouse",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
-     "flag": "A word such as فَأْرَةٌ has probably dropped out before أَوْ (فَأْرَةٌ أَوْ غَيْرُهَا).",
      "sentenceRole": "حرف العطف"
     },
     {
-     "ar": "غَيْرِهَا",
-     "gloss": "elsewhere",
-     "irab": "Maʿṭūf on the word الْبِئْرِ, majrūr by kasra; muḍāf; هَا is muḍāf ilayhi.",
+     "ar": "غَيْرُهَا",
+     "gloss": "something else",
+     "irab": "maʿṭūf on the word فَأْرَةٌ, marfūʿ by ḍamma; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
-     "alt": "If فَأْرَةٌ is supplied, read غَيْرُهَا, maʿṭūf on it.",
      "sentenceRole": "معطوف"
     },
     {
      "ar": "وَلَا",
      "gloss": "and not",
-     "irab": "wāw is ḥāliyya; لَا is lā al-nāfiya.",
+     "irab": "wāw is ḥāliyya; لَا is ḥarf nafy.",
      "punct": false,
      "sentenceRole": "حرف نفي"
     },
     {
      "ar": "يَدْرُونَ",
      "gloss": "they know",
-     "irab": "Fiʿl muḍāriʿ marfūʿ by retention of the nūn; the wāw is fāʿil. The clause is ḥāl, its ṣāḥib al-ḥāl being the understood people.",
+     "irab": "muḍāriʿ, marfūʿ by the nūn; the wāw is fāʿil; the clause is ḥāl, its ṣāḥib al-ḥāl the people understood from context.",
      "punct": false
     },
     {
      "ar": "مَتَى",
      "gloss": "when",
-     "irab": "Ẓarf zamān, mabnī ʿalā al-sukūn, in the position of naṣb, mutaʿalliq bi- وَقَعَتْ; ism istifhām.",
+     "irab": "ẓarf zamān (ism istifhām), mabnī in the position of naṣb, mutaʿalliq bi- وَقَعَتْ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "وَقَعَتْ",
-     "gloss": "it fell",
-     "irab": "Fiʿl māḍī; the fāʿil is a suppressed هِيَ referring to the animal. The clause is in the position of naṣb as object of يَدْرُونَ.",
+     "gloss": "it fell in",
+     "irab": "past; fāʿil is a suppressed هِيَ referring to فَأْرَةٌ; the clause replaces the two objects of يَدْرُونَ, which is suspended.",
      "punct": false
     },
     {
      "ar": "وَلَمْ",
-     "gloss": "and has not",
-     "irab": "wāw is ḥarf ʿaṭf; لَمْ is ḥarf nafy wa-jazm.",
+     "gloss": "and not",
+     "irab": "wāw is ḥāliyya; لَمْ is ḥarf nafy wa-jazm wa-qalb.",
      "punct": false,
      "sentenceRole": "حرف نفي"
     },
     {
      "ar": "تَنْتَفِخْ",
-     "gloss": "swollen",
-     "irab": "Fiʿl muḍāriʿ majzūm by sukūn; fāʿil suppressed هِيَ. The clause is maʿṭūf on the clause of لَا يَدْرُونَ.",
+     "gloss": "has swollen",
+     "irab": "muḍāriʿ majzūm by sukūn; fāʿil هِيَ (the mouse); the clause is ḥāl of فَأْرَةٌ.",
      "punct": false
     },
     {
      "ar": "وَلَمْ",
-     "gloss": "nor",
+     "gloss": "and not",
      "irab": "wāw is ḥarf ʿaṭf; لَمْ is ḥarf nafy wa-jazm.",
      "punct": false,
      "sentenceRole": "حرف نفي"
     },
     {
      "ar": "تَتَفَسَّخْ",
-     "gloss": "disintegrated",
-     "irab": "Fiʿl muḍāriʿ majzūm by sukūn; fāʿil suppressed هِيَ; maʿṭūf on the clause of تَنْتَفِخْ.",
+     "gloss": "has disintegrated",
+     "irab": "muḍāriʿ majzūm by sukūn; fāʿil هِيَ; maʿṭūf on the clause لَمْ تَنْتَفِخْ.",
      "punct": false
     },
     {
      "ar": "أَعَادُوا",
      "gloss": "they repeat",
-     "irab": "Fiʿl māḍī, jawāb al-sharṭ, mabnī ʿalā al-ḍamm; the wāw is fāʿil.",
+     "irab": "past, jawāb al-sharṭ, mabnī ʿalā al-ḍamm; the wāw is fāʿil.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "صَلَاةَ",
-     "gloss": "the prayers",
-     "irab": "Mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "gloss": "the prayer of",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "يَوْمٍ",
-     "gloss": "of a day",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "a day",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
@@ -1251,62 +1258,61 @@
     {
      "ar": "إِذَا",
      "gloss": "if",
-     "irab": "Ḥarf sharṭ; its jawāb is suppressed, indicated by أَعَادُوا.",
+     "irab": "ḥarf sharṭ; its jawāb is suppressed, indicated by أَعَادُوا.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "كَانُوا",
      "gloss": "they had",
-     "irab": "Fiʿl nāqiṣ, māḍī, fiʿl al-sharṭ; the wāw is ism كَانَ.",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ; the wāw is ism كَانَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "تَوَضَّئُوا",
      "gloss": "performed ablution",
-     "irab": "Fiʿl māḍī; the wāw is fāʿil. The clause is khabar كَانَ, in the position of naṣb.",
+     "irab": "past; the wāw is fāʿil; the clause is khabar of كَانُوا, in the position of naṣb.",
      "punct": false
     },
     {
      "ar": "مِنْهَا",
      "gloss": "from it",
-     "irab": "مِنْ is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- تَوَضَّئُوا.",
+     "irab": "مِنْ is ḥarf jarr; هَا in the position of jarr; mutaʿalliq bi- تَوَضَّئُوا.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "وَغَسَلُوا",
-     "gloss": "and washed",
-     "irab": "wāw is ḥarf ʿaṭf; غَسَلُوا is fiʿl māḍī, the wāw its fāʿil; maʿṭūf on the clause of أَعَادُوا.",
+     "gloss": "and they wash",
+     "irab": "wāw is ḥarf ʿaṭf; غَسَلُوا is maʿṭūf on the clause of أَعَادُوا, jawāb al-sharṭ; the wāw is fāʿil.",
      "punct": false,
-     "alt": "It may be maʿṭūf on تَوَضَّئُوا: ‘if they had performed ablution from it or washed …’."
+     "sentenceRole": "معطوف"
     },
     {
      "ar": "كُلَّ",
      "gloss": "every",
-     "irab": "Mafʿūl bihi of غَسَلُوا, manṣūb by fatḥa; muḍāf.",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "شَيْءٍ",
      "gloss": "thing",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "أَصَابَهُ",
-     "gloss": "touched it",
-     "irab": "Fiʿl māḍī; the hāʾ is mafʿūl bihi referring to شَيْءٍ. The clause is naʿt of شَيْءٍ, in the position of jarr.",
+     "gloss": "that touched it",
+     "irab": "past; the hāʾ is mafʿūl bihi; the clause is naʿt of شَيْءٍ, in the position of jarr.",
      "punct": false
     },
     {
-     "ar": "مَاءَهَا",
+     "ar": "مَاؤُهَا",
      "gloss": "its water",
-     "irab": "Fāʿil of أَصَابَ in meaning, though printed with fatḥa; muḍāf; هَا is muḍāf ilayhi.",
+     "irab": "fāʿil of أَصَابَ, marfūʿ by ḍamma; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
-     "flag": "Probably a copying error for مَاؤُهَا, the fāʿil of أَصَابَ.",
      "sentenceRole": "فاعل"
     },
     {
@@ -1318,160 +1324,150 @@
    ]
   },
   {
-   "translation": "If it has swollen or disintegrated, they are to repeat the prayers of three days and their nights, according to the view of Abū Ḥanīfa, may Allah have mercy on him.",
+   "translation": "But if it had swollen or disintegrated, they repeat the prayers of three days and their nights, according to the view of Abu Hanifah, may Allah have mercy on him. Abu Yusuf and Muhammad, may Allah have mercy on them both, said: \"They are not required to repeat anything until they ascertain when it fell in.\"",
    "words": [
     {
      "ar": "وَإِنْ",
-     "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "gloss": "but if",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "كَانَتِ",
-     "gloss": "has",
-     "irab": "Fiʿl nāqiṣ, māḍī, fiʿl al-sharṭ, in the position of jazm; its ism is a suppressed هِيَ referring to the animal; the tāʾ takes a connecting kasra.",
+     "gloss": "it had",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; its ism is a suppressed هِيَ (the mouse).",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "انْتَفَخَتْ",
      "gloss": "swollen",
-     "irab": "Fiʿl māḍī; fāʿil suppressed هِيَ. The clause is khabar كَانَتْ, in the position of naṣb.",
+     "irab": "past; fāʿil هِيَ; the clause is khabar of كَانَتْ, in the position of naṣb.",
      "punct": false
     },
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "Ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "تَفَسَّخَتْ",
      "gloss": "disintegrated",
-     "irab": "Fiʿl māḍī; fāʿil suppressed هِيَ; maʿṭūf on the clause of انْتَفَخَتْ.",
+     "irab": "past; fāʿil هِيَ; maʿṭūf on the clause of انْتَفَخَتْ.",
      "punct": false
     },
     {
      "ar": "أَعَادُوا",
      "gloss": "they repeat",
-     "irab": "Fiʿl māḍī, jawāb al-sharṭ, in the position of jazm; the wāw is fāʿil.",
+     "irab": "past, jawāb al-sharṭ, in the position of jazm; the wāw is fāʿil.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "صَلَاةَ",
-     "gloss": "the prayers",
-     "irab": "Mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "gloss": "the prayer of",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "ثَلَاثَةِ",
      "gloss": "three",
-     "irab": "Muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf.",
      "punct": false
     },
     {
      "ar": "أَيَّامٍ",
      "gloss": "days",
-     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
+     "irab": "muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "وَلَيَالِيهَا",
      "gloss": "and their nights",
-     "irab": "wāw is ḥarf ʿaṭf; لَيَالِي is maʿṭūf on the word أَيَّامٍ, majrūr by kasra muqaddara on the yāʾ, muḍāf; هَا is muḍāf ilayhi.",
+     "irab": "wāw is ḥarf ʿaṭf; لَيَالِي is maʿṭūf on the word أَيَّامٍ, majrūr by kasra muqaddara, muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "فِي",
      "gloss": "according to",
-     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed khabar of an understood mubtadaʾ (هَذَا).",
+     "irab": "ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "قَوْلِ",
-     "gloss": "the view",
-     "irab": "Ism majrūr by kasra; muḍāf.",
+     "gloss": "the view of",
+     "irab": "majrūr by kasra, muḍāf; mutaʿalliq bi- a suppressed khabar of an implied هَذَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "أَبِي",
-     "gloss": "Abū",
-     "irab": "Muḍāf ilayhi, majrūr by yāʾ as one of the five nouns; muḍāf.",
+     "gloss": "Abu",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ (one of the five nouns); muḍāf.",
      "punct": false
     },
     {
      "ar": "حَنِيفَةَ",
-     "gloss": "Ḥanīfa",
-     "irab": "Muḍāf ilayhi, majrūr by fatḥa as mamnūʿ min al-ṣarf.",
+     "gloss": "Hanifah",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "رَحِمَهُ",
-     "gloss": "may have mercy on him",
-     "irab": "Fiʿl māḍī for supplication; the hāʾ is mafʿūl bihi; the clause is muʿtariḍa.",
+     "gloss": "may (He) have mercy",
+     "irab": "past in a duʿāʾ sense; the hāʾ is mafʿūl bihi; a parenthetical clause.",
      "punct": false
     },
     {
      "ar": "اللَّهُ",
      "gloss": "Allah",
-     "irab": "Fāʿil of رَحِمَ, marfūʿ by ḍamma.",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
-     "ar": ".",
-     "gloss": "",
-     "irab": "",
-     "punct": true
-    }
-   ]
-  },
-  {
-   "translation": "Abū Yūsuf and Muḥammad, may Allah have mercy on them both, said: ‘They do not have to repeat anything until they ascertain when it fell in.’",
-   "words": [
-    {
      "ar": "وَقَالَ",
      "gloss": "and said",
-     "irab": "wāw is ḥarf ʿaṭf; قَالَ is fiʿl al-qawl, māḍī.",
-     "punct": false
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding statement; قَالَ is fiʿl al-qawl, past.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "أَبُو",
-     "gloss": "Abū",
-     "irab": "Fāʿil of قَالَ, marfūʿ by wāw as one of the five nouns; muḍāf.",
+     "gloss": "Abu",
+     "irab": "fāʿil of قَالَ, marfūʿ by wāw (one of the five nouns); muḍāf.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "يُوسُفَ",
-     "gloss": "Yūsuf",
-     "irab": "Muḍāf ilayhi, majrūr by fatḥa as mamnūʿ min al-ṣarf.",
+     "gloss": "Yusuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "وَمُحَمَّدٌ",
-     "gloss": "and Muḥammad",
+     "gloss": "and Muhammad",
      "irab": "wāw is ḥarf ʿaṭf; مُحَمَّدٌ is maʿṭūf on the word أَبُو, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "رَحِمَهُمَا",
-     "gloss": "may have mercy on both",
-     "irab": "Fiʿl māḍī for supplication; هُمَا is mafʿūl bihi; the clause is muʿtariḍa.",
+     "gloss": "may (He) have mercy on both",
+     "irab": "past in a duʿāʾ sense; هُمَا is mafʿūl bihi; a parenthetical clause.",
      "punct": false
     },
     {
      "ar": "اللَّهُ",
      "gloss": "Allah",
-     "irab": "Fāʿil of رَحِمَ, marfūʿ by ḍamma.",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
@@ -1484,52 +1480,54 @@
     {
      "ar": "لَيْسَ",
      "gloss": "there is not",
-     "irab": "Fiʿl nāqiṣ, māḍī jāmid; maqūl al-qawl for the whole quoted clause.",
-     "punct": false
+     "irab": "maqūl al-qawl (the whole quotation); لَيْسَ is fiʿl nāqiṣ, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "مقول القول"
     },
     {
      "ar": "عَلَيْهِمْ",
      "gloss": "upon them",
-     "irab": "عَلَى is ḥarf jarr; هِمْ is in the position of jarr; mutaʿalliq bi- the suppressed fronted khabar of لَيْسَ.",
+     "irab": "عَلَى is ḥarf jarr; هِمْ in the position of jarr; mutaʿalliq bi- the suppressed fronted khabar of لَيْسَ (وَاجِبًا).",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "إِعَادَةُ",
-     "gloss": "repeating",
-     "irab": "Delayed ism لَيْسَ, marfūʿ by ḍamma; muḍāf.",
-     "punct": false
+     "gloss": "repetition of",
+     "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "اسم ليس"
     },
     {
      "ar": "شَيْءٍ",
      "gloss": "anything",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "حَتَّى",
      "gloss": "until",
-     "irab": "Ḥarf jarr denoting the limit; the following verb is manṣūb by a suppressed أَنْ.",
+     "irab": "ḥarf ghāya wa-jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "يَتَحَقَّقُوا",
      "gloss": "they ascertain",
-     "irab": "Fiʿl muḍāriʿ manṣūb by deletion of the nūn; the wāw is fāʿil. The maṣdar muʾawwal is majrūr by حَتَّى.",
+     "irab": "muḍāriʿ manṣūb by أَنْ suppressed after حَتَّى, sign: deletion of the nūn; the wāw is fāʿil; the maṣdar muʾawwal is majrūr by حَتَّى.",
      "punct": false
     },
     {
      "ar": "مَتَى",
      "gloss": "when",
-     "irab": "Ẓarf zamān in the position of naṣb, mutaʿalliq bi- وَقَعَتْ; ism istifhām.",
+     "irab": "ẓarf zamān (ism istifhām), in the position of naṣb, mutaʿalliq bi- وَقَعَتْ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "وَقَعَتْ",
-     "gloss": "it fell",
-     "irab": "Fiʿl māḍī; fāʿil suppressed هِيَ. The clause is in the position of naṣb as object of يَتَحَقَّقُوا.",
+     "gloss": "it fell in",
+     "irab": "past; fāʿil هِيَ (the mouse); the clause is in the position of naṣb as object of يَتَحَقَّقُوا.",
      "punct": false
     },
     {
@@ -1541,24 +1539,25 @@
    ]
   },
   {
-   "translation": "The leftover water (suʾr) of a human being, and of any animal whose meat is eaten, is pure.",
+   "translation": "The leftover water of a human being and of any animal whose flesh is eaten is pure.",
    "words": [
     {
      "ar": "وَسُؤْرُ",
-     "gloss": "and the leftover water",
-     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding rulings; سُؤْرُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "gloss": "and the leftover water of",
+     "irab": "wāw is ḥarf istiʾnāf (opening a new topic); سُؤْرُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "alt": "The wāw may be ḥarf ʿaṭf joining to the preceding discussion.",
+     "sentenceRole": "حرف استئناف"
     },
     {
      "ar": "الْآدَمِيِّ",
-     "gloss": "of a human",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "a human",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "وَمَا",
-     "gloss": "and of what",
+     "gloss": "and that which",
      "irab": "wāw is ḥarf ʿaṭf; مَا is ism mawṣūl, maʿṭūf on the word الْآدَمِيِّ, in the position of jarr.",
      "punct": false,
      "sentenceRole": "اسم موصول"
@@ -1566,20 +1565,20 @@
     {
      "ar": "يُؤْكَلُ",
      "gloss": "is eaten",
-     "irab": "Fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma; the clause is the ṣila of مَا.",
+     "irab": "fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma; the clause is the ṣila.",
      "punct": false
     },
     {
      "ar": "لَحْمُهُ",
-     "gloss": "its meat",
-     "irab": "Nāʾib al-fāʿil, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi, the ʿāʾid to مَا.",
+     "gloss": "its flesh",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi and the ʿāʾid.",
      "punct": false,
      "sentenceRole": "نائب الفاعل"
     },
     {
      "ar": "طَاهِرٌ",
      "gloss": "pure",
-     "irab": "Khabar of سُؤْرُ, marfūʿ by ḍamma.",
+     "irab": "khabar of سُؤْرُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -1592,45 +1591,45 @@
    ]
   },
   {
-   "translation": "The leftover water (suʾr) of the dog, the pig and predatory beasts is impure.",
+   "translation": "The leftover water of a dog, a pig and predatory beasts is impure.",
    "words": [
     {
      "ar": "وَسُؤْرُ",
-     "gloss": "and the leftover water",
-     "irab": "wāw is ḥarf ʿaṭf; سُؤْرُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "gloss": "and the leftover water of",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding sentence; سُؤْرُ is mubtadaʾ, marfūʿ, muḍāf.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "الْكَلْبِ",
-     "gloss": "of the dog",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "the dog",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "وَالْخِنْزِيرِ",
      "gloss": "and the pig",
-     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْكَلْبِ, majrūr by kasra.",
+     "irab": "wāw is ḥarf ʿaṭf; الْخِنْزِيرِ is maʿṭūf on the word الْكَلْبِ, majrūr.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "معطوف"
     },
     {
      "ar": "وَسِبَاعِ",
-     "gloss": "and predators",
+     "gloss": "and predatory",
      "irab": "wāw is ḥarf ʿaṭf; سِبَاعِ is maʿṭūf on الْكَلْبِ, majrūr by kasra, muḍāf.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "الْبَهَائِمِ",
-     "gloss": "among beasts",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "beasts",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "نَجِسٌ",
      "gloss": "impure",
-     "irab": "Khabar of سُؤْرُ, marfūʿ by ḍamma.",
+     "irab": "khabar of سُؤْرُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -1643,51 +1642,51 @@
    ]
   },
   {
-   "translation": "The leftover water (suʾr) of the cat, the free-roaming hen, birds of prey and creatures that live in houses, such as the snake and the mouse, is makrūh (disliked).",
+   "translation": "The leftover water of a cat, a free-roaming hen, birds of prey and creatures that live in houses, such as snakes and mice, is makrūh (disliked).",
    "words": [
     {
      "ar": "وَسُؤْرُ",
-     "gloss": "and the leftover water",
-     "irab": "wāw is ḥarf ʿaṭf; سُؤْرُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "gloss": "and the leftover water of",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding sentence; سُؤْرُ is mubtadaʾ, marfūʿ, muḍāf.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "الْهِرَّةِ",
-     "gloss": "of the cat",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "the cat",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "وَالدَّجَاجَةِ",
      "gloss": "and the hen",
-     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْهِرَّةِ, majrūr by kasra.",
+     "irab": "wāw is ḥarf ʿaṭf; الدَّجَاجَةِ is maʿṭūf on the word الْهِرَّةِ, majrūr.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "معطوف"
     },
     {
      "ar": "الْمُخَلَّاةِ",
-     "gloss": "free-roaming",
-     "irab": "Naʿt of الدَّجَاجَةِ, majrūr by kasra.",
+     "gloss": "left to roam",
+     "irab": "naʿt of الدَّجَاجَةِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "صفة"
     },
     {
      "ar": "وَسِبَاعِ",
-     "gloss": "and predators",
-     "irab": "wāw is ḥarf ʿaṭf; سِبَاعِ is maʿṭūf on الْهِرَّةِ, majrūr by kasra, muḍāf.",
+     "gloss": "and predatory",
+     "irab": "wāw is ḥarf ʿaṭf; سِبَاعِ is maʿṭūf on الْهِرَّةِ, majrūr, muḍāf.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "الطَّيْرِ",
-     "gloss": "among birds",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "birds",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "وَمَا",
-     "gloss": "and what",
+     "gloss": "and that which",
      "irab": "wāw is ḥarf ʿaṭf; مَا is ism mawṣūl, maʿṭūf on الْهِرَّةِ, in the position of jarr.",
      "punct": false,
      "sentenceRole": "اسم موصول"
@@ -1695,48 +1694,48 @@
     {
      "ar": "يَسْكُنُ",
      "gloss": "lives",
-     "irab": "Fiʿl muḍāriʿ marfūʿ by ḍamma; fāʿil suppressed هُوَ referring to مَا; the clause is the ṣila.",
+     "irab": "muḍāriʿ, marfūʿ by ḍamma; fāʿil is a suppressed هُوَ referring to مَا; the clause is the ṣila.",
      "punct": false
     },
     {
      "ar": "فِي",
      "gloss": "in",
-     "irab": "Ḥarf jarr; mutaʿalliq bi- يَسْكُنُ.",
+     "irab": "ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْبُيُوتِ",
      "gloss": "houses",
-     "irab": "Ism majrūr by kasra.",
+     "irab": "majrūr by kasra; mutaʿalliq bi- يَسْكُنُ.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
-     "ar": "مِثْلُ",
+     "ar": "مِثْلَ",
      "gloss": "such as",
-     "irab": "Khabar of a suppressed mubtadaʾ (هُوَ), marfūʿ by ḍamma; muḍāf.",
+     "irab": "ḥāl of the suppressed fāʿil of يَسْكُنُ, manṣūb by fatḥa; muḍāf.",
      "punct": false,
-     "alt": "It may be read مِثْلَ, manṣūb as ḥāl from مَا.",
-     "sentenceRole": "خبر"
+     "alt": "It may be read مِثْلُ, khabar of a suppressed هُوَ.",
+     "sentenceRole": "حال"
     },
     {
      "ar": "الْحَيَّةِ",
      "gloss": "the snake",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "وَالْفَأْرَةِ",
      "gloss": "and the mouse",
-     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْحَيَّةِ, majrūr by kasra.",
+     "irab": "wāw is ḥarf ʿaṭf; الْفَأْرَةِ is maʿṭūf on the word الْحَيَّةِ, majrūr.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "معطوف"
     },
     {
      "ar": "مَكْرُوهٌ",
      "gloss": "makrūh (disliked)",
-     "irab": "Khabar of سُؤْرُ (word 217), marfūʿ by ḍamma.",
+     "irab": "khabar of سُؤْرُ (word 218), marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -1749,39 +1748,39 @@
    ]
   },
   {
-   "translation": "The leftover water (suʾr) of the donkey and the mule is of doubtful status.",
+   "translation": "The leftover water of a donkey and a mule is of doubtful status.",
    "words": [
     {
      "ar": "وَسُؤْرُ",
-     "gloss": "and the leftover water",
-     "irab": "wāw is ḥarf ʿaṭf; سُؤْرُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "gloss": "and the leftover water of",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding sentence; سُؤْرُ is mubtadaʾ, marfūʿ, muḍāf.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "الْحِمَارِ",
-     "gloss": "of the donkey",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "gloss": "the donkey",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "وَالْبَغْلِ",
      "gloss": "and the mule",
-     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْحِمَارِ, majrūr by kasra.",
+     "irab": "wāw is ḥarf ʿaṭf; الْبَغْلِ is maʿṭūf on the word الْحِمَارِ, majrūr.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "معطوف"
     },
     {
      "ar": "مَشْكُوكٌ",
      "gloss": "doubtful",
-     "irab": "Khabar of سُؤْرُ, marfūʿ by ḍamma; ism mafʿūl.",
+     "irab": "khabar of سُؤْرُ, marfūʿ by ḍamma; ism mafʿūl.",
      "punct": false,
      "sentenceRole": "خبر"
     },
     {
      "ar": "فِيهِمَا",
      "gloss": "concerning both",
-     "irab": "فِي is ḥarf jarr; هِمَا is in the position of jarr; the phrase is nāʾib al-fāʿil of مَشْكُوكٌ.",
+     "irab": "فِي is ḥarf jarr; هِمَا in the position of jarr; the phrase is nāʾib al-fāʿil of مَشْكُوكٌ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -1794,86 +1793,75 @@
    ]
   },
   {
-   "translation": "If one finds nothing other than these two, one performs ablution with them and also performs tayammum.",
+   "translation": "If one finds nothing else, one performs ablution with them and performs tayammum, and whichever of the two one begins with, it is valid.",
    "words": [
     {
      "ar": "فَإِنْ",
      "gloss": "so if",
-     "irab": "fāʾ is ḥarf ʿaṭf (for branching a ruling); إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "fāʾ is ḥarf ʿaṭf (detailing), joining to the preceding sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "لَمْ",
      "gloss": "not",
-     "irab": "Ḥarf nafy wa-jazm.",
+     "irab": "ḥarf nafy wa-jazm wa-qalb.",
      "punct": false,
      "sentenceRole": "حرف نفي"
     },
     {
      "ar": "يَجِدْ",
-     "gloss": "one finds",
-     "irab": "Fiʿl muḍāriʿ majzūm by sukūn, fiʿl al-sharṭ; fāʿil suppressed هُوَ (the person needing purification).",
+     "gloss": "he finds",
+     "irab": "fiʿl al-sharṭ, muḍāriʿ majzūm by sukūn; fāʿil is a suppressed هُوَ, the person purifying.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "غَيْرَهُمَا",
-     "gloss": "other than these",
-     "irab": "Mafʿūl bihi, manṣūb by fatḥa, muḍāf; هُمَا is muḍāf ilayhi.",
+     "gloss": "other than them",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa, muḍāf; هُمَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "تَوَضَّأَ",
-     "gloss": "performs ablution",
-     "irab": "Fiʿl māḍī, jawāb al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "gloss": "he performs ablution",
+     "irab": "past, jawāb al-sharṭ, in the position of jazm; fāʿil هُوَ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "بِهِمَا",
      "gloss": "with them",
-     "irab": "bāʾ is ḥarf jarr; هِمَا is in the position of jarr; mutaʿalliq bi- تَوَضَّأَ.",
+     "irab": "bāʾ is ḥarf jarr; هِمَا in the position of jarr; mutaʿalliq bi- تَوَضَّأَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "وَتَيَمَّمَ",
-     "gloss": "and tayammum",
-     "irab": "wāw is ḥarf ʿaṭf; تَيَمَّمَ is fiʿl māḍī, jawāb al-sharṭ, maʿṭūf on the clause of تَوَضَّأَ; fāʿil suppressed هُوَ.",
+     "gloss": "and performs tayammum",
+     "irab": "wāw is ḥarf ʿaṭf; تَيَمَّمَ is maʿṭūf on the clause of تَوَضَّأَ, jawāb al-sharṭ; fāʿil هُوَ.",
      "punct": false,
-     "sentenceRole": "جواب الشرط"
+     "sentenceRole": "معطوف"
     },
-    {
-     "ar": ".",
-     "gloss": "",
-     "irab": "",
-     "punct": true
-    }
-   ]
-  },
-  {
-   "translation": "Whichever of the two he begins with, it is valid.",
-   "words": [
     {
      "ar": "بِأَيِّهِمَا",
      "gloss": "with whichever",
-     "irab": "bāʾ is ḥarf jarr; أَيِّ is ism sharṭ jāzim, majrūr by kasra, mutaʿalliq bi- بَدَأَ, muḍāf; هِمَا is muḍāf ilayhi.",
+     "irab": "bāʾ is ḥarf jarr; أَيِّ is ism sharṭ, majrūr by kasra, muḍāf, mutaʿalliq bi- بَدَأَ; هِمَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "بَدَأَ",
      "gloss": "he begins",
-     "irab": "Fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "جَازَ",
      "gloss": "it is valid",
-     "irab": "Fiʿl māḍī, jawāb al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ referring to the act.",
+     "irab": "jawāb al-sharṭ, past, in the position of jazm; fāʿil is a suppressed هُوَ referring to the act of purification.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },

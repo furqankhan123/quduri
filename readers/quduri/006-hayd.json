@@ -5,7 +5,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The minimum duration of menstruation is three days and their nights.",
+   "translation": "The minimum of menstruation is three days and their nights.",
    "words": [
     {
      "ar": "أَقَلُّ",
@@ -36,10 +36,9 @@
     {
      "ar": "وَلَيَالِيهَا",
      "gloss": "and their nights",
-     "irab": "Wāw is ḥarf ʿaṭf; لَيَالِي is maʿṭūf on the word ثَلَاثَةُ, marfūʿ by ḍamma muqaddara on the yāʾ, muḍāf; hā is muḍāf ilayhi, referring to the أَيَّامٍ.",
+     "irab": "Wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word ثَلَاثَةُ, marfūʿ by ḍamma muqaddara, muḍāf; هَا is muḍāf ilayhi, referring to أَيَّامٍ.",
      "punct": false,
-     "alt": "It may be maʿṭūf on أَيَّامٍ, majrūr by kasra muqaddara.",
-     "sentenceRole": "معطوف"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": ".",
@@ -55,17 +54,16 @@
     {
      "ar": "وَمَا",
      "gloss": "and whatever",
-     "irab": "Wāw is ḥarf ʿaṭf joining this sentence to the previous one; مَا is ism sharṭ, mubtadaʾ, mabnī ʿalā al-sukūn in the position of rafʿ; its khabar is the clause of fiʿl al-sharṭ and jawāb al-sharṭ (نَقَصَ … بِحَيْضٍ).",
+     "irab": "Wāw is ḥarf ʿaṭf joining this sentence to the previous one; مَا is mubtadaʾ (ism mawṣūl), in the position of rafʿ.",
      "punct": false,
-     "alt": "مَا may be ism mawṣūl as mubtadaʾ, with the fāʾ added to its khabar.",
-     "sentenceRole": "اسم شرط"
+     "alt": "مَا may be ism sharṭ as mubtadaʾ, with نَقَصَ as fiʿl al-sharṭ in the position of jazm.",
+     "sentenceRole": "مبتدأ"
     },
     {
      "ar": "نَقَصَ",
      "gloss": "falls short",
-     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ, in the position of jazm; fāʿil is a suppressed هُوَ referring to مَا.",
-     "punct": false,
-     "sentenceRole": "فعل الشرط"
+     "irab": "Fiʿl māḍī, mabnī on fatḥa; the fāʿil is a suppressed هُوَ referring to مَا. The clause is the ṣila.",
+     "punct": false
     },
     {
      "ar": "عَنْ",
@@ -77,34 +75,33 @@
     {
      "ar": "ذَلِكَ",
      "gloss": "that",
-     "irab": "Ism ishāra, mabnī, in the position of jarr by عَنْ; mutaʿalliq bi- نَقَصَ.",
+     "irab": "Ism ishāra, in the position of jarr by عَنْ; mutaʿalliq bi- نَقَصَ.",
      "punct": false,
      "sentenceRole": "اسم إشارة"
     },
     {
      "ar": "فَلَيْسَ",
      "gloss": "is not",
-     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); لَيْسَ is fiʿl nāqiṣ, mabnī ʿalā al-fatḥ; its ism is a suppressed هُوَ referring to مَا. The clause is jawāb al-sharṭ, in the position of jazm.",
-     "punct": false,
-     "sentenceRole": "حرف جزاء"
+     "irab": "Fāʾ is zāʾida in the khabar because the mubtadaʾ resembles a sharṭ; لَيْسَ is fiʿl nāqiṣ, its ism a suppressed هُوَ. The clause is khabar of مَا.",
+     "punct": false
     },
     {
      "ar": "بِحَيْضٍ",
      "gloss": "menstruation",
-     "irab": "Bāʾ is ḥarf jarr zāʾid for emphasis; حَيْضٍ is khabar laysa, majrūr in wording, manṣūb in position.",
+     "irab": "Bāʾ is ḥarf jarr zāʾid; the noun is khabar laysa, majrūr in wording, manṣūb in position.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "وَهُوَ",
-     "gloss": "rather, it is",
-     "irab": "Wāw is ḥarf ʿaṭf joining this clause to فَلَيْسَ بِحَيْضٍ; هُوَ is mubtadaʾ, mabnī ʿalā al-fatḥ, in the position of rafʿ.",
+     "gloss": "rather it is",
+     "irab": "Wāw is ḥarf ʿaṭf joining this clause to the clause of لَيْسَ; هُوَ is mubtadaʾ, in the position of rafʿ.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
      "ar": "اسْتِحَاضَةٌ",
-     "gloss": "irregular bleeding",
+     "gloss": "irregular bleeding (istiḥāḍah)",
      "irab": "Khabar of هُوَ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -118,18 +115,18 @@
    ]
   },
   {
-   "translation": "The maximum duration of menstruation is ten days and their nights, and whatever exceeds that is irregular bleeding (istiḥāḍah).",
+   "translation": "The maximum of menstruation is ten days and their nights, and whatever exceeds that is irregular bleeding (istiḥāḍah).",
    "words": [
     {
      "ar": "وَأَكْثَرُ",
-     "gloss": "and the maximum",
-     "irab": "Wāw is ḥarf ʿaṭf joining this sentence to the preceding text; أَكْثَرُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "gloss": "and the maximum of",
+     "irab": "Wāw is ḥarf ʿaṭf joining this sentence to the preceding one; the noun is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "الْحَيْضِ",
-     "gloss": "of menstruation",
+     "gloss": "menstruation",
      "irab": "Muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
@@ -149,25 +146,23 @@
     {
      "ar": "وَلَيَالِيهَا",
      "gloss": "and their nights",
-     "irab": "Wāw is ḥarf ʿaṭf; لَيَالِي is maʿṭūf on the word عَشَرَةُ, marfūʿ by ḍamma muqaddara, muḍāf; hā is muḍāf ilayhi.",
+     "irab": "Wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word عَشَرَةُ, marfūʿ by ḍamma muqaddara, muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
-     "alt": "It may be maʿṭūf on أَيَّامٍ, majrūr by kasra muqaddara.",
-     "sentenceRole": "معطوف"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "وَمَا",
      "gloss": "and whatever",
-     "irab": "Wāw is ḥarf ʿaṭf; مَا is ism sharṭ, mubtadaʾ in the position of rafʿ; its khabar is the clause of sharṭ and jawāb (زَادَ … اسْتِحَاضَةٌ).",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; مَا is mubtadaʾ (ism mawṣūl), in the position of rafʿ.",
      "punct": false,
-     "alt": "مَا may be ism mawṣūl as mubtadaʾ.",
-     "sentenceRole": "اسم شرط"
+     "alt": "مَا may be ism sharṭ as mubtadaʾ.",
+     "sentenceRole": "مبتدأ"
     },
     {
      "ar": "زَادَ",
      "gloss": "exceeds",
-     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ, in the position of jazm; fāʿil is a suppressed هُوَ referring to مَا.",
-     "punct": false,
-     "sentenceRole": "فعل الشرط"
+     "irab": "Fiʿl māḍī, mabnī on fatḥa; fāʿil is a suppressed هُوَ referring to مَا. The clause is the ṣila.",
+     "punct": false
     },
     {
      "ar": "عَلَى",
@@ -179,21 +174,21 @@
     {
      "ar": "ذَلِكَ",
      "gloss": "that",
-     "irab": "Ism ishāra in the position of jarr by عَلَى; mutaʿalliq bi- زَادَ.",
+     "irab": "Ism ishāra, in the position of jarr; mutaʿalliq bi- زَادَ.",
      "punct": false,
      "sentenceRole": "اسم إشارة"
     },
     {
      "ar": "فَهُوَ",
-     "gloss": "it is",
-     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); هُوَ is mubtadaʾ, mabnī, in the position of rafʿ.",
+     "gloss": "is",
+     "irab": "Fāʾ is zāʾida in the khabar (the mubtadaʾ resembles a sharṭ); هُوَ is a second mubtadaʾ.",
      "punct": false,
-     "sentenceRole": "حرف جزاء"
+     "sentenceRole": "زائدة"
     },
     {
      "ar": "اسْتِحَاضَةٌ",
-     "gloss": "irregular bleeding",
-     "irab": "Khabar of هُوَ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "gloss": "irregular bleeding (istiḥāḍah)",
+     "irab": "Khabar of هُوَ, marfūʿ by ḍamma; the clause is khabar of مَا.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -206,40 +201,39 @@
    ]
   },
   {
-   "translation": "Whatever redness, yellowness or turbid discharge a woman sees during the days of menstruation is menstruation, until she sees pure whiteness.",
+   "translation": "Whatever redness, yellowness or turbidness a woman sees during the days of menstruation is menstruation, until she sees pure whiteness.",
    "words": [
     {
      "ar": "وَمَا",
      "gloss": "and whatever",
-     "irab": "Wāw is ḥarf ʿaṭf; مَا is ism mawṣūl, mubtadaʾ in the position of rafʿ.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; مَا is mubtadaʾ (ism mawṣūl), in the position of rafʿ.",
      "punct": false,
-     "alt": "مَا may be ism sharṭ, though تَرَاهُ is then not visibly majzūm.",
-     "sentenceRole": "اسم موصول"
+     "sentenceRole": "مبتدأ"
     },
     {
      "ar": "تَرَاهُ",
-     "gloss": "sees",
-     "irab": "Muḍāriʿ, marfūʿ by ḍamma muqaddara; the hāʾ is mafʿūl bihi and ʿāʾid to مَا. The clause is ṣilat al-mawṣūl.",
+     "gloss": "she sees",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara on the alif; the hāʾ is mafʿūl bihi, the ʿāʾid to مَا. The clause is the ṣila.",
      "punct": false
     },
     {
      "ar": "الْمَرْأَةُ",
      "gloss": "the woman",
-     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "irab": "Fāʿil of تَرَى, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "مِنَ",
      "gloss": "of",
-     "irab": "Ḥarf jarr (bayāniyya), explaining مَا.",
+     "irab": "Ḥarf jarr (bayāniyya, explaining مَا).",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْحُمْرَةِ",
      "gloss": "redness",
-     "irab": "Majrūr by kasra; the jār-majrūr is mutaʿalliq with a suppressed ḥāl of مَا or its ʿāʾid.",
+     "irab": "Majrūr by kasra; the jār-majrūr is a ḥāl from مَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
@@ -252,7 +246,7 @@
     },
     {
      "ar": "وَالْكُدْرَةِ",
-     "gloss": "and turbidity",
+     "gloss": "and turbidness",
      "irab": "Wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْحُمْرَةِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "حرف العطف"
@@ -279,34 +273,34 @@
     },
     {
      "ar": "فَهُوَ",
-     "gloss": "it is",
-     "irab": "Fāʾ is zāʾida in the khabar because the mawṣūl resembles a sharṭ; هُوَ is a second mubtadaʾ.",
+     "gloss": "is",
+     "irab": "Fāʾ is zāʾida in the khabar of the mawṣūl; هُوَ is a second mubtadaʾ.",
      "punct": false,
      "sentenceRole": "زائدة"
     },
     {
      "ar": "حَيْضٌ",
      "gloss": "menstruation",
-     "irab": "Khabar of هُوَ, marfūʿ by ḍamma; the clause هُوَ حَيْضٌ is khabar of مَا, in the position of rafʿ.",
+     "irab": "Khabar of هُوَ, marfūʿ by ḍamma; the clause is khabar of مَا.",
      "punct": false,
      "sentenceRole": "خبر"
     },
     {
      "ar": "حَتَّى",
      "gloss": "until",
-     "irab": "Ḥarf jarr denoting the limit; the following verb is manṣūb by an implied أَنْ.",
+     "irab": "Ḥarf jarr and ghāya; the following verb is manṣūb by a suppressed أَنْ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "تَرَى",
      "gloss": "she sees",
-     "irab": "Muḍāriʿ, manṣūb by fatḥa muqaddara after an implied أَنْ; fāʿil is a suppressed هِيَ (the woman). The maṣdar muʾawwal is majrūr by حَتَّى.",
+     "irab": "Fiʿl muḍāriʿ, manṣūb by أَنْ muḍmara, fatḥa muqaddara; fāʿil is a suppressed هِيَ. The maṣdar muʾawwal is majrūr by حَتَّى.",
      "punct": false
     },
     {
      "ar": "الْبَيَاضَ",
-     "gloss": "the whiteness",
+     "gloss": "whiteness",
      "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
@@ -327,19 +321,19 @@
    ]
   },
   {
-   "translation": "Menstruation lifts the obligation of prayer from the menstruating woman and makes fasting unlawful for her. She makes up the fasts but does not make up the prayers; she does not enter the mosque, she does not circumambulate the House, and her husband does not have intercourse with her.",
+   "translation": "Menstruation lifts the obligation of prayer from the menstruating woman and makes fasting unlawful for her. She makes up the fasting but does not make up the prayer, she does not enter the mosque, she does not circumambulate the House, and her husband does not have intercourse with her.",
    "words": [
     {
      "ar": "وَالْحَيْضُ",
      "gloss": "and menstruation",
-     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding text; الْحَيْضُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; الْحَيْضُ is mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
      "ar": "يُسْقِطُ",
-     "gloss": "lifts, drops",
-     "irab": "Muḍāriʿ, marfūʿ by ḍamma; fāʿil is a suppressed هُوَ (menstruation). The clause is khabar of الْحَيْضُ.",
+     "gloss": "lifts",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma; fāʿil is a suppressed هُوَ. The clause is khabar of الْحَيْضُ.",
      "punct": false
     },
     {
@@ -365,33 +359,35 @@
     },
     {
      "ar": "وَيُحَرِّمُ",
-     "gloss": "and forbids",
-     "irab": "Wāw is ḥarf ʿaṭf; يُحَرِّمُ is muḍāriʿ marfūʿ by ḍamma, fāʿil a suppressed هُوَ; its clause is maʿṭūf on the clause of يُسْقِطُ.",
-     "punct": false
+     "gloss": "and makes unlawful",
+     "irab": "Wāw is ḥarf ʿaṭf; the verb is muḍāriʿ marfūʿ by ḍamma, fāʿil a suppressed هُوَ; maʿṭūf on the clause of يُسْقِطُ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "عَلَيْهَا",
-     "gloss": "to her",
-     "irab": "عَلَى is ḥarf jarr; hā is in the position of jarr; mutaʿalliq bi- يُحَرِّمُ.",
+     "gloss": "for her",
+     "irab": "عَلَى is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- يُحَرِّمُ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الصَّوْمَ",
      "gloss": "fasting",
-     "irab": "Mafʿūl bihi of يُحَرِّمُ, manṣūb by fatḥa.",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "وَتَقْضِي",
-     "gloss": "and she makes up",
-     "irab": "Wāw is ḥarf ʿaṭf joining this clause to the previous sentence; تَقْضِي is muḍāriʿ marfūʿ by ḍamma muqaddara, fāʿil a suppressed هِيَ (the menstruating woman).",
-     "punct": false
+     "gloss": "she makes up",
+     "irab": "Wāw is ḥarf ʿaṭf (or joins a new ruling to the preceding clause); the verb is muḍāriʿ marfūʿ by ḍamma muqaddara, fāʿil a suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "الصَّوْمَ",
-     "gloss": "the fasts",
+     "gloss": "the fasting",
      "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
@@ -406,12 +402,12 @@
     {
      "ar": "تَقْضِي",
      "gloss": "she makes up",
-     "irab": "Muḍāriʿ, marfūʿ by ḍamma muqaddara; fāʿil هِيَ; the clause is maʿṭūf on the clause تَقْضِي الصَّوْمَ.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara; fāʿil is هِيَ. Maʿṭūf on the clause of تَقْضِي.",
      "punct": false
     },
     {
      "ar": "الصَّلَاةَ",
-     "gloss": "the prayers",
+     "gloss": "the prayer",
      "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
@@ -426,14 +422,16 @@
     {
      "ar": "تَدْخُلُ",
      "gloss": "she enters",
-     "irab": "Muḍāriʿ, marfūʿ by ḍamma; fāʿil هِيَ; the clause is maʿṭūf on the preceding clause.",
-     "punct": false
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma; fāʿil is هِيَ. Maʿṭūf on the preceding clause.",
+     "punct": false,
+     "alt": "لَا may be nāhiya, making the verb majzūm: تَدْخُلْ."
     },
     {
      "ar": "الْمَسْجِدَ",
      "gloss": "the mosque",
-     "irab": "Mafʿūl bihi (by extension), manṣūb by fatḥa.",
+     "irab": "Mafʿūl bihi (on ittisāʿ), manṣūb by fatḥa.",
      "punct": false,
+     "alt": "Manṣūb by dropping the preposition (nazʿ al-khāfiḍ).",
      "sentenceRole": "مفعول به"
     },
     {
@@ -446,12 +444,12 @@
     {
      "ar": "تَطُوفُ",
      "gloss": "she circumambulates",
-     "irab": "Muḍāriʿ, marfūʿ by ḍamma; fāʿil هِيَ; the clause is maʿṭūf on the preceding clause.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma; fāʿil is هِيَ. Maʿṭūf on the preceding clause.",
      "punct": false
     },
     {
      "ar": "بِالْبَيْتِ",
-     "gloss": "around the House",
+     "gloss": "the House",
      "irab": "Bāʾ is ḥarf jarr; الْبَيْتِ is majrūr by kasra; mutaʿalliq bi- تَطُوفُ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -466,13 +464,13 @@
     {
      "ar": "يَأْتِيهَا",
      "gloss": "has intercourse with her",
-     "irab": "Muḍāriʿ, marfūʿ by ḍamma muqaddara; hā is mafʿūl bihi; the clause is maʿṭūf on the preceding clause.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara; هَا is mafʿūl bihi. Maʿṭūf on the preceding clause.",
      "punct": false
     },
     {
      "ar": "زَوْجُهَا",
      "gloss": "her husband",
-     "irab": "Fāʿil, marfūʿ by ḍamma, muḍāf; hā is muḍāf ilayhi.",
+     "irab": "Fāʿil of يَأْتِي, marfūʿ by ḍamma; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
@@ -485,27 +483,27 @@
    ]
   },
   {
-   "translation": "It is not permissible for a menstruating woman or a junub (in major impurity) to recite the Qurʾan.",
+   "translation": "It is not permissible for a menstruating woman or a junub to recite the Qurʾān.",
    "words": [
     {
      "ar": "وَلَا",
      "gloss": "and not",
-     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding text; لَا is ḥarf nafy.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; لَا is ḥarf nafy.",
      "punct": false,
      "sentenceRole": "حرف نفي"
     },
     {
      "ar": "يَجُوزُ",
      "gloss": "is permissible",
-     "irab": "Muḍāriʿ, marfūʿ by ḍamma.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma.",
      "punct": false
     },
     {
      "ar": "لِحَائِضٍ",
      "gloss": "for a menstruating woman",
-     "irab": "Lām is ḥarf jarr; حَائِضٍ is majrūr by kasra; mutaʿalliq bi- يَجُوزُ.",
+     "irab": "Lām is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يَجُوزُ.",
      "punct": false,
-     "sentenceRole": "مجرور"
+     "sentenceRole": "جار"
     },
     {
      "ar": "وَلَا",
@@ -523,15 +521,15 @@
     },
     {
      "ar": "قِرَاءَةُ",
-     "gloss": "recitation of",
+     "gloss": "reciting",
      "irab": "Fāʿil of يَجُوزُ, marfūʿ by ḍamma; muḍāf.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "الْقُرْآنِ",
-     "gloss": "the Qurʾan",
-     "irab": "Muḍāf ilayhi, majrūr by kasra; mafʿūl in meaning.",
+     "gloss": "the Qurʾān",
+     "irab": "Muḍāf ilayhi, majrūr by kasra (mafʿūl of the maṣdar in meaning).",
      "punct": false
     },
     {
@@ -543,27 +541,27 @@
    ]
   },
   {
-   "translation": "It is not permissible for one in a state of minor impurity to touch the muṣḥaf unless he takes hold of it by its cover.",
+   "translation": "It is not permissible for a person in a state of minor impurity to touch the muṣḥaf unless he takes hold of it by its cover.",
    "words": [
     {
      "ar": "وَلَا",
      "gloss": "and not",
-     "irab": "Wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; لَا is ḥarf nafy.",
      "punct": false,
      "sentenceRole": "حرف نفي"
     },
     {
      "ar": "يَجُوزُ",
      "gloss": "is permissible",
-     "irab": "Muḍāriʿ, marfūʿ by ḍamma.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma.",
      "punct": false
     },
     {
      "ar": "لِمُحْدِثٍ",
-     "gloss": "for one in ḥadath",
-     "irab": "Lām is ḥarf jarr; مُحْدِثٍ is majrūr by kasra; mutaʿalliq bi- يَجُوزُ.",
+     "gloss": "for one without ritual purity",
+     "irab": "Lām is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يَجُوزُ.",
      "punct": false,
-     "sentenceRole": "مجرور"
+     "sentenceRole": "جار"
     },
     {
      "ar": "مَسُّ",
@@ -575,33 +573,33 @@
     {
      "ar": "الْمُصْحَفِ",
      "gloss": "the muṣḥaf",
-     "irab": "Muḍāf ilayhi, majrūr by kasra; mafʿūl in meaning.",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "إِلَّا",
      "gloss": "unless",
-     "irab": "Ḥarf istithnāʾ; the exception is from the general circumstances.",
+     "irab": "Ḥarf istithnāʾ.",
      "punct": false,
      "sentenceRole": "حرف الاستثناء"
     },
     {
      "ar": "أَنْ",
      "gloss": "that",
-     "irab": "Ḥarf naṣb maṣdarī.",
+     "irab": "Ḥarf naṣb and maṣdar; the maṣdar muʾawwal is mustathnā, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَأْخُذَهُ",
      "gloss": "he takes it",
-     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil a suppressed هُوَ (the مُحْدِث); hāʾ is mafʿūl bihi. The maṣdar muʾawwal is mustathnā, in the position of naṣb.",
+     "irab": "Fiʿl muḍāriʿ, manṣūb by fatḥa; fāʿil is a suppressed هُوَ; the hāʾ is mafʿūl bihi, referring to the muṣḥaf.",
      "punct": false
     },
     {
      "ar": "بِغِلَافِهِ",
      "gloss": "by its cover",
-     "irab": "Bāʾ is ḥarf jarr; غِلَافِ is majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi; mutaʿalliq bi- يَأْخُذَ.",
+     "irab": "Bāʾ is ḥarf jarr; the noun is majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi; mutaʿalliq bi- يَأْخُذَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -614,19 +612,19 @@
    ]
   },
   {
-   "translation": "If the blood of menstruation stops in less than ten days, intercourse with her is not permissible until she performs ghusl or a complete prayer time passes over her.",
+   "translation": "When the menstrual blood stops at less than ten days, intercourse with her is not permissible until she performs ghusl or a complete prayer time passes over her.",
    "words": [
     {
      "ar": "وَإِذَا",
-     "gloss": "and if",
-     "irab": "Wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ (ghayr jāzim).",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; إِذَا is ḥarf sharṭ.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "انْقَطَعَ",
      "gloss": "stops",
-     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "irab": "Fiʿl al-sharṭ, māḍī mabnī on fatḥa.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -646,7 +644,7 @@
     {
      "ar": "لِأَقَلَّ",
      "gloss": "at less",
-     "irab": "Lām is ḥarf jarr (of time); أَقَلَّ is majrūr by fatḥa as a diptote; mutaʿalliq bi- انْقَطَعَ.",
+     "irab": "Lām is ḥarf jarr (of time); أَقَلَّ is majrūr by fatḥa (mamnūʿ min al-ṣarf); mutaʿalliq bi- انْقَطَعَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -667,7 +665,7 @@
     {
      "ar": "أَيَّامٍ",
      "gloss": "days",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
      "punct": false
     },
     {
@@ -687,21 +685,21 @@
     {
      "ar": "وَطْؤُهَا",
      "gloss": "intercourse with her",
-     "irab": "Fāʿil of يَجُزْ, marfūʿ by ḍamma, muḍāf; hā is muḍāf ilayhi.",
+     "irab": "Fāʿil of يَجُزْ, marfūʿ by ḍamma; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "حَتَّى",
      "gloss": "until",
-     "irab": "Ḥarf jarr denoting the limit; the following verb is manṣūb by an implied أَنْ.",
+     "irab": "Ḥarf jarr and ghāya; the verb after it is manṣūb by a suppressed أَنْ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "تَغْتَسِلَ",
      "gloss": "she performs ghusl",
-     "irab": "Muḍāriʿ manṣūb by fatḥa after an implied أَنْ; fāʿil هِيَ. The maṣdar muʾawwal is majrūr by حَتَّى.",
+     "irab": "Fiʿl muḍāriʿ, manṣūb by أَنْ muḍmara, fatḥa; fāʿil is هِيَ.",
      "punct": false
     },
     {
@@ -714,13 +712,13 @@
     {
      "ar": "يَمْضِيَ",
      "gloss": "passes",
-     "irab": "Muḍāriʿ manṣūb by fatḥa, maʿṭūf on the word تَغْتَسِلَ.",
+     "irab": "Fiʿl muḍāriʿ, manṣūb by fatḥa; maʿṭūf on the verb تَغْتَسِلَ.",
      "punct": false
     },
     {
      "ar": "عَلَيْهَا",
      "gloss": "over her",
-     "irab": "عَلَى is ḥarf jarr; hā is in the position of jarr; mutaʿalliq bi- يَمْضِيَ.",
+     "irab": "عَلَى is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- يَمْضِيَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -758,55 +756,55 @@
     {
      "ar": "فَإِنِ",
      "gloss": "but if",
-     "irab": "Fāʾ is ḥarf ʿaṭf joining to the previous conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "Fāʾ is ḥarf ʿaṭf joining this conditional to the preceding one; إِنْ is ḥarf sharṭ jāzim, with a connecting kasra.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "انْقَطَعَ",
      "gloss": "stops",
-     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ, in the position of jazm.",
+     "irab": "Fiʿl al-sharṭ, māḍī mabnī on fatḥa, in the position of jazm.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "دَمُهَا",
      "gloss": "her blood",
-     "irab": "Fāʿil, marfūʿ by ḍamma, muḍāf; hā is muḍāf ilayhi.",
+     "irab": "Fāʿil, marfūʿ by ḍamma; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "لِعَشَرَةِ",
      "gloss": "at ten",
-     "irab": "Lām is ḥarf jarr (of time); عَشَرَةِ is majrūr by kasra, muḍāf; mutaʿalliq bi- انْقَطَعَ.",
+     "irab": "Lām is ḥarf jarr (of time); the noun is majrūr by kasra, muḍāf; mutaʿalliq bi- انْقَطَعَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "أَيَّامٍ",
      "gloss": "days",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "جَازَ",
      "gloss": "is permissible",
-     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ, in the position of jazm.",
+     "irab": "Jawāb al-sharṭ, māḍī mabnī on fatḥa, in the position of jazm.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "وَطْؤُهَا",
      "gloss": "intercourse with her",
-     "irab": "Fāʿil of جَازَ, marfūʿ by ḍamma, muḍāf; hā is muḍāf ilayhi.",
+     "irab": "Fāʿil of جَازَ, marfūʿ by ḍamma; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "قَبْلَ",
      "gloss": "before",
-     "irab": "Ẓarf zamān (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- جَازَ.",
+     "irab": "Ẓarf zamān (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- وَطْءُ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
@@ -825,39 +823,39 @@
    ]
   },
   {
-   "translation": "When an interval of purity intervenes between two bleedings within the period of menstruation, it is like continuously flowing blood.",
+   "translation": "When a period of purity falls between two flows of blood within the duration of menstruation, it is like continuously flowing blood.",
    "words": [
     {
      "ar": "وَالطُّهْرُ",
      "gloss": "and purity",
-     "irab": "Wāw is ḥarf ʿaṭf; الطُّهْرُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; الطُّهْرُ is mubtadaʾ, marfūʿ by ḍamma; its khabar is the conditional sentence.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
      "ar": "إِذَا",
      "gloss": "when",
-     "irab": "Ḥarf sharṭ (ghayr jāzim).",
+     "irab": "Ḥarf sharṭ.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "تَخَلَّلَ",
      "gloss": "intervenes",
-     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ; fāʿil a suppressed هُوَ (purity).",
+     "irab": "Fiʿl al-sharṭ, māḍī mabnī on fatḥa; fāʿil is a suppressed هُوَ referring to الطُّهْرُ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "بَيْنَ",
      "gloss": "between",
-     "irab": "Ẓarf makān (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- تَخَلَّلَ.",
+     "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- تَخَلَّلَ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "الدَّمَيْنِ",
-     "gloss": "the two bleedings",
+     "gloss": "the two bloods",
      "irab": "Muḍāf ilayhi, majrūr by yāʾ as a dual.",
      "punct": false
     },
@@ -870,7 +868,7 @@
     },
     {
      "ar": "مُدَّةِ",
-     "gloss": "the period of",
+     "gloss": "the duration of",
      "irab": "Majrūr by kasra, muḍāf; mutaʿalliq bi- تَخَلَّلَ.",
      "punct": false,
      "sentenceRole": "مجرور"
@@ -884,14 +882,14 @@
     {
      "ar": "فَهُوَ",
      "gloss": "it is",
-     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); هُوَ is mubtadaʾ in the position of rafʿ.",
+     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); هُوَ is mubtadaʾ; the clause is jawāb al-sharṭ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "كَالدَّمِ",
      "gloss": "like blood",
-     "irab": "Kāf is ḥarf jarr; الدَّمِ is majrūr by kasra; the phrase is mutaʿalliq with the suppressed khabar كَائِنٌ. The clause is jawāb al-sharṭ, and the whole conditional is khabar of الطُّهْرُ.",
+     "irab": "Kāf is ḥarf jarr; الدَّمِ is majrūr by kasra; the jār-majrūr is khabar of هُوَ, mutaʿalliq bi- كَائِنٌ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -911,43 +909,43 @@
    ]
   },
   {
-   "translation": "The minimum duration of purity is fifteen days, and there is no limit to its maximum.",
+   "translation": "The minimum period of purity is fifteen days, and there is no limit to its maximum.",
    "words": [
     {
      "ar": "وَأَقَلُّ",
-     "gloss": "and the minimum",
-     "irab": "Wāw is ḥarf ʿaṭf; أَقَلُّ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "gloss": "and the minimum of",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; أَقَلُّ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
      "ar": "الطُّهْرِ",
-     "gloss": "of purity",
+     "gloss": "purity",
      "irab": "Muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "خَمْسَةَ",
-     "gloss": "five (of fifteen)",
-     "irab": "With عَشَرَ a compound number, mabnī ʿalā fatḥ al-juzʾayn, in the position of rafʿ as khabar.",
+     "gloss": "five",
+     "irab": "First part of the compound number, mabnī on fatḥa; the compound is khabar, in the position of rafʿ.",
      "punct": false
     },
     {
      "ar": "عَشَرَ",
-     "gloss": "ten (of fifteen)",
-     "irab": "Second part of the compound number, mabnī ʿalā al-fatḥ.",
+     "gloss": "-teen",
+     "irab": "Second part of the compound number, mabnī on fatḥa.",
      "punct": false
     },
     {
      "ar": "يَوْمًا",
      "gloss": "days",
-     "irab": "Tamyīz of the number, manṣūb by fatḥa.",
+     "irab": "Tamyīz, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "تمييز"
     },
     {
      "ar": "وَلَا",
-     "gloss": "and there is no",
+     "gloss": "and no",
      "irab": "Wāw is ḥarf ʿaṭf; لَا is lā al-nāfiya lil-jins.",
      "punct": false,
      "sentenceRole": "لا النافية للجنس"
@@ -955,14 +953,14 @@
     {
      "ar": "غَايَةَ",
      "gloss": "limit",
-     "irab": "Ism lā, mabnī ʿalā al-fatḥ, in the position of naṣb.",
+     "irab": "Ism lā, mabnī on fatḥa in the position of naṣb.",
      "punct": false,
      "sentenceRole": "اسم لا"
     },
     {
      "ar": "لِأَكْثَرِهِ",
      "gloss": "to its maximum",
-     "irab": "Lām is ḥarf jarr; أَكْثَرِ is majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi; mutaʿalliq with the suppressed khabar of لَا (كَائِنَةٌ).",
+     "irab": "Lām is ḥarf jarr; أَكْثَرِ is majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi; the jār-majrūr is khabar lā, mutaʿalliq bi- كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
@@ -975,46 +973,45 @@
    ]
   },
   {
-   "translation": "The blood of irregular bleeding (istiḥāḍah) is what a woman sees for less than three days or more than ten days. Its ruling is that of a persistent nosebleed: it prevents neither fasting, nor prayer, nor intercourse.",
+   "translation": "The blood of irregular bleeding (istiḥāḍah) is what a woman sees for less than three days or more than ten days. Its ruling is that of a continual nosebleed: it does not prevent fasting, prayer or intercourse.",
    "words": [
     {
      "ar": "وَدَمُ",
      "gloss": "and the blood of",
-     "irab": "Wāw is ḥarf ʿaṭf; دَمُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; دَمُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
-     "ar": "الْإِسْتِحَاضَةِ",
-     "gloss": "irregular bleeding",
+     "ar": "الِاسْتِحَاضَةِ",
+     "gloss": "irregular bleeding (istiḥāḍah)",
      "irab": "Muḍāf ilayhi, majrūr by kasra.",
-     "punct": false,
-     "flag": "The hamza is a spelling error for hamzat waṣl: الِاسْتِحَاضَةِ."
+     "punct": false
     },
     {
      "ar": "هُوَ",
      "gloss": "is",
-     "irab": "Ḍamīr al-faṣl with no position in iʿrāb.",
+     "irab": "Ḍamīr al-faṣl, with no position in iʿrāb.",
      "punct": false,
-     "alt": "It may be a second mubtadaʾ with مَا as its khabar, the clause being khabar of دَمُ.",
+     "alt": "A second mubtadaʾ whose khabar is مَا, the clause being khabar of دَمُ.",
      "sentenceRole": "ضمير الفصل"
     },
     {
      "ar": "مَا",
-     "gloss": "what",
-     "irab": "Khabar of دَمُ; ism mawṣūl, mabnī, in the position of rafʿ.",
+     "gloss": "that which",
+     "irab": "Khabar of دَمُ, ism mawṣūl in the position of rafʿ.",
      "punct": false,
      "sentenceRole": "خبر"
     },
     {
      "ar": "تَرَاهُ",
      "gloss": "sees",
-     "irab": "Muḍāriʿ marfūʿ by ḍamma muqaddara; hāʾ is mafʿūl bihi and ʿāʾid. The clause is ṣilat al-mawṣūl.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara; the hāʾ is mafʿūl bihi, the ʿāʾid. The clause is the ṣila.",
      "punct": false
     },
     {
      "ar": "الْمَرْأَةُ",
-     "gloss": "the woman",
+     "gloss": "a woman",
      "irab": "Fāʿil, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
@@ -1022,10 +1019,10 @@
     {
      "ar": "أَقَلَّ",
      "gloss": "for less",
-     "irab": "Ẓarf zamān by deputizing for one, manṣūb by fatḥa; mutaʿalliq bi- تَرَاهُ.",
+     "irab": "Ḥāl from the hāʾ in تَرَاهُ, manṣūb by fatḥa.",
      "punct": false,
-     "alt": "It may be a ḥāl of the hāʾ in تَرَاهُ.",
-     "sentenceRole": "مفعول فيه"
+     "alt": "Ẓarf zamān (nāʾib ʿan al-ẓarf) of تَرَى.",
+     "sentenceRole": "حال"
     },
     {
      "ar": "مِنْ",
@@ -1044,7 +1041,7 @@
     {
      "ar": "أَيَّامٍ",
      "gloss": "days",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
      "punct": false
     },
     {
@@ -1078,13 +1075,13 @@
     {
      "ar": "أَيَّامٍ",
      "gloss": "days",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "فَحُكْمُهُ",
      "gloss": "so its ruling",
-     "irab": "Fāʾ is ḥarf ʿaṭf (tafrīʿ) joining this clause to the previous one; حُكْمُ is mubtadaʾ, marfūʿ, muḍāf; hāʾ is muḍāf ilayhi.",
+     "irab": "Fāʾ is ḥarf ʿaṭf (tafrīʿ); حُكْمُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
@@ -1097,13 +1094,13 @@
     },
     {
      "ar": "الرُّعَافِ",
-     "gloss": "nosebleed",
+     "gloss": "a nosebleed",
      "irab": "Muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "الدَّائِمِ",
-     "gloss": "persistent",
+     "gloss": "continual",
      "irab": "Naʿt of the word الرُّعَافِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "صفة"
@@ -1124,7 +1121,7 @@
     {
      "ar": "يَمْنَعُ",
      "gloss": "it prevents",
-     "irab": "Muḍāriʿ marfūʿ by ḍamma; fāʿil a suppressed هُوَ (the blood). The clause explains the ruling and has no position.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma; fāʿil is a suppressed هُوَ. The clause explains the ruling (tafsīriyya).",
      "punct": false
     },
     {
@@ -1171,19 +1168,19 @@
    ]
   },
   {
-   "translation": "If the blood exceeds ten days and the woman has a known habit, she is returned to the days of her habit, and whatever exceeds that is irregular bleeding (istiḥāḍah).",
+   "translation": "When the blood exceeds ten days and the woman has a known habit, she is returned to the days of her habit, and whatever exceeds that is irregular bleeding (istiḥāḍah).",
    "words": [
     {
      "ar": "وَإِذَا",
-     "gloss": "and if",
-     "irab": "Wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ (ghayr jāzim).",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; إِذَا is ḥarf sharṭ.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "زَادَ",
      "gloss": "exceeds",
-     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "irab": "Fiʿl al-sharṭ, māḍī mabnī on fatḥa.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -1211,20 +1208,20 @@
     {
      "ar": "أَيَّامٍ",
      "gloss": "days",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "وَلِلْمَرْأَةِ",
      "gloss": "while the woman has",
-     "irab": "Wāw is wāw al-ḥāl; lām is ḥarf jarr and الْمَرْأَةِ majrūr by kasra; mutaʿalliq with the suppressed fronted khabar كَائِنَةٌ.",
+     "irab": "Wāw is wāw al-ḥāl; lām is ḥarf jarr and الْمَرْأَةِ majrūr by kasra; the jār-majrūr is a fronted khabar, mutaʿalliq bi- كَائِنَةٌ. The ṣāḥib al-ḥāl is الدَّمُ.",
      "punct": false,
      "sentenceRole": "حرف الحال"
     },
     {
      "ar": "عَادَةٌ",
      "gloss": "a habit",
-     "irab": "Delayed mubtadaʾ, marfūʿ by ḍamma; the clause is ḥāl, its ṣāḥib being الْمَرْأَةِ as linked to الدَّمُ by the wāw.",
+     "irab": "Delayed mubtadaʾ, marfūʿ by ḍamma; the clause is ḥāl.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
@@ -1238,7 +1235,7 @@
     {
      "ar": "رُدَّتْ",
      "gloss": "she is returned",
-     "irab": "Fiʿl majhūl, past, mabnī ʿalā al-fatḥ; jawāb al-sharṭ. Nāʾib al-fāʿil is a suppressed هِيَ (the woman); the tāʾ marks the feminine.",
+     "irab": "Fiʿl majhūl, māḍī; jawāb al-sharṭ; tāʾ marks the feminine; nāʾib al-fāʿil is a suppressed هِيَ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
@@ -1259,23 +1256,22 @@
     {
      "ar": "عَادَتِهَا",
      "gloss": "her habit",
-     "irab": "عَادَةِ is muḍāf ilayhi, majrūr by kasra, muḍāf; hā is muḍāf ilayhi.",
+     "irab": "Muḍāf ilayhi, majrūr by kasra; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false
     },
     {
      "ar": "وَمَا",
      "gloss": "and whatever",
-     "irab": "Wāw is ḥarf ʿaṭf; مَا is ism sharṭ, mubtadaʾ; its khabar is the clause of sharṭ and jawāb (زَادَ … اسْتِحَاضَةٌ).",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; مَا is mubtadaʾ (ism mawṣūl).",
      "punct": false,
-     "alt": "مَا may be ism mawṣūl as mubtadaʾ.",
-     "sentenceRole": "اسم شرط"
+     "alt": "مَا may be ism sharṭ as mubtadaʾ.",
+     "sentenceRole": "مبتدأ"
     },
     {
      "ar": "زَادَ",
      "gloss": "exceeds",
-     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
-     "punct": false,
-     "sentenceRole": "فعل الشرط"
+     "irab": "Fiʿl māḍī, mabnī on fatḥa; fāʿil is هُوَ. The clause is the ṣila.",
+     "punct": false
     },
     {
      "ar": "عَلَى",
@@ -1293,15 +1289,15 @@
     },
     {
      "ar": "فَهُوَ",
-     "gloss": "it is",
-     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); هُوَ is mubtadaʾ.",
+     "gloss": "is",
+     "irab": "Fāʾ is zāʾida in the khabar; هُوَ is a second mubtadaʾ.",
      "punct": false,
-     "sentenceRole": "حرف جزاء"
+     "sentenceRole": "زائدة"
     },
     {
      "ar": "اسْتِحَاضَةٌ",
-     "gloss": "irregular bleeding",
-     "irab": "Khabar of هُوَ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "gloss": "irregular bleeding (istiḥāḍah)",
+     "irab": "Khabar of هُوَ, marfūʿ by ḍamma; the clause is khabar of مَا.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -1314,26 +1310,25 @@
    ]
   },
   {
-   "translation": "If she reaches puberty already a woman with irregular bleeding, her menstruation is ten days of every month, and the remainder is irregular bleeding (istiḥāḍah).",
+   "translation": "If she begins, upon reaching puberty, as a woman with irregular bleeding, her menstruation is ten days of every month and the rest is irregular bleeding (istiḥāḍah).",
    "words": [
     {
      "ar": "وَإِنِ",
      "gloss": "and if",
-     "irab": "Wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; إِنْ is ḥarf sharṭ jāzim, with a connecting kasra.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "ابْتَدَأَتْ",
      "gloss": "she begins",
-     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هِيَ; the tāʾ marks the feminine.",
+     "irab": "Fiʿl al-sharṭ, māḍī in the position of jazm; fāʿil is a suppressed هِيَ; tāʾ marks the feminine.",
      "punct": false,
-     "alt": "It may be read passive, ابْتُدِئَتْ, with the suppressed هِيَ as nāʾib al-fāʿil.",
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "مَعَ",
-     "gloss": "with",
+     "gloss": "upon",
      "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- ابْتَدَأَتْ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
@@ -1346,29 +1341,29 @@
     },
     {
      "ar": "مُسْتَحَاضَةً",
-     "gloss": "with irregular bleeding",
-     "irab": "Ḥāl, manṣūb by fatḥa; its ṣāḥib is the suppressed pronoun in ابْتَدَأَتْ.",
+     "gloss": "a woman with irregular bleeding",
+     "irab": "Ḥāl from the suppressed fāʿil of ابْتَدَأَتْ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "حال"
     },
     {
      "ar": "فَحَيْضُهَا",
      "gloss": "her menstruation",
-     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); حَيْضُ is mubtadaʾ, marfūʿ, muḍāf; hā is muḍāf ilayhi.",
+     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); حَيْضُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "عَشَرَةُ",
      "gloss": "ten",
-     "irab": "Khabar, marfūʿ by ḍamma, muḍāf; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "irab": "Khabar, marfūʿ by ḍamma; muḍāf.",
      "punct": false,
      "sentenceRole": "خبر"
     },
     {
      "ar": "أَيَّامٍ",
      "gloss": "days",
-     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "irab": "Muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
      "punct": false
     },
     {
@@ -1381,7 +1376,7 @@
     {
      "ar": "كُلِّ",
      "gloss": "every",
-     "irab": "Majrūr by kasra, muḍāf; mutaʿalliq with a suppressed naʿt or ḥāl of عَشَرَةُ أَيَّامٍ.",
+     "irab": "Majrūr by kasra, muḍāf; the jār-majrūr is a naʿt of عَشَرَةُ.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
@@ -1393,15 +1388,15 @@
     },
     {
      "ar": "وَالْبَاقِي",
-     "gloss": "and the remainder",
+     "gloss": "and the rest",
      "irab": "Wāw is ḥarf ʿaṭf; الْبَاقِي is mubtadaʾ, marfūʿ by ḍamma muqaddara.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
      "ar": "اسْتِحَاضَةٌ",
-     "gloss": "irregular bleeding",
-     "irab": "Khabar, marfūʿ by ḍamma; the clause is maʿṭūf on the clause of jawāb al-sharṭ.",
+     "gloss": "irregular bleeding (istiḥāḍah)",
+     "irab": "Khabar, marfūʿ by ḍamma; the clause is maʿṭūf on the clause of the jawāb.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -1414,33 +1409,33 @@
    ]
   },
   {
-   "translation": "The woman with irregular bleeding, anyone who suffers from urinary incontinence or a persistent nosebleed, and one with a wound that does not stop bleeding perform wuḍūʾ for the time of each prayer, and with that wuḍūʾ they pray within the time whatever farḍ (obligatory) and supererogatory prayers they wish.",
+   "translation": "The woman with irregular bleeding, and whoever has urinary incontinence, a continual nosebleed or a wound that does not stop bleeding, perform wuḍūʾ for the time of each prayer, and with that wuḍūʾ they pray within the time whatever they wish of farḍ (obligatory) and supererogatory prayers.",
    "words": [
     {
      "ar": "وَالْمُسْتَحَاضَةُ",
-     "gloss": "the woman with irregular bleeding",
-     "irab": "Wāw is ḥarf ʿaṭf; الْمُسْتَحَاضَةُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "gloss": "and the woman with irregular bleeding",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; the noun is mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "وَمَنْ",
      "gloss": "and whoever",
-     "irab": "Wāw is ḥarf ʿaṭf; مَنْ is ism mawṣūl, maʿṭūf on الْمُسْتَحَاضَةُ, in the position of rafʿ.",
+     "irab": "Wāw is ḥarf ʿaṭf; مَنْ is ism mawṣūl, maʿṭūf on the word الْمُسْتَحَاضَةُ, in the position of rafʿ.",
      "punct": false,
      "sentenceRole": "اسم موصول"
     },
     {
      "ar": "بِهِ",
      "gloss": "has",
-     "irab": "Bāʾ is ḥarf jarr; hāʾ is in the position of jarr; mutaʿalliq with the suppressed fronted khabar كَائِنٌ.",
+     "irab": "Bāʾ is ḥarf jarr; the hāʾ is in the position of jarr; fronted khabar, mutaʿalliq bi- كَائِنٌ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "سَلَسُ",
      "gloss": "incontinence of",
-     "irab": "Delayed mubtadaʾ, marfūʿ by ḍamma, muḍāf; the clause is ṣilat al-mawṣūl.",
+     "irab": "Delayed mubtadaʾ, marfūʿ by ḍamma, muḍāf; the clause is the ṣila.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
@@ -1452,24 +1447,24 @@
     },
     {
      "ar": "وَالرُّعَافُ",
-     "gloss": "and nosebleed",
-     "irab": "Wāw is ḥarf ʿaṭf; الرُّعَافُ is maʿṭūf on the word سَلَسُ, marfūʿ by ḍamma.",
+     "gloss": "or a nosebleed",
+     "irab": "Wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word سَلَسُ, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "معطوف"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "الدَّائِمُ",
-     "gloss": "persistent",
-     "irab": "Naʿt of الرُّعَافُ, marfūʿ by ḍamma.",
+     "gloss": "continual",
+     "irab": "Naʿt of the word الرُّعَافُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "صفة"
     },
     {
      "ar": "وَالْجُرْحُ",
-     "gloss": "and the wound",
-     "irab": "Wāw is ḥarf ʿaṭf; الْجُرْحُ is maʿṭūf on the word سَلَسُ, marfūʿ by ḍamma.",
+     "gloss": "or a wound",
+     "irab": "Wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word سَلَسُ, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "معطوف"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "الَّذِي",
@@ -1488,25 +1483,25 @@
     {
      "ar": "يَرْقَأُ",
      "gloss": "stops bleeding",
-     "irab": "Muḍāriʿ marfūʿ by ḍamma; fāʿil a suppressed هُوَ (the wound). The clause is ṣilat al-mawṣūl.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma; fāʿil is هُوَ. The clause is the ṣila.",
      "punct": false
     },
     {
      "ar": "يَتَوَضَّئُونَ",
-     "gloss": "they perform wuḍūʾ",
-     "irab": "Muḍāriʿ marfūʿ by the nūn; wāw is fāʿil. The clause is khabar of الْمُسْتَحَاضَةُ and what is joined to it.",
+     "gloss": "perform wuḍūʾ",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by the retained nūn; the wāw is fāʿil. The clause is khabar of الْمُسْتَحَاضَةُ.",
      "punct": false
     },
     {
      "ar": "لِوَقْتِ",
      "gloss": "for the time of",
-     "irab": "Lām is ḥarf jarr; وَقْتِ is majrūr by kasra, muḍāf; mutaʿalliq bi- يَتَوَضَّئُونَ.",
+     "irab": "Lām is ḥarf jarr; the noun is majrūr by kasra, muḍāf; mutaʿalliq bi- يَتَوَضَّئُونَ.",
      "punct": false,
-     "sentenceRole": "مجرور"
+     "sentenceRole": "جار"
     },
     {
      "ar": "كُلِّ",
-     "gloss": "every",
+     "gloss": "each",
      "irab": "Muḍāf ilayhi, majrūr by kasra; muḍāf.",
      "punct": false
     },
@@ -1518,9 +1513,10 @@
     },
     {
      "ar": "فَيُصَلُّونَ",
-     "gloss": "and they pray",
-     "irab": "Fāʾ is ḥarf ʿaṭf; يُصَلُّونَ is muḍāriʿ marfūʿ by the nūn, wāw is fāʿil; its clause is maʿṭūf on the clause of يَتَوَضَّئُونَ.",
-     "punct": false
+     "gloss": "then they pray",
+     "irab": "Fāʾ is ḥarf ʿaṭf; the verb is marfūʿ by the retained nūn, the wāw is fāʿil; maʿṭūf on the clause of يَتَوَضَّئُونَ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "بِذَلِكَ",
@@ -1553,14 +1549,14 @@
     {
      "ar": "مَا",
      "gloss": "whatever",
-     "irab": "Mafʿūl bihi of يُصَلُّونَ; ism mawṣūl in the position of naṣb.",
+     "irab": "Mafʿūl bihi of يُصَلُّونَ, ism mawṣūl in the position of naṣb.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "شَاءُوا",
      "gloss": "they wish",
-     "irab": "Past, mabnī ʿalā al-ḍamm; wāw is fāʿil. The clause is ṣilat al-mawṣūl; the ʿāʾid is a suppressed هُ (شَاءُوهُ).",
+     "irab": "Fiʿl māḍī mabnī on ḍamm; the wāw is fāʿil; the ṣila, with the ʿāʾid suppressed (شَاءُوهُ).",
      "punct": false
     },
     {
@@ -1572,15 +1568,15 @@
     },
     {
      "ar": "الْفَرَائِضِ",
-     "gloss": "farḍ prayers",
-     "irab": "Majrūr by kasra; mutaʿalliq with a suppressed ḥāl of مَا.",
+     "gloss": "farḍ (obligatory)",
+     "irab": "Majrūr by kasra; the jār-majrūr is a ḥāl from مَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "وَالنَّوَافِلِ",
      "gloss": "and supererogatory prayers",
-     "irab": "Wāw is ḥarf ʿaṭf; the noun is maʿṭūf on الْفَرَائِضِ, majrūr by kasra.",
+     "irab": "Wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْفَرَائِضِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
@@ -1593,19 +1589,19 @@
    ]
   },
   {
-   "translation": "When the time ends, their wuḍūʾ is nullified, and they must renew the wuḍūʾ for another prayer.",
+   "translation": "Then when the time ends, their wuḍūʾ is nullified, and they must renew the wuḍūʾ for another prayer.",
    "words": [
     {
      "ar": "فَإِذَا",
      "gloss": "then when",
-     "irab": "Fāʾ is ḥarf ʿaṭf (tafrīʿ); إِذَا is ḥarf sharṭ (ghayr jāzim).",
+     "irab": "Fāʾ is ḥarf ʿaṭf joining clauses; إِذَا is ḥarf sharṭ.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "حرف شرط"
     },
     {
      "ar": "خَرَجَ",
      "gloss": "ends",
-     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "irab": "Fiʿl al-sharṭ, māḍī mabnī on fatḥa.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -1619,35 +1615,33 @@
     {
      "ar": "بَطَلَ",
      "gloss": "is nullified",
-     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "irab": "Jawāb al-sharṭ, māḍī mabnī on fatḥa.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "وُضُوءُهُمْ",
      "gloss": "their wuḍūʾ",
-     "irab": "Fāʿil, marfūʿ by ḍamma, muḍāf; هُمْ is muḍāf ilayhi.",
+     "irab": "Fāʿil of بَطَلَ, marfūʿ by ḍamma; muḍāf; هُمْ is muḍāf ilayhi.",
      "punct": false,
-     "flag": "The hamza's seat is misspelled; the standard spelling is وُضُوؤُهُمْ.",
      "sentenceRole": "فاعل"
     },
     {
      "ar": "وَكَانَ",
-     "gloss": "and it is",
-     "irab": "Wāw is ḥarf ʿaṭf; كَانَ is fiʿl nāqiṣ, past; its clause is maʿṭūf on jawāb al-sharṭ.",
-     "punct": false,
-     "sentenceRole": "جواب الشرط"
+     "gloss": "and is",
+     "irab": "Wāw is ḥarf ʿaṭf; كَانَ is fiʿl nāqiṣ; maʿṭūf on the jawāb بَطَلَ.",
+     "punct": false
     },
     {
-     "ar": "عَلَيْهِمُ",
-     "gloss": "incumbent on them",
-     "irab": "عَلَى is ḥarf jarr; هِمْ is in the position of jarr; mutaʿalliq with the suppressed fronted khabar kāna (وَاجِبًا).",
+     "ar": "عَلَيْهِمْ",
+     "gloss": "upon them",
+     "irab": "عَلَى is ḥarf jarr; هِمْ is in the position of jarr; fronted khabar kāna, mutaʿalliq bi- كَائِنًا.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "اسْتِئْنَافُ",
-     "gloss": "renewal of",
+     "gloss": "renewing",
      "irab": "Delayed ism kāna, marfūʿ by ḍamma; muḍāf.",
      "punct": false,
      "sentenceRole": "اسم كان"
@@ -1661,14 +1655,14 @@
     {
      "ar": "لِصَلَاةٍ",
      "gloss": "for a prayer",
-     "irab": "Lām is ḥarf jarr; صَلَاةٍ is majrūr by kasra; mutaʿalliq bi- اسْتِئْنَافُ.",
+     "irab": "Lām is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- اسْتِئْنَافُ.",
      "punct": false,
-     "sentenceRole": "مجرور"
+     "sentenceRole": "جار"
     },
     {
      "ar": "أُخْرَى",
      "gloss": "another",
-     "irab": "Naʿt of صَلَاةٍ, majrūr by kasra muqaddara.",
+     "irab": "Naʿt of صَلَاةٍ, majrūr by fatḥa muqaddara (mamnūʿ min al-ṣarf).",
      "punct": false,
      "sentenceRole": "صفة"
     },
@@ -1685,8 +1679,8 @@
    "words": [
     {
      "ar": "وَالنِّفَاسُ",
-     "gloss": "post-natal bleeding",
-     "irab": "Wāw is ḥarf ʿaṭf; النِّفَاسُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "gloss": "and post-natal bleeding (nifās)",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; النِّفَاسُ is mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
@@ -1699,9 +1693,9 @@
     {
      "ar": "هُوَ",
      "gloss": "is",
-     "irab": "Ḍamīr al-faṣl with no position in iʿrāb.",
+     "irab": "Ḍamīr al-faṣl, with no position in iʿrāb.",
      "punct": false,
-     "alt": "It may be a second mubtadaʾ with الدَّمُ as its khabar.",
+     "alt": "A second mubtadaʾ with الدَّمُ as its khabar.",
      "sentenceRole": "ضمير الفصل"
     },
     {
@@ -1714,7 +1708,7 @@
     {
      "ar": "الْخَارِجُ",
      "gloss": "coming out",
-     "irab": "Naʿt of الدَّمُ, marfūʿ by ḍamma; its fāʿil is a suppressed هُوَ.",
+     "irab": "Naʿt of the word الدَّمُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "صفة"
     },
@@ -1740,12 +1734,12 @@
    ]
   },
   {
-   "translation": "The blood that a pregnant woman sees, and what a woman sees while giving birth before the child emerges, is irregular bleeding (istiḥāḍah).",
+   "translation": "The blood that a pregnant woman sees, and what a woman sees during her labour before the child comes out, is irregular bleeding (istiḥāḍah).",
    "words": [
     {
      "ar": "وَالدَّمُ",
      "gloss": "and the blood",
-     "irab": "Wāw is ḥarf ʿaṭf; الدَّمُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; الدَّمُ is mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
@@ -1759,12 +1753,12 @@
     {
      "ar": "تَرَاهُ",
      "gloss": "sees",
-     "irab": "Muḍāriʿ marfūʿ by ḍamma muqaddara; hāʾ is mafʿūl bihi and ʿāʾid. The clause is ṣilat al-mawṣūl.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara; the hāʾ is mafʿūl bihi, the ʿāʾid. The clause is the ṣila.",
      "punct": false
     },
     {
      "ar": "الْحَامِلُ",
-     "gloss": "the pregnant woman",
+     "gloss": "a pregnant woman",
      "irab": "Fāʿil, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
@@ -1772,26 +1766,26 @@
     {
      "ar": "وَمَا",
      "gloss": "and what",
-     "irab": "Wāw is ḥarf ʿaṭf; مَا is ism mawṣūl, maʿṭūf on الدَّمُ, in the position of rafʿ.",
+     "irab": "Wāw is ḥarf ʿaṭf; مَا is ism mawṣūl, maʿṭūf on the word الدَّمُ, in the position of rafʿ.",
      "punct": false,
      "sentenceRole": "اسم موصول"
     },
     {
      "ar": "تَرَاهُ",
      "gloss": "sees",
-     "irab": "Muḍāriʿ marfūʿ by ḍamma muqaddara; hāʾ is mafʿūl bihi and ʿāʾid. The clause is ṣilat al-mawṣūl.",
+     "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara; the hāʾ is mafʿūl bihi. The clause is the ṣila.",
      "punct": false
     },
     {
      "ar": "الْمَرْأَةُ",
-     "gloss": "the woman",
+     "gloss": "a woman",
      "irab": "Fāʿil, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "فِي",
-     "gloss": "in",
+     "gloss": "during",
      "irab": "Ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1805,20 +1799,20 @@
     },
     {
      "ar": "وِلَادَتِهَا",
-     "gloss": "her giving birth",
-     "irab": "وِلَادَةِ is muḍāf ilayhi, majrūr, muḍāf; hā is muḍāf ilayhi.",
+     "gloss": "her labour",
+     "irab": "Muḍāf ilayhi, majrūr by kasra; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false
     },
     {
      "ar": "قَبْلَ",
      "gloss": "before",
-     "irab": "Ẓarf zamān, manṣūb by fatḥa, muḍāf; mutaʿalliq bi- تَرَاهُ.",
+     "irab": "Ẓarf zamān (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- تَرَاهُ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "خُرُوجِ",
-     "gloss": "the emergence of",
+     "gloss": "the coming out of",
      "irab": "Muḍāf ilayhi, majrūr by kasra; muḍāf.",
      "punct": false
     },
@@ -1830,8 +1824,8 @@
     },
     {
      "ar": "اسْتِحَاضَةٌ",
-     "gloss": "irregular bleeding",
-     "irab": "Khabar of الدَّمُ and what is joined to it, marfūʿ by ḍamma.",
+     "gloss": "irregular bleeding (istiḥāḍah)",
+     "irab": "Khabar of الدَّمُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -1844,24 +1838,24 @@
    ]
   },
   {
-   "translation": "Post-natal bleeding (nifās) has no minimum limit, and its maximum is forty days; whatever exceeds that is irregular bleeding (istiḥāḍah).",
+   "translation": "Post-natal bleeding (nifās) has no limit to its minimum, and its maximum is forty days.",
    "words": [
     {
      "ar": "وَأَقَلُّ",
-     "gloss": "and the minimum",
-     "irab": "Wāw is ḥarf ʿaṭf; أَقَلُّ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "gloss": "and the minimum of",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; أَقَلُّ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
      "ar": "النِّفَاسِ",
-     "gloss": "of post-natal bleeding",
+     "gloss": "post-natal bleeding (nifās)",
      "irab": "Muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "لَا",
-     "gloss": "there is no",
+     "gloss": "no",
      "irab": "Lā al-nāfiya lil-jins.",
      "punct": false,
      "sentenceRole": "لا النافية للجنس"
@@ -1869,28 +1863,28 @@
     {
      "ar": "حَدَّ",
      "gloss": "limit",
-     "irab": "Ism lā, mabnī ʿalā al-fatḥ, in the position of naṣb.",
+     "irab": "Ism lā, mabnī on fatḥa in the position of naṣb.",
      "punct": false,
      "sentenceRole": "اسم لا"
     },
     {
      "ar": "لَهُ",
      "gloss": "to it",
-     "irab": "Lām is ḥarf jarr; hāʾ is in the position of jarr; mutaʿalliq with the suppressed khabar of لَا (كَائِنٌ). The clause is khabar of أَقَلُّ.",
+     "irab": "Lām is ḥarf jarr; the hāʾ is in the position of jarr; khabar lā, mutaʿalliq bi- مَوْجُودٌ. The clause is khabar of أَقَلُّ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "وَأَكْثَرُهُ",
      "gloss": "and its maximum",
-     "irab": "Wāw is ḥarf ʿaṭf; أَكْثَرُ is mubtadaʾ, marfūʿ, muḍāf; hāʾ is muḍāf ilayhi.",
+     "irab": "Wāw is ḥarf ʿaṭf; أَكْثَرُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
      "ar": "أَرْبَعُونَ",
      "gloss": "forty",
-     "irab": "Khabar, marfūʿ by wāw, as it follows the sound masculine plural.",
+     "irab": "Khabar, marfūʿ by wāw (attached to the sound masculine plural).",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -1902,19 +1896,29 @@
      "sentenceRole": "تمييز"
     },
     {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whatever exceeds that is irregular bleeding (istiḥāḍah).",
+   "words": [
+    {
      "ar": "وَمَا",
      "gloss": "and whatever",
-     "irab": "Wāw is ḥarf ʿaṭf; مَا is ism sharṭ, mubtadaʾ; its khabar is the clause of sharṭ and jawāb (زَادَ … اسْتِحَاضَةٌ).",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; مَا is mubtadaʾ (ism mawṣūl).",
      "punct": false,
-     "alt": "مَا may be ism mawṣūl as mubtadaʾ.",
-     "sentenceRole": "اسم شرط"
+     "alt": "مَا may be ism sharṭ as mubtadaʾ.",
+     "sentenceRole": "مبتدأ"
     },
     {
      "ar": "زَادَ",
      "gloss": "exceeds",
-     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
-     "punct": false,
-     "sentenceRole": "فعل الشرط"
+     "irab": "Fiʿl māḍī, mabnī on fatḥa; fāʿil is هُوَ. The clause is the ṣila.",
+     "punct": false
     },
     {
      "ar": "عَلَى",
@@ -1932,15 +1936,15 @@
     },
     {
      "ar": "فَهُوَ",
-     "gloss": "it is",
-     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); هُوَ is mubtadaʾ.",
+     "gloss": "is",
+     "irab": "Fāʾ is zāʾida in the khabar; هُوَ is a second mubtadaʾ.",
      "punct": false,
-     "sentenceRole": "حرف جزاء"
+     "sentenceRole": "زائدة"
     },
     {
      "ar": "اسْتِحَاضَةٌ",
-     "gloss": "irregular bleeding",
-     "irab": "Khabar of هُوَ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "gloss": "irregular bleeding (istiḥāḍah)",
+     "irab": "Khabar of هُوَ, marfūʿ by ḍamma; the clause is khabar of مَا.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -1953,19 +1957,19 @@
    ]
   },
   {
-   "translation": "If the blood goes beyond forty days, and this woman had given birth before and has a habit in post-natal bleeding (nifās), she is returned to the days of her habit.",
+   "translation": "When the blood goes beyond forty days, and this woman has given birth before and has a habit regarding post-natal bleeding (nifās), she is returned to the days of her habit.",
    "words": [
     {
      "ar": "وَإِذَا",
-     "gloss": "and if",
-     "irab": "Wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ (ghayr jāzim).",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; إِذَا is ḥarf sharṭ.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "تَجَاوَزَ",
      "gloss": "goes beyond",
-     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "irab": "Fiʿl al-sharṭ, māḍī mabnī on fatḥa.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -1978,8 +1982,8 @@
     },
     {
      "ar": "الْأَرْبَعِينَ",
-     "gloss": "the forty",
-     "irab": "Mafʿūl bihi, manṣūb by yāʾ, as it follows the sound masculine plural.",
+     "gloss": "forty",
+     "irab": "Mafʿūl bihi, manṣūb by yāʾ.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
@@ -1993,13 +1997,13 @@
     {
      "ar": "كَانَتْ",
      "gloss": "had",
-     "irab": "Fiʿl nāqiṣ, past; the tāʾ marks the feminine. Its clause is ḥāl, linked to الدَّمُ by the wāw.",
+     "irab": "Fiʿl nāqiṣ; its ism is هَذِهِ. The clause is ḥāl, its ṣāḥib being the woman concerned.",
      "punct": false
     },
     {
      "ar": "هَذِهِ",
      "gloss": "this",
-     "irab": "Ism kāna; ism ishāra in the position of rafʿ, mubdal minhu.",
+     "irab": "Ism kāna, ism ishāra in the position of rafʿ; mubdal minhu.",
      "punct": false,
      "sentenceRole": "اسم كان"
     },
@@ -2013,7 +2017,7 @@
     {
      "ar": "وَلَدَتْ",
      "gloss": "given birth",
-     "irab": "Past, mabnī ʿalā al-fatḥ; fāʿil a suppressed هِيَ. The clause is khabar kāna, in the position of naṣb.",
+     "irab": "Fiʿl māḍī; fāʿil is هِيَ. The clause is khabar kāna, in the position of naṣb.",
      "punct": false
     },
     {
@@ -2026,41 +2030,41 @@
     {
      "ar": "ذَلِكَ",
      "gloss": "that",
-     "irab": "Muḍāf ilayhi, ism ishāra in the position of jarr.",
+     "irab": "Muḍāf ilayhi, in the position of jarr.",
      "punct": false
     },
     {
      "ar": "وَلَهَا",
      "gloss": "and she has",
-     "irab": "Wāw is ḥarf ʿaṭf; lām is ḥarf jarr and hā in the position of jarr; mutaʿalliq with the suppressed fronted khabar كَائِنَةٌ.",
+     "irab": "Wāw is ḥarf ʿaṭf; lām is ḥarf jarr and هَا in the position of jarr; fronted khabar, mutaʿalliq bi- كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "عَادَةٌ",
      "gloss": "a habit",
-     "irab": "Delayed mubtadaʾ, marfūʿ by ḍamma; the clause is maʿṭūf on the ḥāl clause.",
+     "irab": "Delayed mubtadaʾ, marfūʿ by ḍamma; the clause is maʿṭūf on the clause of كَانَتْ.",
      "punct": false,
      "sentenceRole": "مبتدأ"
     },
     {
      "ar": "فِي",
-     "gloss": "in",
+     "gloss": "regarding",
      "irab": "Ḥarf jarr.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "النِّفَاسِ",
-     "gloss": "post-natal bleeding",
-     "irab": "Majrūr by kasra; mutaʿalliq with a suppressed naʿt of عَادَةٌ.",
+     "gloss": "post-natal bleeding (nifās)",
+     "irab": "Majrūr by kasra; the jār-majrūr is a naʿt of عَادَةٌ.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "رُدَّتْ",
      "gloss": "she is returned",
-     "irab": "Fiʿl majhūl, past; jawāb al-sharṭ; nāʾib al-fāʿil a suppressed هِيَ.",
+     "irab": "Fiʿl majhūl, māḍī; jawāb al-sharṭ; nāʾib al-fāʿil is هِيَ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
@@ -2081,7 +2085,7 @@
     {
      "ar": "عَادَتِهَا",
      "gloss": "her habit",
-     "irab": "عَادَةِ is muḍāf ilayhi, majrūr, muḍāf; hā is muḍāf ilayhi.",
+     "irab": "Muḍāf ilayhi, majrūr by kasra; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false
     },
     {
@@ -2093,53 +2097,59 @@
    ]
   },
   {
-   "translation": "If she does not have a habit, the start of her post-natal bleeding (nifās) is forty days.",
+   "translation": "If she has no habit, then her post-natal bleeding (nifās), from its beginning, is forty days.",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "Wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
-     "ar": "تَكُنْ",
-     "gloss": "there is",
-     "irab": "Fiʿl al-sharṭ, fiʿl nāqiṣ, muḍāriʿ majzūm by sukūn.",
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
      "punct": false,
-     "flag": "The sense requires a negation; لَمْ has probably dropped out: وَإِنْ لَمْ تَكُنْ.",
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَكُنْ",
+     "gloss": "she has",
+     "irab": "Fiʿl nāqiṣ, muḍāriʿ majzūm by sukūn; fiʿl al-sharṭ.",
+     "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "لَهَا",
-     "gloss": "for her",
-     "irab": "Lām is ḥarf jarr; hā is in the position of jarr; mutaʿalliq with the suppressed fronted khabar of تَكُنْ.",
+     "gloss": "to her",
+     "irab": "Lām is ḥarf jarr; هَا is in the position of jarr; fronted khabar of تَكُنْ, mutaʿalliq bi- كَائِنَةً.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "عَادَةٌ",
      "gloss": "a habit",
-     "irab": "Delayed ism of تَكُنْ, marfūʿ by ḍamma.",
+     "irab": "Delayed ism takun, marfūʿ by ḍamma.",
      "punct": false
     },
     {
      "ar": "فَابْتِدَاءُ",
-     "gloss": "then the start of",
-     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); ابْتِدَاءُ is mubtadaʾ, marfūʿ, muḍāf.",
+     "gloss": "then the initial term of",
+     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); ابْتِدَاءُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf. The clause is jawāb al-sharṭ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "نِفَاسِهَا",
-     "gloss": "her post-natal bleeding",
-     "irab": "نِفَاسِ is muḍāf ilayhi, majrūr, muḍāf; hā is muḍāf ilayhi.",
+     "gloss": "her post-natal bleeding (nifās)",
+     "irab": "Muḍāf ilayhi, majrūr by kasra; muḍāf; هَا is muḍāf ilayhi.",
      "punct": false
     },
     {
      "ar": "أَرْبَعُونَ",
      "gloss": "forty",
-     "irab": "Khabar, marfūʿ by wāw; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "irab": "Khabar, marfūʿ by wāw.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -2159,22 +2169,21 @@
    ]
   },
   {
-   "translation": "If a woman gives birth to two children from one pregnancy, her post-natal bleeding (nifās), according to Abu Hanifah and Abu Yusuf, is the blood that comes out following the first child.",
+   "translation": "As for a woman who gives birth to two children from one pregnancy, her post-natal bleeding (nifās) is the blood that comes out following the first child, according to Abū Ḥanīfah and Abū Yūsuf.",
    "words": [
     {
      "ar": "وَمَنْ",
      "gloss": "and whoever",
-     "irab": "Wāw is ḥarf ʿaṭf; مَنْ is ism sharṭ, mubtadaʾ in the position of rafʿ; its khabar is the clause of sharṭ and jawāb (وَلَدَتْ … الْأَوَّلِ).",
+     "irab": "Wāw is ḥarf ʿaṭf joining clauses; مَنْ is mubtadaʾ (ism mawṣūl), in the position of rafʿ.",
      "punct": false,
-     "alt": "مَنْ may be ism mawṣūl as mubtadaʾ.",
-     "sentenceRole": "اسم شرط"
+     "alt": "مَنْ may be ism sharṭ as mubtadaʾ.",
+     "sentenceRole": "مبتدأ"
     },
     {
      "ar": "وَلَدَتْ",
      "gloss": "gives birth to",
-     "irab": "Fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هِيَ referring to مَنْ.",
-     "punct": false,
-     "sentenceRole": "فعل الشرط"
+     "irab": "Fiʿl māḍī; fāʿil is هِيَ. The clause is the ṣila.",
+     "punct": false
     },
     {
      "ar": "وَلَدَيْنِ",
@@ -2206,22 +2215,22 @@
     },
     {
      "ar": "فَنِفَاسُهَا",
-     "gloss": "her post-natal bleeding",
-     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); نِفَاسُ is mubtadaʾ, marfūʿ, muḍāf; hā is muḍāf ilayhi.",
+     "gloss": "her post-natal bleeding (nifās)",
+     "irab": "Fāʾ is zāʾida in the khabar; نِفَاسُ is a second mubtadaʾ, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
-     "sentenceRole": "حرف جزاء"
+     "sentenceRole": "زائدة"
     },
     {
      "ar": "مَا",
-     "gloss": "what",
-     "irab": "Khabar of نِفَاسُ; ism mawṣūl in the position of rafʿ. The clause is jawāb al-sharṭ, in the position of jazm.",
+     "gloss": "is what",
+     "irab": "Khabar of نِفَاسُ, ism mawṣūl in the position of rafʿ; the clause is khabar of مَنْ.",
      "punct": false,
      "sentenceRole": "خبر"
     },
     {
      "ar": "خَرَجَ",
      "gloss": "comes out",
-     "irab": "Past, mabnī ʿalā al-fatḥ; fāʿil a suppressed هُوَ (ʿāʾid to مَا). The clause is ṣilat al-mawṣūl.",
+     "irab": "Fiʿl māḍī; fāʿil is هُوَ referring to مَا. The clause is the ṣila.",
      "punct": false
     },
     {
@@ -2234,7 +2243,7 @@
     {
      "ar": "الدَّمِ",
      "gloss": "blood",
-     "irab": "Majrūr by kasra; mutaʿalliq with a suppressed ḥāl of the fāʿil of خَرَجَ.",
+     "irab": "Majrūr by kasra; the jār-majrūr is a ḥāl from مَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
@@ -2261,33 +2270,33 @@
     {
      "ar": "عِنْدَ",
      "gloss": "according to",
-     "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq with the attribution of the ruling in the sentence.",
+     "irab": "Ẓarf, manṣūb by fatḥa, muḍāf; mutaʿalliq with the attribution of this ruling.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "أَبِي",
-     "gloss": "Abu",
+     "gloss": "Abū",
      "irab": "Muḍāf ilayhi, majrūr by yāʾ (one of the five nouns); muḍāf.",
      "punct": false
     },
     {
      "ar": "حَنِيفَةَ",
-     "gloss": "Hanifah",
-     "irab": "Muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "gloss": "Ḥanīfah",
+     "irab": "Muḍāf ilayhi, majrūr by fatḥa (mamnūʿ min al-ṣarf).",
      "punct": false
     },
     {
      "ar": "وَأَبِي",
-     "gloss": "and Abu",
-     "irab": "Wāw is ḥarf ʿaṭf; أَبِي is maʿṭūf on the first أَبِي, majrūr by yāʾ, muḍāf.",
+     "gloss": "and Abū",
+     "irab": "Wāw is ḥarf ʿaṭf; أَبِي is maʿṭūf on the first أَبِي, majrūr by yāʾ; muḍāf.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "يُوسُفَ",
-     "gloss": "Yusuf",
-     "irab": "Muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "gloss": "Yūsuf",
+     "irab": "Muḍāf ilayhi, majrūr by fatḥa (mamnūʿ min al-ṣarf).",
      "punct": false
     },
     {
@@ -2299,17 +2308,17 @@
    ]
   },
   {
-   "translation": "Muhammad and Zufar said: her post-natal bleeding (nifās) is the blood that comes out following the second child.",
+   "translation": "Muḥammad and Zufar said: her post-natal bleeding (nifās) is the blood that comes out following the second child.",
    "words": [
     {
      "ar": "وَقَالَ",
-     "gloss": "and said",
-     "irab": "Wāw is ḥarf ʿaṭf; قَالَ is fiʿl al-qawl, past, mabnī ʿalā al-fatḥ.",
+     "gloss": "but said",
+     "irab": "Wāw is ḥarf ʿaṭf joining this contrasting view to the preceding clause; قَالَ is fiʿl al-qawl, māḍī mabnī on fatḥa.",
      "punct": false
     },
     {
      "ar": "مُحَمَّدٌ",
-     "gloss": "Muhammad",
+     "gloss": "Muḥammad",
      "irab": "Fāʿil, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
@@ -2317,7 +2326,7 @@
     {
      "ar": "وَزُفَرُ",
      "gloss": "and Zufar",
-     "irab": "Wāw is ḥarf ʿaṭf; زُفَرُ is maʿṭūf on مُحَمَّدٌ, marfūʿ by ḍamma; a diptote.",
+     "irab": "Wāw is ḥarf ʿaṭf; زُفَرُ is maʿṭūf on the word مُحَمَّدٌ, marfūʿ by ḍamma (mamnūʿ min al-ṣarf).",
      "punct": false,
      "sentenceRole": "معطوف"
     },
@@ -2329,22 +2338,22 @@
     },
     {
      "ar": "نِفَاسُهَا",
-     "gloss": "her post-natal bleeding",
-     "irab": "Maqūl al-qawl begins here (the whole clause, in the position of naṣb); نِفَاسُ is mubtadaʾ, marfūʿ, muḍāf; hā is muḍāf ilayhi.",
+     "gloss": "her post-natal bleeding (nifās)",
+     "irab": "Maqūl al-qawl begins here (the whole clause, in the position of naṣb); mubtadaʾ, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "مقول القول"
     },
     {
      "ar": "مَا",
-     "gloss": "what",
-     "irab": "Khabar; ism mawṣūl in the position of rafʿ.",
+     "gloss": "is what",
+     "irab": "Khabar, ism mawṣūl in the position of rafʿ.",
      "punct": false,
      "sentenceRole": "خبر"
     },
     {
      "ar": "خَرَجَ",
      "gloss": "comes out",
-     "irab": "Past, mabnī ʿalā al-fatḥ; fāʿil a suppressed هُوَ (ʿāʾid). The clause is ṣilat al-mawṣūl.",
+     "irab": "Fiʿl māḍī; fāʿil is هُوَ referring to مَا. The clause is the ṣila.",
      "punct": false
     },
     {
@@ -2357,7 +2366,7 @@
     {
      "ar": "الدَّمِ",
      "gloss": "blood",
-     "irab": "Majrūr by kasra; mutaʿalliq with a suppressed ḥāl of the fāʿil of خَرَجَ.",
+     "irab": "Majrūr by kasra; the jār-majrūr is a ḥāl from مَا.",
      "punct": false,
      "sentenceRole": "مجرور"
     },

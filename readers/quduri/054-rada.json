@@ -1,0 +1,2826 @@
+{
+ "version": 1,
+ "title": "كِتَابُ الرَّضَاعِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "A small amount of suckling and a large amount of it are the same: when it occurs within the period of suckling, prohibition of marriage attaches to it.",
+   "words": [
+    {
+     "ar": "قَلِيلُ",
+     "gloss": "a small amount",
+     "irab": "Mubtadaʾ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "of suckling",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَكَثِيرُهُ",
+     "gloss": "and much of it",
+     "irab": "Wāw is ḥarf ʿaṭf; كَثِيرُ is maʿṭūf on the word قَلِيلُ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "سَوَاءٌ",
+     "gloss": "are the same",
+     "irab": "Khabar of قَلِيلُ and what is joined to it, marfūʿ by ḍamma; a maṣdar, so it serves for the dual.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "when",
+     "irab": "Ḥarf sharṭ, ghayr jāzim, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "حَصَلَ",
+     "gloss": "occurs",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ; fāʿil is a suppressed هُوَ referring to الرَّضَاعِ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "within",
+     "irab": "Ḥarf jarr; the jār-majrūr is mutaʿalliq bi- حَصَلَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مُدَّةِ",
+     "gloss": "the period",
+     "irab": "Majrūr by kasra after فِي; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "of suckling",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "تَعَلَّقَ",
+     "gloss": "attaches",
+     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is in the position of jarr; mutaʿalliq bi- تَعَلَّقَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition of marriage",
+     "irab": "Fāʿil of تَعَلَّقَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The period of suckling according to Abu Hanifah is thirty months, while Abu Yusuf and Muhammad said: two years.",
+   "words": [
+    {
+     "ar": "وَمُدَّةُ",
+     "gloss": "and the period",
+     "irab": "Wāw is ḥarf ʿaṭf joining this clause to the previous sentence; مُدَّةُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "of suckling",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- a suppressed ḥāl or the sense of the judgement.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abu",
+     "irab": "Muḍāf ilayhi, majrūr by yāʾ (one of the five nouns); muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Hanifah",
+     "irab": "Muḍāf ilayhi, majrūr by fatḥa (diptote).",
+     "punct": false
+    },
+    {
+     "ar": "ثَلَاثُونَ",
+     "gloss": "thirty",
+     "irab": "Khabar of مُدَّةُ, marfūʿ by wāw (appended to the sound masculine plural).",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "شَهْرًا",
+     "gloss": "months",
+     "irab": "Tamyīz of ثَلَاثُونَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "تمييز"
+    },
+    {
+     "ar": "وَقَالَ",
+     "gloss": "but said",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding clause; قَالَ is fiʿl al-qawl, past, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "أَبُو",
+     "gloss": "Abu",
+     "irab": "Fāʿil of قَالَ, marfūʿ by wāw; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "يُوسُفَ",
+     "gloss": "Yusuf",
+     "irab": "Muḍāf ilayhi, majrūr by fatḥa (diptote).",
+     "punct": false
+    },
+    {
+     "ar": "وَمُحَمَّدٌ",
+     "gloss": "and Muhammad",
+     "irab": "Wāw is ḥarf ʿaṭf; مُحَمَّدٌ is maʿṭūf on the word أَبُو, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "سَنَتَانِ",
+     "gloss": "two years",
+     "irab": "Maqūl al-qawl: khabar of a suppressed mubtadaʾ (هِيَ, the period), marfūʿ by alif (dual).",
+     "punct": false,
+     "sentenceRole": "مقول القول"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "So once the period of suckling has passed, no prohibition attaches to suckling.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "so when",
+     "irab": "Fāʾ is ḥarf ʿaṭf (tafrīʿ), joining to the preceding; إِذَا is ḥarf sharṭ, ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مَضَتْ",
+     "gloss": "has passed",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā fatḥ muqaddar on the deleted alif; tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مُدَّةُ",
+     "gloss": "the period",
+     "irab": "Fāʿil of مَضَتْ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "of suckling",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَتَعَلَّقْ",
+     "gloss": "does attach",
+     "irab": "Jawāb al-sharṭ, muḍāriʿ majzūm by sukūn.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِالرَّضَاعِ",
+     "gloss": "to suckling",
+     "irab": "Bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يَتَعَلَّقْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَحْرِيمٌ",
+     "gloss": "any prohibition",
+     "irab": "Fāʿil of يَتَعَلَّقْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "What is prohibited through lineage is prohibited through suckling, except the mother of one's sister through suckling, for it is permissible for him to marry her, whereas it is not permissible for him to marry the mother of his sister through lineage.",
+   "words": [
+    {
+     "ar": "وَيَحْرُمُ",
+     "gloss": "and is prohibited",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; يَحْرُمُ is muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; with its majrūr mutaʿalliq bi- يَحْرُمُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "suckling",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مَا",
+     "gloss": "that which",
+     "irab": "Ism mawṣūl, mabnī, in the position of rafʿ as fāʿil of the first يَحْرُمُ.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "يَحْرُمُ",
+     "gloss": "is prohibited",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; fāʿil is a suppressed هُوَ (the ʿāʾid). The clause is the ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr, mutaʿalliq bi- the second يَحْرُمُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "النَّسَبِ",
+     "gloss": "lineage",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِلَّا",
+     "gloss": "except",
+     "irab": "Ḥarf istithnāʾ.",
+     "punct": false,
+     "sentenceRole": "حرف الاستثناء"
+    },
+    {
+     "ar": "أُمَّ",
+     "gloss": "the mother",
+     "irab": "Mustathnā from مَا, manṣūb by fatḥa (complete positive sentence); muḍāf.",
+     "punct": false,
+     "sentenceRole": "مستثنى"
+    },
+    {
+     "ar": "أُخْتِهِ",
+     "gloss": "of his sister",
+     "irab": "أُخْتِ is muḍāf ilayhi, majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl (كَائِنَةً) of the relationship.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "suckling",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "فَإِنَّهُ",
+     "gloss": "for indeed",
+     "irab": "Fāʾ is ḥarf taʿlīl; إِنَّ is ḥarf tawkīd wa-naṣb; hāʾ is ḍamīr al-shaʾn, ism inna.",
+     "punct": false,
+     "sentenceRole": "فاء التعليل"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "it is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; the clause is khabar of إِنَّ, in the position of rafʿ.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَهَا",
+     "gloss": "he marry her",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil is suppressed هُوَ (the man); هَا is mafʿūl bihi. The maṣdar muʾawwal is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "whereas not",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding clause; لَا is nāfiya.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَ",
+     "gloss": "he marry",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ. The maṣdar muʾawwal is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "أُمَّ",
+     "gloss": "the mother",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "أُخْتِهِ",
+     "gloss": "of his sister",
+     "irab": "Muḍāf ilayhi, majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "النَّسَبِ",
+     "gloss": "lineage",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "As for the sister of one's son through suckling, it is permissible for him to marry her, whereas it is not permissible for him to marry the sister of his son through lineage.",
+   "words": [
+    {
+     "ar": "وَأُخْتُ",
+     "gloss": "and the sister",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; أُخْتُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "alt": "It may be read أُخْتَ, manṣūb, maʿṭūf on the word أُمَّ in the exception.",
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "ابْنِهِ",
+     "gloss": "of his son",
+     "irab": "ابْنِ is muḍāf ilayhi, majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "suckling",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "it is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; the clause is khabar of أُخْتُ.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَهَا",
+     "gloss": "he marry her",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ; هَا is mafʿūl bihi. The maṣdar is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "whereas not",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding clause; لَا is nāfiya.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَ",
+     "gloss": "he marry",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ.",
+     "punct": false
+    },
+    {
+     "ar": "أُخْتَ",
+     "gloss": "the sister",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "ابْنِهِ",
+     "gloss": "of his son",
+     "irab": "Muḍāf ilayhi, majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "النَّسَبِ",
+     "gloss": "lineage",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "It is not permissible for him to marry the wife of his son through suckling, just as it is not permissible for him to marry the wife of his son through lineage.",
+   "words": [
+    {
+     "ar": "وَامْرَأَةُ",
+     "gloss": "and the wife",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; امْرَأَةُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "ابْنِهِ",
+     "gloss": "of his son",
+     "irab": "Muḍāf ilayhi, majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "suckling",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "Ḥarf nafy (lā al-nāfiya).",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; the clause is khabar of امْرَأَةُ.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَهَا",
+     "gloss": "he marry her",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ; هَا is mafʿūl bihi. The maṣdar is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "كَمَا",
+     "gloss": "just as",
+     "irab": "Kāf is ḥarf jarr; مَا is maṣdariyya; the maṣdar is mutaʿalliq bi- a suppressed mafʿūl muṭlaq.",
+     "punct": false,
+     "alt": "مَا may be an ism mawṣūl with the following clause as its ṣila.",
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "Ḥarf nafy (lā al-nāfiya).",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; ṣila of مَا.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَ",
+     "gloss": "he marry",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ.",
+     "punct": false
+    },
+    {
+     "ar": "امْرَأَةَ",
+     "gloss": "the wife",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "ابْنِهِ",
+     "gloss": "of his son",
+     "irab": "Muḍāf ilayhi, majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "النَّسَبِ",
+     "gloss": "lineage",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Nor is it permissible for him to marry the wife of his father through suckling, just as it is not permissible for him to marry the wife of his father through lineage.",
+   "words": [
+    {
+     "ar": "وَامْرَأَةُ",
+     "gloss": "and the wife",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; امْرَأَةُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَبِيهِ",
+     "gloss": "of his father",
+     "irab": "أَبِي is muḍāf ilayhi, majrūr by yāʾ, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "suckling",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "Ḥarf nafy (lā al-nāfiya).",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; the clause is khabar of امْرَأَةُ.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَهَا",
+     "gloss": "he marry her",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ; هَا is mafʿūl bihi. The maṣdar is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "كَمَا",
+     "gloss": "just as",
+     "irab": "Kāf is ḥarf jarr; مَا is maṣdariyya.",
+     "punct": false,
+     "alt": "مَا may be an ism mawṣūl with the following clause as its ṣila.",
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "Ḥarf nafy (lā al-nāfiya).",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; ṣila of مَا.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَ",
+     "gloss": "he marry",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ.",
+     "punct": false
+    },
+    {
+     "ar": "امْرَأَةَ",
+     "gloss": "the wife",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "أَبِيهِ",
+     "gloss": "of his father",
+     "irab": "Muḍāf ilayhi, majrūr by yāʾ, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "النَّسَبِ",
+     "gloss": "lineage",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Prohibition attaches to the milk attributed to the man, which is when a woman suckles a baby girl, so that this girl becomes prohibited to the woman's husband, to his fathers and to his sons, and the husband from whom the milk came becomes a father to the suckled girl.",
+   "words": [
+    {
+     "ar": "وَلَبَنُ",
+     "gloss": "and the milk",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; لَبَنُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْفَحْلِ",
+     "gloss": "of the man",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "يَتَعَلَّقُ",
+     "gloss": "attaches",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; its clause is khabar of لَبَنُ.",
+     "punct": false
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position, the link to the mubtadaʾ; mutaʿalliq bi- يَتَعَلَّقُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil of يَتَعَلَّقُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "وَهُوَ",
+     "gloss": "and it is",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding clause; هُوَ is mubtadaʾ, referring to لَبَنُ الْفَحْلِ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb; the maṣdar muʾawwal is khabar of هُوَ.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تُرْضِعَ",
+     "gloss": "suckles",
+     "irab": "Muḍāriʿ manṣūb by fatḥa.",
+     "punct": false
+    },
+    {
+     "ar": "الْمَرْأَةُ",
+     "gloss": "a woman",
+     "irab": "Fāʿil of تُرْضِعَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "صَبِيَّةً",
+     "gloss": "a baby girl",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "فَتَحْرُمَ",
+     "gloss": "so becomes prohibited",
+     "irab": "Fāʾ is ḥarf ʿaṭf; تَحْرُمَ is maʿṭūf on the verb تُرْضِعَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "هٰذِهِ",
+     "gloss": "this",
+     "irab": "Ism ishāra, fāʿil of تَحْرُمَ, in the position of rafʿ; mubdal minhu.",
+     "punct": false,
+     "sentenceRole": "مبدل منه"
+    },
+    {
+     "ar": "الصَّبِيَّةُ",
+     "gloss": "girl",
+     "irab": "Badal of هٰذِهِ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "بدل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "to",
+     "irab": "Ḥarf jarr, mutaʿalliq bi- تَحْرُمَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "زَوْجِهَا",
+     "gloss": "her husband",
+     "irab": "Majrūr by kasra, muḍāf; هَا (the woman) is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَعَلَى",
+     "gloss": "and to",
+     "irab": "Wāw is ḥarf ʿaṭf; عَلَى is ḥarf jarr repeated.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "آبَائِهِ",
+     "gloss": "his fathers",
+     "irab": "Majrūr by kasra, muḍāf; the phrase is maʿṭūf on عَلَى زَوْجِهَا; hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَأَبْنَائِهِ",
+     "gloss": "and his sons",
+     "irab": "Wāw is ḥarf ʿaṭf; أَبْنَائِ is maʿṭūf on the word آبَائِهِ, majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "وَيَصِيرَ",
+     "gloss": "and becomes",
+     "irab": "Wāw is ḥarf ʿaṭf; fiʿl nāqiṣ, maʿṭūf on the verb تُرْضِعَ, manṣūb by fatḥa.",
+     "punct": false
+    },
+    {
+     "ar": "الزَّوْجُ",
+     "gloss": "the husband",
+     "irab": "Ism yaṣīr, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الَّذِي",
+     "gloss": "who",
+     "irab": "Ism mawṣūl, naʿt of الزَّوْجُ, in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "نَزَلَ",
+     "gloss": "came",
+     "irab": "Past, mabnī ʿalā al-fatḥ; the clause is ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْهُ",
+     "gloss": "from him",
+     "irab": "مِنْ is ḥarf jarr, mutaʿalliq bi- نَزَلَ; hāʾ is majrūr in position, the ʿāʾid.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "اللَّبَنُ",
+     "gloss": "the milk",
+     "irab": "Fāʿil of نَزَلَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "أَبًا",
+     "gloss": "a father",
+     "irab": "Khabar of yaṣīr, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "لِلْمُرْضَعَةِ",
+     "gloss": "to the suckled girl",
+     "irab": "Lām is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- a suppressed naʿt of أَبًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "It is permissible for a man to marry the sister of his brother through suckling, just as it is permissible for him to marry the sister of his brother through lineage.",
+   "words": [
+    {
+     "ar": "وَيَجُوزُ",
+     "gloss": "and it is permissible",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; يَجُوزُ is muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَ",
+     "gloss": "marry",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; the maṣdar is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "الرَّجُلُ",
+     "gloss": "a man",
+     "irab": "Fāʿil of يَتَزَوَّجَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "بِأُخْتِ",
+     "gloss": "the sister",
+     "irab": "Bāʾ is ḥarf jarr; أُخْتِ is majrūr by kasra, muḍāf; mutaʿalliq bi- يَتَزَوَّجَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَخِيهِ",
+     "gloss": "of his brother",
+     "irab": "أَخِي is muḍāf ilayhi, majrūr by yāʾ, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "suckling",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "كَمَا",
+     "gloss": "just as",
+     "irab": "Kāf is ḥarf jarr; مَا is maṣdariyya.",
+     "punct": false,
+     "alt": "مَا may be an ism mawṣūl with the following clause as its ṣila.",
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "it is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; ṣila of مَا.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَ",
+     "gloss": "he marry",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ; the maṣdar is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "بِأُخْتِ",
+     "gloss": "the sister",
+     "irab": "Bāʾ is ḥarf jarr; أُخْتِ is majrūr by kasra, muḍāf; mutaʿalliq bi- يَتَزَوَّجَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَخِيهِ",
+     "gloss": "of his brother",
+     "irab": "Muḍāf ilayhi, majrūr by yāʾ, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "النَّسَبِ",
+     "gloss": "lineage",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "That is like a paternal half-brother: if he has a sister from his mother, it is permissible for his brother from his father to marry her.",
+   "words": [
+    {
+     "ar": "وَذٰلِكَ",
+     "gloss": "and that",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; ذٰلِكَ is mubtadaʾ, in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "مِثْلُ",
+     "gloss": "like",
+     "irab": "Khabar, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "الْأَخِ",
+     "gloss": "the brother",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl of الْأَخِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْأَبِ",
+     "gloss": "the father",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "if",
+     "irab": "Ḥarf sharṭ, ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "there is",
+     "irab": "Fiʿl nāqiṣ, fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَهُ",
+     "gloss": "for him",
+     "irab": "Lām is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- the suppressed khabar of كَانَ (كَائِنَةً), fronted.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أُخْتٌ",
+     "gloss": "a sister",
+     "irab": "Ism kāna, delayed, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed naʿt of أُخْتٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أُمِّهِ",
+     "gloss": "his mother",
+     "irab": "Majrūr by kasra, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "جَازَ",
+     "gloss": "it is permissible",
+     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "لِأَخِيهِ",
+     "gloss": "for his brother",
+     "irab": "Lām is ḥarf jarr; أَخِي is majrūr by yāʾ, muḍāf, mutaʿalliq bi- جَازَ; hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl of أَخِيهِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَبِيهِ",
+     "gloss": "his father",
+     "irab": "Majrūr by yāʾ, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَهَا",
+     "gloss": "he marry her",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ; هَا is mafʿūl bihi. The maṣdar is fāʿil of جَازَ.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Any two infants who have shared one breast may not marry one another.",
+   "words": [
+    {
+     "ar": "وَكُلُّ",
+     "gloss": "and every",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; كُلُّ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "صَبِيَّيْنِ",
+     "gloss": "two infants",
+     "irab": "Muḍāf ilayhi, majrūr by yāʾ (dual).",
+     "punct": false
+    },
+    {
+     "ar": "اجْتَمَعَا",
+     "gloss": "who shared",
+     "irab": "Past, mabnī ʿalā al-fatḥ; alif is fāʿil. The clause is naʿt of صَبِيَّيْنِ.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "on",
+     "irab": "Ḥarf jarr, mutaʿalliq bi- اجْتَمَعَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "ثَدْيٍ",
+     "gloss": "a breast",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَاحِدٍ",
+     "gloss": "one",
+     "irab": "Naʿt of the word ثَدْيٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُزْ",
+     "gloss": "is permissible",
+     "irab": "Muḍāriʿ majzūm by sukūn; the clause is khabar of كُلُّ.",
+     "punct": false
+    },
+    {
+     "ar": "لِأَحَدِهِمَا",
+     "gloss": "for either of them",
+     "irab": "Lām is ḥarf jarr; أَحَدِ is majrūr by kasra, muḍāf, mutaʿalliq bi- يَجُزْ; هُمَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يَتَزَوَّجَ",
+     "gloss": "he marry",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هُوَ; the maṣdar is fāʿil of يَجُزْ.",
+     "punct": false
+    },
+    {
+     "ar": "بِالْآخَرِ",
+     "gloss": "the other",
+     "irab": "Bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يَتَزَوَّجَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "It is not permissible for the suckled girl to marry any of the children of the woman who suckled her, nor her children's children.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; لَا is nāfiya.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "Ḥarf maṣdarī wa-naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَتَزَوَّجَ",
+     "gloss": "marry",
+     "irab": "Muḍāriʿ manṣūb by fatḥa; the maṣdar is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "الْمُرْضَعَةُ",
+     "gloss": "the suckled girl",
+     "irab": "Fāʿil of تَتَزَوَّجَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "أَحَدًا",
+     "gloss": "anyone",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "of",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed naʿt of أَحَدًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَلَدِ",
+     "gloss": "the children",
+     "irab": "Majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الَّتِي",
+     "gloss": "the one who",
+     "irab": "Ism mawṣūl, muḍāf ilayhi, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "أَرْضَعَتْهَا",
+     "gloss": "suckled her",
+     "irab": "Past; fāʿil is suppressed هِيَ (the ʿāʾid); tāʾ marks the feminine; هَا is mafʿūl bihi. The clause is ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "nor",
+     "irab": "Wāw is ḥarf ʿaṭf; لَا is zāʾida li-taʾkīd al-nafy.",
+     "punct": false,
+     "sentenceRole": "زائدة"
+    },
+    {
+     "ar": "وَلَدَ",
+     "gloss": "children",
+     "irab": "Maʿṭūf on the word أَحَدًا, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "وَلَدِهَا",
+     "gloss": "of her children",
+     "irab": "وَلَدِ is muḍāf ilayhi, majrūr by kasra, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The suckled boy may not marry the sister of the husband of the woman who suckled him, because she is his paternal aunt through suckling.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; لَا is nāfiya.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَتَزَوَّجُ",
+     "gloss": "may marry",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الصَّبِيُّ",
+     "gloss": "the boy",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الْمُرْضَعُ",
+     "gloss": "who was suckled",
+     "irab": "Naʿt of the word الصَّبِيُّ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "أُخْتَ",
+     "gloss": "the sister",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "زَوْجِ",
+     "gloss": "of the husband",
+     "irab": "Muḍāf ilayhi, majrūr by kasra; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْمُرْضِعَةِ",
+     "gloss": "of the nursing woman",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لِأَنَّهَا",
+     "gloss": "because she",
+     "irab": "Lām is ḥarf jarr (taʿlīl); أَنَّ is ḥarf tawkīd wa-naṣb; هَا is ism anna. The maṣdar is mutaʿalliq bi- the negated verb.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عَمَّتُهُ",
+     "gloss": "his paternal aunt",
+     "irab": "Khabar of أَنَّ, marfūʿ by ḍamma, muḍāf; hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "through",
+     "irab": "Ḥarf jarr; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "suckling",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When milk is mixed with water and the milk is predominant, prohibition attaches to it; but if the water predominates, prohibition does not attach to it.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "اخْتَلَطَ",
+     "gloss": "is mixed",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "اللَّبَنُ",
+     "gloss": "the milk",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "بِالْمَاءِ",
+     "gloss": "with water",
+     "irab": "Bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- اخْتَلَطَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَاللَّبَنُ",
+     "gloss": "while the milk",
+     "irab": "Wāw is ḥāliyya; اللَّبَنُ is mubtadaʾ, marfūʿ by ḍamma; the clause is ḥāl of اللَّبَنُ before it.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "هُوَ",
+     "gloss": "[it]",
+     "irab": "Ḍamīr al-faṣl, no position in iʿrāb.",
+     "punct": false,
+     "alt": "هُوَ may be a second mubtadaʾ with الْغَالِبُ as its khabar.",
+     "sentenceRole": "ضمير الفصل"
+    },
+    {
+     "ar": "الْغَالِبُ",
+     "gloss": "is predominant",
+     "irab": "Khabar of اللَّبَنُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "تَعَلَّقَ",
+     "gloss": "attaches",
+     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- تَعَلَّقَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "وَإِنْ",
+     "gloss": "but if",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "غَلَبَ",
+     "gloss": "predominates",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمَاءُ",
+     "gloss": "the water",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَتَعَلَّقْ",
+     "gloss": "does attach",
+     "irab": "Jawāb al-sharṭ, muḍāriʿ majzūm by sukūn.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- يَتَعَلَّقْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When it is mixed with food, prohibition does not attach to it, even if the milk is predominant, according to Abu Hanifah.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "اخْتَلَطَ",
+     "gloss": "it is mixed",
+     "irab": "Fiʿl al-sharṭ, past; fāʿil is suppressed هُوَ (the milk).",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بِالطَّعَامِ",
+     "gloss": "with food",
+     "irab": "Bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- اخْتَلَطَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَتَعَلَّقْ",
+     "gloss": "does attach",
+     "irab": "Jawāb al-sharṭ, muḍāriʿ majzūm by sukūn.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- يَتَعَلَّقْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "وَإِنْ",
+     "gloss": "even if",
+     "irab": "Wāw is ḥāliyya; إِنْ is ḥarf sharṭ (waṣliyya), its jawāb understood from what precedes.",
+     "punct": false,
+     "alt": "The wāw may be ḥarf ʿaṭf on a suppressed opposite condition.",
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "Fiʿl nāqiṣ, fiʿl al-sharṭ, past, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "اللَّبَنُ",
+     "gloss": "the milk",
+     "irab": "Ism kāna, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
+    },
+    {
+     "ar": "غَالِبًا",
+     "gloss": "predominant",
+     "irab": "Khabar of kāna, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the ruling يَتَعَلَّقْ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abu",
+     "irab": "Muḍāf ilayhi, majrūr by yāʾ; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Hanifah",
+     "irab": "Muḍāf ilayhi, majrūr by fatḥa (diptote).",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When it is mixed with medicine and it is predominant, prohibition attaches to it.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "اخْتَلَطَ",
+     "gloss": "it is mixed",
+     "irab": "Fiʿl al-sharṭ, past; fāʿil is suppressed هُوَ (the milk).",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بِالدَّوَاءِ",
+     "gloss": "with medicine",
+     "irab": "Bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- اخْتَلَطَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَهُوَ",
+     "gloss": "while it",
+     "irab": "Wāw is ḥāliyya; هُوَ (the milk) is mubtadaʾ; the clause is ḥāl of the fāʿil of اخْتَلَطَ.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "الْغَالِبُ",
+     "gloss": "is predominant",
+     "irab": "Khabar of هُوَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "تَعَلَّقَ",
+     "gloss": "attaches",
+     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- تَعَلَّقَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When milk is drawn from a woman after her death and is poured into an infant's mouth, prohibition attaches to it.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "حُلِبَ",
+     "gloss": "is drawn",
+     "irab": "Fiʿl majhūl, fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "اللَّبَنُ",
+     "gloss": "milk",
+     "irab": "Nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr, mutaʿalliq bi- حُلِبَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمَرْأَةِ",
+     "gloss": "a woman",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "بَعْدَ",
+     "gloss": "after",
+     "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- حُلِبَ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "مَوْتِهَا",
+     "gloss": "her death",
+     "irab": "Muḍāf ilayhi, majrūr by kasra, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "فَأُوجِرَ",
+     "gloss": "and is poured",
+     "irab": "Fāʾ is ḥarf ʿaṭf; fiʿl majhūl, fiʿl al-sharṭ, maʿṭūf on the clause of حُلِبَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "with it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- أُوجِرَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الصَّبِيُّ",
+     "gloss": "the infant",
+     "irab": "Nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "تَعَلَّقَ",
+     "gloss": "attaches",
+     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- تَعَلَّقَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When the milk is mixed with sheep's milk and the woman's milk is predominant, prohibition attaches to it; but if the sheep's milk predominates, prohibition does not attach to it.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "اخْتَلَطَ",
+     "gloss": "is mixed",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "اللَّبَنُ",
+     "gloss": "the milk",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "بِلَبَنِ",
+     "gloss": "with the milk",
+     "irab": "Bāʾ is ḥarf jarr; لَبَنِ is majrūr by kasra, muḍāf; mutaʿalliq bi- اخْتَلَطَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "شَاةٍ",
+     "gloss": "of a sheep",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَاللَّبَنُ",
+     "gloss": "while the milk",
+     "irab": "Wāw is ḥāliyya; اللَّبَنُ is mubtadaʾ; the clause is ḥāl of the first اللَّبَنُ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "هُوَ",
+     "gloss": "[it]",
+     "irab": "Ḍamīr al-faṣl, no position in iʿrāb.",
+     "punct": false,
+     "alt": "هُوَ may be a second mubtadaʾ with الْغَالِبُ as its khabar.",
+     "sentenceRole": "ضمير الفصل"
+    },
+    {
+     "ar": "الْغَالِبُ",
+     "gloss": "is predominant",
+     "irab": "Khabar of اللَّبَنُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "تَعَلَّقَ",
+     "gloss": "attaches",
+     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- تَعَلَّقَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "وَإِنْ",
+     "gloss": "but if",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "غَلَبَ",
+     "gloss": "predominates",
+     "irab": "Fiʿl al-sharṭ, past, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَبَنُ",
+     "gloss": "the milk",
+     "irab": "Fāʿil, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الشَّاةِ",
+     "gloss": "of the sheep",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَتَعَلَّقْ",
+     "gloss": "does attach",
+     "irab": "Jawāb al-sharṭ, muḍāriʿ majzūm by sukūn.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- يَتَعَلَّقْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When the milk of two women is mixed, prohibition attaches to the one whose milk is greater in quantity, according to Abu Hanifah and Abu Yusuf, while Muhammad said: it attaches to both of them.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "اخْتَلَطَ",
+     "gloss": "is mixed",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَبَنُ",
+     "gloss": "the milk",
+     "irab": "Fāʿil, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "امْرَأَتَيْنِ",
+     "gloss": "of two women",
+     "irab": "Muḍāf ilayhi, majrūr by yāʾ (dual).",
+     "punct": false
+    },
+    {
+     "ar": "تَعَلَّقَ",
+     "gloss": "attaches",
+     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "بِأَكْثَرِهِمَا",
+     "gloss": "to the greater one",
+     "irab": "Bāʾ is ḥarf jarr; أَكْثَرِ is majrūr by kasra, muḍāf, mutaʿalliq bi- تَعَلَّقَ; هُمَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "Ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- تَعَلَّقَ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abu",
+     "irab": "Muḍāf ilayhi, majrūr by yāʾ; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Hanifah",
+     "irab": "Muḍāf ilayhi, majrūr by fatḥa (diptote).",
+     "punct": false
+    },
+    {
+     "ar": "وَأَبِي",
+     "gloss": "and Abu",
+     "irab": "Wāw is ḥarf ʿaṭf; أَبِي is maʿṭūf on the word أَبِي before it, majrūr by yāʾ, muḍāf.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "يُوسُفَ",
+     "gloss": "Yusuf",
+     "irab": "Muḍāf ilayhi, majrūr by fatḥa (diptote).",
+     "punct": false
+    },
+    {
+     "ar": "وَقَالَ",
+     "gloss": "but said",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; قَالَ is fiʿl al-qawl, past.",
+     "punct": false
+    },
+    {
+     "ar": "مُحَمَّدٌ",
+     "gloss": "Muhammad",
+     "irab": "Fāʿil of قَالَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "يَتَعَلَّقُ",
+     "gloss": "it attaches",
+     "irab": "Maqūl al-qawl (the whole clause); muḍāriʿ marfūʿ by ḍamma; fāʿil is suppressed هُوَ (the prohibition).",
+     "punct": false,
+     "sentenceRole": "مقول القول"
+    },
+    {
+     "ar": "بِهِمَا",
+     "gloss": "to both",
+     "irab": "Bāʾ is ḥarf jarr; هُمَا is majrūr in position; mutaʿalliq bi- يَتَعَلَّقُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a virgin produces milk and suckles an infant with it, prohibition attaches to it.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "نَزَلَ",
+     "gloss": "comes",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لِلْبِكْرِ",
+     "gloss": "to a virgin",
+     "irab": "Lām is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- نَزَلَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "لَبَنٌ",
+     "gloss": "milk",
+     "irab": "Fāʿil of نَزَلَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَأَرْضَعَتْ",
+     "gloss": "and she suckles",
+     "irab": "Fāʾ is ḥarf ʿaṭf; fiʿl al-sharṭ, maʿṭūf on the clause of نَزَلَ; fāʿil is suppressed هِيَ (the virgin).",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "with it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- أَرْضَعَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "صَبِيًّا",
+     "gloss": "an infant",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "تَعَلَّقَ",
+     "gloss": "attaches",
+     "irab": "Jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- تَعَلَّقَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a man produces milk and suckles an infant with it, prohibition does not attach to it.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "نَزَلَ",
+     "gloss": "comes",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لِلرَّجُلِ",
+     "gloss": "to a man",
+     "irab": "Lām is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- نَزَلَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "لَبَنٌ",
+     "gloss": "milk",
+     "irab": "Fāʿil of نَزَلَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَأَرْضَعَ",
+     "gloss": "and he suckles",
+     "irab": "Fāʾ is ḥarf ʿaṭf; fiʿl al-sharṭ, maʿṭūf on the clause of نَزَلَ; fāʿil is suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "with it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- أَرْضَعَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "صَبِيًّا",
+     "gloss": "an infant",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَتَعَلَّقْ",
+     "gloss": "does attach",
+     "irab": "Jawāb al-sharṭ, muḍāriʿ majzūm by sukūn.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ is majrūr in position; mutaʿalliq bi- يَتَعَلَّقْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّحْرِيمُ",
+     "gloss": "prohibition",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When two infants drink from the milk of a sheep, there is no suckling relationship between them.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "شَرِبَ",
+     "gloss": "drink",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "صَبِيَّانِ",
+     "gloss": "two infants",
+     "irab": "Fāʿil, marfūʿ by alif (dual).",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "Ḥarf jarr, mutaʿalliq bi- شَرِبَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "لَبَنِ",
+     "gloss": "the milk",
+     "irab": "Majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "شَاةٍ",
+     "gloss": "of a sheep",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَلَا",
+     "gloss": "then no",
+     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); لَا is nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "رَضَاعَ",
+     "gloss": "suckling",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "بَيْنَهُمَا",
+     "gloss": "between them",
+     "irab": "Ẓarf, manṣūb by fatḥa, muḍāf, mutaʿalliq bi- the suppressed khabar of لَا (كَائِنٌ); هُمَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a man marries a small girl and a grown woman, and the grown woman suckles the small girl, both become prohibited to the husband.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "تَزَوَّجَ",
+     "gloss": "marries",
+     "irab": "Fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الرَّجُلُ",
+     "gloss": "a man",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "صَغِيرَةً",
+     "gloss": "a small girl",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَكَبِيرَةً",
+     "gloss": "and a woman",
+     "irab": "Wāw is ḥarf ʿaṭf; كَبِيرَةً is maʿṭūf on the word صَغِيرَةً, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "فَأَرْضَعَتِ",
+     "gloss": "and suckles",
+     "irab": "Fāʾ is ḥarf ʿaṭf; fiʿl al-sharṭ, maʿṭūf on the clause of تَزَوَّجَ; tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْكَبِيرَةُ",
+     "gloss": "the grown woman",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الصَّغِيرَةَ",
+     "gloss": "the small girl",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "حَرُمَتَا",
+     "gloss": "both become prohibited",
+     "irab": "Jawāb al-sharṭ, past; tāʾ marks the feminine; alif is fāʿil.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "to",
+     "irab": "Ḥarf jarr, mutaʿalliq bi- حَرُمَتَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الزَّوْجِ",
+     "gloss": "the husband",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If he has not consummated the marriage with the grown woman, she has no dower, while the small girl is due half the dower, and the husband claims it back from the grown woman if she deliberately intended by it to spoil the marriage.",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "then if",
+     "irab": "Fāʾ is ḥarf ʿaṭf (tafṣīl); إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "it is that",
+     "irab": "Fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; ism kāna is suppressed هُوَ (the husband).",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَدْخُلْ",
+     "gloss": "he consummated",
+     "irab": "Fiʿl al-sharṭ, muḍāriʿ majzūm by sukūn; fāʿil suppressed هُوَ; the clause is khabar of كَانَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بِالْكَبِيرَةِ",
+     "gloss": "with the woman",
+     "irab": "Bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يَدْخُلْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فَلَا",
+     "gloss": "then no",
+     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); لَا is nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "مَهْرَ",
+     "gloss": "dower",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "لَهَا",
+     "gloss": "for her",
+     "irab": "Lām is ḥarf jarr; هَا is majrūr in position; mutaʿalliq bi- the suppressed khabar of لَا (كَائِنٌ).",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَلِلصَّغِيرَةِ",
+     "gloss": "and for the girl",
+     "irab": "Wāw is ḥarf ʿaṭf; lām is ḥarf jarr; the noun is majrūr by kasra, mutaʿalliq bi- a suppressed fronted khabar.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "نِصْفُ",
+     "gloss": "half",
+     "irab": "Delayed mubtadaʾ, marfūʿ by ḍamma, muḍāf; its clause is maʿṭūf on the clause of لَا مَهْرَ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْمَهْرِ",
+     "gloss": "the dower",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَيَرْجِعُ",
+     "gloss": "and claims back",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding clause; يَرْجِعُ is muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ (the half dower) is majrūr in position; mutaʿalliq bi- يَرْجِعُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الزَّوْجُ",
+     "gloss": "the husband",
+     "irab": "Fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "from",
+     "irab": "Ḥarf jarr, mutaʿalliq bi- يَرْجِعُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْكَبِيرَةِ",
+     "gloss": "the grown woman",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِنْ",
+     "gloss": "if",
+     "irab": "Ḥarf sharṭ jāzim; jawāb al-sharṭ is understood from what precedes.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she",
+     "irab": "Fiʿl nāqiṣ, fiʿl al-sharṭ; tāʾ marks the feminine; ism kāna is suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "تَعَمَّدَتْ",
+     "gloss": "deliberately intended",
+     "irab": "Past; fāʿil is suppressed هِيَ; the clause is khabar of كَانَتْ.",
+     "punct": false
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "by it",
+     "irab": "Bāʾ is ḥarf jarr; hāʾ (the suckling) is majrūr in position; mutaʿalliq bi- تَعَمَّدَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْفَسَادَ",
+     "gloss": "to spoil the marriage",
+     "irab": "Mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "But if she did not do so deliberately, she owes nothing.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "but if",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "Ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَتَعَمَّدْ",
+     "gloss": "did intend",
+     "irab": "Fiʿl al-sharṭ, muḍāriʿ majzūm by sukūn; fāʿil suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فَلَا",
+     "gloss": "then no",
+     "irab": "Fāʾ is ḥarf jazāʾ (rābiṭa); لَا is nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "شَيْءَ",
+     "gloss": "thing",
+     "irab": "Ism lā, mabnī ʿalā al-fatḥ in the position of naṣb; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "upon her",
+     "irab": "عَلَى is ḥarf jarr; هَا is majrūr in position; mutaʿalliq bi- the suppressed khabar of لَا (كَائِنٌ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The testimony of women on their own is not accepted regarding suckling; it is established only by the testimony of two men, or of one man and two women.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; لَا is nāfiya.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تُقْبَلُ",
+     "gloss": "is accepted",
+     "irab": "Fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "regarding",
+     "irab": "Ḥarf jarr, mutaʿalliq bi- تُقْبَلُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّضَاعِ",
+     "gloss": "suckling",
+     "irab": "Majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "شَهَادَةُ",
+     "gloss": "the testimony",
+     "irab": "Nāʾib al-fāʿil, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "النِّسَاءِ",
+     "gloss": "of women",
+     "irab": "Muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "مُنْفَرِدَاتٍ",
+     "gloss": "on their own",
+     "irab": "Ḥāl of النِّسَاءِ (ṣāḥib al-ḥāl), manṣūb by kasra (sound feminine plural).",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "وَإِنَّمَا",
+     "gloss": "and only",
+     "irab": "Wāw is ḥarf ʿaṭf joining to the preceding; إِنَّمَا is kāffa wa-makfūfa, ḥarf ḥaṣr.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "يَثْبُتُ",
+     "gloss": "it is established",
+     "irab": "Muḍāriʿ marfūʿ by ḍamma; fāʿil is suppressed هُوَ (suckling).",
+     "punct": false
+    },
+    {
+     "ar": "بِشَهَادَةِ",
+     "gloss": "by the testimony",
+     "irab": "Bāʾ is ḥarf jarr; شَهَادَةِ is majrūr by kasra, muḍāf; mutaʿalliq bi- يَثْبُتُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "رَجُلَيْنِ",
+     "gloss": "of two men",
+     "irab": "Muḍāf ilayhi, majrūr by yāʾ (dual).",
+     "punct": false
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "Ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "رَجُلٍ",
+     "gloss": "one man",
+     "irab": "Maʿṭūf on the word رَجُلَيْنِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "وَامْرَأَتَيْنِ",
+     "gloss": "and two women",
+     "irab": "Wāw is ḥarf ʿaṭf; امْرَأَتَيْنِ is maʿṭūf on the word رَجُلٍ, majrūr by yāʾ (dual).",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

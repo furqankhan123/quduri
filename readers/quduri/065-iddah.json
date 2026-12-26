@@ -1,0 +1,2877 @@
+{
+ "version": 1,
+ "title": "بَابُ الْعِدَّةِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "When a man divorces his wife with an irrevocable or a revocable divorce (ṭalāq), or separation occurs between them without divorce (ṭalāq), and she is a free woman who menstruates, then her waiting period (ʿiddah) is three qurūʾ; and the qurūʾ are menstruations.",
+   "words": [
+    {
+     "ar": "إِذَا",
+     "gloss": "when",
+     "irab": "ḥarf sharṭ (ghayr jāzim), mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "طَلَّقَ",
+     "gloss": "divorces",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الرَّجُلُ",
+     "gloss": "the man",
+     "irab": "fāʿil of طَلَّقَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "امْرَأَتَهُ",
+     "gloss": "his wife",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa; muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "طَلَاقًا",
+     "gloss": "a divorce",
+     "irab": "mafʿūl muṭlaq of طَلَّقَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول مطلق"
+    },
+    {
+     "ar": "بَائِنًا",
+     "gloss": "irrevocable",
+     "irab": "naʿt of the word طَلَاقًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "رَجْعِيًّا",
+     "gloss": "revocable",
+     "irab": "maʿṭūf on the word بَائِنًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf joining clauses.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَقَعَتِ",
+     "gloss": "occurs",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ, maʿṭūf on the clause of طَلَّقَ; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْفُرْقَةُ",
+     "gloss": "separation",
+     "irab": "fāʿil of وَقَعَتْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "بَيْنَهُمَا",
+     "gloss": "between them",
+     "irab": "ẓarf makān (mafʿūl fīhi), manṣūb, mutaʿalliq bi- وَقَعَتْ; muḍāf; هُمَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "بِغَيْرِ",
+     "gloss": "without",
+     "irab": "bāʾ is ḥarf jarr; غَيْرِ is majrūr by kasra, muḍāf; mutaʿalliq bi- وَقَعَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "طَلَاقٍ",
+     "gloss": "divorce",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَهِيَ",
+     "gloss": "while she",
+     "irab": "wāw is wāw al-ḥāl; هِيَ is mubtadaʾ in the position of rafʿ. Ṣāḥib al-ḥāl is امْرَأَتَهُ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "حُرَّةٌ",
+     "gloss": "a free woman",
+     "irab": "khabar, marfūʿ by ḍamma; the whole clause is ḥāl.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "مِمَّنْ",
+     "gloss": "of those who",
+     "irab": "مِنْ is ḥarf jarr; مَنْ is ism mawṣūl, majrūr in position; the phrase is a second khabar of هِيَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَحِيضُ",
+     "gloss": "menstruate",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; fāʿil is هِيَ, referring to مَنْ; the clause is ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عِدَّةُ is mubtadaʾ marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "ثَلَاثَةُ",
+     "gloss": "three",
+     "irab": "khabar, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "أَقْرَاءٍ",
+     "gloss": "qurūʾ",
+     "irab": "muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَالْأَقْرَاءُ",
+     "gloss": "and the qurūʾ",
+     "irab": "wāw is ḥarf istiʾnāf for an explanatory clause; الْأَقْرَاءُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "alt": "The wāw may be taken as ḥarf ʿaṭf.",
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "الْحِيَضُ",
+     "gloss": "menstruations",
+     "irab": "khabar, marfūʿ by ḍamma; plural of حَيْضَة.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she does not menstruate because of young or old age, then her waiting period (ʿiddah) is three months.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "fiʿl nāqiṣ, māḍī, fiʿl al-sharṭ in the position of jazm; its ism is a suppressed هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "ḥarf nafy (lā al-nāfiya).",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَحِيضُ",
+     "gloss": "menstruates",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; fāʿil هِيَ; the clause is khabar of كَانَتْ.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "because of",
+     "irab": "ḥarf jarr (sababiyya).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "صِغَرٍ",
+     "gloss": "young age",
+     "irab": "majrūr by kasra; the phrase is mutaʿalliq bi- لَا تَحِيضُ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كِبَرٍ",
+     "gloss": "old age",
+     "irab": "maʿṭūf on the word صِغَرٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "ثَلَاثَةُ",
+     "gloss": "three",
+     "irab": "khabar, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "أَشْهُرٍ",
+     "gloss": "months",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she is pregnant, then her waiting period (ʿiddah) is until she delivers her child.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ in the position of jazm; its ism is هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "حَامِلًا",
+     "gloss": "pregnant",
+     "irab": "khabar of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَضَعَ",
+     "gloss": "she delivers",
+     "irab": "fiʿl muḍāriʿ manṣūb by fatḥa; fāʿil هِيَ. The maṣdar muʾawwal is khabar of عِدَّتُهَا.",
+     "punct": false
+    },
+    {
+     "ar": "حَمْلَهَا",
+     "gloss": "her child",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she is a slave-woman, then her waiting period (ʿiddah) is two menstruations.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ in the position of jazm; its ism is هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَمَةً",
+     "gloss": "a slave-woman",
+     "irab": "khabar of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "حَيْضَتَانِ",
+     "gloss": "two menstruations",
+     "irab": "khabar, marfūʿ by alif (dual).",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she does not menstruate, then her waiting period (ʿiddah) is a month and a half.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ in the position of jazm; its ism is هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَحِيضُ",
+     "gloss": "menstruates",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; fāʿil هِيَ; the clause is khabar of كَانَتْ.",
+     "punct": false
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "شَهْرٌ",
+     "gloss": "a month",
+     "irab": "khabar, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "وَنِصْفٌ",
+     "gloss": "and a half",
+     "irab": "wāw is ḥarf ʿaṭf; نِصْفٌ is maʿṭūf on the word شَهْرٌ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a man dies leaving his free wife, her waiting period (ʿiddah) is four months and ten days.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "مَاتَ",
+     "gloss": "dies",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الرَّجُلُ",
+     "gloss": "the man",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَنِ",
+     "gloss": "leaving",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "امْرَأَتِهِ",
+     "gloss": "his wife",
+     "irab": "majrūr by kasra, mutaʿalliq bi- مَاتَ; muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْحُرَّةِ",
+     "gloss": "free",
+     "irab": "naʿt of the word امْرَأَتِهِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَرْبَعَةُ",
+     "gloss": "four",
+     "irab": "khabar, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "أَشْهُرٍ",
+     "gloss": "months",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَعَشْرٌ",
+     "gloss": "and ten days",
+     "irab": "wāw is ḥarf ʿaṭf; عَشْرٌ is maʿṭūf on the word أَرْبَعَةُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she is a slave-woman, then her waiting period (ʿiddah) is two months and five days.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ in the position of jazm; its ism is هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَمَةً",
+     "gloss": "a slave-woman",
+     "irab": "khabar of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "شَهْرَانِ",
+     "gloss": "two months",
+     "irab": "khabar, marfūʿ by alif (dual).",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "وَخَمْسَةُ",
+     "gloss": "and five",
+     "irab": "wāw is ḥarf ʿaṭf; خَمْسَةُ is maʿṭūf on the word شَهْرَانِ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "أَيَّامٍ",
+     "gloss": "days",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she is pregnant, then her waiting period (ʿiddah) is until she delivers her child.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ in the position of jazm; its ism is هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "حَامِلًا",
+     "gloss": "pregnant",
+     "irab": "khabar of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَضَعَ",
+     "gloss": "she delivers",
+     "irab": "fiʿl muḍāriʿ manṣūb by fatḥa; fāʿil هِيَ. The maṣdar muʾawwal is khabar of عِدَّتُهَا.",
+     "punct": false
+    },
+    {
+     "ar": "حَمْلَهَا",
+     "gloss": "her child",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a woman divorced during [her husband's] illness inherits, her waiting period (ʿiddah) is the longer of the two terms.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "وَرِثَتِ",
+     "gloss": "inherits",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمُطَلَّقَةُ",
+     "gloss": "the divorced woman",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "during",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمَرَضِ",
+     "gloss": "the illness",
+     "irab": "majrūr by kasra; mutaʿalliq bi- الْمُطَلَّقَةُ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَبْعَدُ",
+     "gloss": "the longer of",
+     "irab": "khabar, marfūʿ by ḍamma; ism tafḍīl, muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "الْأَجَلَيْنِ",
+     "gloss": "the two terms",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ (dual).",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the slave-woman is set free during her waiting period (ʿiddah) from a revocable (rajʿī) divorce (ṭalāq), her waiting period (ʿiddah) changes to the waiting period (ʿiddah) of free women.",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "so if",
+     "irab": "fāʾ is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "أُعْتِقَتِ",
+     "gloss": "is set free",
+     "irab": "fiʿl majhūl, māḍī, fiʿl al-sharṭ in the position of jazm; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْأَمَةُ",
+     "gloss": "the slave-woman",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "during",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِدَّتِهَا",
+     "gloss": "her waiting period",
+     "irab": "majrūr by kasra, mutaʿalliq bi- أُعْتِقَتْ; muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "طَلَاقٍ",
+     "gloss": "a divorce",
+     "irab": "majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl of عِدَّتِهَا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "رَجْعِيٍّ",
+     "gloss": "revocable",
+     "irab": "naʿt of the word طَلَاقٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "انْتَقَلَتْ",
+     "gloss": "changes",
+     "irab": "fiʿl māḍī, jawāb al-sharṭ in the position of jazm; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "عِدَّتُهَا",
+     "gloss": "her waiting period",
+     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِدَّةِ",
+     "gloss": "the waiting period of",
+     "irab": "majrūr by kasra, mutaʿalliq bi- انْتَقَلَتْ; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْحَرَائِرِ",
+     "gloss": "free women",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she is set free while irrevocably divorced or widowed, her waiting period (ʿiddah) does not change.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "أُعْتِقَتْ",
+     "gloss": "she is set free",
+     "irab": "fiʿl majhūl, fiʿl al-sharṭ in the position of jazm; nāʾib al-fāʿil is هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "وَهِيَ",
+     "gloss": "while she",
+     "irab": "wāw al-ḥāl; هِيَ is mubtadaʾ; ṣāḥib al-ḥāl is the pronoun in أُعْتِقَتْ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "مَبْتُوتَةٌ",
+     "gloss": "irrevocably divorced",
+     "irab": "khabar, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مُتَوَفًّى",
+     "gloss": "one whose [husband] died",
+     "irab": "maʿṭūf on the word مَبْتُوتَةٌ, marfūʿ by ḍamma muqaddara on the alif; ism mafʿūl.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "عَنْهَا",
+     "gloss": "leaving her",
+     "irab": "عَنْ is ḥarf jarr; هَا is majrūr in position; mutaʿalliq bi- مُتَوَفًّى.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "زَوْجُهَا",
+     "gloss": "her husband",
+     "irab": "nāʾib al-fāʿil of مُتَوَفًّى, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَنْتَقِلْ",
+     "gloss": "change",
+     "irab": "fiʿl muḍāriʿ majzūm by sukūn; jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "عِدَّتُهَا",
+     "gloss": "her waiting period",
+     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If she was past menstruating and so observed her waiting period (ʿiddah) by months, and then saw blood, what had passed of her waiting period (ʿiddah) is nullified, and she must begin the waiting period (ʿiddah) anew by menstruations.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she was",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ in the position of jazm; its ism is هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "آيِسَةً",
+     "gloss": "past menstruating",
+     "irab": "khabar of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَاعْتَدَّتْ",
+     "gloss": "and observed ʿiddah",
+     "irab": "fāʾ is ḥarf ʿaṭf; the verb is fiʿl al-sharṭ, maʿṭūf on كَانَتْ; fāʿil هِيَ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِالشُّهُورِ",
+     "gloss": "by months",
+     "irab": "bāʾ is ḥarf jarr; الشُّهُورِ is majrūr by kasra, mutaʿalliq bi- اعْتَدَّتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "ثُمَّ",
+     "gloss": "then",
+     "irab": "ḥarf ʿaṭf for sequence with delay.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "رَأَتِ",
+     "gloss": "saw",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ, maʿṭūf on the clause of اعْتَدَّتْ; fāʿil هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الدَّمَ",
+     "gloss": "blood",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "انْتَقَضَ",
+     "gloss": "is nullified",
+     "irab": "fiʿl māḍī, jawāb al-sharṭ in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "مَا",
+     "gloss": "what",
+     "irab": "ism mawṣūl, fāʿil of انْتَقَضَ, in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "مَضَى",
+     "gloss": "had passed",
+     "irab": "fiʿl māḍī on fatḥa muqaddara; fāʿil هُوَ, referring to مَا; the clause is ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "of",
+     "irab": "ḥarf jarr (bayāniyya).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِدَّتِهَا",
+     "gloss": "her waiting period",
+     "irab": "majrūr by kasra, mutaʿalliq bi- a suppressed ḥāl of مَا; muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَكَانَ",
+     "gloss": "and it is",
+     "irab": "wāw is ḥarf ʿaṭf; كَانَ is fiʿl nāqiṣ, maʿṭūf on the jawāb انْتَقَضَ.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "upon her",
+     "irab": "عَلَى is ḥarf jarr; هَا is majrūr; the phrase is the advanced khabar of كَانَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَسْتَأْنِفَ",
+     "gloss": "she begin anew",
+     "irab": "fiʿl muḍāriʿ manṣūb by fatḥa; fāʿil هِيَ; the maṣdar muʾawwal is the delayed ism of كَانَ.",
+     "punct": false
+    },
+    {
+     "ar": "الْعِدَّةَ",
+     "gloss": "the waiting period",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "بِالْحِيَضِ",
+     "gloss": "by menstruations",
+     "irab": "bāʾ is ḥarf jarr; الْحِيَضِ is majrūr by kasra, mutaʿalliq bi- تَسْتَأْنِفَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The woman married by an invalid (fāsid) marriage (nikāḥ) and the woman had intercourse with through a doubt (shubha) have menstruations as their waiting period (ʿiddah), both in separation and in death.",
+   "words": [
+    {
+     "ar": "وَالْمَنْكُوحَةُ",
+     "gloss": "and the woman married",
+     "irab": "wāw is ḥarf istiʾnāf or ʿaṭf; here ḥarf ʿaṭf; the noun is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف استئناف"
+    },
+    {
+     "ar": "نِكَاحًا",
+     "gloss": "by a marriage",
+     "irab": "mafʿūl muṭlaq of الْمَنْكُوحَةُ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول مطلق"
+    },
+    {
+     "ar": "فَاسِدًا",
+     "gloss": "invalid",
+     "irab": "naʿt of the word نِكَاحًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَالْمَوْطُوءَةُ",
+     "gloss": "and the woman had intercourse with",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْمَنْكُوحَةُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِشُبْهَةٍ",
+     "gloss": "through a doubt",
+     "irab": "bāʾ is ḥarf jarr; شُبْهَةٍ is majrūr by kasra, mutaʿalliq bi- الْمَوْطُوءَةُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِدَّتُهَا",
+     "gloss": "her waiting period",
+     "irab": "second mubtadaʾ, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْحِيَضُ",
+     "gloss": "menstruations",
+     "irab": "khabar of عِدَّتُهَا, marfūʿ by ḍamma; the clause is khabar of الْمَنْكُوحَةُ.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْفُرْقَةِ",
+     "gloss": "separation",
+     "irab": "majrūr by kasra, mutaʿalliq bi- a suppressed ḥāl of the waiting period.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَالْمَوْتِ",
+     "gloss": "and death",
+     "irab": "wāw is ḥarf ʿaṭf; الْمَوْتِ is maʿṭūf on the word الْفُرْقَةِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When the master of an umm walad (slave-woman who bore her master's child) dies leaving her, or sets her free, her waiting period (ʿiddah) is three menstruations.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "مَاتَ",
+     "gloss": "dies",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مَوْلَى",
+     "gloss": "the master of",
+     "irab": "fāʿil, marfūʿ by ḍamma muqaddara; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "أُمِّ",
+     "gloss": "the mother of",
+     "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْوَلَدِ",
+     "gloss": "the child",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "عَنْهَا",
+     "gloss": "leaving her",
+     "irab": "عَنْ is ḥarf jarr; هَا is majrūr; mutaʿalliq bi- مَاتَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَعْتَقَهَا",
+     "gloss": "sets her free",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ, maʿṭūf on the clause of مَاتَ; fāʿil هُوَ (the master); هَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "ثَلَاثُ",
+     "gloss": "three",
+     "irab": "khabar, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "حِيَضٍ",
+     "gloss": "menstruations",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a minor dies leaving his wife while she is pregnant, her waiting period (ʿiddah) is until she delivers her child.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "مَاتَ",
+     "gloss": "dies",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الصَّغِيرُ",
+     "gloss": "the minor",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَنِ",
+     "gloss": "leaving",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "امْرَأَتِهِ",
+     "gloss": "his wife",
+     "irab": "majrūr by kasra, mutaʿalliq bi- مَاتَ; muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَبِهَا",
+     "gloss": "while in her",
+     "irab": "wāw al-ḥāl; bāʾ is ḥarf jarr, هَا majrūr; the phrase is the advanced khabar.",
+     "punct": false,
+     "sentenceRole": "حرف الحال"
+    },
+    {
+     "ar": "حَبَلٌ",
+     "gloss": "a pregnancy",
+     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is ḥāl of امْرَأَتِهِ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَضَعَ",
+     "gloss": "she delivers",
+     "irab": "fiʿl muḍāriʿ manṣūb by fatḥa; fāʿil هِيَ; the maṣdar muʾawwal is khabar of عِدَّتُهَا.",
+     "punct": false
+    },
+    {
+     "ar": "حَمْلَهَا",
+     "gloss": "her child",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the pregnancy arises after the death, her waiting period (ʿiddah) is four months and ten days.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "حَدَثَ",
+     "gloss": "arises",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْحَبَلُ",
+     "gloss": "the pregnancy",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "بَعْدَ",
+     "gloss": "after",
+     "irab": "ẓarf zamān, manṣūb by fatḥa, mutaʿalliq bi- حَدَثَ; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الْمَوْتِ",
+     "gloss": "the death",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَعِدَّتُهَا",
+     "gloss": "then her waiting period",
+     "irab": "fāʾ is ḥarf jazāʾ; عِدَّةُ is mubtadaʾ, muḍāf; هَا is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَرْبَعَةُ",
+     "gloss": "four",
+     "irab": "khabar, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "أَشْهُرٍ",
+     "gloss": "months",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَعَشْرٌ",
+     "gloss": "and ten days",
+     "irab": "wāw is ḥarf ʿaṭf; عَشْرٌ is maʿṭūf on the word أَرْبَعَةُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a man divorces his wife during menstruation, she does not count the menstruation in which the divorce (ṭalāq) occurred.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "طَلَّقَ",
+     "gloss": "divorces",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الرَّجُلُ",
+     "gloss": "the man",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "امْرَأَتَهُ",
+     "gloss": "his wife",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "during",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "حَالِ",
+     "gloss": "the state of",
+     "irab": "majrūr by kasra, mutaʿalliq bi- طَلَّقَ; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْحَيْضِ",
+     "gloss": "menstruation",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَعْتَدَّ",
+     "gloss": "she counts in ʿiddah",
+     "irab": "fiʿl muḍāriʿ majzūm by لَمْ, its sign a sukūn muqaddar on the doubled dāl; the visible fatḥa is only to avoid two sukūns. Fāʿil is هِيَ; jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِالْحَيْضَةِ",
+     "gloss": "the menstruation",
+     "irab": "bāʾ is ḥarf jarr; الْحَيْضَةِ is majrūr by kasra, mutaʿalliq bi- تَعْتَدَّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الَّتِي",
+     "gloss": "which",
+     "irab": "ism mawṣūl, naʿt of the word الْحَيْضَةِ, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "وَقَعَ",
+     "gloss": "occurred",
+     "irab": "fiʿl māḍī mabnī ʿalā al-fatḥ; the clause is ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "فِيهَا",
+     "gloss": "in it",
+     "irab": "فِي is ḥarf jarr; هَا is majrūr, the ʿāʾid; mutaʿalliq bi- وَقَعَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الطَّلَاقُ",
+     "gloss": "the divorce",
+     "irab": "fāʿil of وَقَعَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When a woman observing the waiting period (ʿiddah) is had intercourse with through a doubt (shubha), she owes another waiting period (ʿiddah), and the two waiting periods (ʿiddah) overlap, so that whatever she sees of menstruation is counted towards both of them together.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "وُطِئَتِ",
+     "gloss": "is had intercourse with",
+     "irab": "fiʿl majhūl, māḍī, fiʿl al-sharṭ; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمُعْتَدَّةُ",
+     "gloss": "the woman in ʿiddah",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "بِشُبْهَةٍ",
+     "gloss": "through a doubt",
+     "irab": "bāʾ is ḥarf jarr; شُبْهَةٍ is majrūr by kasra, mutaʿalliq bi- وُطِئَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فَعَلَيْهَا",
+     "gloss": "then upon her",
+     "irab": "fāʾ is ḥarf jazāʾ; عَلَى is ḥarf jarr, هَا majrūr; the phrase is the advanced khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِدَّةٌ",
+     "gloss": "a waiting period",
+     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أُخْرَى",
+     "gloss": "another",
+     "irab": "naʿt of عِدَّةٌ, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَتَدَاخَلَتِ",
+     "gloss": "and overlap",
+     "irab": "wāw is ḥarf ʿaṭf; the verb is jawāb al-sharṭ, maʿṭūf on the clause of عَلَيْهَا عِدَّةٌ; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْعِدَّتَانِ",
+     "gloss": "the two waiting periods",
+     "irab": "fāʿil, marfūʿ by alif (dual).",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَيَكُونُ",
+     "gloss": "so is",
+     "irab": "fāʾ is ḥarf ʿaṭf; يَكُونُ is fiʿl nāqiṣ, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "مَا",
+     "gloss": "whatever",
+     "irab": "ism mawṣūl, ism of يَكُونُ, in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "تَرَاهُ",
+     "gloss": "she sees",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma muqaddara; fāʿil هِيَ; the hāʾ is mafʿūl bihi, the ʿāʾid; the clause is ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "of",
+     "irab": "ḥarf jarr (bayāniyya).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْحَيْضِ",
+     "gloss": "menstruation",
+     "irab": "majrūr by kasra, mutaʿalliq bi- a suppressed ḥāl of مَا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مُحْتَسَبًا",
+     "gloss": "counted",
+     "irab": "khabar of يَكُونُ, manṣūb by fatḥa; ism mafʿūl.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "with it",
+     "irab": "bāʾ is ḥarf jarr; the hāʾ is majrūr, in the position of nāʾib al-fāʿil of مُحْتَسَبًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِنْهُمَا",
+     "gloss": "for both",
+     "irab": "مِنْ is ḥarf jarr; هُمَا is majrūr; mutaʿalliq bi- مُحْتَسَبًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "جَمِيعًا",
+     "gloss": "together",
+     "irab": "ḥāl, manṣūb by fatḥa; ṣāḥib al-ḥāl is هُمَا.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the first waiting period (ʿiddah) ends and the second is not yet complete, she must complete the second waiting period (ʿiddah).",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "انْقَضَتِ",
+     "gloss": "ends",
+     "irab": "fiʿl māḍī, fiʿl al-sharṭ; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْعِدَّةُ",
+     "gloss": "the waiting period",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الْأُولَى",
+     "gloss": "first",
+     "irab": "naʿt of الْعِدَّةُ, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَلَمْ",
+     "gloss": "and not",
+     "irab": "wāw al-ḥāl; لَمْ is ḥarf nafy and jazm.",
+     "punct": false,
+     "alt": "The wāw may be ḥarf ʿaṭf on the clause of انْقَضَتْ.",
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَكْمُلِ",
+     "gloss": "is complete",
+     "irab": "fiʿl muḍāriʿ majzūm by sukūn (kasra for juncture); the clause is ḥāl of الْعِدَّةُ.",
+     "punct": false
+    },
+    {
+     "ar": "الثَّانِيَةُ",
+     "gloss": "the second",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَإِنَّ",
+     "gloss": "then indeed",
+     "irab": "fāʾ is ḥarf jazāʾ; إِنَّ is ḥarf tawkīd and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "upon her",
+     "irab": "عَلَى is ḥarf jarr, هَا majrūr; the phrase is the advanced khabar of إِنَّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَمَامَ",
+     "gloss": "completion of",
+     "irab": "delayed ism of إِنَّ, manṣūb by fatḥa, muḍāf; the clause is jawāb al-sharṭ.",
+     "punct": false
+    },
+    {
+     "ar": "الْعِدَّةِ",
+     "gloss": "the waiting period",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "الثَّانِيَةِ",
+     "gloss": "second",
+     "irab": "naʿt of الْعِدَّةِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The waiting period (ʿiddah) in divorce (ṭalāq) begins immediately after the divorce (ṭalāq), and in death immediately after the death.",
+   "words": [
+    {
+     "ar": "وَابْتِدَاءُ",
+     "gloss": "and the start of",
+     "irab": "wāw is ḥarf ʿaṭf; ابْتِدَاءُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْعِدَّةِ",
+     "gloss": "the waiting period",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الطَّلَاقِ",
+     "gloss": "divorce",
+     "irab": "majrūr by kasra, mutaʿalliq bi- a suppressed ḥāl of الْعِدَّةِ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "عَقِيبَ",
+     "gloss": "right after",
+     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the suppressed khabar كَائِنٌ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الطَّلَاقِ",
+     "gloss": "the divorce",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَفِي",
+     "gloss": "and in",
+     "irab": "wāw is ḥarf ʿaṭf; فِي is ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْوَفَاةِ",
+     "gloss": "death",
+     "irab": "majrūr by kasra; maʿṭūf on the phrase فِي الطَّلَاقِ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "عَقِيبَ",
+     "gloss": "right after",
+     "irab": "ẓarf zamān, manṣūb, muḍāf; maʿṭūf on the word عَقِيبَ before it.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الْوَفَاةِ",
+     "gloss": "the death",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "So if she does not learn of the divorce (ṭalāq) or the death until the duration of the waiting period (ʿiddah) has passed, her waiting period (ʿiddah) has ended.",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "so if",
+     "irab": "fāʾ is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَعْلَمْ",
+     "gloss": "she learns",
+     "irab": "fiʿl muḍāriʿ majzūm by sukūn, fiʿl al-sharṭ; fāʿil هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بِالطَّلَاقِ",
+     "gloss": "of the divorce",
+     "irab": "bāʾ is ḥarf jarr; الطَّلَاقِ is majrūr by kasra, mutaʿalliq bi- تَعْلَمْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَوِ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْوَفَاةِ",
+     "gloss": "the death",
+     "irab": "maʿṭūf on the word الطَّلَاقِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "حَتَّى",
+     "gloss": "until",
+     "irab": "ḥarf ghāya; before a past verb it is ibtidāʾiyya.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مَضَتْ",
+     "gloss": "has passed",
+     "irab": "fiʿl māḍī on the fatḥa of the deleted alif; the tāʾ marks the feminine.",
+     "punct": false
+    },
+    {
+     "ar": "مُدَّةُ",
+     "gloss": "duration of",
+     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الْعِدَّةِ",
+     "gloss": "the waiting period",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَقَدِ",
+     "gloss": "then already",
+     "irab": "fāʾ is ḥarf jazāʾ; قَدْ is ḥarf taḥqīq.",
+     "punct": false,
+     "sentenceRole": "حرف تحقيق"
+    },
+    {
+     "ar": "انْقَضَتْ",
+     "gloss": "has ended",
+     "irab": "fiʿl māḍī, jawāb al-sharṭ in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "عِدَّتُهَا",
+     "gloss": "her waiting period",
+     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The waiting period (ʿiddah) in an invalid (fāsid) marriage (nikāḥ) is immediately after the two are separated, or after the man who had intercourse resolves to give up intercourse with her.",
+   "words": [
+    {
+     "ar": "وَالْعِدَّةُ",
+     "gloss": "and the waiting period",
+     "irab": "wāw is ḥarf ʿaṭf; الْعِدَّةُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "النِّكَاحِ",
+     "gloss": "marriage",
+     "irab": "majrūr by kasra, mutaʿalliq bi- a suppressed ḥāl of الْعِدَّةُ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْفَاسِدِ",
+     "gloss": "invalid",
+     "irab": "naʿt of النِّكَاحِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "عَقِيبَ",
+     "gloss": "right after",
+     "irab": "ẓarf zamān, manṣūb, muḍāf; mutaʿalliq bi- the suppressed khabar كَائِنَةٌ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "التَّفْرِيقِ",
+     "gloss": "the separating",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "بَيْنَهُمَا",
+     "gloss": "between them",
+     "irab": "ẓarf makān, manṣūb, mutaʿalliq bi- التَّفْرِيقِ; muḍāf; هُمَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "عَزْمِ",
+     "gloss": "the resolve of",
+     "irab": "maʿṭūf on the word التَّفْرِيقِ, majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "الْوَاطِئِ",
+     "gloss": "the man who had intercourse",
+     "irab": "muḍāf ilayhi, majrūr by kasra; fāʿil in meaning.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "upon",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَرْكِ",
+     "gloss": "giving up",
+     "irab": "majrūr by kasra, mutaʿalliq bi- عَزْمِ; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَطْئِهَا",
+     "gloss": "intercourse with her",
+     "irab": "muḍāf ilayhi, majrūr by kasra, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The irrevocably divorced woman and the widow, if she is an adult Muslim, must observe mourning (iḥdād), which is giving up perfume, adornment, oil and kohl, except for an excuse.",
+   "words": [
+    {
+     "ar": "وَعَلَى",
+     "gloss": "and upon",
+     "irab": "wāw is ḥarf ʿaṭf; عَلَى is ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمَبْتُوتَةِ",
+     "gloss": "the irrevocably divorced woman",
+     "irab": "majrūr by kasra; the phrase is the advanced khabar of الْإِحْدَادُ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَالْمُتَوَفَّى",
+     "gloss": "and the one whose [husband] died",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْمَبْتُوتَةِ, majrūr by kasra muqaddara.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "عَنْهَا",
+     "gloss": "leaving her",
+     "irab": "عَنْ is ḥarf jarr, هَا majrūr; mutaʿalliq bi- الْمُتَوَفَّى.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "زَوْجُهَا",
+     "gloss": "her husband",
+     "irab": "nāʾib al-fāʿil of الْمُتَوَفَّى, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "-",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "if",
+     "irab": "ḥarf sharṭ ghayr jāzim; its jawāb is suppressed, indicated by the main sentence.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "she is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ; its ism is هِيَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بَالِغَةً",
+     "gloss": "adult",
+     "irab": "khabar of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "مُسْلِمَةً",
+     "gloss": "Muslim",
+     "irab": "second khabar of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "-",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "الْإِحْدَادُ",
+     "gloss": "mourning",
+     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "وَهُوَ",
+     "gloss": "and it",
+     "irab": "wāw is ḥarf istiʾnāf for explanation; هُوَ is mubtadaʾ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "تَرْكُ",
+     "gloss": "giving up",
+     "irab": "khabar, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "الطِّيبِ",
+     "gloss": "perfume",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَالزِّينَةِ",
+     "gloss": "and adornment",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الطِّيبِ, majrūr.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَالدُّهْنِ",
+     "gloss": "and oil",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الطِّيبِ, majrūr.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَالْكُحْلِ",
+     "gloss": "and kohl",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الطِّيبِ, majrūr.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "إِلَّا",
+     "gloss": "except",
+     "irab": "ḥarf istithnāʾ.",
+     "punct": false,
+     "sentenceRole": "حرف الاستثناء"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "for",
+     "irab": "ḥarf jarr (sababiyya).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عُذْرٍ",
+     "gloss": "an excuse",
+     "irab": "majrūr by kasra; mustathnā from the general circumstances, mutaʿalliq bi- تَرْكُ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "She does not dye herself with henna, nor wear a garment dyed with safflower or with saffron.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَخْتَضِبُ",
+     "gloss": "she dyes herself",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; fāʿil هِيَ.",
+     "punct": false
+    },
+    {
+     "ar": "بِالْحِنَّاءِ",
+     "gloss": "with henna",
+     "irab": "bāʾ is ḥarf jarr; الْحِنَّاءِ is majrūr by kasra, mutaʿalliq bi- تَخْتَضِبُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَلْبَسُ",
+     "gloss": "she wears",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; fāʿil هِيَ; maʿṭūf on the clause of تَخْتَضِبُ.",
+     "punct": false
+    },
+    {
+     "ar": "ثَوْبًا",
+     "gloss": "a garment",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "مَصْبُوغًا",
+     "gloss": "dyed",
+     "irab": "naʿt of ثَوْبًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "بِعُصْفُرٍ",
+     "gloss": "with safflower",
+     "irab": "bāʾ is ḥarf jarr; عُصْفُرٍ is majrūr, mutaʿalliq bi- مَصْبُوغًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "nor",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is zāʾida li-taʾkīd al-nafy.",
+     "punct": false,
+     "sentenceRole": "زائدة"
+    },
+    {
+     "ar": "بِزَعْفَرَانٍ",
+     "gloss": "with saffron",
+     "irab": "bāʾ is ḥarf jarr; زَعْفَرَانٍ is majrūr by kasra, maʿṭūf on the phrase بِعُصْفُرٍ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "There is no mourning (iḥdād) for a non-Muslim woman or a minor girl, but the slave-woman must observe mourning (iḥdād).",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and no",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is lā al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "لا النافية للجنس"
+    },
+    {
+     "ar": "إِحْدَادَ",
+     "gloss": "mourning",
+     "irab": "ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "upon",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "كَافِرَةٍ",
+     "gloss": "a non-Muslim woman",
+     "irab": "majrūr by kasra; the phrase is khabar of لَا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "nor",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is zāʾida li-taʾkīd al-nafy.",
+     "punct": false,
+     "sentenceRole": "زائدة"
+    },
+    {
+     "ar": "صَغِيرَةٍ",
+     "gloss": "a minor girl",
+     "irab": "maʿṭūf on the word كَافِرَةٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "وَعَلَى",
+     "gloss": "and upon",
+     "irab": "wāw is ḥarf ʿaṭf; عَلَى is ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْأَمَةِ",
+     "gloss": "the slave-woman",
+     "irab": "majrūr by kasra; the phrase is the advanced khabar.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْإِحْدَادُ",
+     "gloss": "mourning",
+     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "There is no mourning (iḥdād) in the waiting period (ʿiddah) of an invalid (fāsid) marriage (nikāḥ), nor in the waiting period (ʿiddah) of an umm walad (slave-woman who bore her master's child).",
+   "words": [
+    {
+     "ar": "وَلَيْسَ",
+     "gloss": "and there is not",
+     "irab": "wāw is ḥarf ʿaṭf; لَيْسَ is fiʿl nāqiṣ.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِدَّةِ",
+     "gloss": "the waiting period of",
+     "irab": "majrūr by kasra, muḍāf; the phrase is the advanced khabar of لَيْسَ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "النِّكَاحِ",
+     "gloss": "marriage",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "الْفَاسِدِ",
+     "gloss": "invalid",
+     "irab": "naʿt of النِّكَاحِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "nor",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is zāʾida li-taʾkīd al-nafy.",
+     "punct": false,
+     "sentenceRole": "زائدة"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِدَّةِ",
+     "gloss": "the waiting period of",
+     "irab": "majrūr by kasra, muḍāf; maʿṭūf on the earlier jār-majrūr.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أُمِّ",
+     "gloss": "the mother of",
+     "irab": "muḍāf ilayhi, majrūr by kasra, muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْوَلَدِ",
+     "gloss": "the child",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "إِحْدَادٌ",
+     "gloss": "mourning",
+     "irab": "delayed ism of لَيْسَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم ليس مؤخر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "A woman observing the waiting period (ʿiddah) should not be proposed to, but there is no harm in hinting at a proposal.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَنْبَغِي",
+     "gloss": "it is fitting",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma muqaddara.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تُخْطَبَ",
+     "gloss": "be proposed to",
+     "irab": "fiʿl majhūl, muḍāriʿ manṣūb by fatḥa; the maṣdar muʾawwal is fāʿil of يَنْبَغِي.",
+     "punct": false
+    },
+    {
+     "ar": "الْمُعْتَدَّةُ",
+     "gloss": "the woman in ʿiddah",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "and no",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is lā al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "لا النافية للجنس"
+    },
+    {
+     "ar": "بَأْسَ",
+     "gloss": "harm",
+     "irab": "ism lā, mabnī ʿalā al-fatḥ.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "بِالتَّعْرِيضِ",
+     "gloss": "in hinting",
+     "irab": "bāʾ is ḥarf jarr; التَّعْرِيضِ is majrūr by kasra; the phrase is khabar of لَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "at",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْخِطْبَةِ",
+     "gloss": "a proposal",
+     "irab": "majrūr by kasra, mutaʿalliq bi- التَّعْرِيضِ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "It is not permissible for a woman under a revocable (rajʿī) divorce (ṭalāq) or an irrevocably divorced woman to leave her house, by night or by day.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "لِلْمُطَلَّقَةِ",
+     "gloss": "for the divorced woman",
+     "irab": "lām is ḥarf jarr; the noun is majrūr by kasra, mutaʿalliq bi- يَجُوزُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّجْعِيَّةِ",
+     "gloss": "revocable",
+     "irab": "naʿt of الْمُطَلَّقَةِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَالْمَبْتُوتَةِ",
+     "gloss": "and the irrevocably divorced",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْمُطَلَّقَةِ, majrūr.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْخُرُوجُ",
+     "gloss": "going out",
+     "irab": "fāʿil of يَجُوزُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "بَيْتِهَا",
+     "gloss": "her house",
+     "irab": "majrūr by kasra, mutaʿalliq bi- الْخُرُوجُ; muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "لَيْلًا",
+     "gloss": "by night",
+     "irab": "ẓarf zamān (mafʿūl fīhi), manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "nor",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is zāʾida li-taʾkīd al-nafy.",
+     "punct": false,
+     "sentenceRole": "زائدة"
+    },
+    {
+     "ar": "نَهَارًا",
+     "gloss": "by day",
+     "irab": "maʿṭūf on the word لَيْلًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The widow may go out during the day and part of the night, but she does not spend the night anywhere other than her home.",
+   "words": [
+    {
+     "ar": "وَالْمُتَوَفَّى",
+     "gloss": "and the one whose [husband] died",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is mubtadaʾ, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "عَنْهَا",
+     "gloss": "leaving her",
+     "irab": "عَنْ is ḥarf jarr, هَا majrūr; mutaʿalliq bi- الْمُتَوَفَّى.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "زَوْجُهَا",
+     "gloss": "her husband",
+     "irab": "nāʾib al-fāʿil of الْمُتَوَفَّى, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "تَخْرُجُ",
+     "gloss": "goes out",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; fāʿil هِيَ; the clause is khabar.",
+     "punct": false
+    },
+    {
+     "ar": "نَهَارًا",
+     "gloss": "by day",
+     "irab": "ẓarf zamān, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "وَبَعْضَ",
+     "gloss": "and part of",
+     "irab": "wāw is ḥarf ʿaṭf; بَعْضَ is maʿṭūf on the word نَهَارًا, manṣūb, muḍāf.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "اللَّيْلِ",
+     "gloss": "the night",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "but not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَبِيتُ",
+     "gloss": "spends the night",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; fāʿil هِيَ; maʿṭūf on the clause of تَخْرُجُ.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "غَيْرِ",
+     "gloss": "other than",
+     "irab": "majrūr by kasra, mutaʿalliq bi- تَبِيتُ; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مَنْزِلِهَا",
+     "gloss": "her home",
+     "irab": "muḍāf ilayhi, majrūr by kasra, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "A woman observing the waiting period (ʿiddah) must observe it in the home that was attributed to her as lodging at the time the separation occurred.",
+   "words": [
+    {
+     "ar": "وَعَلَى",
+     "gloss": "and upon",
+     "irab": "wāw is ḥarf ʿaṭf; عَلَى is ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمُعْتَدَّةِ",
+     "gloss": "the woman in ʿiddah",
+     "irab": "majrūr by kasra; the phrase is the advanced khabar.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَعْتَدَّ",
+     "gloss": "she observe ʿiddah",
+     "irab": "fiʿl muḍāriʿ manṣūb by fatḥa; fāʿil هِيَ; the maṣdar muʾawwal is the delayed mubtadaʾ.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمَنْزِلِ",
+     "gloss": "the home",
+     "irab": "majrūr by kasra, mutaʿalliq bi- تَعْتَدَّ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الَّذِي",
+     "gloss": "which",
+     "irab": "ism mawṣūl, naʿt of الْمَنْزِلِ, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "يُضَافُ",
+     "gloss": "is attributed",
+     "irab": "fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma; nāʾib al-fāʿil is هُوَ, the ʿāʾid; the clause is ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "إِلَيْهَا",
+     "gloss": "to her",
+     "irab": "إِلَى is ḥarf jarr, هَا majrūr; mutaʿalliq bi- يُضَافُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "بِالسُّكْنَى",
+     "gloss": "as lodging",
+     "irab": "bāʾ is ḥarf jarr; السُّكْنَى is majrūr by kasra muqaddara, mutaʿalliq bi- يُضَافُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "حَالَ",
+     "gloss": "at the time of",
+     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf; mutaʿalliq bi- يُضَافُ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "وُقُوعِ",
+     "gloss": "the occurring of",
+     "irab": "muḍāf ilayhi, majrūr by kasra, muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْفُرْقَةِ",
+     "gloss": "the separation",
+     "irab": "muḍāf ilayhi, majrūr by kasra; fāʿil in meaning.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If her share of the deceased's house is not enough for her, and the heirs turn her out of their share, she moves.",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "so if",
+     "irab": "fāʾ is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "نَصِيبُهَا",
+     "gloss": "her share",
+     "irab": "ism of كَانَ, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "of",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دَارِ",
+     "gloss": "the house of",
+     "irab": "majrūr by kasra, muḍāf; mutaʿalliq bi- a suppressed ḥāl of نَصِيبُهَا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْمَيِّتِ",
+     "gloss": "the deceased",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَكْفِيهَا",
+     "gloss": "suffices her",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma muqaddara; fāʿil هُوَ; هَا is mafʿūl bihi; the clause is khabar of كَانَ.",
+     "punct": false
+    },
+    {
+     "ar": "وَأَخْرَجَهَا",
+     "gloss": "and turn her out",
+     "irab": "wāw is ḥarf ʿaṭf; the verb is fiʿl al-sharṭ, maʿṭūf on the clause of كَانَ; هَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْوَرَثَةُ",
+     "gloss": "the heirs",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "نَصِيبِهِمْ",
+     "gloss": "their share",
+     "irab": "majrūr by kasra, mutaʿalliq bi- أَخْرَجَهَا; muḍāf; هُمْ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "انْتَقَلَتْ",
+     "gloss": "she moves",
+     "irab": "fiʿl māḍī, jawāb al-sharṭ in the position of jazm; fāʿil هِيَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "It is not permissible for the husband to travel with a woman under a revocable (rajʿī) divorce (ṭalāq).",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is permissible",
+     "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdarī and naṣb.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "يُسَافِرَ",
+     "gloss": "travel",
+     "irab": "fiʿl muḍāriʿ manṣūb by fatḥa; the maṣdar muʾawwal is fāʿil of يَجُوزُ.",
+     "punct": false
+    },
+    {
+     "ar": "الزَّوْجُ",
+     "gloss": "the husband",
+     "irab": "fāʿil of يُسَافِرَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "بِالْمُطَلَّقَةِ",
+     "gloss": "with the divorced woman",
+     "irab": "bāʾ is ḥarf jarr; الْمُطَلَّقَةِ is majrūr by kasra, mutaʿalliq bi- يُسَافِرَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الرَّجْعِيَّةِ",
+     "gloss": "revocable",
+     "irab": "naʿt of الْمُطَلَّقَةِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

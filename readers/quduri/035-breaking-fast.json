@@ -1,0 +1,1342 @@
+{
+ "version": 1,
+ "title": "كِتَابُ الصَّوْمِ: مَا يُفْسِدُ الصَّوْمَ وَمَا لَا يُفْسِدُهُ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "Whoever deliberately has intercourse in either of the two passages, or eats or drinks something taken as nourishment or as medicine, must make up (qaḍāʾ) the fast and offer expiation (kaffārah) like the expiation (kaffārah) for ẓihār.",
+   "words": [
+    {
+     "ar": "وَمَنْ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf istiʾnāf; مَنْ is ism sharṭ jāzim, mabnī ʿalā al-sukūn, in the position of rafʿ, mubtadaʾ; its khabar is the whole conditional (fiʿl al-sharṭ with جَامَعَ through the jawāb ending at الظِّهَارِ).",
+     "punct": false,
+     "sentenceRole": "اسم شرط"
+    },
+    {
+     "ar": "جَامَعَ",
+     "gloss": "has intercourse",
+     "irab": "fiʿl al-sharṭ, past verb mabnī ʿalā al-fatḥ, in the position of jazm; the fāʿil is a suppressed هُوَ referring to مَنْ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَامِدًا",
+     "gloss": "deliberately",
+     "irab": "ḥāl from the suppressed pronoun in the single verb جَامَعَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr; with its majrūr it is mutaʿalliq bi- جَامَعَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَحَدِ",
+     "gloss": "one of",
+     "irab": "ism majrūr by فِي with kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "السَّبِيلَيْنِ",
+     "gloss": "the two passages",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as a dual.",
+     "punct": false
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf for alternatives.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَكَلَ",
+     "gloss": "eats",
+     "irab": "fiʿl al-sharṭ by ʿaṭf on the clause of جَامَعَ; past verb mabnī ʿalā al-fatḥ; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "شَرِبَ",
+     "gloss": "drinks",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the clause of أَكَلَ; past verb mabnī ʿalā al-fatḥ; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مَا",
+     "gloss": "something that",
+     "irab": "ism mawṣūl mabnī ʿalā al-sukūn, in the position of naṣb, mafʿūl bihi contested by أَكَلَ and شَرِبَ.",
+     "punct": false,
+     "alt": "مَا may be nakira mawṣūfa, the following clause being its naʿt.",
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "يُتَغَذَّى",
+     "gloss": "is taken as food",
+     "irab": "fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma muqaddara; the nāʾib al-fāʿil is the jār-majrūr بِهِ; the clause is the ṣila of مَا.",
+     "punct": false
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "with it",
+     "irab": "bāʾ is ḥarf jarr; the hāʾ is majrūr, in the position of rafʿ as nāʾib al-fāʿil, and is the ʿāʾid to مَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "يُتَدَاوَى",
+     "gloss": "is used as medicine",
+     "irab": "fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma muqaddara; its clause is maʿṭūf on the clause of يُتَغَذَّى.",
+     "punct": false
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "with it",
+     "irab": "bāʾ is ḥarf jarr; the hāʾ is majrūr, in the position of rafʿ as nāʾib al-fāʿil, referring to مَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فَعَلَيْهِ",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَى is ḥarf jarr and the hāʾ is majrūr; the phrase is a fronted khabar (mutaʿalliq bi- كَائِنٌ).",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "الْقَضَاءُ",
+     "gloss": "making up (qaḍāʾ)",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "وَالْكَفَّارَةُ",
+     "gloss": "and expiation (kaffārah)",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْقَضَاءُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مِثْلُ",
+     "gloss": "like",
+     "irab": "naʿt of الْكَفَّارَةُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "alt": "It may be khabar of a suppressed هِيَ.",
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "كَفَّارَةِ",
+     "gloss": "the expiation of",
+     "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الظِّهَارِ",
+     "gloss": "ẓihār",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whoever has intercourse other than in the private part and then ejaculates must make up (qaḍāʾ) the fast, and owes no expiation (kaffārah).",
+   "words": [
+    {
+     "ar": "وَمَنْ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf ʿaṭf joining this conditional to the preceding one; مَنْ is ism sharṭ, mubtadaʾ in the position of rafʿ; its khabar is the conditional clauses through الْقَضَاءُ.",
+     "punct": false,
+     "sentenceRole": "اسم شرط"
+    },
+    {
+     "ar": "جَامَعَ",
+     "gloss": "has intercourse",
+     "irab": "fiʿl al-sharṭ, past verb mabnī ʿalā al-fatḥ in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فِيمَا",
+     "gloss": "in what",
+     "irab": "فِي is ḥarf jarr mutaʿalliq bi- جَامَعَ; مَا is ism mawṣūl in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دُونَ",
+     "gloss": "other than",
+     "irab": "ẓarf makān (mafʿūl fīhi), manṣūb by fatḥa, mutaʿalliq bi- a suppressed ṣila (اسْتَقَرَّ); muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الْفَرْجِ",
+     "gloss": "the private part",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَأَنْزَلَ",
+     "gloss": "and ejaculates",
+     "irab": "fāʾ is ḥarf ʿaṭf; أَنْزَلَ is fiʿl al-sharṭ, maʿṭūf on the clause of جَامَعَ; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فَعَلَيْهِ",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَى is ḥarf jarr with the hāʾ majrūr; fronted khabar (mutaʿalliq bi- كَائِنٌ).",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "الْقَضَاءُ",
+     "gloss": "making up (qaḍāʾ)",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "and no",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is lā al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "لا النافية للجنس"
+    },
+    {
+     "ar": "كَفَّارَةَ",
+     "gloss": "expiation (kaffārah)",
+     "irab": "ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "عَلَيْهِ",
+     "gloss": "upon him",
+     "irab": "عَلَى is ḥarf jarr and the hāʾ is majrūr; khabar lā (mutaʿalliq bi- كَائِنَةٌ); the clause is maʿṭūf on the clause of the jawāb.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "There is no expiation (kaffārah) for spoiling a fast outside Ramadan.",
+   "words": [
+    {
+     "ar": "وَلَيْسَ",
+     "gloss": "and there is not",
+     "irab": "wāw is ḥarf ʿaṭf joining this sentence to what precedes; لَيْسَ is fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "for",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "إِفْسَادِ",
+     "gloss": "spoiling",
+     "irab": "ism majrūr by kasra, muḍāf; the jār-majrūr is the fronted khabar laysa (mutaʿalliq bi- كَائِنَةً).",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الصَّوْمِ",
+     "gloss": "the fast",
+     "irab": "muḍāf ilayhi, majrūr by kasra; in meaning the mafʿūl of the maṣdar إِفْسَادِ.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr; the phrase is mutaʿalliq bi- إِفْسَادِ, or a ḥāl from الصَّوْمِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "غَيْرِ",
+     "gloss": "other than",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "رَمَضَانَ",
+     "gloss": "Ramadan",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "كَفَّارَةٌ",
+     "gloss": "expiation (kaffārah)",
+     "irab": "ism laysa muʾakhkhar, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم ليس مؤخر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whoever takes an enema, or takes medicine through the nose, or puts drops in his ears, or treats a belly wound or a head wound with a medicine that then reaches his body cavity or his brain, has broken his fast.",
+   "words": [
+    {
+     "ar": "وَمَنِ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf ʿaṭf; مَنْ is ism sharṭ, mubtadaʾ in the position of rafʿ, with a connecting kasra; its khabar is the conditional clauses through أَفْطَرَ.",
+     "punct": false,
+     "sentenceRole": "اسم شرط"
+    },
+    {
+     "ar": "احْتَقَنَ",
+     "gloss": "takes an enema",
+     "irab": "fiʿl al-sharṭ, past verb mabnī ʿalā al-fatḥ in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَوِ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf, with a connecting kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "اسْتَعَطَ",
+     "gloss": "takes nasal medicine",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the clause of احْتَقَنَ; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "قَطَّرَ",
+     "gloss": "puts drops",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the preceding clause; fāʿil suppressed هُوَ; the mafʿūl is suppressed (دَوَاءً).",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "into",
+     "irab": "ḥarf jarr, mutaʿalliq bi- قَطَّرَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أُذُنَيْهِ",
+     "gloss": "his ears",
+     "irab": "ism majrūr by yāʾ as a dual, its nūn dropped for iḍāfa; muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "دَاوَى",
+     "gloss": "treats",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the preceding clause; past verb mabnī ʿalā fatḥ muqaddar; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "جَائِفَةً",
+     "gloss": "a belly wound",
+     "irab": "mafʿūl bihi of دَاوَى, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "آمَّةً",
+     "gloss": "a head wound",
+     "irab": "maʿṭūf on the word جَائِفَةً, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "بِدَوَاءٍ",
+     "gloss": "with a medicine",
+     "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- دَاوَى.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فَوَصَلَ",
+     "gloss": "which then reaches",
+     "irab": "fāʾ is ḥarf ʿaṭf; وَصَلَ is fiʿl al-sharṭ, maʿṭūf on the clause of دَاوَى; fāʿil suppressed هُوَ referring to the medicine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr, mutaʿalliq bi- وَصَلَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "جَوْفِهِ",
+     "gloss": "his body cavity",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "دِمَاغِهِ",
+     "gloss": "his brain",
+     "irab": "maʿṭūf on the word جَوْفِهِ, majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "أَفْطَرَ",
+     "gloss": "has broken fast",
+     "irab": "jawāb al-sharṭ, past verb mabnī ʿalā al-fatḥ in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If he drips [something] into his urethra, his fast is not broken according to Abu Hanifah, whereas Abu Yusuf said that it is broken.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "أَقْطَرَ",
+     "gloss": "he drips",
+     "irab": "fiʿl al-sharṭ, past verb mabnī ʿalā al-fatḥ in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "into",
+     "irab": "ḥarf jarr, mutaʿalliq bi- أَقْطَرَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "إِحْلِيلِهِ",
+     "gloss": "his urethra",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُفْطِرْ",
+     "gloss": "break his fast",
+     "irab": "jawāb al-sharṭ, muḍāriʿ majzūm by لَمْ with sukūn; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, mutaʿalliq bi- لَمْ يُفْطِرْ; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abu",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as one of the five nouns; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Hanifah",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "وَقَالَ",
+     "gloss": "whereas said",
+     "irab": "wāw is ḥarf ʿaṭf; قَالَ is fiʿl al-qawl, past, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "أَبُو",
+     "gloss": "Abu",
+     "irab": "fāʿil, marfūʿ by wāw as one of the five nouns; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "يُوسُفَ",
+     "gloss": "Yusuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "يُفْطِرُ",
+     "gloss": "it breaks fast",
+     "irab": "maqūl al-qawl; muḍāriʿ marfūʿ by ḍamma; fāʿil suppressed هُوَ referring to the one who drips.",
+     "punct": false,
+     "sentenceRole": "مقول القول"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whoever tastes something with his mouth has not broken his fast, but that is makrūh (disliked) for him.",
+   "words": [
+    {
+     "ar": "وَمَنْ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf ʿaṭf; مَنْ is ism sharṭ, mubtadaʾ in the position of rafʿ; its khabar is the conditional clauses ذَاقَ … لَمْ يُفْطِرْ.",
+     "punct": false,
+     "sentenceRole": "اسم شرط"
+    },
+    {
+     "ar": "ذَاقَ",
+     "gloss": "tastes",
+     "irab": "fiʿl al-sharṭ, past verb mabnī ʿalā al-fatḥ in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "شَيْئًا",
+     "gloss": "something",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "بِفَمِهِ",
+     "gloss": "with his mouth",
+     "irab": "bāʾ is ḥarf jarr, mutaʿalliq bi- ذَاقَ; فَمِ is majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُفْطِرْ",
+     "gloss": "break his fast",
+     "irab": "jawāb al-sharṭ, muḍāriʿ majzūm by sukūn; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "وَيُكْرَهُ",
+     "gloss": "but is makrūh",
+     "irab": "wāw is ḥarf ʿaṭf; يُكْرَهُ is fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "لَهُ",
+     "gloss": "for him",
+     "irab": "lām is ḥarf jarr and the hāʾ is majrūr; mutaʿalliq bi- يُكْرَهُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "ism ishāra, nāʾib al-fāʿil, in the position of rafʿ; the lām is for distance and the kāf for address.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "It is makrūh (disliked) for a woman to chew food for her child if she has a way to avoid it.",
+   "words": [
+    {
+     "ar": "وَيُكْرَهُ",
+     "gloss": "and is makrūh",
+     "irab": "wāw is ḥarf ʿaṭf; يُكْرَهُ is fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "لِلْمَرْأَةِ",
+     "gloss": "for a woman",
+     "irab": "lām is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يُكْرَهُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "to",
+     "irab": "ḥarf naṣb and maṣdarī.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَمْضُغَ",
+     "gloss": "chew",
+     "irab": "muḍāriʿ manṣūb by fatḥa; fāʿil suppressed هِيَ; the maṣdar muʾawwal is nāʾib al-fāʿil of يُكْرَهُ.",
+     "punct": false
+    },
+    {
+     "ar": "لِصَبِيِّهَا",
+     "gloss": "for her child",
+     "irab": "lām is ḥarf jarr, mutaʿalliq bi- تَمْضُغَ; صَبِيِّ is majrūr by kasra, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الطَّعَامَ",
+     "gloss": "food",
+     "irab": "mafʿūl bihi of تَمْضُغَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "if",
+     "irab": "ḥarf sharṭ (ghayr jāzim); its jawāb is suppressed, indicated by يُكْرَهُ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "there is",
+     "irab": "fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ; fiʿl al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَهَا",
+     "gloss": "for her",
+     "irab": "lām is ḥarf jarr and هَا is majrūr; khabar kāna muqaddam (mutaʿalliq bi- كَائِنًا).",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مِنْهُ",
+     "gloss": "from it",
+     "irab": "مِنْ is ḥarf jarr and the hāʾ is majrūr, referring to the chewing; mutaʿalliq bi- بُدٌّ or the khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "بُدٌّ",
+     "gloss": "an alternative",
+     "irab": "ism kāna muʾakhkhar, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "اسم كان"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Chewing gum does not break the fasting person's fast, but it is makrūh (disliked).",
+   "words": [
+    {
+     "ar": "وَمَضْغُ",
+     "gloss": "and chewing",
+     "irab": "wāw is ḥarf ʿaṭf; مَضْغُ is mubtadaʾ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْعِلْكِ",
+     "gloss": "gum",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "lā al-nāfiya, without government.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُفَطِّرُ",
+     "gloss": "break the fast of",
+     "irab": "muḍāriʿ marfūʿ by ḍamma; fāʿil suppressed هُوَ referring to مَضْغُ; the clause is khabar, in the position of rafʿ.",
+     "punct": false
+    },
+    {
+     "ar": "الصَّائِمَ",
+     "gloss": "the fasting person",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَيُكْرَهُ",
+     "gloss": "but is makrūh",
+     "irab": "wāw is ḥarf ʿaṭf; يُكْرَهُ is fiʿl majhūl, marfūʿ by ḍamma; nāʾib al-fāʿil suppressed هُوَ referring to مَضْغُ; maʿṭūf on the clause لَا يُفَطِّرُ.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whoever is ill in Ramadan and fears that his illness will increase if he fasts may break his fast and make it up (qaḍāʾ).",
+   "words": [
+    {
+     "ar": "وَمَنْ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf ʿaṭf; مَنْ is ism sharṭ, mubtadaʾ in the position of rafʿ; its khabar is the conditional clauses through قَضَى.",
+     "punct": false,
+     "sentenceRole": "اسم شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ in the position of jazm; ism kāna is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مَرِيضًا",
+     "gloss": "ill",
+     "irab": "khabar kāna, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر كان"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr, mutaʿalliq bi- مَرِيضًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "رَمَضَانَ",
+     "gloss": "Ramadan",
+     "irab": "ism majrūr by fatḥa as a diptote.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "فَخَافَ",
+     "gloss": "and fears",
+     "irab": "fāʾ is ḥarf ʿaṭf; خَافَ is fiʿl al-sharṭ, maʿṭūf on the clause of كَانَ; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "إِنْ",
+     "gloss": "that if",
+     "irab": "ḥarf sharṭ jāzim; its whole conditional stands in place of the mafʿūl of خَافَ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "صَامَ",
+     "gloss": "he fasts",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "زَادَ",
+     "gloss": "will increase",
+     "irab": "jawāb al-sharṭ of إِنْ, past verb in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "مَرَضُهُ",
+     "gloss": "his illness",
+     "irab": "fāʿil of زَادَ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "أَفْطَرَ",
+     "gloss": "may break fast",
+     "irab": "jawāb al-sharṭ of مَنْ, past verb in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "وَقَضَى",
+     "gloss": "and make up",
+     "irab": "wāw is ḥarf ʿaṭf; قَضَى is jawāb al-sharṭ, maʿṭūf on the clause of أَفْطَرَ; past verb mabnī ʿalā fatḥ muqaddar; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If he is a traveller who is not harmed by fasting, then fasting is better for him, but if he breaks his fast and makes it up (qaḍāʾ), that is permissible.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "he is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; ism kāna suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مُسَافِرًا",
+     "gloss": "a traveller",
+     "irab": "khabar kāna, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر كان"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "lā al-nāfiya, without government.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَسْتَضِرُّ",
+     "gloss": "is harmed",
+     "irab": "muḍāriʿ marfūʿ by ḍamma; fāʿil suppressed هُوَ; the clause is naʿt of the word مُسَافِرًا, in the position of naṣb.",
+     "punct": false,
+     "alt": "The clause may be a second khabar of كَانَ."
+    },
+    {
+     "ar": "بِالصَّوْمِ",
+     "gloss": "by fasting",
+     "irab": "bāʾ is ḥarf jarr, mutaʿalliq bi- يَسْتَضِرُّ; the noun is majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فَصَوْمُهُ",
+     "gloss": "then his fasting",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); صَوْمُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "أَفْضَلُ",
+     "gloss": "is better",
+     "irab": "khabar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "وَإِنْ",
+     "gloss": "but if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "أَفْطَرَ",
+     "gloss": "he breaks fast",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "وَقَضَى",
+     "gloss": "and makes up",
+     "irab": "wāw is ḥarf ʿaṭf; قَضَى is fiʿl al-sharṭ, maʿṭūf on the clause of أَفْطَرَ; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "جَازَ",
+     "gloss": "it is permissible",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ referring to what was done.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the sick person or the traveller dies while still in that condition, making up (qaḍāʾ) is not binding on them.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "مَاتَ",
+     "gloss": "dies",
+     "irab": "fiʿl al-sharṭ, past verb mabnī ʿalā al-fatḥ in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمَرِيضُ",
+     "gloss": "the sick person",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "أَوِ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf, with a connecting kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْمُسَافِرُ",
+     "gloss": "the traveller",
+     "irab": "maʿṭūf on the word الْمَرِيضُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "وَهُمَا",
+     "gloss": "while they are",
+     "irab": "wāw is wāw al-ḥāl; هُمَا is a detached pronoun, mubtadaʾ in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "حرف الحال"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "in",
+     "irab": "ḥarf jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "حَالِهِمَا",
+     "gloss": "their condition",
+     "irab": "ism majrūr by kasra, muḍāf; هِمَا is muḍāf ilayhi; the phrase is khabar (mutaʿalliq bi- بَاقِيَانِ); the clause is ḥāl from الْمَرِيضُ and الْمُسَافِرُ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَلْزَمْهُمَا",
+     "gloss": "binding on them",
+     "irab": "jawāb al-sharṭ, muḍāriʿ majzūm by sukūn; هُمَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "الْقَضَاءُ",
+     "gloss": "making up (qaḍāʾ)",
+     "irab": "fāʿil of يَلْزَمْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "But if the sick person recovers or the traveller becomes resident, and then they die, making up (qaḍāʾ) is binding on them to the extent of the period of health and residence.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "but if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "صَحَّ",
+     "gloss": "recovers",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمَرِيضُ",
+     "gloss": "the sick person",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَقَامَ",
+     "gloss": "becomes resident",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the clause of صَحَّ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمُسَافِرُ",
+     "gloss": "the traveller",
+     "irab": "fāʿil of أَقَامَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "ثُمَّ",
+     "gloss": "then",
+     "irab": "ḥarf ʿaṭf for sequence with delay.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مَاتَا",
+     "gloss": "they die",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the preceding clauses; past verb mabnī ʿalā al-fatḥ; the alif is fāʿil.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "لَزِمَهُمَا",
+     "gloss": "binding on them",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; هُمَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "الْقَضَاءُ",
+     "gloss": "making up (qaḍāʾ)",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "بِقَدْرِ",
+     "gloss": "to the extent of",
+     "irab": "bāʾ is ḥarf jarr; قَدْرِ is majrūr by kasra, muḍāf; mutaʿalliq bi- لَزِمَ or a ḥāl from الْقَضَاءُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الصِّحَّةِ",
+     "gloss": "health",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَالْإِقَامَةِ",
+     "gloss": "and residence",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الصِّحَّةِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "As for making up (qaḍāʾ) Ramadan, if he wishes he may do it on separate days, and if he wishes he may do it consecutively.",
+   "words": [
+    {
+     "ar": "وَقَضَاءُ",
+     "gloss": "and making up",
+     "irab": "wāw is ḥarf ʿaṭf; قَضَاءُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf; its khabar is the two conditional sentences.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "رَمَضَانَ",
+     "gloss": "Ramadan",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "إِنْ",
+     "gloss": "if",
+     "irab": "ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "شَاءَ",
+     "gloss": "he wishes",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ, the one making up.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فَرَّقَهُ",
+     "gloss": "he separates it",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ; the hāʾ is mafʿūl bihi referring to قَضَاءُ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "شَاءَ",
+     "gloss": "he wishes",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "تَابَعَهُ",
+     "gloss": "does it consecutively",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ; the hāʾ is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If he delays it until another Ramadan begins, he fasts the second Ramadan and makes up (qaḍāʾ) the first after it, and owes no fidyah (compensation).",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "so if",
+     "irab": "fāʾ is ḥarf ʿaṭf; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "أَخَّرَهُ",
+     "gloss": "he delays it",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ; the hāʾ is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "حَتَّى",
+     "gloss": "until",
+     "irab": "ḥarf ghāya and jarr, with a suppressed أَنْ implied in meaning before the past verb; used here as ḥarf ghāya.",
+     "punct": false,
+     "alt": "حَتَّى may be ḥarf ibtidāʾ, the following verbal clause having no position.",
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دَخَلَ",
+     "gloss": "begins",
+     "irab": "past verb mabnī ʿalā al-fatḥ; the clause shows the limit of أَخَّرَ.",
+     "punct": false
+    },
+    {
+     "ar": "رَمَضَانٌ",
+     "gloss": "a Ramadan",
+     "irab": "fāʿil, marfūʿ by ḍamma; with tanwīn because it is indefinite here.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "آخَرُ",
+     "gloss": "another",
+     "irab": "naʿt of the word رَمَضَانٌ, marfūʿ by ḍamma; a diptote.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "صَامَ",
+     "gloss": "he fasts",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "رَمَضَانَ",
+     "gloss": "Ramadan",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "alt": "It may be taken as ẓarf zamān (mafʿūl fīhi).",
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "الثَّانِيَ",
+     "gloss": "the second",
+     "irab": "naʿt of the word رَمَضَانَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَقَضَى",
+     "gloss": "and makes up",
+     "irab": "wāw is ḥarf ʿaṭf; قَضَى is jawāb al-sharṭ, maʿṭūf on the clause of صَامَ; fāʿil suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "الْأَوَّلَ",
+     "gloss": "the first",
+     "irab": "mafʿūl bihi of قَضَى, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "بَعْدَهُ",
+     "gloss": "after it",
+     "irab": "ẓarf zamān (mafʿūl fīhi), manṣūb by fatḥa, mutaʿalliq bi- قَضَى; muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "and no",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is lā al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "لا النافية للجنس"
+    },
+    {
+     "ar": "فِدْيَةَ",
+     "gloss": "fidyah (compensation)",
+     "irab": "ism lā, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم لا"
+    },
+    {
+     "ar": "عَلَيْهِ",
+     "gloss": "upon him",
+     "irab": "عَلَى is ḥarf jarr and the hāʾ is majrūr; khabar lā (mutaʿalliq bi- كَائِنَةٌ); the clause is maʿṭūf on the jawāb clause.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
