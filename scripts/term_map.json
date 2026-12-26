@@ -2,90 +2,402 @@
  "_note": "One English rendering per fiqh term. 'use' = the rendering; 'ban' = regex of misleading words in English (readers, lessons, quizzes). 'overrides' replace or add entries for one kitab, where a term changes sense. Arabic names are kept as names: fard, wajib, sunnah, makruh, wudu, ghusl, tayammum, zakah, itikaf, ihram, tawaf, say, qiran, tamattu, ila, zihar, lian, khul, iddah.",
  "allow": "",
  "terms": [
-  {"ar": "الرَّحْمَن", "use": "the Most Gracious", "ban": ""},
-  {"ar": "الرَّحِيم", "use": "the Most Merciful", "ban": ""},
-  {"ar": "أَعْظَم", "use": "mightier", "ban": ""},
-  {"ar": "رَكْعَة / رَكَعَات", "use": "rakʿah", "ban": ""},
-  {"ar": "اللَّه", "use": "Allah", "ban": "\\bGod\\b"},
-  {"ar": "فَرْض / فَرَائِض", "use": "farḍ (obligatory)", "ban": "compulsory"},
-  {"ar": "وَاجِب / يَجِب / وَاجِبَة", "use": "wājib (necessary); the verb: 'is wājib'", "ban": "", "note": "in the Hanafi scheme wājib is below farḍ: do not render it 'farḍ'"},
-  {"ar": "سُنَّة / سُنَن", "use": "sunnah", "ban": "traditions?\\b"},
-  {"ar": "يُسْتَحَبّ / مُسْتَحَبّ", "use": "mustaḥabb (recommended)", "ban": ""},
-  {"ar": "مَكْرُوه / يُكْرَه", "use": "makrūh (disliked)", "ban": "hated|detested|repugnant"},
-  {"ar": "لَا بَأْس", "use": "there is no harm in", "ban": ""},
-  {"ar": "يَجُوز / جَائِز / جَائِزَة", "use": "is permissible (of an act); is valid (of a contract or act of worship)", "ban": "", "note": "in worship: 'is valid' when the question is whether the act counts, 'permissible' only for whether doing it is allowed; use the same word on both sides of a disagreement"},
-  {"ar": "يُجْزِئ / أَجْزَأ / أَجْزَأَه / يُجْزِئُه / أَجْزَأَتْه / يُجْزِئُهَا / أَجْزَأَهَا", "use": "suffices / is valid", "ban": "rewards?\\b"},
-  {"ar": "بَاطِل / بَطَلَت", "use": "void / is invalidated", "ban": "\\bfalse\\b|falsehood"},
-  {"ar": "فَاسِد / فَسَدَت", "use": "invalid (fāsid) / is spoiled", "ban": "\\bcorrupt"},
-  {"ar": "طَهَارَة / طَهَارَتهَا / طَهَارَته", "use": "purification (the act) / purity (the state) (ṭahārah)", "ban": "cleanliness"},
-  {"ar": "طَاهِر", "use": "pure (ritually)", "ban": ""},
-  {"ar": "نَجَاسَة / نَجِس", "use": "filth (najāsah) / impure", "ban": "\\bdirt(y)?\\b"},
-  {"ar": "حَدَث / أَحْدَاث", "use": "ḥadath (state of ritual impurity)", "ban": "\\bevents?\\b|accidents?\\b"},
-  {"ar": "جُنُب / جَنَابَة", "use": "junub (in major impurity) / janābah", "ban": "strangers?\\b"},
-  {"ar": "حَيْض / حَيْضَة / حَيْضها", "use": "menstruation", "ban": ""},
-  {"ar": "نِفَاس", "use": "post-natal bleeding (nifās)", "ban": ""},
-  {"ar": "اسْتِحَاضَة / مُسْتَحَاضَة", "use": "irregular bleeding (istiḥāḍah) / woman with irregular bleeding", "ban": ""},
-  {"ar": "صَعِيد", "use": "the earth's surface (ṣaʿīd)", "ban": ""},
-  {"ar": "سُؤْر", "use": "leftover water (suʾr)", "ban": ""},
-  {"ar": "فَاتَت / فَوَائِت / فَاتَتْه", "use": "missed (prayer)", "ban": ""},
-  {"ar": "قَضَاء", "use": "making up (qaḍāʾ); of a judge: judgment", "ban": ""},
-  {"ar": "مُؤْتَمّ / مُقْتَدِي", "use": "follower (behind the imam)", "ban": ""},
-  {"ar": "مُنْفَرِد / مُنْفَرِدَة", "use": "one praying alone", "ban": ""},
-  {"ar": "قَعْدَة", "use": "sitting (qaʿdah)", "ban": ""},
-  {"ar": "سَهْو", "use": "forgetfulness (sahw)", "ban": ""},
-  {"ar": "نِصَاب", "use": "niṣāb (zakah threshold)", "ban": "quorum"},
-  {"ar": "سَائِمَة", "use": "free-grazing (livestock)", "ban": ""},
-  {"ar": "حَوْل", "use": "a full lunar year", "ban": ""},
-  {"ar": "صَدَقَة", "use": "zakah (when obligatory) / charity", "ban": "\\balms\\b"},
-  {"ar": "صَاع", "use": "ṣāʿ", "ban": "bushel"},
-  {"ar": "فِدْيَة", "use": "fidyah (compensation)", "ban": "ransom"},
-  {"ar": "كَفَّارَة / كَفَّارَات", "use": "expiation (kaffārah)", "ban": "atonement|penance"},
-  {"ar": "نَذْر", "use": "vow", "ban": ""},
-  {"ar": "مُحْرِم", "use": "muḥrim (person in iḥrām)", "ban": ""},
-  {"ar": "مَحْرَم", "use": "maḥram (unmarriageable relative)", "ban": ""},
-  {"ar": "هَدْي", "use": "sacrificial animal (hady)", "ban": "guidance"},
-  {"ar": "بَدَنَة", "use": "camel or cow for sacrifice (badanah)", "ban": ""},
-  {"ar": "وُقُوف", "use": "standing (wuqūf)", "ban": "stopping"},
-  {"ar": "رَمْي الْجِمَار", "use": "stoning the pillars", "ban": "pebble-throwing"},
-  {"ar": "نِكَاح / نِكَاحهمَا / نِكَاحهَا", "use": "marriage (nikāḥ)", "ban": ""},
-  {"ar": "وَلِيّ / أَوْلِيَاء", "use": "guardian (walī)", "ban": "saints?\\b"},
-  {"ar": "كُفْء / كَفَاءَة", "use": "suitable match / suitability (kafāʾah)", "ban": ""},
-  {"ar": "مَهْر / مَهْرها", "use": "dower (mahr)", "ban": "dowry|bride[- ]?price"},
-  {"ar": "مَهْر الْمِثْل", "use": "dower of her equals (mahr al-mithl)", "ban": "dowry"},
-  {"ar": "مُتْعَة", "use": "parting gift (mutʿah); نِكَاح الْمُتْعَة: temporary marriage", "ban": "enjoyment money"},
-  {"ar": "خَلَا / خَلْوَة", "use": "was alone with her (khalwah) / seclusion", "ban": ""},
-  {"ar": "مَوْلَى", "use": "master (of a slave)", "ban": ""},
-  {"ar": "أَمَة", "use": "slave-woman", "ban": "maid\\b"},
-  {"ar": "أُمّ الْوَلَد", "use": "umm walad (slave-woman who bore her master's child)", "ban": ""},
-  {"ar": "مُدَبَّر", "use": "mudabbar (slave freed at the master's death)", "ban": ""},
-  {"ar": "مُكَاتَب / مُكَاتَبَة / مُكَاتَبه / مُكَاتَبُون", "use": "mukātab (slave buying his freedom)", "ban": ""},
-  {"ar": "رَضَاع / رَضَاعَة", "use": "suckling (raḍāʿ)", "ban": "breastfeeding contract"},
-  {"ar": "طَلَاق", "use": "divorce (ṭalāq)", "ban": "repudiat"},
-  {"ar": "رَجْعِيّ / رَجْعِيَّة", "use": "revocable (rajʿī)", "ban": ""},
-  {"ar": "بَائِن / بَائِنَة", "use": "irrevocable (bāʾin)", "ban": "clear divorce|obvious"},
-  {"ar": "رَجْعَة", "use": "taking back (rajʿah)", "ban": ""},
-  {"ar": "صَرِيح", "use": "plain (ṣarīḥ) wording", "ban": ""},
-  {"ar": "كِنَايَة / كِنَايَات", "use": "indirect (kināyah) wording", "ban": "metonym"},
-  {"ar": "يَمِين", "use": "oath; of the hand: right", "ban": ""},
-  {"ar": "عِدَّة", "use": "waiting period (ʿiddah)", "ban": "\\bequipment\\b"},
-  {"ar": "إِحْدَاد", "use": "mourning (iḥdād)", "ban": ""},
-  {"ar": "مَبْتُوتَة", "use": "irrevocably divorced woman", "ban": ""},
-  {"ar": "نَفَقَة", "use": "maintenance (nafaqah)", "ban": "alimony|expense money"},
-  {"ar": "سُكْنَى", "use": "lodging", "ban": ""},
-  {"ar": "نُشُوز / نَشَزَت", "use": "rebellion (nushūz): leaving the home without right", "ban": ""},
-  {"ar": "حَضَانَة", "use": "custody (ḥaḍānah)", "ban": ""}
+  {
+   "ar": "الرَّحْمَن",
+   "use": "the Most Gracious",
+   "ban": ""
+  },
+  {
+   "ar": "الرَّحِيم",
+   "use": "the Most Merciful",
+   "ban": ""
+  },
+  {
+   "ar": "أَعْظَم",
+   "use": "mightier",
+   "ban": ""
+  },
+  {
+   "ar": "رَكْعَة / رَكَعَات",
+   "use": "rakʿah",
+   "ban": ""
+  },
+  {
+   "ar": "اللَّه",
+   "use": "Allah",
+   "ban": "\\bGod\\b",
+   "caseSensitive": true
+  },
+  {
+   "ar": "فَرْض / فَرَائِض",
+   "use": "farḍ (obligatory)",
+   "ban": "compulsory"
+  },
+  {
+   "ar": "وَاجِب / يَجِب / وَاجِبَة",
+   "use": "wājib (necessary); the verb: 'is wājib'",
+   "ban": "",
+   "note": "in the Hanafi scheme wājib is below farḍ: do not render it 'farḍ'"
+  },
+  {
+   "ar": "سُنَّة / سُنَن",
+   "use": "sunnah",
+   "ban": "traditions?\\b"
+  },
+  {
+   "ar": "يُسْتَحَبّ / مُسْتَحَبّ",
+   "use": "mustaḥabb (recommended)",
+   "ban": ""
+  },
+  {
+   "ar": "مَكْرُوه / يُكْرَه",
+   "use": "makrūh (disliked)",
+   "ban": "hated|detested|repugnant"
+  },
+  {
+   "ar": "لَا بَأْس",
+   "use": "there is no harm in",
+   "ban": ""
+  },
+  {
+   "ar": "يَجُوز / جَائِز / جَائِزَة",
+   "use": "is permissible (of an act); is valid (of a contract or act of worship)",
+   "ban": "",
+   "note": "in worship: 'is valid' when the question is whether the act counts, 'permissible' only for whether doing it is allowed; use the same word on both sides of a disagreement"
+  },
+  {
+   "ar": "يُجْزِئ / أَجْزَأ / أَجْزَأَه / يُجْزِئُه / أَجْزَأَتْه / يُجْزِئُهَا / أَجْزَأَهَا",
+   "use": "suffices / is valid",
+   "ban": "rewards?\\b"
+  },
+  {
+   "ar": "بَاطِل / بَطَلَت",
+   "use": "void / is invalidated",
+   "ban": "\\bfalse\\b|falsehood"
+  },
+  {
+   "ar": "فَاسِد / فَسَدَت",
+   "use": "invalid (fāsid) / is spoiled",
+   "ban": "\\bcorrupt"
+  },
+  {
+   "ar": "طَهَارَة / طَهَارَتهَا / طَهَارَته",
+   "use": "purification (the act) / purity (the state) (ṭahārah)",
+   "ban": "cleanliness"
+  },
+  {
+   "ar": "طَاهِر",
+   "use": "pure (ritually)",
+   "ban": ""
+  },
+  {
+   "ar": "نَجَاسَة / نَجِس",
+   "use": "filth (najāsah) / impure",
+   "ban": "\\bdirt(y)?\\b"
+  },
+  {
+   "ar": "حَدَث / أَحْدَاث",
+   "use": "ḥadath (state of ritual impurity)",
+   "ban": "\\bevents?\\b|accidents?\\b"
+  },
+  {
+   "ar": "جُنُب / جَنَابَة",
+   "use": "junub (in major impurity) / janābah",
+   "ban": "strangers?\\b"
+  },
+  {
+   "ar": "حَيْض / حَيْضَة / حَيْضها",
+   "use": "menstruation",
+   "ban": ""
+  },
+  {
+   "ar": "نِفَاس",
+   "use": "post-natal bleeding (nifās)",
+   "ban": ""
+  },
+  {
+   "ar": "اسْتِحَاضَة / مُسْتَحَاضَة",
+   "use": "irregular bleeding (istiḥāḍah) / woman with irregular bleeding",
+   "ban": ""
+  },
+  {
+   "ar": "صَعِيد",
+   "use": "the earth's surface (ṣaʿīd)",
+   "ban": ""
+  },
+  {
+   "ar": "سُؤْر",
+   "use": "leftover water (suʾr)",
+   "ban": ""
+  },
+  {
+   "ar": "فَاتَت / فَوَائِت / فَاتَتْه",
+   "use": "missed (prayer)",
+   "ban": ""
+  },
+  {
+   "ar": "قَضَاء",
+   "use": "making up (qaḍāʾ); of a judge: judgment",
+   "ban": ""
+  },
+  {
+   "ar": "مُؤْتَمّ / مُقْتَدِي",
+   "use": "follower (behind the imam)",
+   "ban": ""
+  },
+  {
+   "ar": "مُنْفَرِد / مُنْفَرِدَة",
+   "use": "one praying alone",
+   "ban": ""
+  },
+  {
+   "ar": "قَعْدَة",
+   "use": "sitting (qaʿdah)",
+   "ban": ""
+  },
+  {
+   "ar": "سَهْو",
+   "use": "forgetfulness (sahw)",
+   "ban": ""
+  },
+  {
+   "ar": "نِصَاب",
+   "use": "niṣāb (zakah threshold)",
+   "ban": "quorum"
+  },
+  {
+   "ar": "سَائِمَة",
+   "use": "free-grazing (livestock)",
+   "ban": ""
+  },
+  {
+   "ar": "حَوْل",
+   "use": "a full lunar year",
+   "ban": ""
+  },
+  {
+   "ar": "صَدَقَة",
+   "use": "zakah (when obligatory) / charity",
+   "ban": "\\balms\\b"
+  },
+  {
+   "ar": "صَاع",
+   "use": "ṣāʿ",
+   "ban": "bushel"
+  },
+  {
+   "ar": "فِدْيَة",
+   "use": "fidyah (compensation)",
+   "ban": "ransom"
+  },
+  {
+   "ar": "كَفَّارَة / كَفَّارَات",
+   "use": "expiation (kaffārah)",
+   "ban": "atonement|penance"
+  },
+  {
+   "ar": "نَذْر",
+   "use": "vow",
+   "ban": ""
+  },
+  {
+   "ar": "مُحْرِم",
+   "use": "muḥrim (person in iḥrām)",
+   "ban": ""
+  },
+  {
+   "ar": "مَحْرَم",
+   "use": "maḥram (unmarriageable relative)",
+   "ban": ""
+  },
+  {
+   "ar": "هَدْي",
+   "use": "sacrificial animal (hady)",
+   "ban": "guidance"
+  },
+  {
+   "ar": "بَدَنَة",
+   "use": "camel or cow for sacrifice (badanah)",
+   "ban": ""
+  },
+  {
+   "ar": "وُقُوف",
+   "use": "standing (wuqūf)",
+   "ban": "stopping"
+  },
+  {
+   "ar": "رَمْي الْجِمَار",
+   "use": "stoning the pillars",
+   "ban": "pebble-throwing"
+  },
+  {
+   "ar": "نِكَاح / نِكَاحهمَا / نِكَاحهَا",
+   "use": "marriage (nikāḥ)",
+   "ban": ""
+  },
+  {
+   "ar": "وَلِيّ / أَوْلِيَاء",
+   "use": "guardian (walī)",
+   "ban": "saints?\\b"
+  },
+  {
+   "ar": "كُفْء / كَفَاءَة",
+   "use": "suitable match / suitability (kafāʾah)",
+   "ban": ""
+  },
+  {
+   "ar": "مَهْر / مَهْرها",
+   "use": "dower (mahr)",
+   "ban": "dowry|bride[- ]?price"
+  },
+  {
+   "ar": "مَهْر الْمِثْل",
+   "use": "dower of her equals (mahr al-mithl)",
+   "ban": "dowry"
+  },
+  {
+   "ar": "مُتْعَة",
+   "use": "parting gift (mutʿah); نِكَاح الْمُتْعَة: temporary marriage",
+   "ban": "enjoyment money"
+  },
+  {
+   "ar": "خَلَا / خَلْوَة",
+   "use": "was alone with her (khalwah) / seclusion",
+   "ban": ""
+  },
+  {
+   "ar": "مَوْلَى",
+   "use": "master (of a slave)",
+   "ban": ""
+  },
+  {
+   "ar": "أَمَة",
+   "use": "slave-woman",
+   "ban": "maid\\b"
+  },
+  {
+   "ar": "أُمّ الْوَلَد",
+   "use": "umm walad (slave-woman who bore her master's child)",
+   "ban": ""
+  },
+  {
+   "ar": "مُدَبَّر",
+   "use": "mudabbar (slave freed at the master's death)",
+   "ban": ""
+  },
+  {
+   "ar": "مُكَاتَب / مُكَاتَبَة / مُكَاتَبه / مُكَاتَبُون",
+   "use": "mukātab (slave buying his freedom)",
+   "ban": ""
+  },
+  {
+   "ar": "رَضَاع / رَضَاعَة",
+   "use": "suckling (raḍāʿ)",
+   "ban": "breastfeeding contract"
+  },
+  {
+   "ar": "طَلَاق",
+   "use": "divorce (ṭalāq)",
+   "ban": "repudiat"
+  },
+  {
+   "ar": "رَجْعِيّ / رَجْعِيَّة",
+   "use": "revocable (rajʿī)",
+   "ban": ""
+  },
+  {
+   "ar": "بَائِن / بَائِنَة",
+   "use": "irrevocable (bāʾin)",
+   "ban": "clear divorce|obvious"
+  },
+  {
+   "ar": "رَجْعَة",
+   "use": "taking back (rajʿah)",
+   "ban": ""
+  },
+  {
+   "ar": "صَرِيح",
+   "use": "plain (ṣarīḥ) wording",
+   "ban": ""
+  },
+  {
+   "ar": "كِنَايَة / كِنَايَات",
+   "use": "indirect (kināyah) wording",
+   "ban": "metonym"
+  },
+  {
+   "ar": "يَمِين",
+   "use": "oath; of the hand: right",
+   "ban": ""
+  },
+  {
+   "ar": "عِدَّة",
+   "use": "waiting period (ʿiddah)",
+   "ban": "\\bequipment\\b"
+  },
+  {
+   "ar": "إِحْدَاد",
+   "use": "mourning (iḥdād)",
+   "ban": ""
+  },
+  {
+   "ar": "مَبْتُوتَة",
+   "use": "irrevocably divorced woman",
+   "ban": ""
+  },
+  {
+   "ar": "نَفَقَة",
+   "use": "maintenance (nafaqah)",
+   "ban": "alimony|expense money"
+  },
+  {
+   "ar": "سُكْنَى",
+   "use": "lodging",
+   "ban": ""
+  },
+  {
+   "ar": "نُشُوز / نَشَزَت",
+   "use": "rebellion (nushūz): leaving the home without right",
+   "ban": ""
+  },
+  {
+   "ar": "حَضَانَة",
+   "use": "custody (ḥaḍānah)",
+   "ban": ""
+  }
  ],
  "overrides": {
   "كتاب الحج": [
-   {"ar": "دَم", "use": "a sacrifice (dam)", "ban": "\\bblood\\b", "note": "'عَلَيْهِ دَمٌ' = he owes a sacrifice"},
-   {"ar": "صَدَقَة", "use": "charity (ṣadaqah)", "ban": "\\balms\\b"},
-   {"ar": "حَلَال", "use": "a person not in iḥrām; otherwise lawful", "ban": ""}
+   {
+    "ar": "دَم",
+    "use": "a sacrifice (dam)",
+    "ban": "\\bblood\\b",
+    "note": "'عَلَيْهِ دَمٌ' = he owes a sacrifice"
+   },
+   {
+    "ar": "صَدَقَة",
+    "use": "charity (ṣadaqah)",
+    "ban": "\\balms\\b"
+   },
+   {
+    "ar": "حَلَال",
+    "use": "a person not in iḥrām; otherwise lawful",
+    "ban": ""
+   }
   ],
   "كتاب الطلاق": [
-   {"ar": "طَلَاق السُّنَّة", "use": "the sunnah way of divorce", "ban": ""}
+   {
+    "ar": "طَلَاق السُّنَّة",
+    "use": "the sunnah way of divorce",
+    "ban": ""
+   }
   ],
   "كتاب النكاح": [
-   {"ar": "صَحِيح / صَحِيحَة", "use": "valid", "ban": "healthy"}
+   {
+    "ar": "صَحِيح / صَحِيحَة",
+    "use": "valid",
+    "ban": "healthy"
+   }
   ]
  }
 }
