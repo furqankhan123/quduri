@@ -2,7 +2,7 @@
 # Usage: pwsh scripts/gen_readers.ps1 [-Only 004-tayammum] [-Kitab <arabic name>] [-Quality subscription]
 # Resumable: skips a unit whose sources/readers-out/<id>.json exists. Stops at the first usage-limit error.
 # Ends with scripts/keep_readers.py (copies to readers/quduri/ and applies FIXES.json).
-param([string]$Only = "", [string]$Kitab = "", [string]$Quality = "subscription")
+param([string]$Only = "", [int]$From = 1, [int]$To = 999, [string]$Kitab = "", [string]$Quality = "subscription")
 $ErrorActionPreference = "Continue"
 $root = Split-Path -Parent $PSScriptRoot
 $gen = "C:\dapps\marginalia-reader-updated"
@@ -15,6 +15,8 @@ $units = Get-Content -Raw -Encoding utf8 (Join-Path $root "sources\matn\units.js
 foreach ($u in $units) {
   $id = $u.id
   if ($Only -and $id -ne $Only) { continue }
+  $nnn = [int]$id.Substring(0, 3)
+  if ($nnn -lt $From -or $nnn -gt $To) { continue }
   if ($Kitab -and $u.kitab -ne $Kitab) { continue }
   if (Test-Path (Join-Path $out "$id.json")) { "skip $id (done)" | Tee-Object -Append $log; continue }
   $ctx = (python (Join-Path $root "scripts\reader_run.py") $id) -join " "
