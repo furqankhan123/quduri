@@ -1,0 +1,1213 @@
+{
+ "version": 1,
+ "title": "بَابُ صَدَقَةِ الْبَقَرِ وَالْغَنَمِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "No zakah is due on fewer than thirty head of cattle.",
+   "words": [
+    {
+     "ar": "لَيْسَ",
+     "gloss": "there is not",
+     "irab": "fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ; its ism is صَدَقَةٌ, delayed.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "on",
+     "irab": "ḥarf jarr; with its majrūr it is the fronted khabar of لَيْسَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَقَلَّ",
+     "gloss": "fewer",
+     "irab": "majrūr by fī, sign fatḥa as it is mamnūʿ min al-ṣarf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "than",
+     "irab": "ḥarf jarr, mutaʿalliq bi- أَقَلَّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "ثَلَاثِينَ",
+     "gloss": "thirty",
+     "irab": "majrūr by مِنْ, sign yāʾ as it is attached to the sound masculine plural.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "of",
+     "irab": "ḥarf jarr (bayāniyya), with the connecting fatḥa; mutaʿalliq with a suppressed ḥāl or naʿt of ثَلَاثِينَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْبَقَرِ",
+     "gloss": "cattle",
+     "irab": "majrūr by مِنْ, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "صَدَقَةٌ",
+     "gloss": "zakah",
+     "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When they number thirty, are free-grazing, and a full lunar year has passed over them, then a one-year-old male calf or a one-year-old female calf is due on them.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "and when",
+     "irab": "fāʾ is ḥarf ʿaṭf joining the conditional sentence to the preceding one; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "they are",
+     "irab": "fiʿl nāqiṣ, past, fiʿl al-sharṭ; the tāʾ marks the feminine; ism kāna is a suppressed هِيَ referring to الْبَقَرِ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "ثَلَاثِينَ",
+     "gloss": "thirty",
+     "irab": "khabar kāna, manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "خبر كان"
+    },
+    {
+     "ar": "سَائِمَةً",
+     "gloss": "free-grazing",
+     "irab": "ḥāl of the ism of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "alt": "It may be a second khabar of كَانَتْ.",
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "وَحَالَ",
+     "gloss": "and has passed",
+     "irab": "wāw is ḥarf ʿaṭf; حَالَ is a past verb, also fiʿl al-sharṭ, its clause maʿṭūf on the whole clause of كَانَتْ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "over them",
+     "irab": "عَلَى is ḥarf jarr, mutaʿalliq bi- حَالَ; هَا is a pronoun in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْحَوْلُ",
+     "gloss": "a full lunar year",
+     "irab": "fāʿil of حَالَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَفِيهَا",
+     "gloss": "then on them",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); فِي is ḥarf jarr and هَا its majrūr; together the fronted khabar, in a clause that is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "تَبِيعٌ",
+     "gloss": "a yearling bull-calf",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf for choice.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "تَبِيعَةٌ",
+     "gloss": "a yearling heifer",
+     "irab": "maʿṭūf on the word تَبِيعٌ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "On forty, a two-year-old cow or a two-year-old bull is due.",
+   "words": [
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to فِيهَا تَبِيعٌ; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَرْبَعِينَ",
+     "gloss": "forty",
+     "irab": "majrūr by فِي, sign yāʾ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مُسِنَّةٌ",
+     "gloss": "a two-year-old cow",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf for choice.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مُسِنٌّ",
+     "gloss": "a two-year-old bull",
+     "irab": "maʿṭūf on the word مُسِنَّةٌ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When they exceed forty, zakah becomes due on the excess in proportion to it, up to sixty, according to Abu Hanifah.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "then when",
+     "irab": "fāʾ is ḥarf ʿaṭf joining to the preceding rulings; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "زَادَتْ",
+     "gloss": "they exceed",
+     "irab": "past verb, fiʿl al-sharṭ; the fāʿil is a suppressed هِيَ referring to الْبَقَرِ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr, mutaʿalliq bi- زَادَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْأَرْبَعِينَ",
+     "gloss": "forty",
+     "irab": "majrūr by عَلَى, sign yāʾ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَجَبَ",
+     "gloss": "becomes due",
+     "irab": "past verb, jawāb al-sharṭ; the fāʿil is a suppressed هُوَ referring to the due amount understood from context.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "on",
+     "irab": "ḥarf jarr, mutaʿalliq bi- وَجَبَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الزِّيَادَةِ",
+     "gloss": "the excess",
+     "irab": "majrūr by فِي, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "بِقَدْرِ",
+     "gloss": "in proportion",
+     "irab": "bāʾ is ḥarf jarr; قَدْرِ is majrūr by kasra and muḍāf; the phrase is ḥāl of the fāʿil of وَجَبَ.",
+     "punct": false,
+     "alt": "The phrase بِقَدْرِ may itself be taken as standing for the fāʿil's description, mutaʿalliq bi- وَجَبَ.",
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "ism ishāra, muḍāf ilayhi, mabnī, in the position of jarr; refers to the excess.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "up to",
+     "irab": "ḥarf jarr, mutaʿalliq bi- وَجَبَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "سِتِّينَ",
+     "gloss": "sixty",
+     "irab": "majrūr by إِلَى, sign yāʾ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- وَجَبَ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abu",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as one of the five nouns; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Hanifah",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as it is mamnūʿ min al-ṣarf.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "So on one [extra head] a quarter of a tenth of a two-year-old cow is due, on two half a tenth of a two-year-old cow, on three three quarters of a tenth of a two-year-old cow, and on four a tenth of a two-year-old cow.",
+   "words": [
+    {
+     "ar": "فَفِي",
+     "gloss": "so on",
+     "irab": "fāʾ is ḥarf ʿaṭf for detailing; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْوَاحِدَةِ",
+     "gloss": "the one",
+     "irab": "majrūr by فِي, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "رُبُعُ",
+     "gloss": "a quarter",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "عُشْرِ",
+     "gloss": "a tenth",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "مُسِنَّةٍ",
+     "gloss": "a two-year-old cow",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining clauses; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الِاثْنَيْنِ",
+     "gloss": "the two",
+     "irab": "majrūr by فِي, sign yāʾ as a dual-like noun.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "نِصْفُ",
+     "gloss": "half",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "عُشْرِ",
+     "gloss": "a tenth",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "مُسِنَّةٍ",
+     "gloss": "a two-year-old cow",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining clauses; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الثَّلَاثَةِ",
+     "gloss": "the three",
+     "irab": "majrūr by فِي, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "ثَلَاثَةُ",
+     "gloss": "three",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَرْبَاعِ",
+     "gloss": "quarters",
+     "irab": "muḍāf ilayhi (maʿdūd), majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "عُشْرِ",
+     "gloss": "a tenth",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "مُسِنَّةٍ",
+     "gloss": "a two-year-old cow",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining clauses; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْأَرْبَعِ",
+     "gloss": "the four",
+     "irab": "majrūr by فِي, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "عُشْرُ",
+     "gloss": "a tenth",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "مُسِنَّةٍ",
+     "gloss": "a two-year-old cow",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Abu Yusuf and Muhammad said: Nothing is due on the excess until they reach sixty, whereupon two one-year-old male calves or two one-year-old female calves are due on them.",
+   "words": [
+    {
+     "ar": "وَقَالَ",
+     "gloss": "but said",
+     "irab": "wāw is ḥarf ʿaṭf, contrasting with Abu Hanifah's view; قَالَ is fiʿl al-qawl, past.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَبُو",
+     "gloss": "Abu",
+     "irab": "fāʿil of قَالَ, marfūʿ by wāw as one of the five nouns; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "يُوسُفَ",
+     "gloss": "Yusuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as it is mamnūʿ min al-ṣarf.",
+     "punct": false
+    },
+    {
+     "ar": "وَمُحَمَّدٌ",
+     "gloss": "and Muhammad",
+     "irab": "wāw is ḥarf ʿaṭf; مُحَمَّدٌ is maʿṭūf on the word أَبُو, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "لَا",
+     "gloss": "no",
+     "irab": "lā al-nāfiya lil-jins; with what follows it begins the maqūl al-qawl.",
+     "punct": false,
+     "sentenceRole": "لا النافية للجنس"
+    },
+    {
+     "ar": "شَيْءَ",
+     "gloss": "thing",
+     "irab": "ism لَا, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "on",
+     "irab": "ḥarf jarr; its phrase is the khabar of لَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الزِّيَادَةِ",
+     "gloss": "the excess",
+     "irab": "majrūr by فِي, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "حَتَّى",
+     "gloss": "until",
+     "irab": "ḥarf jarr for limit; the following verb is manṣūb by an implied أَنْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَبْلُغَ",
+     "gloss": "they reach",
+     "irab": "muḍāriʿ manṣūb by fatḥa after an implied أَنْ; fāʿil is a suppressed هِيَ referring to الْبَقَرِ. The maṣdar muʾawwal is majrūr by حَتَّى.",
+     "punct": false
+    },
+    {
+     "ar": "سِتِّينَ",
+     "gloss": "sixty",
+     "irab": "mafʿūl bihi, manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "فَيَكُونَ",
+     "gloss": "then there are",
+     "irab": "fāʾ is ḥarf ʿaṭf; يَكُونَ is fiʿl nāqiṣ, manṣūb by fatḥa, maʿṭūf on the word تَبْلُغَ.",
+     "punct": false,
+     "alt": "يَكُونَ may be tāmm, with تَبِيعَانِ as its fāʿil."
+    },
+    {
+     "ar": "فِيهَا",
+     "gloss": "on them",
+     "irab": "فِي is ḥarf jarr and هَا its majrūr; the fronted khabar of يَكُونَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَبِيعَانِ",
+     "gloss": "two yearling bull-calves",
+     "irab": "ism يَكُونَ, delayed, marfūʿ by alif as a dual.",
+     "punct": false
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf for choice.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "تَبِيعَتَانِ",
+     "gloss": "two yearling heifers",
+     "irab": "maʿṭūf on the word تَبِيعَانِ, marfūʿ by alif.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "On seventy, a two-year-old cow and a one-year-old male calf; on eighty, two two-year-old cows; on ninety, three one-year-old calves; and on a hundred, two one-year-old male calves and a two-year-old cow.",
+   "words": [
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining clauses; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "سَبْعِينَ",
+     "gloss": "seventy",
+     "irab": "majrūr by فِي, sign yāʾ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مُسِنَّةٌ",
+     "gloss": "a two-year-old cow",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "وَتَبِيعٌ",
+     "gloss": "and a yearling",
+     "irab": "wāw is ḥarf ʿaṭf; تَبِيعٌ is maʿṭūf on the word مُسِنَّةٌ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining clauses; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "ثَمَانِينَ",
+     "gloss": "eighty",
+     "irab": "majrūr by فِي, sign yāʾ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مُسِنَّتَانِ",
+     "gloss": "two two-year-old cows",
+     "irab": "mubtadaʾ, delayed, marfūʿ by alif.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining clauses; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تِسْعِينَ",
+     "gloss": "ninety",
+     "irab": "majrūr by فِي, sign yāʾ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "ثَلَاثَةُ",
+     "gloss": "three",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَتْبِعَةٍ",
+     "gloss": "yearling calves",
+     "irab": "muḍāf ilayhi (maʿdūd), majrūr by kasra; plural of تَبِيعٌ.",
+     "punct": false
+    },
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining clauses; فِي is ḥarf jarr, its phrase the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِائَةٍ",
+     "gloss": "a hundred",
+     "irab": "majrūr by فِي, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "تَبِيعَانِ",
+     "gloss": "two yearling bull-calves",
+     "irab": "mubtadaʾ, delayed, marfūʿ by alif.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "وَمُسِنَّةٌ",
+     "gloss": "and a two-year-old",
+     "irab": "wāw is ḥarf ʿaṭf; مُسِنَّةٌ is maʿṭūf on the word تَبِيعَانِ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "On this basis the farḍ (obligatory) changes at every ten, from a one-year-old calf to a two-year-old cow.",
+   "words": [
+    {
+     "ar": "وَعَلَى",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf istiʾnāf; عَلَى is ḥarf jarr, mutaʿalliq bi- يَتَغَيَّرُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "هَذَا",
+     "gloss": "this pattern",
+     "irab": "ism ishāra, mabnī, in the position of jarr by عَلَى.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": "يَتَغَيَّرُ",
+     "gloss": "changes",
+     "irab": "muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الْفَرْضُ",
+     "gloss": "the farḍ (obligatory)",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "at",
+     "irab": "ḥarf jarr, mutaʿalliq bi- يَتَغَيَّرُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "كُلِّ",
+     "gloss": "every",
+     "irab": "majrūr by فِي, sign kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "عَشَرَةٍ",
+     "gloss": "ten",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "ḥarf jarr, mutaʿalliq bi- يَتَغَيَّرُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَبِيعٍ",
+     "gloss": "a yearling calf",
+     "irab": "majrūr by مِنْ, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr, mutaʿalliq bi- يَتَغَيَّرُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مُسِنَّةٍ",
+     "gloss": "a two-year-old cow",
+     "irab": "majrūr by إِلَى, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Buffaloes and cows are the same.",
+   "words": [
+    {
+     "ar": "وَالْجَوَامِيسُ",
+     "gloss": "and buffaloes",
+     "irab": "wāw is ḥarf istiʾnāf; الْجَوَامِيسُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "وَالْبَقَرُ",
+     "gloss": "and cows",
+     "irab": "wāw is ḥarf ʿaṭf; الْبَقَرُ is maʿṭūf on the word الْجَوَامِيسُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "سَوَاءٌ",
+     "gloss": "the same",
+     "irab": "khabar, marfūʿ by ḍamma; a maṣdar, so it is not dualized.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "No zakah is due on fewer than forty sheep.",
+   "words": [
+    {
+     "ar": "لَيْسَ",
+     "gloss": "there is not",
+     "irab": "fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ; its ism is صَدَقَةٌ, delayed.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "on",
+     "irab": "ḥarf jarr; its phrase is the fronted khabar of لَيْسَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَقَلَّ",
+     "gloss": "fewer",
+     "irab": "majrūr by فِي, sign fatḥa as it is mamnūʿ min al-ṣarf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "than",
+     "irab": "ḥarf jarr, mutaʿalliq bi- أَقَلَّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَرْبَعِينَ",
+     "gloss": "forty",
+     "irab": "majrūr by مِنْ, sign yāʾ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "شَاةً",
+     "gloss": "sheep",
+     "irab": "tamyīz of أَرْبَعِينَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "تمييز"
+    },
+    {
+     "ar": "صَدَقَةٌ",
+     "gloss": "zakah",
+     "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When they number forty, are free-grazing, and a full lunar year has passed over them, then one sheep is due on them, up to one hundred and twenty.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "and when",
+     "irab": "fāʾ is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "they are",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ; ism kāna is a suppressed هِيَ referring to the sheep.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَرْبَعِينَ",
+     "gloss": "forty",
+     "irab": "khabar kāna, manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "خبر كان"
+    },
+    {
+     "ar": "سَائِمَةً",
+     "gloss": "free-grazing",
+     "irab": "ḥāl of the ism of كَانَتْ, manṣūb by fatḥa.",
+     "punct": false,
+     "alt": "It may be a second khabar of كَانَتْ.",
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "وَحَالَ",
+     "gloss": "and has passed",
+     "irab": "wāw is ḥarf ʿaṭf; حَالَ is a past verb, also fiʿl al-sharṭ, its clause maʿṭūf on the whole clause of كَانَتْ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "over them",
+     "irab": "عَلَى is ḥarf jarr, mutaʿalliq bi- حَالَ; هَا is in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْحَوْلُ",
+     "gloss": "a full lunar year",
+     "irab": "fāʿil of حَالَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَفِيهَا",
+     "gloss": "then on them",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); فِي is ḥarf jarr and هَا its majrūr; the fronted khabar, in the jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "شَاةٌ",
+     "gloss": "a sheep",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "up to",
+     "irab": "ḥarf jarr, mutaʿalliq with the suppressed khabar كَائِنَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِائَةٍ",
+     "gloss": "a hundred",
+     "irab": "majrūr by إِلَى, sign kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَعِشْرِينَ",
+     "gloss": "and twenty",
+     "irab": "wāw is ḥarf ʿaṭf; عِشْرِينَ is maʿṭūf on the word مِائَةٍ, majrūr by yāʾ.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When one more is added, two sheep are due on them, up to two hundred.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "then when",
+     "irab": "fāʾ is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "زَادَتْ",
+     "gloss": "is added",
+     "irab": "past verb, fiʿl al-sharṭ; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "وَاحِدَةٌ",
+     "gloss": "one",
+     "irab": "fāʿil of زَادَتْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَفِيهَا",
+     "gloss": "then on them",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); فِي is ḥarf jarr and هَا its majrūr; the fronted khabar, in the jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "شَاتَانِ",
+     "gloss": "two sheep",
+     "irab": "mubtadaʾ, delayed, marfūʿ by alif.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "up to",
+     "irab": "ḥarf jarr, mutaʿalliq with the suppressed khabar كَائِنَتَانِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِائَتَيْنِ",
+     "gloss": "two hundred",
+     "irab": "majrūr by إِلَى, sign yāʾ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When one more is added, three sheep are due on them.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "then when",
+     "irab": "fāʾ is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "زَادَتْ",
+     "gloss": "is added",
+     "irab": "past verb, fiʿl al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "وَاحِدَةٌ",
+     "gloss": "one",
+     "irab": "fāʿil of زَادَتْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَفِيهَا",
+     "gloss": "then on them",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); فِي is ḥarf jarr and هَا its majrūr; the fronted khabar, in the jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "ثَلَاثُ",
+     "gloss": "three",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "شِيَاهٍ",
+     "gloss": "sheep",
+     "irab": "muḍāf ilayhi (maʿdūd), majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When they reach four hundred, four sheep are due on them.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "then when",
+     "irab": "fāʾ is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "بَلَغَتْ",
+     "gloss": "they reach",
+     "irab": "past verb, fiʿl al-sharṭ; fāʿil is a suppressed هِيَ referring to the sheep.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَرْبَعَمِائَةٍ",
+     "gloss": "four hundred",
+     "irab": "mafʿūl bihi: أَرْبَعَ is manṣūb by fatḥa and muḍāf; مِائَةٍ is muḍāf ilayhi, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "فَفِيهَا",
+     "gloss": "then on them",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); فِي is ḥarf jarr and هَا its majrūr; the fronted khabar, in the jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "أَرْبَعُ",
+     "gloss": "four",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "شِيَاهٍ",
+     "gloss": "sheep",
+     "irab": "muḍāf ilayhi (maʿdūd), majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Thereafter one sheep is due on every hundred.",
+   "words": [
+    {
+     "ar": "ثُمَّ",
+     "gloss": "thereafter",
+     "irab": "ḥarf ʿaṭf for sequence, joining the following clause to the preceding rulings.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "on",
+     "irab": "ḥarf jarr; its phrase is the fronted khabar.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "كُلِّ",
+     "gloss": "every",
+     "irab": "majrūr by فِي, sign kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مِائَةٍ",
+     "gloss": "hundred",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "شَاةٌ",
+     "gloss": "one sheep",
+     "irab": "mubtadaʾ, delayed, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Sheep and goats are the same.",
+   "words": [
+    {
+     "ar": "وَالضَّأْنُ",
+     "gloss": "and sheep",
+     "irab": "wāw is ḥarf istiʾnāf; الضَّأْنُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "وَالْمَعْزُ",
+     "gloss": "and goats",
+     "irab": "wāw is ḥarf ʿaṭf; الْمَعْزُ is maʿṭūf on the word الضَّأْنُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "سَوَاءٌ",
+     "gloss": "the same",
+     "irab": "khabar, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

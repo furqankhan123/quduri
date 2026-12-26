@@ -1,0 +1,933 @@
+{
+ "version": 1,
+ "title": "بَابُ صَلَاةِ الْخَوْفِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "When the danger becomes intense, the imam divides the people into two groups: one group [is] facing the enemy, and one group [is] behind him.",
+   "words": [
+    {
+     "ar": "إِذَا",
+     "gloss": "when, if",
+     "irab": "ḥarf sharṭ, ghayr jāzim, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "اشْتَدَّ",
+     "gloss": "becomes intense",
+     "irab": "fiʿl al-sharṭ; past verb, mabnī ʿalā al-fatḥa.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْخَوْفُ",
+     "gloss": "the danger",
+     "irab": "fāʿil of اشْتَدَّ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "جَعَلَ",
+     "gloss": "divides, makes",
+     "irab": "jawāb al-sharṭ; past verb, mabnī ʿalā al-fatḥa, taking two objects.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "الْإِمَامُ",
+     "gloss": "the imam",
+     "irab": "fāʿil of جَعَلَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "النَّاسَ",
+     "gloss": "the people",
+     "irab": "first mafʿūl bihi of جَعَلَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "طَائِفَتَيْنِ",
+     "gloss": "two groups",
+     "irab": "second mafʿūl bihi of جَعَلَ, manṣūb by yāʾ as a dual.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "طَائِفَةٌ",
+     "gloss": "one group",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma; the indefinite is allowed because it details a division.",
+     "punct": false,
+     "alt": "It may be read طَائِفَةً, manṣūb as badal of طَائِفَتَيْنِ.",
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq to a suppressed khabar (كَائِنَةٌ) of طَائِفَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَجْهِ",
+     "gloss": "facing, front",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْعَدُوِّ",
+     "gloss": "the enemy",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَطَائِفَةٌ",
+     "gloss": "and one group",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is mubtadaʾ, marfūʿ by ḍamma, its clause maʿṭūf on the whole clause of طَائِفَةٌ فِي وَجْهِ الْعَدُوِّ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "خَلْفَهُ",
+     "gloss": "behind him",
+     "irab": "ẓarf makān (mafʿūl fīhi), manṣūb by fatḥa, muḍāf, mutaʿalliq to the suppressed khabar كَائِنَةٌ; the hāʾ is muḍāf ilayhi, referring to الْإِمَامِ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "He then leads this group in one rakʿah and two prostrations.",
+   "words": [
+    {
+     "ar": "فَيُصَلِّي",
+     "gloss": "then he prays",
+     "irab": "fāʾ is ḥarf ʿaṭf joining the clause to the clause of جَعَلَ; imperfect verb, marfūʿ by ḍamma muqaddara; the fāʿil is a suppressed هُوَ referring to الْإِمَامِ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِهَذِهِ",
+     "gloss": "with this",
+     "irab": "bāʾ is ḥarf jarr; هَذِهِ is ism ishāra, mabnī ʿalā al-kasr in the position of jarr, mubdal minhu; mutaʿalliq to يُصَلِّي.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الطَّائِفَةِ",
+     "gloss": "group",
+     "irab": "badal of هَذِهِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "بدل"
+    },
+    {
+     "ar": "رَكْعَةً",
+     "gloss": "one rakʿah",
+     "irab": "mafʿūl bihi of يُصَلِّي, manṣūb by fatḥa.",
+     "punct": false,
+     "alt": "It may be taken as mafʿūl muṭlaq showing number.",
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَسَجْدَتَيْنِ",
+     "gloss": "and two prostrations",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word رَكْعَةً, manṣūb by yāʾ as a dual.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When he raises his head from the second prostration, this group goes to face the enemy and that [other] group comes.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "then when",
+     "irab": "fāʾ is ḥarf ʿaṭf joining this conditional sentence to the preceding one; إِذَا is ḥarf sharṭ, ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "رَفَعَ",
+     "gloss": "he raises",
+     "irab": "fiʿl al-sharṭ; past verb, mabnī ʿalā al-fatḥa; the fāʿil is a suppressed هُوَ referring to الْإِمَامِ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "رَأْسَهُ",
+     "gloss": "his head",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "from",
+     "irab": "ḥarf jarr, mutaʿalliq to رَفَعَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "السَّجْدَةِ",
+     "gloss": "the prostration",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الثَّانِيَةِ",
+     "gloss": "second",
+     "irab": "naʿt of the word السَّجْدَةِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "مَضَتْ",
+     "gloss": "goes off",
+     "irab": "jawāb al-sharṭ; past verb, mabnī on the fatḥa estimated on the deleted alif; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "هَذِهِ",
+     "gloss": "this",
+     "irab": "ism ishāra, fāʿil of مَضَتْ, mabnī ʿalā al-kasr in the position of rafʿ; mubdal minhu.",
+     "punct": false,
+     "sentenceRole": "مبدل منه"
+    },
+    {
+     "ar": "الطَّائِفَةُ",
+     "gloss": "group",
+     "irab": "badal of هَذِهِ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "بدل"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr, mutaʿalliq to مَضَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَجْهِ",
+     "gloss": "the front of",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْعَدُوِّ",
+     "gloss": "the enemy",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَجَاءَتْ",
+     "gloss": "and comes",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the clause of مَضَتْ, so part of the jawāb al-sharṭ; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "تِلْكَ",
+     "gloss": "that",
+     "irab": "ism ishāra, fāʿil of جَاءَتْ, in the position of rafʿ; mubdal minhu.",
+     "punct": false,
+     "sentenceRole": "مبدل منه"
+    },
+    {
+     "ar": "الطَّائِفَةُ",
+     "gloss": "group",
+     "irab": "badal of تِلْكَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "بدل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The imam then leads them in one rakʿah and two prostrations, recites the tashahhud and gives the salām; they do not give the salām, but go to face the enemy.",
+   "words": [
+    {
+     "ar": "فَيُصَلِّي",
+     "gloss": "then prays",
+     "irab": "fāʾ is ḥarf ʿaṭf joining the clause to the preceding one; imperfect verb, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِهِمُ",
+     "gloss": "with them",
+     "irab": "bāʾ is ḥarf jarr, mutaʿalliq to يُصَلِّي; هِمْ is a pronoun in the position of jarr, taking a connecting ḍamma before ال.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْإِمَامُ",
+     "gloss": "the imam",
+     "irab": "fāʿil of يُصَلِّي, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "رَكْعَةً",
+     "gloss": "one rakʿah",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَسَجْدَتَيْنِ",
+     "gloss": "and two prostrations",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word رَكْعَةً, manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَتَشَهَّدَ",
+     "gloss": "and recites tashahhud",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the clause of يُصَلِّي; the fāʿil is هُوَ, the imam.",
+     "punct": false
+    },
+    {
+     "ar": "وَسَلَّمَ",
+     "gloss": "and gives salām",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the clause of تَشَهَّدَ; the fāʿil is هُوَ.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَمْ",
+     "gloss": "but not",
+     "irab": "wāw is ḥarf ʿaṭf joining clause to clause; لَمْ is ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "alt": "The wāw may be ḥāliyya, the clause being ḥāl of the imam's salām.",
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُسَلِّمُوا",
+     "gloss": "they give salām",
+     "irab": "imperfect verb, majzūm by لَمْ with deletion of the nūn; the wāw is fāʿil, referring to the second group.",
+     "punct": false
+    },
+    {
+     "ar": "وَذَهَبُوا",
+     "gloss": "and they go",
+     "irab": "wāw is ḥarf ʿaṭf; past verb, mabnī ʿalā al-ḍamm, maʿṭūf on the clause of لَمْ يُسَلِّمُوا; the wāw pronoun is fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr, mutaʿalliq to ذَهَبُوا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَجْهِ",
+     "gloss": "the front of",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْعَدُوِّ",
+     "gloss": "the enemy",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The first group comes and they pray individually one rakʿah and two prostrations without recitation, recite the tashahhud, give the salām and go to face the enemy.",
+   "words": [
+    {
+     "ar": "وَجَاءَتِ",
+     "gloss": "and comes",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the preceding clause; the tāʾ marks the feminine and takes kasra before ال.",
+     "punct": false
+    },
+    {
+     "ar": "الطَّائِفَةُ",
+     "gloss": "the group",
+     "irab": "fāʿil of جَاءَتْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الْأُولَى",
+     "gloss": "first",
+     "irab": "naʿt of the word الطَّائِفَةُ, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "فَصَلَّوْا",
+     "gloss": "and they pray",
+     "irab": "fāʾ is ḥarf ʿaṭf joining to the clause of جَاءَتْ; past verb, mabnī on the ḍamm estimated on the deleted alif; the wāw is fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": "وُحْدَانًا",
+     "gloss": "individually",
+     "irab": "ḥāl of the wāw in صَلَّوْا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "رَكْعَةً",
+     "gloss": "one rakʿah",
+     "irab": "mafʿūl bihi of صَلَّوْا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَسَجْدَتَيْنِ",
+     "gloss": "and two prostrations",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word رَكْعَةً, manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِغَيْرِ",
+     "gloss": "without",
+     "irab": "bāʾ is ḥarf jarr; غَيْرِ is majrūr by kasra, muḍāf; mutaʿalliq to صَلَّوْا or to a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "قِرَاءَةٍ",
+     "gloss": "recitation",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَتَشَهَّدُوا",
+     "gloss": "and recite tashahhud",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the clause of صَلَّوْا; the wāw pronoun is fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": "وَسَلَّمُوا",
+     "gloss": "and give salām",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the clause of تَشَهَّدُوا; the wāw pronoun is fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": "وَمَضَوْا",
+     "gloss": "and go off",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the clause of سَلَّمُوا; the wāw pronoun is fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr, mutaʿalliq to مَضَوْا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَجْهِ",
+     "gloss": "the front of",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْعَدُوِّ",
+     "gloss": "the enemy",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The other group then comes, and they pray one rakʿah and two prostrations with recitation, recite the tashahhud and give the salām.",
+   "words": [
+    {
+     "ar": "وَجَاءَتِ",
+     "gloss": "and comes",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the preceding clause; the tāʾ marks the feminine and takes kasra before ال.",
+     "punct": false
+    },
+    {
+     "ar": "الطَّائِفَةُ",
+     "gloss": "the group",
+     "irab": "fāʿil of جَاءَتْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الْأُخْرَى",
+     "gloss": "other",
+     "irab": "naʿt of the word الطَّائِفَةُ, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "فَصَلَّوْا",
+     "gloss": "and they pray",
+     "irab": "fāʾ is ḥarf ʿaṭf joining to the clause of جَاءَتْ; past verb, its wāw being fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": "رَكْعَةً",
+     "gloss": "one rakʿah",
+     "irab": "mafʿūl bihi of صَلَّوْا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَسَجْدَتَيْنِ",
+     "gloss": "and two prostrations",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word رَكْعَةً, manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِقِرَاءَةٍ",
+     "gloss": "with recitation",
+     "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq to صَلَّوْا or to a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَتَشَهَّدُوا",
+     "gloss": "and recite tashahhud",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the clause of صَلَّوْا; the wāw pronoun is fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": "وَسَلَّمُوا",
+     "gloss": "and give salām",
+     "irab": "wāw is ḥarf ʿaṭf; past verb maʿṭūf on the clause of تَشَهَّدُوا; the wāw pronoun is fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the imam is a resident, he leads the first group in two rakʿahs and the second in two rakʿahs.",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "and if",
+     "irab": "fāʾ is ḥarf ʿaṭf (for further detail), joining this conditional to the preceding ruling; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ; past, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْإِمَامُ",
+     "gloss": "the imam",
+     "irab": "ism كَانَ, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "مُقِيمًا",
+     "gloss": "a resident",
+     "irab": "khabar كَانَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "صَلَّى",
+     "gloss": "he prays",
+     "irab": "jawāb al-sharṭ; past verb, mabnī on a fatḥa muqaddara, in the position of jazm; the fāʿil is هُوَ, the imam.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِالطَّائِفَةِ",
+     "gloss": "with the group",
+     "irab": "bāʾ is ḥarf jarr, mutaʿalliq to صَلَّى; the noun is majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْأُولَى",
+     "gloss": "first",
+     "irab": "naʿt of الطَّائِفَةِ, majrūr by kasra muqaddara.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "رَكْعَتَيْنِ",
+     "gloss": "two rakʿahs",
+     "irab": "mafʿūl bihi of صَلَّى, manṣūb by yāʾ as a dual.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَبِالثَّانِيَةِ",
+     "gloss": "and with the second",
+     "irab": "wāw is ḥarf ʿaṭf; bāʾ is ḥarf jarr; الثَّانِيَةِ is majrūr by kasra, the phrase maʿṭūf on the word-group بِالطَّائِفَةِ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "رَكْعَتَيْنِ",
+     "gloss": "two rakʿahs",
+     "irab": "maʿṭūf on the first رَكْعَتَيْنِ, manṣūb by yāʾ as a dual.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "In the sunset prayer he leads the first group in two rakʿahs and the second in one rakʿah.",
+   "words": [
+    {
+     "ar": "وَيُصَلِّي",
+     "gloss": "and he prays",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding ruling; imperfect verb, marfūʿ by ḍamma muqaddara; the fāʿil is هُوَ, the imam.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِالطَّائِفَةِ",
+     "gloss": "with the group",
+     "irab": "bāʾ is ḥarf jarr, mutaʿalliq to يُصَلِّي; the noun is majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْأُولَى",
+     "gloss": "first",
+     "irab": "naʿt of الطَّائِفَةِ, majrūr by kasra muqaddara.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "رَكْعَتَيْنِ",
+     "gloss": "two rakʿahs",
+     "irab": "mafʿūl bihi of يُصَلِّي, manṣūb by yāʾ as a dual.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "of",
+     "irab": "ḥarf jarr; the phrase is mutaʿalliq to يُصَلِّي.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمَغْرِبِ",
+     "gloss": "the sunset prayer",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَبِالثَّانِيَةِ",
+     "gloss": "and with the second",
+     "irab": "wāw is ḥarf ʿaṭf; bāʾ is ḥarf jarr; الثَّانِيَةِ is majrūr by kasra, the phrase maʿṭūf on بِالطَّائِفَةِ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "رَكْعَةً",
+     "gloss": "one rakʿah",
+     "irab": "maʿṭūf on the word رَكْعَتَيْنِ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "They do not fight during the prayer; if they do that, their prayer is invalidated.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding rulings; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُقَاتِلُونَ",
+     "gloss": "they fight",
+     "irab": "imperfect verb, marfūʿ by retention of the nūn; the wāw is fāʿil. The statement carries the sense of prohibition.",
+     "punct": false
+    },
+    {
+     "ar": "فِي",
+     "gloss": "in",
+     "irab": "ḥarf jarr, mutaʿalliq to يُقَاتِلُونَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "حَالِ",
+     "gloss": "the state of",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الصَّلَاةِ",
+     "gloss": "the prayer",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَإِنْ",
+     "gloss": "so if",
+     "irab": "fāʾ is ḥarf ʿaṭf (for further detail) joining to the clause of لَا يُقَاتِلُونَ; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "فَعَلُوا",
+     "gloss": "they do",
+     "irab": "fiʿl al-sharṭ; past, mabnī ʿalā al-ḍamm, in the position of jazm; the wāw is fāʿil.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "ism ishāra, mafʿūl bihi of فَعَلُوا, in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": "بَطَلَتْ",
+     "gloss": "is invalidated",
+     "irab": "jawāb al-sharṭ; past, mabnī ʿalā al-fatḥa, in the position of jazm; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "صَلَاتُهُمْ",
+     "gloss": "their prayer",
+     "irab": "fāʿil of بَطَلَتْ, marfūʿ by ḍamma, muḍāf; هُمْ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the danger becomes more intense, they pray mounted and individually, indicating bowing and prostration by gesture toward whatever direction they wish, when they are unable to face the qibla.",
+   "words": [
+    {
+     "ar": "وَإِنِ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf joining this conditional to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim, with kasra before the hamzat waṣl.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "اشْتَدَّ",
+     "gloss": "becomes intense",
+     "irab": "fiʿl al-sharṭ; past, mabnī ʿalā al-fatḥa, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْخَوْفُ",
+     "gloss": "the danger",
+     "irab": "fāʿil of اشْتَدَّ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "صَلَّوْا",
+     "gloss": "they pray",
+     "irab": "jawāb al-sharṭ; past verb, mabnī on the estimated ḍamm, in the position of jazm; the wāw is fāʿil.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "رُكْبَانًا",
+     "gloss": "mounted",
+     "irab": "ḥāl of the wāw in صَلَّوْا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "وُحْدَانًا",
+     "gloss": "individually",
+     "irab": "second ḥāl of the wāw in صَلَّوْا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "يُومِئُونَ",
+     "gloss": "gesturing",
+     "irab": "imperfect verb, marfūʿ by retention of the nūn; the wāw is fāʿil; the clause is ḥāl of the wāw in صَلَّوْا.",
+     "punct": false,
+     "alt": "The clause may be istiʾnāf explaining how they pray."
+    },
+    {
+     "ar": "بِالرُّكُوعِ",
+     "gloss": "for the bowing",
+     "irab": "bāʾ is ḥarf jarr, mutaʿalliq to يُومِئُونَ; the noun is majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَالسُّجُودِ",
+     "gloss": "and the prostration",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الرُّكُوعِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "toward",
+     "irab": "ḥarf jarr, mutaʿalliq to يُومِئُونَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَيِّ",
+     "gloss": "whichever",
+     "irab": "ism sharṭ, majrūr by kasra, muḍāf; the jawāb al-sharṭ is suppressed, indicated by the preceding words.",
+     "punct": false,
+     "alt": "أَيِّ may be taken as ism mawṣūl, with شَاءُوا in its ṣila and a suppressed ʿāʾid.",
+     "sentenceRole": "اسم شرط"
+    },
+    {
+     "ar": "جِهَةٍ",
+     "gloss": "direction",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "شَاءُوا",
+     "gloss": "they wish",
+     "irab": "fiʿl al-sharṭ; past, mabnī ʿalā al-ḍamm; the wāw is fāʿil; the mafʿūl is suppressed (التَّوَجُّهَ إِلَيْهَا).",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "when",
+     "irab": "ḥarf sharṭ, ghayr jāzim; its jawāb al-sharṭ is suppressed, indicated by the preceding ruling.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَقْدِرُوا",
+     "gloss": "they are able",
+     "irab": "fiʿl al-sharṭ; imperfect, majzūm by لَمْ with deletion of the nūn; the wāw is fāʿil.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr, mutaʿalliq to يَقْدِرُوا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "التَّوَجُّهِ",
+     "gloss": "facing",
+     "irab": "ism majrūr by kasra; a maṣdar.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "toward",
+     "irab": "ḥarf jarr, mutaʿalliq to التَّوَجُّهِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْقِبْلَةِ",
+     "gloss": "the qibla",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

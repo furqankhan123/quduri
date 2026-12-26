@@ -1,6 +1,30 @@
 {
  "lessons": [
   {
+   "id": "001-wudu-ghusl",
+   "book": "quduri",
+   "kitab": "كتاب الطهارة",
+   "title": "Purity: wudu and ghusl",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/001-wudu-ghusl.json"
+  },
+  {
+   "id": "002-water",
+   "book": "quduri",
+   "kitab": "كتاب الطهارة",
+   "title": "Which water purifies",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/002-water.json"
+  },
+  {
+   "id": "003-wells",
+   "book": "quduri",
+   "kitab": "كتاب الطهارة",
+   "title": "Wells and leftover water",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/003-wells.json"
+  },
+  {
    "id": "004-tayammum",
    "book": "quduri",
    "kitab": "كتاب الطهارة",
@@ -9,12 +33,236 @@
    "reader": "readers/quduri/004-tayammum.json"
   },
   {
+   "id": "005-khuffayn",
+   "book": "quduri",
+   "kitab": "كتاب الطهارة",
+   "title": "Wiping over leather socks",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/005-khuffayn.json"
+  },
+  {
+   "id": "006-hayd",
+   "book": "quduri",
+   "kitab": "كتاب الطهارة",
+   "title": "Menstruation and related bleeding",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/006-hayd.json"
+  },
+  {
+   "id": "007-anjas",
+   "book": "quduri",
+   "kitab": "كتاب الطهارة",
+   "title": "Removing filth; istinja",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/007-anjas.json"
+  },
+  {
+   "id": "008-prayer-times",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "Times of the prayers",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/008-prayer-times.json"
+  },
+  {
+   "id": "009-adhan-shurut",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The adhan and the preconditions of prayer",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/009-adhan-shurut.json"
+  },
+  {
    "id": "010-description",
    "book": "quduri",
    "kitab": "كتاب الصلاة",
    "title": "How the prayer is performed",
    "year": "Thanawiyyah Ammah 2",
    "reader": "readers/quduri/010-description.json"
+  },
+  {
+   "id": "011-recitation-witr",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "Recitation and Witr",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/011-recitation-witr.json"
+  },
+  {
+   "id": "012-congregation",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "Congregation and the imam",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/012-congregation.json"
+  },
+  {
+   "id": "013-disliked-nullifiers",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "Disliked acts and what breaks the prayer",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/013-disliked-nullifiers.json"
+  },
+  {
+   "id": "014-qada-times",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "Making up prayers; disliked times",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/014-qada-times.json"
+  },
+  {
+   "id": "015-nawafil",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "Voluntary prayers",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/015-nawafil.json"
+  },
+  {
+   "id": "016-sahw",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The prostration of forgetfulness",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/016-sahw.json"
+  },
+  {
+   "id": "017-sick",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The prayer of the sick",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/017-sick.json"
+  },
+  {
+   "id": "018-tilawah",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The prostration of recitation",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/018-tilawah.json"
+  },
+  {
+   "id": "019-traveller",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The traveller's prayer",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/019-traveller.json"
+  },
+  {
+   "id": "020-jumuah",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The Friday prayer",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/020-jumuah.json"
+  },
+  {
+   "id": "021-eid",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The two Eids",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/021-eid.json"
+  },
+  {
+   "id": "022-eclipse-rain-tarawih",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "Eclipse, rain and Ramadan night prayers",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/022-eclipse-rain-tarawih.json"
+  },
+  {
+   "id": "023-fear",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The prayer in danger",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/023-fear.json"
+  },
+  {
+   "id": "024-washing-shrouding",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "Washing and shrouding the dead",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/024-washing-shrouding.json"
+  },
+  {
+   "id": "025-funeral-burial",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The funeral prayer and burial",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/025-funeral-burial.json"
+  },
+  {
+   "id": "026-martyr-kabah",
+   "book": "quduri",
+   "kitab": "كتاب الصلاة",
+   "title": "The martyr; prayer in the Kabah",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/026-martyr-kabah.json"
+  },
+  {
+   "id": "027-zakah-camels",
+   "book": "quduri",
+   "kitab": "كتاب الزكاة",
+   "title": "Who owes zakah; camels",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/027-zakah-camels.json"
+  },
+  {
+   "id": "028-cattle-sheep",
+   "book": "quduri",
+   "kitab": "كتاب الزكاة",
+   "title": "Cattle and sheep",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/028-cattle-sheep.json"
+  },
+  {
+   "id": "029-horses",
+   "book": "quduri",
+   "kitab": "كتاب الزكاة",
+   "title": "Horses and related rules",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/029-horses.json"
+  },
+  {
+   "id": "030-silver-gold-goods",
+   "book": "quduri",
+   "kitab": "كتاب الزكاة",
+   "title": "Silver, gold and trade goods",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/030-silver-gold-goods.json"
+  },
+  {
+   "id": "031-crops",
+   "book": "quduri",
+   "kitab": "كتاب الزكاة",
+   "title": "Crops and fruit",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/031-crops.json"
+  },
+  {
+   "id": "032-recipients",
+   "book": "quduri",
+   "kitab": "كتاب الزكاة",
+   "title": "Who may receive zakah",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/032-recipients.json"
+  },
+  {
+   "id": "033-fitr",
+   "book": "quduri",
+   "kitab": "كتاب الزكاة",
+   "title": "Zakat al-fitr",
+   "year": "Thanawiyyah Ammah 2",
+   "reader": "readers/quduri/033-fitr.json"
   },
   {
    "id": "058-numbers-delegation",

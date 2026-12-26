@@ -1,0 +1,1168 @@
+{
+ "version": 1,
+ "title": "بَابُ صَدَقَةِ الْفِطْرِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "The zakah of al-fiṭr is wājib upon the free Muslim when he owns the amount of the niṣāb (zakah threshold) in excess of his dwelling, his clothes, his household furnishings, his horse, his weapons and his slaves kept for service.",
+   "words": [
+    {
+     "ar": "صَدَقَةُ",
+     "gloss": "zakah",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْفِطْرِ",
+     "gloss": "of breaking the fast",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَاجِبَةٌ",
+     "gloss": "is wājib",
+     "irab": "khabar of صَدَقَةُ, marfūʿ by ḍamma; its fāʿil is a suppressed هِيَ referring to صَدَقَةُ.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "upon",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- وَاجِبَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْحُرِّ",
+     "gloss": "the free person",
+     "irab": "ism majrūr by عَلَى, with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْمُسْلِمِ",
+     "gloss": "Muslim",
+     "irab": "naʿt of the word الْحُرِّ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "when",
+     "irab": "ḥarf sharṭ (ghayr jāzim); its jawāb is suppressed, indicated by the preceding sentence.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "he is",
+     "irab": "fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ; fiʿl al-sharṭ; its ism is a suppressed هُوَ referring to الْحُرِّ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مَالِكًا",
+     "gloss": "owner",
+     "irab": "khabar كَانَ, manṣūb by fatḥa; ism fāʿil with a suppressed fāʿil هُوَ.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "لِمِقْدَارِ",
+     "gloss": "of the amount",
+     "irab": "lām is ḥarf jarr zāʾid for taqwiya; مِقْدَارِ is majrūr in wording, in the position of naṣb as mafʿūl bihi of مَالِكًا; muḍāf.",
+     "punct": false,
+     "alt": "The lām may be read as an ordinary ḥarf jarr mutaʿalliq bi- مَالِكًا.",
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "النِّصَابِ",
+     "gloss": "of the niṣāb",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَاضِلًا",
+     "gloss": "in excess",
+     "irab": "ḥāl, manṣūb by fatḥa; its ṣāḥib al-ḥāl is the word مِقْدَارِ (manṣūb in position).",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "over and above",
+     "irab": "ḥarf jarr; mutaʿalliq bi- فَاضِلًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مَسْكَنِهِ",
+     "gloss": "his dwelling",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi, mabnī in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَثِيَابِهِ",
+     "gloss": "and his clothes",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word مَسْكَنِ, majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَأَثَاثِهِ",
+     "gloss": "and his furnishings",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word مَسْكَنِ, majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَفَرَسِهِ",
+     "gloss": "and his horse",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word مَسْكَنِ, majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَسِلَاحِهِ",
+     "gloss": "and his weapons",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word مَسْكَنِ, majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَعَبِيدِهِ",
+     "gloss": "and his slaves",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word مَسْكَنِ, majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "لِلْخِدْمَةِ",
+     "gloss": "kept for service",
+     "irab": "lām is ḥarf jarr; الْخِدْمَةِ is majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl (كَائِنِينَ) of عَبِيدِ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "He pays that on behalf of himself, on behalf of his minor children and on behalf of his slaves.",
+   "words": [
+    {
+     "ar": "يُخْرِجُ",
+     "gloss": "he pays out",
+     "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed هُوَ referring to الْحُرِّ الْمُسْلِمِ.",
+     "punct": false
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "ism ishāra, mafʿūl bihi of يُخْرِجُ, mabnī in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "on behalf of",
+     "irab": "ḥarf jarr; mutaʿalliq bi- يُخْرِجُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "نَفْسِهِ",
+     "gloss": "himself",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَعَنْ",
+     "gloss": "and for",
+     "irab": "wāw is ḥarf ʿaṭf; عَنْ is ḥarf jarr, its phrase maʿṭūf on the phrase عَنْ نَفْسِهِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَوْلَادِهِ",
+     "gloss": "his children",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الصِّغَارِ",
+     "gloss": "minor",
+     "irab": "naʿt of the word أَوْلَادِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَعَنْ",
+     "gloss": "and for",
+     "irab": "wāw is ḥarf ʿaṭf; عَنْ is ḥarf jarr, its phrase maʿṭūf on عَنْ نَفْسِهِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مَمَالِيكِهِ",
+     "gloss": "his slaves",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "He does not pay on behalf of his wife, nor on behalf of his adult children, even if they are among his dependants.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the clause of يُخْرِجُ; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "يُؤَدِّي",
+     "gloss": "he pays",
+     "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara on the yāʾ; fāʿil is a suppressed هُوَ.",
+     "punct": false
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "on behalf of",
+     "irab": "ḥarf jarr; mutaʿalliq bi- يُؤَدِّي.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "زَوْجَتِهِ",
+     "gloss": "his wife",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "nor",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is zāʾida li-taʾkīd al-nafy.",
+     "punct": false,
+     "sentenceRole": "زائدة"
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "on behalf of",
+     "irab": "ḥarf jarr; its phrase is maʿṭūf on عَنْ زَوْجَتِهِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَوْلَادِهِ",
+     "gloss": "his children",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْكِبَارِ",
+     "gloss": "adult",
+     "irab": "naʿt of the word أَوْلَادِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَإِنْ",
+     "gloss": "even if",
+     "irab": "wāw is ḥāliyya; إِنْ is ḥarf sharṭ (waṣliyya), its jawāb suppressed, indicated by what precedes.",
+     "punct": false,
+     "alt": "The wāw may be read as ḥarf ʿaṭf on a suppressed opposite condition.",
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانُوا",
+     "gloss": "they are",
+     "irab": "fiʿl nāqiṣ, mabnī ʿalā al-ḍamm, fiʿl al-sharṭ; the wāw is its ism; the ḥāl clause has أَوْلَادِهِ as ṣāḥib al-ḥāl.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "among",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- a suppressed khabar of كَانَ (كَائِنِينَ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عِيَالِهِ",
+     "gloss": "his dependants",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Nor does he pay it on behalf of his mukātab, nor on behalf of his slaves held for trade.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf, joining to the preceding clause; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "يُخْرِجُ",
+     "gloss": "he pays out",
+     "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; fāʿil is a suppressed هُوَ.",
+     "punct": false
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "on behalf of",
+     "irab": "ḥarf jarr; mutaʿalliq bi- يُخْرِجُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مُكَاتَبِهِ",
+     "gloss": "his mukātab",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَلَا",
+     "gloss": "nor",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is zāʾida li-taʾkīd al-nafy.",
+     "punct": false,
+     "sentenceRole": "زائدة"
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "on behalf of",
+     "irab": "ḥarf jarr; its phrase is maʿṭūf on عَنْ مُكَاتَبِهِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مَمَالِيكِهِ",
+     "gloss": "his slaves",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "لِلتِّجَارَةِ",
+     "gloss": "held for trade",
+     "irab": "lām is ḥarf jarr; التِّجَارَةِ is majrūr by kasra; mutaʿalliq bi- a suppressed ḥāl (كَائِنِينَ) of مَمَالِيكِ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "As for a slave shared between two partners, no zakah of al-fiṭr is due from either of them.",
+   "words": [
+    {
+     "ar": "وَالْعَبْدُ",
+     "gloss": "and the slave",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding clause; الْعَبْدُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "بَيْنَ",
+     "gloss": "shared between",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- a suppressed ḥāl (كَائِنًا) of الْعَبْدُ.",
+     "punct": false,
+     "alt": "It may be a naʿt of الْعَبْدُ, since its ال denotes the genus.",
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "شَرِيكَيْنِ",
+     "gloss": "two partners",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as a dual.",
+     "punct": false
+    },
+    {
+     "ar": "لَا",
+     "gloss": "no",
+     "irab": "lā al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "لا النافية للجنس"
+    },
+    {
+     "ar": "فِطْرَةَ",
+     "gloss": "zakah of al-fiṭr",
+     "irab": "ism لَا, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "upon",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- the suppressed khabar of لَا (كَائِنَةٌ); the clause of لَا is khabar of الْعَبْدُ, in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَاحِدٍ",
+     "gloss": "either one",
+     "irab": "ism majrūr by عَلَى, with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "مِنْهُمَا",
+     "gloss": "of the two",
+     "irab": "مِنْ is ḥarf jarr; هُمَا is majrūr in position, mutaʿalliq bi- a suppressed naʿt of وَاحِدٍ; it refers to the two partners.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "A Muslim master pays the zakah of al-fiṭr on behalf of his unbelieving slave.",
+   "words": [
+    {
+     "ar": "وَيُؤَدِّي",
+     "gloss": "and pays",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding clause; the verb is muḍāriʿ, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْمَوْلَى",
+     "gloss": "the master",
+     "irab": "fāʿil, marfūʿ by ḍamma muqaddara on the alif.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الْمُسْلِمُ",
+     "gloss": "Muslim",
+     "irab": "naʿt of الْمَوْلَى, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "الْفِطْرَةَ",
+     "gloss": "the zakah of al-fiṭr",
+     "irab": "mafʿūl bihi of يُؤَدِّي, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "on behalf of",
+     "irab": "ḥarf jarr; mutaʿalliq bi- يُؤَدِّي.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عَبْدِهِ",
+     "gloss": "his slave",
+     "irab": "ism majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْكَافِرِ",
+     "gloss": "unbelieving",
+     "irab": "naʿt of the word عَبْدِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The zakah of al-fiṭr is half a ṣāʿ of wheat, or a ṣāʿ of dried dates, raisins or barley.",
+   "words": [
+    {
+     "ar": "وَالْفِطْرَةُ",
+     "gloss": "and the zakah of al-fiṭr",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding text; الْفِطْرَةُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "نِصْفُ",
+     "gloss": "half",
+     "irab": "khabar of الْفِطْرَةُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "صَاعٍ",
+     "gloss": "a ṣāʿ",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "of",
+     "irab": "ḥarf jarr (bayāniyya); with its majrūr mutaʿalliq bi- a suppressed naʿt of صَاعٍ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "بُرٍّ",
+     "gloss": "wheat",
+     "irab": "ism majrūr by مِنْ, with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf (for choice).",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "صَاعٌ",
+     "gloss": "a ṣāʿ",
+     "irab": "maʿṭūf on the word نِصْفُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "of",
+     "irab": "ḥarf jarr (bayāniyya); mutaʿalliq bi- a suppressed naʿt of صَاعٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَمْرٍ",
+     "gloss": "dried dates",
+     "irab": "ism majrūr by مِنْ, with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "زَبِيبٍ",
+     "gloss": "raisins",
+     "irab": "maʿṭūf on the word تَمْرٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "شَعِيرٍ",
+     "gloss": "barley",
+     "irab": "maʿṭūf on the word تَمْرٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "According to Abu Hanifah and Muhammad, the ṣāʿ is eight raṭls by the Iraqi measure.",
+   "words": [
+    {
+     "ar": "وَالصَّاعُ",
+     "gloss": "and the ṣāʿ",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding text; الصَّاعُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the sense of the attribution of the khabar to the mubtadaʾ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abu",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as one of the five nouns; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Hanifah",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as mamnūʿ min al-ṣarf.",
+     "punct": false
+    },
+    {
+     "ar": "وَمُحَمَّدٍ",
+     "gloss": "and Muhammad",
+     "irab": "wāw is ḥarf ʿaṭf; مُحَمَّدٍ is maʿṭūf on the word أَبِي, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "ثَمَانِيَةُ",
+     "gloss": "eight",
+     "irab": "khabar of الصَّاعُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "أَرْطَالٍ",
+     "gloss": "raṭls",
+     "irab": "muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "بِالْعِرَاقِيِّ",
+     "gloss": "by the Iraqi measure",
+     "irab": "bāʾ is ḥarf jarr; الْعِرَاقِيِّ is majrūr by kasra, naʿt of a suppressed الرِّطْلِ; mutaʿalliq bi- a suppressed naʿt of أَرْطَالٍ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Abu Yusuf said: \"[It is] five raṭls and a third of a raṭl.\"",
+   "words": [
+    {
+     "ar": "وَقَالَ",
+     "gloss": "and said",
+     "irab": "wāw is ḥarf ʿaṭf; قَالَ is fiʿl al-qawl, past, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "أَبُو",
+     "gloss": "Abu",
+     "irab": "fāʿil, marfūʿ by wāw as one of the five nouns; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "يُوسُفَ",
+     "gloss": "Yusuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as mamnūʿ min al-ṣarf.",
+     "punct": false
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "خَمْسَةُ",
+     "gloss": "five",
+     "irab": "maqūl al-qawl (the whole quotation); khabar of a suppressed mubtadaʾ (هُوَ, the ṣāʿ), marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مقول القول"
+    },
+    {
+     "ar": "أَرْطَالٍ",
+     "gloss": "raṭls",
+     "irab": "muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَثُلُثُ",
+     "gloss": "and a third",
+     "irab": "wāw is ḥarf ʿaṭf; ثُلُثُ is maʿṭūf on the word خَمْسَةُ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "رِطْلٍ",
+     "gloss": "a raṭl",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The obligation of the zakah of al-fiṭr is tied to the break of dawn on the day of al-Fiṭr.",
+   "words": [
+    {
+     "ar": "وَوُجُوبُ",
+     "gloss": "and the obligation",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding text; وُجُوبُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْفِطْرَةِ",
+     "gloss": "of the zakah of al-fiṭr",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "يَتَعَلَّقُ",
+     "gloss": "is tied",
+     "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; fāʿil is a suppressed هُوَ referring to وُجُوبُ; the clause is khabar, in the position of rafʿ.",
+     "punct": false
+    },
+    {
+     "ar": "بِطُلُوعِ",
+     "gloss": "to the break",
+     "irab": "bāʾ is ḥarf jarr; طُلُوعِ is majrūr by kasra, muḍāf; mutaʿalliq bi- يَتَعَلَّقُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْفَجْرِ",
+     "gloss": "of dawn",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "on",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- a suppressed ḥāl of الْفَجْرِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "يَوْمِ",
+     "gloss": "the day",
+     "irab": "ism majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْفِطْرِ",
+     "gloss": "of al-Fiṭr",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "So if someone dies before that, the zakah of al-fiṭr for him is not wājib.",
+   "words": [
+    {
+     "ar": "فَمَنْ",
+     "gloss": "so whoever",
+     "irab": "fāʾ is ḥarf ʿaṭf (for branching) joining to the preceding sentence; مَنْ is ism sharṭ jāzim, mubtadaʾ, mabnī in the position of rafʿ; its khabar is the whole of مَاتَ … فِطْرَتُهُ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مَاتَ",
+     "gloss": "dies",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ in the position of jazm; fāʿil is a suppressed هُوَ referring to مَنْ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "قَبْلَ",
+     "gloss": "before",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- مَاتَ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "ism ishāra, muḍāf ilayhi, mabnī in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَجِبْ",
+     "gloss": "is wājib",
+     "irab": "fiʿl muḍāriʿ, majzūm by sukūn; jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "فِطْرَتُهُ",
+     "gloss": "his zakah of al-fiṭr",
+     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "And if someone embraces Islam or is born after the break of dawn, the zakah of al-fiṭr for him is not wājib.",
+   "words": [
+    {
+     "ar": "وَمَنْ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; مَنْ is ism sharṭ jāzim, mubtadaʾ; its khabar is the whole of أَسْلَمَ … فِطْرَتُهُ.",
+     "punct": false,
+     "sentenceRole": "اسم شرط"
+    },
+    {
+     "ar": "أَسْلَمَ",
+     "gloss": "embraces Islam",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وُلِدَ",
+     "gloss": "is born",
+     "irab": "fiʿl majhūl, past, mabnī ʿalā al-fatḥ; fiʿl al-sharṭ, maʿṭūf on the clause of أَسْلَمَ; nāʾib al-fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "بَعْدَ",
+     "gloss": "after",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the two verbs before it.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "طُلُوعِ",
+     "gloss": "the break",
+     "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْفَجْرِ",
+     "gloss": "of dawn",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَجِبْ",
+     "gloss": "is wājib",
+     "irab": "fiʿl muḍāriʿ, majzūm by sukūn; jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "فِطْرَتُهُ",
+     "gloss": "his zakah of al-fiṭr",
+     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "It is mustaḥabb (recommended) for people to pay the zakah of al-fiṭr on the day of al-Fiṭr before going out to the prayer ground.",
+   "words": [
+    {
+     "ar": "وَيُسْتَحَبُّ",
+     "gloss": "and it is mustaḥabb",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding text; the verb is fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "لِلنَّاسِ",
+     "gloss": "for people",
+     "irab": "lām is ḥarf jarr; النَّاسِ is majrūr by kasra; mutaʿalliq bi- يُسْتَحَبُّ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal (إِخْرَاجُ) is nāʾib al-fāʿil of يُسْتَحَبُّ.",
+     "punct": false
+    },
+    {
+     "ar": "يُخْرِجُوا",
+     "gloss": "they pay",
+     "irab": "fiʿl muḍāriʿ, manṣūb by deletion of the nūn; the wāw is fāʿil.",
+     "punct": false
+    },
+    {
+     "ar": "الْفِطْرَةَ",
+     "gloss": "the zakah of al-fiṭr",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "يَوْمَ",
+     "gloss": "on the day",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- يُخْرِجُوا.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الْفِطْرِ",
+     "gloss": "of al-Fiṭr",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "قَبْلَ",
+     "gloss": "before",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- يُخْرِجُوا.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الْخُرُوجِ",
+     "gloss": "going out",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr; mutaʿalliq bi- الْخُرُوجِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمُصَلَّى",
+     "gloss": "the prayer ground",
+     "irab": "ism majrūr by kasra muqaddara on the alif.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If they pay it in advance, before the day of al-Fiṭr, it is permissible.",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "so if",
+     "irab": "fāʾ is ḥarf ʿaṭf (for branching) joining to the preceding sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "قَدَّمُوهَا",
+     "gloss": "they pay it early",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-ḍamm in the position of jazm; the wāw is fāʿil; هَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "قَبْلَ",
+     "gloss": "before",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- قَدَّمُوا.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "يَوْمِ",
+     "gloss": "the day",
+     "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْفِطْرِ",
+     "gloss": "of al-Fiṭr",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "جَازَ",
+     "gloss": "it is permissible",
+     "irab": "jawāb al-sharṭ, past, mabnī ʿalā al-fatḥ in the position of jazm; fāʿil is a suppressed هُوَ referring to the early payment (التَّقْدِيمُ).",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If they delay it beyond the day of al-Fiṭr, it does not lapse, and it remains incumbent on them to pay it.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "أَخَّرُوهَا",
+     "gloss": "they delay it",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-ḍamm in the position of jazm; the wāw is fāʿil; هَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "beyond",
+     "irab": "ḥarf jarr; mutaʿalliq bi- أَخَّرُوا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "يَوْمِ",
+     "gloss": "the day",
+     "irab": "ism majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْفِطْرِ",
+     "gloss": "of al-Fiṭr",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "تَسْقُطْ",
+     "gloss": "it lapses",
+     "irab": "jawāb al-sharṭ, muḍāriʿ majzūm by sukūn; fāʿil is a suppressed هِيَ referring to الْفِطْرَةِ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "وَكَانَ",
+     "gloss": "and remains",
+     "irab": "wāw is ḥarf ʿaṭf joining to the clause of لَمْ تَسْقُطْ; كَانَ is fiʿl nāqiṣ, past; jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "عَلَيْهِمْ",
+     "gloss": "upon them",
+     "irab": "عَلَى is ḥarf jarr; هِمْ is majrūr in position; mutaʿalliq bi- the suppressed fronted khabar of كَانَ (وَاجِبًا).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "إِخْرَاجُهَا",
+     "gloss": "paying it",
+     "irab": "ism كَانَ (delayed), marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi, in the position of jarr and, in meaning, the object of the maṣdar.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

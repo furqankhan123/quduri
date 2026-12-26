@@ -1,0 +1,1392 @@
+{
+ "version": 1,
+ "title": "بَابُ زَكَاةِ الْفِضَّةِ وَالذَّهَبِ وَعُرُوضِ التِّجَارَةِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "No zakah is due on less than two hundred dirhams.",
+   "words": [
+    {
+     "ar": "لَيْسَ",
+     "gloss": "there is not",
+     "irab": "fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ; its ism is صَدَقَةٌ, delayed.",
+     "punct": false
+    },
+    {
+     "ar": "فِيمَا",
+     "gloss": "on what is",
+     "irab": "fī is ḥarf jarr; mā is ism mawṣūl, mabnī, in the position of jarr. The jār-majrūr is mutaʿalliq bi- a suppressed khabar لَيْسَ (كَائِنَةً), brought forward.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دُونَ",
+     "gloss": "less than",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the suppressed ṣila of مَا (اسْتَقَرَّ).",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "مِائَتَيْ",
+     "gloss": "two hundred",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as a dual; its nūn is dropped for iḍāfa; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "دِرْهَمٍ",
+     "gloss": "dirhams",
+     "irab": "muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "صَدَقَةٌ",
+     "gloss": "any zakah",
+     "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When they amount to two hundred dirhams and a full lunar year passes over them, five dirhams are due on them.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "so when",
+     "irab": "fāʾ is ḥarf ʿaṭf joining this conditional sentence to the preceding clause; إِذَا is ḥarf sharṭ, ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "they are",
+     "irab": "fiʿl nāqiṣ, past, fiʿl al-sharṭ; the tāʾ marks the feminine. Its ism is a suppressed pronoun هِيَ referring to the dirhams (the silver).",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مِائَتَيْ",
+     "gloss": "two hundred",
+     "irab": "khabar كَانَ (كَانَتْ), manṣūb by yāʾ as a dual; muḍāf, its nūn dropped.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "دِرْهَمٍ",
+     "gloss": "dirhams",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَحَالَ",
+     "gloss": "and passes",
+     "irab": "wāw is ḥarf ʿaṭf; حَالَ is a past verb, fiʿl al-sharṭ, maʿṭūf on the whole clause of كَانَتْ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "over them",
+     "irab": "عَلَى is ḥarf jarr; هَا is muḍmar in the position of jarr; mutaʿalliq bi- حَالَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْحَوْلُ",
+     "gloss": "a lunar year",
+     "irab": "fāʿil of حَالَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَفِيهَا",
+     "gloss": "then on them",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); فِي is ḥarf jarr and هَا in the position of jarr, mutaʿalliq bi- a suppressed khabar muqaddam (كَائِنَةٌ).",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "خَمْسَةُ",
+     "gloss": "five",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma, muḍāf; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "دَرَاهِمَ",
+     "gloss": "dirhams",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Nothing is due on the excess until it reaches forty dirhams, so that one dirham is due on it; then, for every forty dirhams, one dirham.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and no",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding conditional sentence; لَا is al-nāfiya lil-jins.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "شَيْءَ",
+     "gloss": "anything due",
+     "irab": "ism لَا al-nāfiya lil-jins, mabnī ʿalā al-fatḥ in the position of naṣb.",
+     "punct": false,
+     "alt": "It may be read شَيْءٌ, marfūʿ as mubtadaʾ, with لَا inoperative.",
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "on",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- the suppressed khabar لَا (كَائِنٌ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الزِّيَادَةِ",
+     "gloss": "the excess",
+     "irab": "majrūr by فِي with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "حَتَّى",
+     "gloss": "until",
+     "irab": "ḥarf ghāya and jarr; the verb after it is manṣūb by an implied أَنْ, and the maṣdar muʾawwal is majrūr by it.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تَبْلُغَ",
+     "gloss": "it reaches",
+     "irab": "muḍāriʿ manṣūb by implied أَنْ with fatḥa; fāʿil is a suppressed pronoun هِيَ referring to الزِّيَادَةِ.",
+     "punct": false
+    },
+    {
+     "ar": "أَرْبَعِينَ",
+     "gloss": "forty",
+     "irab": "mafʿūl bihi, manṣūb by yāʾ as it follows the sound masculine plural.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "دِرْهَمًا",
+     "gloss": "dirhams",
+     "irab": "tamyīz of أَرْبَعِينَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "تمييز"
+    },
+    {
+     "ar": "فَيَكُونَ",
+     "gloss": "so there is",
+     "irab": "fāʾ is ḥarf ʿaṭf; يَكُونَ is fiʿl nāqiṣ, muḍāriʿ manṣūb by fatḥa, maʿṭūf on the verb تَبْلُغَ.",
+     "punct": false,
+     "alt": "It may be read فَيَكُونُ, marfūʿ, with the fāʾ as istiʾnāf."
+    },
+    {
+     "ar": "فِيهَا",
+     "gloss": "on it",
+     "irab": "فِي is ḥarf jarr and هَا in the position of jarr, mutaʿalliq bi- the suppressed khabar يَكُونَ (كَائِنًا), brought forward.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دِرْهَمٌ",
+     "gloss": "one dirham",
+     "irab": "ism يَكُونُ, delayed, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "ثُمَّ",
+     "gloss": "then",
+     "irab": "ḥarf ʿaṭf, joining the following nominal clause to the preceding ruling.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "for",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- a suppressed khabar muqaddam (كَائِنٌ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "كُلِّ",
+     "gloss": "every",
+     "irab": "majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَرْبَعِينَ",
+     "gloss": "forty",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ.",
+     "punct": false
+    },
+    {
+     "ar": "دِرْهَمًا",
+     "gloss": "dirhams",
+     "irab": "tamyīz of أَرْبَعِينَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "تمييز"
+    },
+    {
+     "ar": "دِرْهَمٌ",
+     "gloss": "one dirham",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Abu Yusuf and Muhammad said: “Whatever exceeds two hundred, its zakah is in proportion to it.”",
+   "words": [
+    {
+     "ar": "وَقَالَ",
+     "gloss": "but said",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding ruling; قَالَ is fiʿl al-qawl, past, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "أَبُو",
+     "gloss": "Abu",
+     "irab": "fāʿil, marfūʿ by wāw as one of the five nouns; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "يُوسُفَ",
+     "gloss": "Yusuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "وَمُحَمَّدٌ",
+     "gloss": "and Muhammad",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word أَبُو, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "مَا",
+     "gloss": "whatever",
+     "irab": "mubtadaʾ; ism sharṭ jāzim, mabnī in the position of rafʿ; its khabar is the whole clause مَا زَادَ … بِحِسَابِهِ's verbs, from زَادَ to بِحِسَابِهِ. It begins the maqūl al-qawl.",
+     "punct": false,
+     "alt": "مَا may be ism mawṣūl as mubtadaʾ, with فَزَكَاتُهُ بِحِسَابِهِ as its khabar.",
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "زَادَ",
+     "gloss": "exceeds",
+     "irab": "past verb, fiʿl al-sharṭ, in the position of jazm; fāʿil is a suppressed pronoun هُوَ referring to مَا.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- زَادَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمِائَتَيْنِ",
+     "gloss": "the two hundred",
+     "irab": "majrūr by عَلَى with yāʾ as a dual.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "فَزَكَاتُهُ",
+     "gloss": "its zakah",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); زَكَاةُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "بِحِسَابِهِ",
+     "gloss": "proportionate to it",
+     "irab": "bāʾ is ḥarf jarr; حِسَابِ is majrūr by kasra, muḍāf; the hāʾ is muḍāf ilayhi. Mutaʿalliq bi- the suppressed khabar (كَائِنَةٌ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If silver predominates in a silver coin, it takes the ruling of silver.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf istiʾnāf, opening a new ruling; إِذَا is ḥarf sharṭ, ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف استئناف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "fiʿl nāqiṣ, past, fiʿl al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْغَالِبُ",
+     "gloss": "the predominant",
+     "irab": "ism كَانَ, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "in",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- الْغَالِبُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْوَرِقِ",
+     "gloss": "the silver coin",
+     "irab": "majrūr by عَلَى with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْفِضَّةَ",
+     "gloss": "silver",
+     "irab": "khabar كَانَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَهِيَ",
+     "gloss": "then it",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); هِيَ is mubtadaʾ, mabnī in the position of rafʿ, referring to الْوَرِقِ; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "under",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- the suppressed khabar (كَائِنَةٌ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "حُكْمِ",
+     "gloss": "the ruling",
+     "irab": "majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْفِضَّةِ",
+     "gloss": "of silver",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If alloy predominates in it, it takes the ruling of trade goods,",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf joining this conditional to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "fiʿl nāqiṣ, past, fiʿl al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْغَالِبُ",
+     "gloss": "the predominant",
+     "irab": "ism كَانَ, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "in it",
+     "irab": "عَلَى is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- الْغَالِبُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْغِشَّ",
+     "gloss": "alloy",
+     "irab": "khabar كَانَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَهِيَ",
+     "gloss": "then it",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); هِيَ is mubtadaʾ in the position of rafʿ; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "under",
+     "irab": "ḥarf jarr; mutaʿalliq, with its majrūr, bi- the suppressed khabar (كَائِنَةٌ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "حُكْمِ",
+     "gloss": "the ruling",
+     "irab": "majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْعُرُوضِ",
+     "gloss": "of trade goods",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "and it is taken into consideration that their value reach the niṣāb (zakah threshold).",
+   "words": [
+    {
+     "ar": "وَيُعْتَبَرُ",
+     "gloss": "and it is required",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding jawāb; يُعْتَبَرُ is fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf naṣb and maṣdarī; the maṣdar muʾawwal is nāʾib al-fāʿil of يُعْتَبَرُ.",
+     "punct": false,
+     "sentenceRole": "حرف نصب"
+    },
+    {
+     "ar": "تَبْلُغَ",
+     "gloss": "reach",
+     "irab": "muḍāriʿ manṣūb by أَنْ with fatḥa.",
+     "punct": false
+    },
+    {
+     "ar": "قِيمَتُهَا",
+     "gloss": "their value",
+     "irab": "قِيمَةُ is fāʿil of تَبْلُغَ, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "نِصَابًا",
+     "gloss": "a niṣāb",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "No zakah is due on less than twenty mithqals of gold.",
+   "words": [
+    {
+     "ar": "لَيْسَ",
+     "gloss": "there is not",
+     "irab": "fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "فِيمَا",
+     "gloss": "on what is",
+     "irab": "فِي is ḥarf jarr; مَا is ism mawṣūl in the position of jarr; mutaʿalliq bi- the suppressed khabar لَيْسَ (كَائِنَةً).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دُونَ",
+     "gloss": "less than",
+     "irab": "ẓarf, manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the suppressed ṣila (اسْتَقَرَّ).",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "عِشْرِينَ",
+     "gloss": "twenty",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ.",
+     "punct": false
+    },
+    {
+     "ar": "مِثْقَالًا",
+     "gloss": "mithqals",
+     "irab": "tamyīz of عِشْرِينَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "تمييز"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "of",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- a suppressed naʿt of مِثْقَالًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الذَّهَبِ",
+     "gloss": "gold",
+     "irab": "majrūr by مِنْ with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "صَدَقَةٌ",
+     "gloss": "any zakah",
+     "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "When it amounts to twenty mithqals and a full lunar year passes over it, half a mithqal is due on it.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "so when",
+     "irab": "fāʾ is ḥarf ʿaṭf joining this conditional to the preceding clause; إِذَا is ḥarf sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "it is",
+     "irab": "fiʿl nāqiṣ, past, fiʿl al-sharṭ; its ism is a suppressed pronoun هِيَ referring to the gold pieces (الدَّنَانِيرُ).",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عِشْرِينَ",
+     "gloss": "twenty",
+     "irab": "khabar كَانَ (كَانَتْ), manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "مِثْقَالًا",
+     "gloss": "mithqals",
+     "irab": "tamyīz of عِشْرِينَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "تمييز"
+    },
+    {
+     "ar": "وَحَالَ",
+     "gloss": "and passes",
+     "irab": "wāw is ḥarf ʿaṭf; حَالَ is fiʿl al-sharṭ, maʿṭūf on the whole clause of كَانَتْ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَلَيْهَا",
+     "gloss": "over it",
+     "irab": "عَلَى is ḥarf jarr; هَا is in the position of jarr; mutaʿalliq bi- حَالَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْحَوْلُ",
+     "gloss": "a lunar year",
+     "irab": "fāʿil of حَالَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "فَفِيهَا",
+     "gloss": "then on it",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); فِي is ḥarf jarr with هَا, mutaʿalliq bi- a suppressed khabar muqaddam (كَائِنٌ).",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "نِصْفُ",
+     "gloss": "half",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma, muḍāf; the clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "مِثْقَالٍ",
+     "gloss": "a mithqal",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Then, for every four mithqals, two qirats.",
+   "words": [
+    {
+     "ar": "ثُمَّ",
+     "gloss": "then",
+     "irab": "ḥarf ʿaṭf, joining the following clause to the preceding ruling.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "for",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- a suppressed khabar muqaddam (كَائِنَانِ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "كُلِّ",
+     "gloss": "every",
+     "irab": "majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَرْبَعَةِ",
+     "gloss": "four",
+     "irab": "muḍāf ilayhi, majrūr by kasra, muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "مَثَاقِيلَ",
+     "gloss": "mithqals",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "قِيرَاطَانِ",
+     "gloss": "two qirats",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by alif as a dual.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "No zakah is due on less than four mithqals, according to Abu Hanifah.",
+   "words": [
+    {
+     "ar": "وَلَيْسَ",
+     "gloss": "and there is not",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding one; لَيْسَ is fiʿl nāqiṣ, past.",
+     "punct": false
+    },
+    {
+     "ar": "فِيمَا",
+     "gloss": "on what is",
+     "irab": "فِي is ḥarf jarr; مَا is ism mawṣūl in the position of jarr; mutaʿalliq bi- the suppressed khabar لَيْسَ (كَائِنَةً).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "دُونَ",
+     "gloss": "less than",
+     "irab": "ẓarf, manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the suppressed ṣila (اسْتَقَرَّ).",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَرْبَعَةِ",
+     "gloss": "four",
+     "irab": "muḍāf ilayhi, majrūr by kasra, muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "مَثَاقِيلَ",
+     "gloss": "mithqals",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "صَدَقَةٌ",
+     "gloss": "any zakah",
+     "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "ẓarf, manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the negated ruling (the suppressed khabar).",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abu",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as one of the five nouns; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Hanifah",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Zakah is due on unworked gold and silver, on the jewellery made of them, and on vessels made of them.",
+   "words": [
+    {
+     "ar": "وَفِي",
+     "gloss": "and on",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding ones; فِي is ḥarf jarr, mutaʿalliq bi- a suppressed khabar muqaddam (كَائِنَةٌ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "تِبْرِ",
+     "gloss": "unworked metal",
+     "irab": "majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الذَّهَبِ",
+     "gloss": "gold",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَالْفِضَّةِ",
+     "gloss": "and silver",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الذَّهَبِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَحُلِيِّهِمَا",
+     "gloss": "and their jewellery",
+     "irab": "wāw is ḥarf ʿaṭf; حُلِيِّ is maʿṭūf on the word تِبْرِ, majrūr by kasra, muḍāf; هِمَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "وَالْآنِيَةِ",
+     "gloss": "and the vessels",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word تِبْرِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مِنْهُمَا",
+     "gloss": "made of them",
+     "irab": "مِنْ is ḥarf jarr; هُمَا is in the position of jarr; mutaʿalliq bi- a suppressed ḥāl of الْآنِيَةِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الزَّكَاةُ",
+     "gloss": "zakah",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Zakah is wājib (necessary) on trade goods, of whatever kind they may be, when their value reaches a niṣāb (zakah threshold) of gold or silver coin; the owner values them by whichever of the two is more beneficial to the poor and the destitute.",
+   "words": [
+    {
+     "ar": "الزَّكَاةُ",
+     "gloss": "zakah",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "وَاجِبَةٌ",
+     "gloss": "wājib (necessary)",
+     "irab": "khabar of الزَّكَاةُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "on",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- وَاجِبَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "عُرُوضِ",
+     "gloss": "goods",
+     "irab": "majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "التِّجَارَةِ",
+     "gloss": "of trade",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "كَائِنَةً",
+     "gloss": "being",
+     "irab": "ḥāl, manṣūb by fatḥa; ṣāḥib al-ḥāl is عُرُوضِ. As an ism fāʿil of كَانَ its ism is a suppressed pronoun هِيَ.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "مَا",
+     "gloss": "whatever",
+     "irab": "khabar of كَائِنَةً; ism mawṣūl, mabnī in the position of naṣb.",
+     "punct": false,
+     "alt": "مَا may be a nakira mawṣūfa (\"any thing\"), with كَانَتْ as its description.",
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "كَانَتْ",
+     "gloss": "they may be",
+     "irab": "fiʿl nāqiṣ; its ism is a suppressed pronoun هِيَ and its khabar a suppressed ʿāʾid (إِيَّاهُ); the clause is the ṣila of مَا.",
+     "punct": false
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "when",
+     "irab": "ḥarf sharṭ, ghayr jāzim; its jawāb is suppressed, indicated by the preceding clause.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "بَلَغَتْ",
+     "gloss": "reaches",
+     "irab": "past verb, fiʿl al-sharṭ; the tāʾ marks the feminine.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "قِيمَتُهَا",
+     "gloss": "their value",
+     "irab": "قِيمَةُ is fāʿil, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "نِصَابًا",
+     "gloss": "a niṣāb",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "of",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- a suppressed naʿt of نِصَابًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الذَّهَبِ",
+     "gloss": "gold",
+     "irab": "majrūr by مِنْ with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَوِ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf; its sukūn takes a connecting kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْوَرِقِ",
+     "gloss": "silver coin",
+     "irab": "maʿṭūf on the word الذَّهَبِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "يُقَوِّمُهَا",
+     "gloss": "he values them",
+     "irab": "muḍāriʿ marfūʿ by ḍamma; fāʿil is a suppressed pronoun هُوَ referring to the owner; هَا is mafʿūl bihi.",
+     "punct": false
+    },
+    {
+     "ar": "بِمَا",
+     "gloss": "by what",
+     "irab": "bāʾ is ḥarf jarr; مَا is ism mawṣūl in the position of jarr; mutaʿalliq bi- يُقَوِّمُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "هُوَ",
+     "gloss": "is",
+     "irab": "mubtadaʾ, mabnī in the position of rafʿ, referring to مَا; it begins the ṣila.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "أَنْفَعُ",
+     "gloss": "more beneficial",
+     "irab": "khabar of هُوَ, marfūʿ by ḍamma; a diptote ism tafḍīl.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "لِلْفُقَرَاءِ",
+     "gloss": "for the poor",
+     "irab": "lām is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- أَنْفَعُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَالْمَسَاكِينِ",
+     "gloss": "and the destitute",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْفُقَرَاءِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مِنْهُمَا",
+     "gloss": "of the two",
+     "irab": "مِنْ is ḥarf jarr (bayān); هُمَا, gold and silver, is in the position of jarr; mutaʿalliq bi- a suppressed ḥāl of مَا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the niṣāb (zakah threshold) is complete at both ends of the full lunar year, its falling short in between does not cancel the zakah.",
+   "words": [
+    {
+     "ar": "وَإِذَا",
+     "gloss": "and when",
+     "irab": "wāw is ḥarf istiʾnāf, opening a new ruling; إِذَا is ḥarf sharṭ, ghayr jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف استئناف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "fiʿl nāqiṣ, past, fiʿl al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "النِّصَابُ",
+     "gloss": "the niṣāb",
+     "irab": "ism كَانَ, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "كَامِلًا",
+     "gloss": "complete",
+     "irab": "khabar كَانَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "at",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- كَامِلًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "طَرَفَيِ",
+     "gloss": "both ends",
+     "irab": "majrūr by yāʾ as a dual, muḍāf, its nūn dropped; the kasra on the yāʾ is for connection.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْحَوْلِ",
+     "gloss": "of the lunar year",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "فَنُقْصَانُهُ",
+     "gloss": "then its shortfall",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); نُقْصَانُ is mubtadaʾ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi. The clause is jawāb al-sharṭ.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "فِيمَا",
+     "gloss": "during what is",
+     "irab": "فِي is ḥarf jarr; مَا is ism mawṣūl in the position of jarr; mutaʿalliq bi- نُقْصَانُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "بَيْنَ",
+     "gloss": "between",
+     "irab": "ẓarf, manṣūb by fatḥa, muḍāf; mutaʿalliq bi- the suppressed ṣila (اسْتَقَرَّ).",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "those",
+     "irab": "ism ishāra, muḍāf ilayhi, mabnī in the position of jarr, referring to the two ends; the kāf is ḥarf khiṭāb.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "ḥarf nafy (lā al-nāfiya).",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُسْقِطُ",
+     "gloss": "cancels",
+     "irab": "muḍāriʿ marfūʿ by ḍamma; fāʿil is a suppressed pronoun هُوَ referring to نُقْصَانُ; the clause is khabar of نُقْصَانُ.",
+     "punct": false
+    },
+    {
+     "ar": "الزَّكَاةَ",
+     "gloss": "the zakah",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The value of trade goods is added to gold and silver.",
+   "words": [
+    {
+     "ar": "وَتُضَمُّ",
+     "gloss": "and is added",
+     "irab": "wāw is ḥarf istiʾnāf, opening a new ruling; تُضَمُّ is fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف استئناف"
+    },
+    {
+     "ar": "قِيمَةُ",
+     "gloss": "the value",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "الْعُرُوضِ",
+     "gloss": "of the goods",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr; with its majrūr mutaʿalliq bi- تُضَمُّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الذَّهَبِ",
+     "gloss": "gold",
+     "irab": "majrūr by إِلَى with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَالْفِضَّةِ",
+     "gloss": "and silver",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الذَّهَبِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Likewise, gold is added to silver by value so that the niṣāb (zakah threshold) is completed, according to Abu Hanifah.",
+   "words": [
+    {
+     "ar": "وَكَذَلِكَ",
+     "gloss": "and likewise",
+     "irab": "wāw is ḥarf ʿaṭf; kāf is ḥarf jarr and ذَلِكَ an ism ishāra in the position of jarr; mutaʿalliq bi- a suppressed mafʿūl muṭlaq of يُضَمُّ (ضَمًّا).",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "يُضَمُّ",
+     "gloss": "is added",
+     "irab": "fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الذَّهَبُ",
+     "gloss": "gold",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr, mutaʿalliq with its majrūr bi- يُضَمُّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْفِضَّةِ",
+     "gloss": "silver",
+     "irab": "majrūr by إِلَى with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "بِالْقِيمَةِ",
+     "gloss": "by value",
+     "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يُضَمُّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "حَتَّى",
+     "gloss": "so that",
+     "irab": "ḥarf ghāya and jarr; the following verb is manṣūb by an implied أَنْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "يَتِمَّ",
+     "gloss": "is completed",
+     "irab": "muḍāriʿ manṣūb by implied أَنْ with fatḥa.",
+     "punct": false
+    },
+    {
+     "ar": "النِّصَابُ",
+     "gloss": "the niṣāb",
+     "irab": "fāʿil of يَتِمَّ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "ẓarf, manṣūb by fatḥa, muḍāf; mutaʿalliq bi- يُضَمُّ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abu",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as one of the five nouns; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Hanifah",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Abu Yusuf and Muhammad said: “Gold is not added to silver by value; rather, it is added by fractional parts.”",
+   "words": [
+    {
+     "ar": "وَقَالَ",
+     "gloss": "but said",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding one; قَالَ is fiʿl al-qawl, past.",
+     "punct": false
+    },
+    {
+     "ar": "أَبُو",
+     "gloss": "Abu",
+     "irab": "fāʿil, marfūʿ by wāw as one of the five nouns; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "يُوسُفَ",
+     "gloss": "Yusuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "وَمُحَمَّدٌ",
+     "gloss": "and Muhammad",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word أَبُو, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "ḥarf nafy; it begins the maqūl al-qawl, which is the whole quotation.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُضَمُّ",
+     "gloss": "is added",
+     "irab": "fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الذَّهَبُ",
+     "gloss": "gold",
+     "irab": "nāʾib al-fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr, mutaʿalliq with its majrūr bi- يُضَمُّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْفِضَّةِ",
+     "gloss": "silver",
+     "irab": "majrūr by إِلَى with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "بِالْقِيمَةِ",
+     "gloss": "by value",
+     "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يُضَمُّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَيُضَمُّ",
+     "gloss": "but is added",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to لَا يُضَمُّ; the verb is fiʿl majhūl, marfūʿ by ḍamma; its nāʾib al-fāʿil is a suppressed pronoun هُوَ referring to الذَّهَبُ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِالْأَجْزَاءِ",
+     "gloss": "by fractional parts",
+     "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra; mutaʿalliq bi- يُضَمُّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

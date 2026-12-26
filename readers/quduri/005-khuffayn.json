@@ -1,0 +1,1786 @@
+{
+ "version": 1,
+ "title": "بَابُ الْمَسْحِ عَلَى الْخُفَّيْنِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "Wiping over leather socks is permissible by the sunnah for every ḥadath (state of ritual impurity) that necessitates wuḍūʾ, when one has put on the leather socks in a state of complete purity and then incurred ḥadath (state of ritual impurity).",
+   "words": [
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "wiping",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْخُفَّيْنِ",
+     "gloss": "the leather socks",
+     "irab": "ism majrūr by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "جَائِزٌ",
+     "gloss": "is permissible",
+     "irab": "khabar of الْمَسْحُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "بِالسُّنَّةِ",
+     "gloss": "by the sunnah",
+     "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra, mutaʿalliq bi- جَائِزٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from, for",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ or جَائِزٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "كُلِّ",
+     "gloss": "every",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "حَدَثٍ",
+     "gloss": "ḥadath (state of ritual impurity)",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "مُوجِبٍ",
+     "gloss": "necessitating",
+     "irab": "naʿt of the word حَدَثٍ, majrūr by kasra; its fāʿil is a suppressed pronoun هُوَ referring to حَدَثٍ.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "لِلْوُضُوءِ",
+     "gloss": "wuḍūʾ",
+     "irab": "lām is ḥarf jarr (li-taqwiya); الْوُضُوءِ is majrūr by kasra, in meaning the mafʿūl bihi of مُوجِبٍ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "when",
+     "irab": "ḥarf sharṭ (ghayr jāzim); its jawāb al-sharṭ is suppressed, indicated by the preceding sentence (جَازَ لَهُ الْمَسْحُ).",
+     "punct": false,
+     "alt": "It may be taken as a ẓarf of future time containing the sense of sharṭ, manṣūb by its jawāb.",
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "لَبِسَ",
+     "gloss": "he put on",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ; the fāʿil is a suppressed pronoun هُوَ referring to the person wiping.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْخُفَّيْنِ",
+     "gloss": "the leather socks",
+     "irab": "mafʿūl bihi of لَبِسَ, manṣūb by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "upon, in",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- a suppressed ḥāl (كَائِنًا) of the fāʿil of لَبِسَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "طَهَارَةٍ",
+     "gloss": "purity",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "كَامِلَةٍ",
+     "gloss": "complete",
+     "irab": "naʿt of the word طَهَارَةٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "ثُمَّ",
+     "gloss": "then",
+     "irab": "ḥarf ʿaṭf indicating sequence with delay.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَحْدَثَ",
+     "gloss": "incurred ḥadath",
+     "irab": "past verb, mabnī ʿalā al-fatḥ, maʿṭūf on the whole clause of لَبِسَ; the fāʿil is a suppressed هُوَ.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If he is a resident, he wipes for a day and a night,",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "so if",
+     "irab": "fāʾ is ḥarf ʿaṭf for detailing, joining this conditional sentence to the preceding ruling; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "alt": "The fāʾ may be taken as fāʾ faṣīḥa.",
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "he is",
+     "irab": "fiʿl nāqiṣ, past, mabnī ʿalā al-fatḥ, in the position of jazm as fiʿl al-sharṭ; its ism is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مُقِيمًا",
+     "gloss": "a resident",
+     "irab": "khabar of كَانَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "مَسَحَ",
+     "gloss": "he wipes",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; the fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "يَوْمًا",
+     "gloss": "for a day",
+     "irab": "mafʿūl fīhi (ẓarf of time) of مَسَحَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "وَلَيْلَةً",
+     "gloss": "and a night",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word يَوْمًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "and if he is a traveller, he wipes for three days and their nights.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf joining this to the whole preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "he is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; its ism is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مُسَافِرًا",
+     "gloss": "a traveller",
+     "irab": "khabar of كَانَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "مَسَحَ",
+     "gloss": "he wipes",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; the fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "ثَلَاثَةَ",
+     "gloss": "for three",
+     "irab": "mafʿūl fīhi (deputising for the ẓarf), manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَيَّامٍ",
+     "gloss": "days",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَيَالِيَهَا",
+     "gloss": "and their nights",
+     "irab": "wāw is ḥarf ʿaṭf; لَيَالِيَ is maʿṭūf on the word ثَلَاثَةَ, manṣūb by fatḥa, and muḍāf; هَا is muḍāf ilayhi referring to أَيَّامٍ.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Its period begins immediately after the ḥadath (state of ritual impurity).",
+   "words": [
+    {
+     "ar": "وَابْتِدَاؤُهَا",
+     "gloss": "and its beginning",
+     "irab": "wāw is ḥarf ʿaṭf joining the clause to the preceding discourse; ابْتِدَاءُ is mubtadaʾ, marfūʿ by ḍamma, and muḍāf; هَا is muḍāf ilayhi referring to the period of wiping.",
+     "punct": false,
+     "alt": "The wāw may be taken as istiʾnāf.",
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "عَقِيبَ",
+     "gloss": "immediately after",
+     "irab": "ẓarf of time, manṣūb by fatḥa, mutaʿalliq bi- the suppressed khabar (كَائِنٌ); muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الْحَدَثِ",
+     "gloss": "the ḥadath (state of ritual impurity)",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Wiping over the leather socks is done on their upper surface, in lines made with the fingers, beginning from the tips of the toes up to the shin.",
+   "words": [
+    {
+     "ar": "وَالْمَسْحُ",
+     "gloss": "and wiping",
+     "irab": "wāw is ḥarf ʿaṭf joining the clause to the preceding discourse; الْمَسْحُ is mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْخُفَّيْنِ",
+     "gloss": "the leather socks",
+     "irab": "ism majrūr by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "on",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- the suppressed khabar (كَائِنٌ) of الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "ظَاهِرِهِمَا",
+     "gloss": "their upper surface",
+     "irab": "ism majrūr by kasra and muḍāf; هِمَا is muḍāf ilayhi referring to the two socks.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "خُطُوطًا",
+     "gloss": "in lines",
+     "irab": "ḥāl, manṣūb by fatḥa; its ṣāḥib al-ḥāl is الْمَسْحُ, through the pronoun in the suppressed khabar.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "بِالْأَصَابِعِ",
+     "gloss": "with the fingers",
+     "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra, mutaʿalliq bi- خُطُوطًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "يَبْدَأُ",
+     "gloss": "he begins",
+     "irab": "present verb, marfūʿ by ḍamma; the fāʿil is a suppressed هُوَ referring to the person wiping.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- يَبْدَأُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "رُؤُوسِ",
+     "gloss": "the tips",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَصَابِعِ",
+     "gloss": "of the toes",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الرِّجْلِ",
+     "gloss": "of the foot",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "to",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- يَبْدَأُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "السَّاقِ",
+     "gloss": "the shin",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The farḍ (obligatory) amount of that is the extent of three fingers, from among the smallest fingers of the hand.",
+   "words": [
+    {
+     "ar": "وَفَرْضُ",
+     "gloss": "and the farḍ (obligatory)",
+     "irab": "wāw is ḥarf ʿaṭf; فَرْضُ is mubtadaʾ, marfūʿ by ḍamma, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "of that",
+     "irab": "ism ishāra, muḍāf ilayhi, in the position of jarr; refers to the wiping.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": "مِقْدَارُ",
+     "gloss": "the extent",
+     "irab": "khabar of فَرْضُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "ثَلَاثِ",
+     "gloss": "of three",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "أَصَابِعَ",
+     "gloss": "fingers",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from among",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- a suppressed naʿt (كَائِنَةٍ) of أَصَابِعَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَصْغَرِ",
+     "gloss": "the smallest",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "أَصَابِعِ",
+     "gloss": "fingers",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْيَدِ",
+     "gloss": "of the hand",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Wiping is not valid over a leather sock that has a large tear through which the extent of three of the toes shows;",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is valid",
+     "irab": "present verb, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "wiping",
+     "irab": "fāʿil of يَجُوزُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "خُفٍّ",
+     "gloss": "a leather sock",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "فِيهِ",
+     "gloss": "in which",
+     "irab": "فِي is ḥarf jarr; the hāʾ is in the position of jarr; the jār-majrūr is mutaʿalliq bi- a suppressed khabar muqaddam (كَائِنٌ).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "خَرْقٌ",
+     "gloss": "a tear",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is naʿt of خُفٍّ, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "كَبِيرٌ",
+     "gloss": "large",
+     "irab": "naʿt of the word خَرْقٌ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "يَبِينُ",
+     "gloss": "shows",
+     "irab": "present verb, marfūʿ by ḍamma; the clause is a second naʿt of خَرْقٌ, in the position of rafʿ.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْهُ",
+     "gloss": "through it",
+     "irab": "مِنْ is ḥarf jarr; the hāʾ, referring to خَرْقٌ, is in the position of jarr; mutaʿalliq bi- يَبِينُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "مِقْدَارُ",
+     "gloss": "the extent",
+     "irab": "fāʿil of يَبِينُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "ثَلَاثِ",
+     "gloss": "of three",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "أَصَابِعَ",
+     "gloss": "digits",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- a suppressed naʿt (كَائِنَةٍ) of أَصَابِعَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَصَابِعِ",
+     "gloss": "the toes",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الرِّجْلِ",
+     "gloss": "of the foot",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "but if it is less than that, it is valid.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "but if",
+     "irab": "wāw is ḥarf ʿaṭf joining this conditional to the preceding clause; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "it is",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; its ism is a suppressed هُوَ referring to the tear.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "أَقَلَّ",
+     "gloss": "less",
+     "irab": "khabar of كَانَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "than",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- أَقَلَّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "ism ishāra, in the position of jarr by مِنْ.",
+     "punct": false,
+     "sentenceRole": "اسم إشارة"
+    },
+    {
+     "ar": "جَازَ",
+     "gloss": "it is valid",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; the fāʿil is a suppressed هُوَ referring to the wiping.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Wiping over the leather socks is not valid for one upon whom ghusl has become obligatory.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is valid",
+     "irab": "present verb, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "wiping",
+     "irab": "fāʿil of يَجُوزُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْخُفَّيْنِ",
+     "gloss": "the leather socks",
+     "irab": "ism majrūr by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "لِمَنْ",
+     "gloss": "for one who",
+     "irab": "lām is ḥarf jarr, mutaʿalliq bi- يَجُوزُ; مَنْ is ism mawṣūl in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَجَبَ",
+     "gloss": "became obligatory",
+     "irab": "past verb, mabnī ʿalā al-fatḥ; the clause is the ṣila of مَنْ.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَيْهِ",
+     "gloss": "upon him",
+     "irab": "عَلَى is ḥarf jarr, mutaʿalliq bi- وَجَبَ; the hāʾ, the ʿāʾid to مَنْ, is in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْغُسْلُ",
+     "gloss": "ghusl",
+     "irab": "fāʿil of وَجَبَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whatever nullifies wuḍūʾ nullifies the wiping; it is also nullified by taking off the leather sock and by the expiry of the period.",
+   "words": [
+    {
+     "ar": "وَيَنْقُضُ",
+     "gloss": "and nullifies",
+     "irab": "wāw is ḥarf ʿaṭf; the present verb is marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْمَسْحَ",
+     "gloss": "the wiping",
+     "irab": "mafʿūl bihi muqaddam, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "مَا",
+     "gloss": "whatever",
+     "irab": "fāʿil of يَنْقُضُ; ism mawṣūl in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "يَنْقُضُ",
+     "gloss": "nullifies",
+     "irab": "present verb, marfūʿ by ḍamma; its fāʿil is a suppressed هُوَ, the ʿāʾid to مَا; the clause is the ṣila.",
+     "punct": false
+    },
+    {
+     "ar": "الْوُضُوءَ",
+     "gloss": "wuḍūʾ",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَيَنْقُضُهُ",
+     "gloss": "and nullifies it",
+     "irab": "wāw is ḥarf ʿaṭf; the present verb is marfūʿ by ḍamma, maʿṭūf on the preceding verbal clause; the hāʾ is mafʿūl bihi referring to the wiping.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَيْضًا",
+     "gloss": "also",
+     "irab": "mafʿūl muṭlaq of a suppressed verb (آضَ), manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول مطلق"
+    },
+    {
+     "ar": "نَزْعُ",
+     "gloss": "taking off",
+     "irab": "fāʿil of يَنْقُضُهُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "الْخُفِّ",
+     "gloss": "the leather sock",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَمُضِيُّ",
+     "gloss": "and the expiry",
+     "irab": "wāw is ḥarf ʿaṭf; مُضِيُّ is maʿṭūf on the word نَزْعُ, marfūʿ by ḍamma, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "الْمُدَّةِ",
+     "gloss": "of the period",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "So when the period expires, he takes off his leather socks, washes his feet and prays, and he does not have to repeat the rest of the wuḍūʾ.",
+   "words": [
+    {
+     "ar": "فَإِذَا",
+     "gloss": "so when",
+     "irab": "fāʾ is ḥarf ʿaṭf for branching off the ruling; إِذَا is ḥarf sharṭ (ghayr jāzim).",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "مَضَتِ",
+     "gloss": "expires",
+     "irab": "fiʿl al-sharṭ, past; the tāʾ is the sign of the feminine, vowelled with kasra for the connection.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمُدَّةُ",
+     "gloss": "the period",
+     "irab": "fāʿil of مَضَتْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "نَزَعَ",
+     "gloss": "he takes off",
+     "irab": "jawāb al-sharṭ, past verb, mabnī ʿalā al-fatḥ; the fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "خُفَّيْهِ",
+     "gloss": "his leather socks",
+     "irab": "mafʿūl bihi, manṣūb by yāʾ, the nūn dropped for iḍāfa; muḍāf, and the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَغَسَلَ",
+     "gloss": "and washes",
+     "irab": "wāw is ḥarf ʿaṭf; the past verb is maʿṭūf on نَزَعَ as jawāb al-sharṭ, with a suppressed fāʿil هُوَ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "رِجْلَيْهِ",
+     "gloss": "his feet",
+     "irab": "mafʿūl bihi, manṣūb by yāʾ; muḍāf, and the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَصَلَّى",
+     "gloss": "and prays",
+     "irab": "wāw is ḥarf ʿaṭf; the past verb, mabnī ʿalā fatḥa muqaddara, is maʿṭūf on the clause of غَسَلَ as jawāb al-sharṭ; fāʿil is هُوَ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَلَيْسَ",
+     "gloss": "and there is not",
+     "irab": "wāw is ḥarf ʿaṭf; لَيْسَ is fiʿl nāqiṣ, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَيْهِ",
+     "gloss": "upon him",
+     "irab": "عَلَى is ḥarf jarr and the hāʾ is in the position of jarr; mutaʿalliq bi- the suppressed khabar muqaddam of لَيْسَ (وَاجِبَةً).",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "إِعَادَةُ",
+     "gloss": "repeating",
+     "irab": "ism laysa muʾakhkhar, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "اسم ليس مؤخر"
+    },
+    {
+     "ar": "بَقِيَّةِ",
+     "gloss": "the rest",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْوُضُوءِ",
+     "gloss": "of the wuḍūʾ",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whoever begins wiping while a resident and then travels before the completion of a day and a night wipes for three days and their nights.",
+   "words": [
+    {
+     "ar": "وَمَنِ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf ʿaṭf; مَنْ is mubtadaʾ, ism sharṭ jāzim in the position of rafʿ; its khabar is the whole clause of fiʿl and jawāb al-sharṭ (ابْتَدَأَ … لَيَالِيَهَا).",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "ابْتَدَأَ",
+     "gloss": "begins",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; the fāʿil is a suppressed هُوَ referring to مَنْ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمَسْحَ",
+     "gloss": "wiping",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَهُوَ",
+     "gloss": "while he",
+     "irab": "wāw is wāw al-ḥāl; هُوَ is mubtadaʾ in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "مُقِيمٌ",
+     "gloss": "is a resident",
+     "irab": "khabar of هُوَ, marfūʿ by ḍamma; the clause is ḥāl, its ṣāḥib al-ḥāl being the fāʿil of ابْتَدَأَ.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "فَسَافَرَ",
+     "gloss": "then travels",
+     "irab": "fāʾ is ḥarf ʿaṭf; the past verb is maʿṭūf on the clause of ابْتَدَأَ as fiʿl al-sharṭ; fāʿil is هُوَ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "قَبْلَ",
+     "gloss": "before",
+     "irab": "ẓarf of time, manṣūb by fatḥa, mutaʿalliq bi- سَافَرَ; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "تَمَامِ",
+     "gloss": "the completion",
+     "irab": "muḍāf ilayhi, majrūr by kasra; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "يَوْمٍ",
+     "gloss": "of a day",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَيْلَةٍ",
+     "gloss": "and a night",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word يَوْمٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مَسَحَ",
+     "gloss": "he wipes",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "ثَلَاثَةَ",
+     "gloss": "for three",
+     "irab": "mafʿūl fīhi (deputising for the ẓarf), manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَيَّامٍ",
+     "gloss": "days",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَيَالِيَهَا",
+     "gloss": "and their nights",
+     "irab": "wāw is ḥarf ʿaṭf; لَيَالِيَ is maʿṭūf on the word ثَلَاثَةَ, manṣūb by fatḥa, and muḍāf; هَا is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whoever begins wiping while a traveller and then becomes resident must, if he has wiped for a day and a night or more, take off his leather socks and wash his feet;",
+   "words": [
+    {
+     "ar": "وَمَنِ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf ʿaṭf; مَنْ is mubtadaʾ, ism sharṭ jāzim; its khabar is the whole clause of fiʿl and jawāb al-sharṭ (ابْتَدَأَ … رِجْلَيْهِ).",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "ابْتَدَأَ",
+     "gloss": "begins",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; fāʿil is a suppressed هُوَ referring to مَنْ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْمَسْحَ",
+     "gloss": "wiping",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَهُوَ",
+     "gloss": "while he",
+     "irab": "wāw is wāw al-ḥāl; هُوَ is mubtadaʾ in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "مُسَافِرٌ",
+     "gloss": "is a traveller",
+     "irab": "khabar of هُوَ, marfūʿ by ḍamma; the clause is ḥāl of the fāʿil of ابْتَدَأَ.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "ثُمَّ",
+     "gloss": "then",
+     "irab": "ḥarf ʿaṭf indicating sequence with delay.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَقَامَ",
+     "gloss": "becomes resident",
+     "irab": "past verb, maʿṭūf on the clause of ابْتَدَأَ as fiʿl al-sharṭ; fāʿil is هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "فَإِنْ",
+     "gloss": "then if",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa) opening the jawāb of مَنْ; إِنْ is ḥarf sharṭ jāzim. The inner conditional sentence is the jawāb al-sharṭ of مَنْ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "he has",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ of إِنْ, in the position of jazm; its ism is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مَسَحَ",
+     "gloss": "wiped",
+     "irab": "past verb with fāʿil هُوَ; the clause is khabar of كَانَ, in the position of naṣb.",
+     "punct": false
+    },
+    {
+     "ar": "يَوْمًا",
+     "gloss": "for a day",
+     "irab": "mafʿūl fīhi of مَسَحَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "وَلَيْلَةً",
+     "gloss": "and a night",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word يَوْمًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "أَكْثَرَ",
+     "gloss": "more",
+     "irab": "maʿṭūf on the word يَوْمًا, manṣūb by fatḥa; a diptote.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "لَزِمَهُ",
+     "gloss": "he is obliged",
+     "irab": "jawāb al-sharṭ of إِنْ, past verb in the position of jazm; the hāʾ is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "نَزْعُ",
+     "gloss": "to take off",
+     "irab": "fāʿil of لَزِمَ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "خُفَّيْهِ",
+     "gloss": "his leather socks",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ; also muḍāf, and the hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": "وَغَسْلُ",
+     "gloss": "and washing",
+     "irab": "wāw is ḥarf ʿaṭf; غَسْلُ is maʿṭūf on the word نَزْعُ, marfūʿ by ḍamma, and muḍāf.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "رِجْلَيْهِ",
+     "gloss": "his feet",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ; also muḍāf, and the hāʾ is muḍāf ilayhi.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "and if he has wiped for less than a day and a night, he completes the wiping of a day and a night.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf joining this to the preceding conditional of إِنْ; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "he has",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; its ism is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "مَسَحَ",
+     "gloss": "wiped",
+     "irab": "past verb with fāʿil هُوَ; the clause is khabar of كَانَ, in the position of naṣb.",
+     "punct": false
+    },
+    {
+     "ar": "أَقَلَّ",
+     "gloss": "less",
+     "irab": "mafʿūl fīhi (deputising for the ẓarf) of مَسَحَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "than",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- أَقَلَّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "يَوْمٍ",
+     "gloss": "a day",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَلَيْلَةٍ",
+     "gloss": "and a night",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word يَوْمٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "تَمَّمَ",
+     "gloss": "he completes",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "مَسْحَ",
+     "gloss": "the wiping",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "يَوْمٍ",
+     "gloss": "of a day",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَلَيْلَةٍ",
+     "gloss": "and a night",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word يَوْمٍ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Whoever wears the overshoe over the leather sock may wipe over it.",
+   "words": [
+    {
+     "ar": "وَمَنْ",
+     "gloss": "and whoever",
+     "irab": "wāw is ḥarf ʿaṭf; مَنْ is mubtadaʾ, ism sharṭ jāzim; its khabar is the whole clause of fiʿl and jawāb al-sharṭ (لَبِسَ … عَلَيْهِ).",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "لَبِسَ",
+     "gloss": "puts on",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; fāʿil is a suppressed هُوَ referring to مَنْ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الْجُرْمُوقَ",
+     "gloss": "the overshoe",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "فَوْقَ",
+     "gloss": "over",
+     "irab": "ẓarf of place, manṣūb by fatḥa, mutaʿalliq bi- لَبِسَ; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "الْخُفِّ",
+     "gloss": "the leather sock",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "مَسَحَ",
+     "gloss": "he wipes",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm; fāʿil is a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "عَلَيْهِ",
+     "gloss": "over it",
+     "irab": "عَلَى is ḥarf jarr, mutaʿalliq bi- مَسَحَ; the hāʾ, referring to الْجُرْمُوقَ, is in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "According to Abū Ḥanīfa, may Allah have mercy on him, wiping over ordinary socks is not valid unless they are soled or covered with leather.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is valid",
+     "irab": "present verb, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "wiping",
+     "irab": "fāʿil of يَجُوزُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْجَوْرَبَيْنِ",
+     "gloss": "the socks",
+     "irab": "ism majrūr by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "عِنْدَ",
+     "gloss": "according to",
+     "irab": "ẓarf, manṣūb by fatḥa, mutaʿalliq bi- يَجُوزُ in its negated sense; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "أَبِي",
+     "gloss": "Abū",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as one of the five nouns; also muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "حَنِيفَةَ",
+     "gloss": "Ḥanīfa",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "رَحِمَهُ",
+     "gloss": "may He have mercy on him",
+     "irab": "past verb used for supplication, mabnī ʿalā al-fatḥ; the hāʾ is mafʿūl bihi. The clause is parenthetical (iʿtirāḍiyya).",
+     "punct": false
+    },
+    {
+     "ar": "اللَّهُ",
+     "gloss": "Allah",
+     "irab": "fāʿil of رَحِمَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "إِلَّا",
+     "gloss": "except",
+     "irab": "ḥarf istithnāʾ.",
+     "punct": false,
+     "sentenceRole": "حرف الاستثناء"
+    },
+    {
+     "ar": "أَنْ",
+     "gloss": "that",
+     "irab": "ḥarf maṣdar and naṣb; the maṣdar muʾawwal is manṣūb as mustathnā from the general circumstances.",
+     "punct": false
+    },
+    {
+     "ar": "يَكُونَا",
+     "gloss": "they are",
+     "irab": "fiʿl nāqiṣ, present, manṣūb by deletion of the nūn; the alif is its ism, referring to the two socks.",
+     "punct": false
+    },
+    {
+     "ar": "مُنَعَّلَيْنِ",
+     "gloss": "soled",
+     "irab": "khabar of يَكُونَا, manṣūb by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "مُجَلَّدَيْنِ",
+     "gloss": "covered with leather",
+     "irab": "maʿṭūf on the word مُنَعَّلَيْنِ, manṣūb by yāʾ.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Abū Yūsuf and Muḥammad, may Allah have mercy on them both, said: “Wiping over socks is valid when they are thick and do not let water seep through.”",
+   "words": [
+    {
+     "ar": "وَقَالَ",
+     "gloss": "and said",
+     "irab": "wāw is ḥarf ʿaṭf; قَالَ is fiʿl al-qawl, past, mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "أَبُو",
+     "gloss": "Abū",
+     "irab": "fāʿil of قَالَ, marfūʿ by wāw as one of the five nouns; muḍāf.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "يُوسُفَ",
+     "gloss": "Yūsuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
+     "punct": false
+    },
+    {
+     "ar": "وَمُحَمَّدٌ",
+     "gloss": "and Muḥammad",
+     "irab": "wāw is ḥarf ʿaṭf; مُحَمَّدٌ is maʿṭūf on the word أَبُو, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "رَحِمَهُمَا",
+     "gloss": "may He have mercy on them",
+     "irab": "past verb used for supplication; هُمَا is mafʿūl bihi. The clause is parenthetical.",
+     "punct": false
+    },
+    {
+     "ar": "اللَّهُ",
+     "gloss": "Allah",
+     "irab": "fāʿil of رَحِمَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is valid",
+     "irab": "present verb, marfūʿ by ḍamma; the quoted sentence beginning here is maqūl al-qawl, in the position of naṣb.",
+     "punct": false
+    },
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "wiping",
+     "irab": "fāʿil of يَجُوزُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْجَوْرَبَيْنِ",
+     "gloss": "the socks",
+     "irab": "ism majrūr by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "إِذَا",
+     "gloss": "when",
+     "irab": "ḥarf sharṭ (ghayr jāzim); its jawāb al-sharṭ is suppressed, indicated by يَجُوزُ الْمَسْحُ.",
+     "punct": false,
+     "alt": "It may be taken as a pure ẓarf mutaʿalliq bi- يَجُوزُ.",
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "كَانَا",
+     "gloss": "they are",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ; the alif is its ism.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "ثَخِينَيْنِ",
+     "gloss": "thick",
+     "irab": "khabar of كَانَا, manṣūb by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "لَا",
+     "gloss": "not",
+     "irab": "ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَشِفَّانِ",
+     "gloss": "let seep through",
+     "irab": "present verb, marfūʿ by the retained nūn; the alif is fāʿil. The clause is a second khabar of كَانَا.",
+     "punct": false
+    },
+    {
+     "ar": "الْمَاءَ",
+     "gloss": "water",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Wiping is not valid over the turban, the cap, the face veil or the gloves.",
+   "words": [
+    {
+     "ar": "وَلَا",
+     "gloss": "and not",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is ḥarf nafy.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَجُوزُ",
+     "gloss": "is valid",
+     "irab": "present verb, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "wiping",
+     "irab": "fāʿil of يَجُوزُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْعِمَامَةِ",
+     "gloss": "the turban",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَالْقَلَنْسُوَةِ",
+     "gloss": "and the cap",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on الْعِمَامَةِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَالْبُرْقُعِ",
+     "gloss": "and the face veil",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on الْعِمَامَةِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "وَالْقُفَّازَيْنِ",
+     "gloss": "and the gloves",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on الْعِمَامَةِ, majrūr by yāʾ, being dual.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "Wiping over splints is permissible, even if one bound them on without wuḍūʾ.",
+   "words": [
+    {
+     "ar": "وَيَجُوزُ",
+     "gloss": "and is permissible",
+     "irab": "wāw is ḥarf ʿaṭf; the present verb is marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "wiping",
+     "irab": "fāʿil of يَجُوزُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "over",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- الْمَسْحُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْجَبَائِرِ",
+     "gloss": "the splints",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وَإِنْ",
+     "gloss": "even if",
+     "irab": "wāw is wāw al-ḥāl; إِنْ is ḥarf sharṭ waṣliyya, needing no stated jawāb.",
+     "punct": false,
+     "alt": "The wāw may be ʿaṭf on a suppressed opposite condition (إِنْ شَدَّهَا عَلَى وُضُوءٍ).",
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "شَدَّهَا",
+     "gloss": "he bound them",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm, fāʿil a suppressed هُوَ; هَا is mafʿūl bihi. The clause is ḥāl of الْجَبَائِرِ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "upon, in",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- a suppressed ḥāl (كَائِنًا) of the fāʿil of شَدَّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "غَيْرِ",
+     "gloss": "other than",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "وُضُوءٍ",
+     "gloss": "wuḍūʾ",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If they fall off without healing having occurred, the wiping is not annulled,",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "then if",
+     "irab": "fāʾ is ḥarf ʿaṭf for detailing; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "سَقَطَتْ",
+     "gloss": "they fall off",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; the tāʾ marks the feminine; fāʿil is a suppressed هِيَ referring to الْجَبَائِرِ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "from",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- سَقَطَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "غَيْرِ",
+     "gloss": "other than",
+     "irab": "ism majrūr by kasra; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "بُرْءٍ",
+     "gloss": "healing",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَبْطُلِ",
+     "gloss": "is annulled",
+     "irab": "jawāb al-sharṭ, present verb majzūm by sukūn, given kasra for the connection.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "the wiping",
+     "irab": "fāʿil of يَبْطُلْ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "but if they fall off due to healing, the wiping is annulled.",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "but if",
+     "irab": "wāw is ḥarf ʿaṭf joining this to the whole preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
+     "punct": false,
+     "sentenceRole": "حرف شرط"
+    },
+    {
+     "ar": "سَقَطَتْ",
+     "gloss": "they fall off",
+     "irab": "fiʿl al-sharṭ, past verb in the position of jazm; fāʿil is a suppressed هِيَ referring to الْجَبَائِرِ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "عَنْ",
+     "gloss": "due to",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- سَقَطَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "بُرْءٍ",
+     "gloss": "healing",
+     "irab": "ism majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "بَطَلَ",
+     "gloss": "is annulled",
+     "irab": "jawāb al-sharṭ, past verb in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "الْمَسْحُ",
+     "gloss": "the wiping",
+     "irab": "fāʿil of بَطَلَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
