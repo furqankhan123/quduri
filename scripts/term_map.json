@@ -1,6 +1,6 @@
 {
  "_note": "One English rendering per fiqh term. 'use' = the rendering; 'ban' = regex of misleading words in English (readers, lessons, quizzes). 'overrides' replace or add entries for one kitab, where a term changes sense. Arabic names are kept as names: fard, wajib, sunnah, makruh, wudu, ghusl, tayammum, zakah, itikaf, ihram, tawaf, say, qiran, tamattu, ila, zihar, lian, khul, iddah.",
- "allow": "false accusations?|a stranger\\b|she ransoms|to ransom herself|ransoms herself",
+ "allow": "false accusations?|a stranger\\b|she ransoms|to ransom herself|ransoms herself|her ransoming herself|of a stranger and|\\[the stranger\\]",
  "terms": [
   {
    "ar": "الرَّحْمَن",
