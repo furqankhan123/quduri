@@ -4,12 +4,12 @@ Wifaq al-Madaris, Thanawiyyah Ammah year 2: from the start to Kitab al-Buyu', an
 
 | Id | Kitab | Bab | Topic | Q p | Words |
 |---|---|---|---|---|---|
-| 001-wudu-ghusl | كتاب الطهارة |  | Purity: wudu and ghusl | 1-12 | 247 |
+| 001-wudu-ghusl | كتاب الطهارة |  | Purity: wudu and ghusl | 1-12 | 248 |
 | 002-water | كتاب الطهارة |  | Which water purifies | 12-14 | 228 |
-| 003-wells | كتاب الطهارة |  | Wells and leftover water | 14 | 245 |
+| 003-wells | كتاب الطهارة |  | Wells and leftover water | 14 | 246 |
 | 004-tayammum | كتاب الطهارة | باب التيمم | Tayammum | 15-16 | 290 |
 | 005-khuffayn | كتاب الطهارة | باب المسح على الخفين | Wiping over leather socks | 17-18 | 226 |
-| 006-hayd | كتاب الطهارة | باب الحيض | Menstruation and related bleeding | 19-20 | 310 |
+| 006-hayd | كتاب الطهارة | باب الحيض | Menstruation and related bleeding | 19-20 | 311 |
 | 007-anjas | كتاب الطهارة | باب الأنجاس | Removing filth; istinja | 21-22 | 183 |
 | 008-prayer-times | كتاب الصلاة |  | Times of the prayers | 23-24 | 159 |
 | 009-adhan-shurut | كتاب الصلاة | باب الأذان | The adhan and the preconditions of prayer | 25-26 | 250 |

@@ -140,8 +140,8 @@
   "para": 90,
   "page": 20,
   "find": "وإن لم",
-  "replace": "وإن تكن",
-  "why": "misprint; Lubab matn reads otherwise (reading found in Lubab 1x, Jawharah 0x)"
+  "replace": "وإن لم تكن",
+  "why": "verb dropped in this print; Lubab commentary and Jawharah read it with lam and the verb"
  },
  {
   "id": 47,
@@ -2214,5 +2214,93 @@
   "find": "حتى يحاذى",
   "replace": "حتى يحاذي",
   "why": "misprint: the active verb needs final ya, not alif maqsura (found on review)"
+ },
+ {
+  "id": 471,
+  "para": 6,
+  "page": 1,
+  "find": "والأستنشاق",
+  "replace": "والاستنشاق",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 472,
+  "para": 5,
+  "page": 1,
+  "find": "قبل إدخالها",
+  "replace": "قبل إدخالهما الإناء",
+  "why": "omission in this print; Lubab and Jawharah commentaries quote it so"
+ },
+ {
+  "id": 473,
+  "para": 36,
+  "page": 14,
+  "find": "سوادنية",
+  "replace": "سودانية",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 474,
+  "para": 43,
+  "page": 14,
+  "find": "البئر أو غيرها",
+  "replace": "البئر فأرة أو غيرها",
+  "why": "omission in this print; Lubab and Jawharah have it"
+ },
+ {
+  "id": 475,
+  "para": 43,
+  "page": 14,
+  "find": "أصابه ماءها",
+  "replace": "أصابه ماؤها",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 476,
+  "para": 85,
+  "page": 19,
+  "find": "ودم الإستحاضة",
+  "replace": "ودم الاستحاضة",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 477,
+  "para": 105,
+  "page": 23,
+  "find": "مثليه سوي",
+  "replace": "مثليه سوى",
+  "why": "alif maqsura printed with dots"
+ },
+ {
+  "id": 478,
+  "para": 161,
+  "page": 30,
+  "find": "خلف الموميء",
+  "replace": "خلف المومئ",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 479,
+  "para": 193,
+  "page": 35,
+  "find": "له نافله",
+  "replace": "له نافلة",
+  "why": "ta marbuta printed without dots"
+ },
+ {
+  "id": 480,
+  "para": 319,
+  "page": 58,
+  "find": "قل أو أكثر",
+  "replace": "قل أو كثر",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 481,
+  "para": 163,
+  "page": 30,
+  "find": "إعاد ",
+  "replace": "أعاد ",
+  "why": "misprinted hamza"
  }
 ]
