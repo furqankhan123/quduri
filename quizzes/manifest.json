@@ -4,8 +4,10 @@
    "id": "001-wudu-ghusl",
    "book": "quduri",
    "kitab": "كتاب الطهارة",
-   "title": "Purity: wudu and ghusl",
+   "title": "001. الطَّهَارَةُ: wudu and ghusl",
    "year": "Thanawiyyah Ammah 2",
+   "lesson": "lessons/quduri/001-wudu-ghusl.md",
+   "quiz": "quizzes/quduri/001-wudu-ghusl.json",
    "reader": "readers/quduri/001-wudu-ghusl.json"
   },
   {
