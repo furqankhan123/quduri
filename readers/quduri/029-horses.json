@@ -216,7 +216,7 @@
      "gloss": "zakah",
      "irab": "delayed ism laysa, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "اسم ليس"
+     "sentenceRole": "اسم ليس مؤخر"
     },
     {
      "ar": ".",
@@ -354,7 +354,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is mustathnā, in the position of naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "تَكُونَ",
@@ -419,7 +420,7 @@
      "gloss": "zakah",
      "irab": "delayed ism laysa, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "اسم ليس"
+     "sentenceRole": "اسم ليس مؤخر"
     },
     {
      "ar": "عِنْدَ",
@@ -458,7 +459,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is mustathnā, in the position of naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَكُونَ",
@@ -478,7 +480,8 @@
      "gloss": "full-grown ones",
      "irab": "delayed ism of يَكُونَ, marfūʿ by ḍamma.",
      "punct": false,
-     "alt": "يَكُونَ may be read as tāmm, with كِبَارٌ as its fāʿil."
+     "alt": "يَكُونَ may be read as tāmm, with كِبَارٌ as its fāʿil.",
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": ".",
@@ -755,7 +758,7 @@
      "gloss": "zakah",
      "irab": "delayed ism laysa, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "اسم ليس"
+     "sentenceRole": "اسم ليس مؤخر"
     },
     {
      "ar": ".",

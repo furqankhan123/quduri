@@ -1788,7 +1788,8 @@
      "ar": "شَيْءَ",
      "gloss": "thing",
      "irab": "ism لَا, mabnī ʿalā al-fatḥ in the position of naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "عَلَيْهِ",
@@ -1898,7 +1899,8 @@
      "ar": "بَأْسَ",
      "gloss": "harm",
      "irab": "ism لَا, mabnī ʿalā al-fatḥ in the position of naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "أَنْ",
@@ -2131,7 +2133,8 @@
      "ar": "بَأْسَ",
      "gloss": "harm",
      "irab": "ism لَا, mabnī ʿalā al-fatḥ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "أَنْ",

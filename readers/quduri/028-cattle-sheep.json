@@ -59,7 +59,8 @@
      "ar": "صَدَقَةٌ",
      "gloss": "zakah",
      "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس"
     },
     {
      "ar": ".",
@@ -502,7 +503,8 @@
      "ar": "شَيْءَ",
      "gloss": "thing",
      "irab": "ism لَا, mabnī ʿalā al-fatḥ in the position of naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "فِي",
@@ -556,7 +558,8 @@
      "ar": "تَبِيعَانِ",
      "gloss": "two yearling bull-calves",
      "irab": "ism يَكُونَ, delayed, marfūʿ by alif as a dual.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "أَوْ",
@@ -861,7 +864,8 @@
      "ar": "صَدَقَةٌ",
      "gloss": "zakah",
      "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس"
     },
     {
      "ar": ".",

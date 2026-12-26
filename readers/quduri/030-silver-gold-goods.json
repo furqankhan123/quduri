@@ -43,7 +43,8 @@
      "ar": "صَدَقَةٌ",
      "gloss": "any zakah",
      "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس"
     },
     {
      "ar": ".",
@@ -148,7 +149,7 @@
      "irab": "ism لَا al-nāfiya lil-jins, mabnī ʿalā al-fatḥ in the position of naṣb.",
      "punct": false,
      "alt": "It may be read شَيْءٌ, marfūʿ as mubtadaʾ, with لَا inoperative.",
-     "sentenceRole": "حرف نفي"
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "فِي",
@@ -209,7 +210,8 @@
      "ar": "دِرْهَمٌ",
      "gloss": "one dirham",
      "irab": "ism يَكُونُ, delayed, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "ثُمَّ",
@@ -367,7 +369,8 @@
      "ar": "الْغَالِبُ",
      "gloss": "the predominant",
      "irab": "ism كَانَ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "عَلَى",
@@ -446,7 +449,8 @@
      "ar": "الْغَالِبُ",
      "gloss": "the predominant",
      "irab": "ism كَانَ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "عَلَيْهَا",
@@ -595,7 +599,8 @@
      "ar": "صَدَقَةٌ",
      "gloss": "any zakah",
      "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس"
     },
     {
      "ar": ".",
@@ -775,7 +780,8 @@
      "ar": "صَدَقَةٌ",
      "gloss": "any zakah",
      "irab": "ism لَيْسَ, delayed, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس"
     },
     {
      "ar": "عِنْدَ",
@@ -1061,7 +1067,8 @@
      "ar": "النِّصَابُ",
      "gloss": "the niṣāb",
      "irab": "ism كَانَ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "كَامِلًا",

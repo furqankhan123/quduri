@@ -646,7 +646,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "Ḥarf maṣdar and naṣb. The maṣdar muʾawwal is fāʿil of جَازَ, in the position of rafʿ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُصَلِّيَ",

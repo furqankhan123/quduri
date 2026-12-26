@@ -846,7 +846,8 @@
      "ar": "يَدُهُ",
      "gloss": "his hand",
      "irab": "ism bāta, marfūʿ by ḍamma, and muḍāf; the hāʾ is muḍāf ilayhi.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم بات"
     },
     {
      "ar": "]",
@@ -1255,7 +1256,7 @@
      "gloss": "blood",
      "irab": "delayed ism laysa, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "اسم ليس"
+     "sentenceRole": "اسم ليس مؤخر"
     },
     {
      "ar": "سَائِلَةٌ",

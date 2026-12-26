@@ -666,7 +666,8 @@
      "ar": "قِرَاءَةُ",
      "gloss": "recitation of",
      "irab": "ism of لَيْسَ, delayed, marfūʿ by ḍamma, muḍāf.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس"
     },
     {
      "ar": "سُورَةٍ",

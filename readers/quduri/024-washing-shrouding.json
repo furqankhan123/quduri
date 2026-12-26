@@ -1437,7 +1437,8 @@
      "ar": "الْخِمَارُ",
      "gloss": "the head covering",
      "irab": "ism يَكُونُ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "فَوْقَ",

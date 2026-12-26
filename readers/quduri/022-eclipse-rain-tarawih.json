@@ -942,7 +942,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is nāʾib al-fāʿil of يُسْتَحَبُّ, in the position of rafʿ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَجْتَمِعَ",

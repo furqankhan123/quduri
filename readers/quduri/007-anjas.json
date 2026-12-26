@@ -775,7 +775,8 @@
      "ar": "مَا",
      "gloss": "as long as",
      "irab": "ḥarf maṣdarī ẓarfī; the maṣdar muʾawwal is in the position of naṣb as ẓarf of جَازَتْ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "ما مصدرية"
     },
     {
      "ar": "لَمْ",

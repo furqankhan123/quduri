@@ -1360,7 +1360,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdar and naṣb; the maṣdar muʾawwal is manṣūb as mustathnā from the general circumstances.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَكُونَا",

@@ -454,7 +454,8 @@
      "ar": "مَهْرَ",
      "gloss": "dower",
      "irab": "Ism of لَا, mabnī ʿalā al-fatḥ in the position of naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "لَهَا",
@@ -1650,7 +1651,8 @@
      "ar": "أَحَدُ",
      "gloss": "each one",
      "irab": "Ism yakūnu, marfūʿ by ḍamma, muḍāf.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "الْعَقْدَيْنِ",

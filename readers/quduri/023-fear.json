@@ -572,7 +572,8 @@
      "ar": "الْإِمَامُ",
      "gloss": "the imam",
      "irab": "ism كَانَ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "مُقِيمًا",

@@ -386,7 +386,8 @@
      "ar": "بَأْسَ",
      "gloss": "harm",
      "irab": "ism of لَا, mabnī ʿalā al-fatḥ in the position of naṣb; the khabar is suppressed (كَائِنٌ).",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "أَنْ",

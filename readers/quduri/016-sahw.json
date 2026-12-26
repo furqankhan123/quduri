@@ -831,7 +831,8 @@
      "ar": "مَا",
      "gloss": "so long as",
      "irab": "maṣdariyya ẓarfiyya; the maṣdar muʾawwal is in the position of naṣb as ẓarf, mutaʿalliq bi- رَجَعَ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "ما مصدرية"
     },
     {
      "ar": "لَمْ",
@@ -1132,7 +1133,8 @@
      "ar": "مَا",
      "gloss": "so long as",
      "irab": "maṣdariyya ẓarfiyya; the maṣdar muʾawwal is ẓarf, mutaʿalliq bi- عَادَ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "ما مصدرية"
     },
     {
      "ar": "لَمْ",

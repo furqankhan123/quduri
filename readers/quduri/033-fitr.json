@@ -423,7 +423,8 @@
      "ar": "فِطْرَةَ",
      "gloss": "zakah of al-fiṭr",
      "irab": "ism لَا, mabnī ʿalā al-fatḥ in the position of naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "عَلَى",
@@ -970,7 +971,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal (إِخْرَاجُ) is nāʾib al-fāʿil of يُسْتَحَبُّ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُخْرِجُوا",
@@ -1153,7 +1155,8 @@
      "ar": "إِخْرَاجُهَا",
      "gloss": "paying it",
      "irab": "ism كَانَ (delayed), marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi, in the position of jarr and, in meaning, the object of the maṣdar.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": ".",

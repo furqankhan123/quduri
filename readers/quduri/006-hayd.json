@@ -2131,7 +2131,8 @@
      "ar": "عَادَةٌ",
      "gloss": "a habit",
      "irab": "Delayed ism takun, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "فَابْتِدَاءُ",

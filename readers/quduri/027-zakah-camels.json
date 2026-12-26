@@ -182,7 +182,8 @@
      "ar": "زَكَاةٌ",
      "gloss": "zakah",
      "irab": "deferred ism of لَيْسَ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس مؤخر"
     },
     {
      "ar": ".",
@@ -221,7 +222,8 @@
      "ar": "دَيْنٌ",
      "gloss": "a debt",
      "irab": "deferred ism of كَانَ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "يُحِيطُ",
@@ -286,7 +288,8 @@
      "ar": "مَالُهُ",
      "gloss": "his property",
      "irab": "ism of كَانَ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "أَكْثَرَ",
@@ -451,7 +454,8 @@
      "ar": "زَكَاةٌ",
      "gloss": "zakah",
      "irab": "deferred ism of لَيْسَ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس مؤخر"
     },
     {
      "ar": ".",
@@ -701,7 +705,8 @@
      "ar": "صَدَقَةٌ",
      "gloss": "zakah",
      "irab": "deferred ism of لَيْسَ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم ليس مؤخر"
     },
     {
      "ar": ".",
@@ -1509,7 +1514,8 @@
      "ar": "شَاةٌ",
      "gloss": "a sheep",
      "irab": "deferred ism of يَكُونُ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "مَعَ",
@@ -1676,7 +1682,8 @@
      "ar": "ثَلَاثُ",
      "gloss": "three",
      "irab": "deferred ism of يَكُونُ, marfūʿ by ḍamma, muḍāf.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "حِقَاقٍ",
@@ -1739,7 +1746,8 @@
      "ar": "شَاةٌ",
      "gloss": "a sheep",
      "irab": "deferred ism of يَكُونُ, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "وَفِي",

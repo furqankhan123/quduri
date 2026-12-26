@@ -51,7 +51,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; with its verb it forms a maṣdar muʾawwal in the position of rafʿ, khabar of السَّفَرُ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَقْصِدَ",
@@ -421,7 +422,8 @@
      "ar": "الْأُخْرَيَانِ",
      "gloss": "the last two",
      "irab": "ism كَانَتْ, marfūʿ by alif as a dual.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "لَهُ",
@@ -817,7 +819,8 @@
      "ar": "أَنْ",
      "gloss": "to",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is mafʿūl bihi of يَنْوِ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُقِيمَ",
@@ -1342,7 +1345,8 @@
      "ar": "أَنْ",
      "gloss": "to",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is nāʾib al-fāʿil of يُسْتَحَبُّ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَقُولَ",
@@ -1514,7 +1518,8 @@
      "ar": "وَطَنٌ",
      "gloss": "a home town",
      "irab": "ism كَانَ muʾakhkhar, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "فَانْتَقَلَ",
@@ -1636,7 +1641,8 @@
      "ar": "أَنْ",
      "gloss": "to",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is mafʿūl bihi of نَوَى.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُقِيمَ",

@@ -297,7 +297,8 @@
      "ar": "أَنْ",
      "gloss": "to",
      "irab": "Ḥarf maṣdarī and naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُصَلِّيَ",
@@ -408,7 +409,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "Ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is khabar of الصَّلَاةُ, in the position of rafʿ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُكَبِّرَ",
@@ -815,7 +817,8 @@
      "ar": "أَنْ",
      "gloss": "to",
      "irab": "Ḥarf maṣdarī and naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَجْلِسُوا",
@@ -834,7 +837,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "Ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is muḍāf ilayhi of قَبْلَ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُوضَعَ",

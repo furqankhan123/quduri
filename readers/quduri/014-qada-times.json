@@ -95,7 +95,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is mustathnā, in the position of naṣb, excepted from the general circumstances of قَدَّمَهَا.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَخَافَ",
@@ -248,7 +249,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is mustathnā in the position of naṣb, excepted from the circumstances of رَتَّبَهَا.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "تَزِيدَ",
@@ -517,7 +519,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is nāʾib al-fāʿil of يُكْرَهُ, in the position of rafʿ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَتَنَفَّلَ",
@@ -615,7 +618,7 @@
      "gloss": "harm",
      "irab": "ism of لَا al-nāfiya lil-jins, mabnī ʿalā al-fatḥ in the position of naṣb.",
      "punct": false,
-     "sentenceRole": "حرف نفي"
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "بِأَنْ",
@@ -749,7 +752,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is nāʾib al-fāʿil of يُكْرَهُ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَتَنَفَّلَ",

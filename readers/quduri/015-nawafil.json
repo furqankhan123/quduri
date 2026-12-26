@@ -32,7 +32,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "Ḥarf maṣdarī and naṣb; with its verb it forms a maṣdar muʾawwal in the position of rafʿ as khabar of السُّنَّةُ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُصَلِّيَ",
@@ -1182,7 +1183,8 @@
      "ar": "أَنْ",
      "gloss": "to",
      "irab": "Ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is the fāʿil of يَجُوزُ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَتَنَفَّلَ",

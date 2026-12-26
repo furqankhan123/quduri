@@ -644,7 +644,8 @@
      "ar": "خِيَارَ",
      "gloss": "option",
      "irab": "Ism of لَا, mabnī ʿalā al-fatḥ in the position of naṣb.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "لَهَا",
@@ -851,7 +852,8 @@
      "ar": "خِيَارَ",
      "gloss": "option",
      "irab": "Ism of لَا, mabnī ʿalā al-fatḥ in the position of naṣb; its clause is jawāb al-sharṭ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "لِزَوْجِهَا",
@@ -938,7 +940,8 @@
      "ar": "خِيَارَ",
      "gloss": "option",
      "irab": "Ism of لَا, mabnī ʿalā al-fatḥ in the position of naṣb; its clause is jawāb al-sharṭ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "لِلْمَرْأَةِ",

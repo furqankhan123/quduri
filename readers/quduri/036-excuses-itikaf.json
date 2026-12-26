@@ -1058,7 +1058,8 @@
      "ar": "أَنَّ",
      "gloss": "that",
      "irab": "anna; its maṣdar muʾawwal stands for the two mafʿūls of يَرَى.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف مشبه بالفعل"
     },
     {
      "ar": "الشَّمْسَ",
@@ -1098,7 +1099,8 @@
      "ar": "أَنَّ",
      "gloss": "that",
      "irab": "anna; its maṣdar muʾawwal is fāʿil of تَبَيَّنَ, in the position of rafʿ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف مشبه بالفعل"
     },
     {
      "ar": "الْفَجْرَ",
@@ -1137,7 +1139,8 @@
      "ar": "أَنَّ",
      "gloss": "that",
      "irab": "anna; its maṣdar muʾawwal is maʿṭūf on the earlier one, in the position of rafʿ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف مشبه بالفعل"
     },
     {
      "ar": "الشَّمْسَ",

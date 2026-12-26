@@ -904,7 +904,8 @@
      "ar": "عِلَّةٌ",
      "gloss": "an obstruction",
      "irab": "ism yakun muʾakhkhar, marfūʿ by ḍamma.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "لَمْ",

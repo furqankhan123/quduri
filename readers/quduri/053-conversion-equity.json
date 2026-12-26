@@ -413,7 +413,8 @@
      "ar": "هَذِهِ",
      "gloss": "this",
      "irab": "Ism takun, ism ishāra in the position of rafʿ, mubdal minhu.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم كان"
     },
     {
      "ar": "الْفُرْقَةُ",

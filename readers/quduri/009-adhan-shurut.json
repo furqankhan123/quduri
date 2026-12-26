@@ -1915,7 +1915,8 @@
      "ar": "مَا",
      "gloss": "(after) that",
      "irab": "ḥarf maṣdarī; the maṣdar muʾawwal مَا صَلَّى is muḍāf ilayhi.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "ما مصدرية"
     },
     {
      "ar": "صَلَّى",

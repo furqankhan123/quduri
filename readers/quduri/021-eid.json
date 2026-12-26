@@ -43,7 +43,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal (أَنْ يَطْعَمَ …) is in the position of rafʿ as nāʾib al-fāʿil of يُسْتَحَبُّ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَطْعَمَ",
@@ -1116,7 +1117,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is nāʾib al-fāʿil of يُسْتَحَبُّ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَغْتَسِلَ",
@@ -1705,7 +1707,8 @@
      "ar": "أَنْ",
      "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is khabar of هُوَ.",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَقُولَ",
@@ -1758,7 +1761,8 @@
      "ar": "إِلَهَ",
      "gloss": "deity",
      "irab": "ism of لَا, mabnī ʿalā al-fatḥ in the position of naṣb; the khabar is suppressed (مَوْجُودٌ or حَقٌّ).",
-     "punct": false
+     "punct": false,
+     "sentenceRole": "اسم لا"
     },
     {
      "ar": "إِلَّا",
