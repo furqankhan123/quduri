@@ -1,0 +1,16 @@
+{
+ "id": "003-wells",
+ "title": "الآبَار وَالأَسْآر: wells and leftover water",
+ "items": [
+  {"type": "mcq", "q": "Case: a mouse dies in a well and is removed before it swells. What is the obligatory number of buckets?", "choices": ["Ten", "Twenty", "Forty", "All the water"], "answer": 1, "explanation": "Twenty are obligatory, up to thirty recommended.", "ref": "Q p.14; Lub p.25"},
+  {"type": "mcq", "q": "Case: a hen dies in a well and is taken out whole. What is obligatory?", "choices": ["Twenty buckets", "Forty buckets", "Sixty buckets", "All the water"], "answer": 1, "explanation": "For pigeon, hen or cat forty are obligatory; more is recommended.", "ref": "Q p.14; Jaw p.18"},
+  {"type": "mcq", "q": "Case: a small bird is found in a well, swollen. What is drawn?", "choices": ["Twenty buckets", "Thirty buckets", "Sixty buckets", "All the water"], "answer": 3, "explanation": "A swollen or fallen-apart animal requires all the water, whatever its size.", "ref": "Q p.14"},
+  {"type": "truefalse", "q": "Buckets drawn while the dead animal is still in the well count towards the total.", "answer": false, "explanation": "The animal is taken out first.", "ref": "Jaw p.17; Lub p.25"},
+  {"type": "classify", "q": "Sort the leftovers.", "categories": ["Pure", "Impure", "Disliked", "Doubtful"], "items": [{"text": "A sheep", "category": 0}, {"text": "A lion", "category": 1}, {"text": "A cat", "category": 2}, {"text": "A mule", "category": 3}, {"text": "A dog", "category": 1}, {"text": "A bird of prey", "category": 2}], "explanation": "وَسُؤْرُ الْآدَمِيِّ وَمَا يُؤْكَلُ لَحْمُهُ طَاهِرٌ، and so on through the four kinds.", "ref": "Q p.14"},
+  {"type": "mcq", "q": "Case: a traveller has only water left by a donkey. What does he do?", "choices": ["Tayammum only", "Wudu only", "Wudu with it and tayammum, in either order", "Wait for other water"], "answer": 2, "explanation": "The water is doubtful, so both are done.", "ref": "Q p.14"},
+  {"type": "mcq", "q": "Case: a man in need of wudu used a well, then found in it a mouse that had not swollen, fallen at an unknown time. On Abū Ḥanīfah's view he repeats:", "choices": ["Nothing", "One day and night of prayers", "Three days and nights", "A week of prayers"], "answer": 1, "explanation": "Not swollen: one day and night; swollen: three.", "ref": "Q p.14; Lub p.28"},
+  {"type": "truefalse", "q": "Abū Yūsuf and Muḥammad require no prayers to be repeated until it is known when the animal fell.", "answer": true, "explanation": "وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: لَيْسَ عَلَيْهِمْ إِعَادَةُ شَيْءٍ.", "ref": "Q p.14"},
+  {"type": "mcq", "q": "Review: water with soap in it, still thin and flowing, is:", "choices": ["Valid for wudu", "Impure", "Used water", "Doubtful"], "answer": 0, "explanation": "From unit 002: a pure thing mixed in does not prevent wudu while the water keeps its nature.", "ref": "Q p.12; Lub p.19"},
+  {"type": "short", "q": "How is a well that cannot be emptied purified when all its water had to be removed?", "model_answer": "Draw the amount that was in it (estimated, for example, by two knowledgeable men); Muḥammad's two hundred to three hundred buckets is chosen as the easier way.", "explanation": "The third hundred is recommended.", "ref": "Q p.14; Lub p.27; Jaw p.18"}
+ ]
+}

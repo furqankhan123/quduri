@@ -1,0 +1,16 @@
+{
+ "id": "040-completion",
+ "title": "طَوَافُ الزِّيَارَة: the rites after Muzdalifah",
+ "items": [
+  {"type": "mcq", "q": "Which tawaf is the farḍ of Hajj?", "choices": ["The arrival tawaf", "Tawaf al-ṣadar", "Tawaf al-ziyarah", "Any voluntary tawaf"], "answer": 2, "explanation": "وهذا الطواف هو المفروض في الحج.", "ref": "Q p.68; Lub p.192"},
+  {"type": "mcq", "q": "Case: a pilgrim did the say after his arrival tawaf. In tawaf al-ziyarah he:", "choices": ["Does ramal and say again", "Does ramal only", "Does say only", "Does neither ramal nor say"], "answer": 3, "explanation": "Say and ramal are not repeated.", "ref": "Q p.68"},
+  {"type": "mcq", "q": "At which jamrahs does he stand and supplicate on the 11th?", "choices": ["All three", "The first two", "Only al-ʿAqabah", "None"], "answer": 1, "explanation": "He stands after a stoning that is followed by another.", "ref": "Q p.68; Lub p.192"},
+  {"type": "truefalse", "q": "A pilgrim who wishes to hasten may leave Mina after stoning on the 12th.", "answer": true, "explanation": "He leaves before fajr of the 13th; staying is better.", "ref": "Q p.68; Lub p.193"},
+  {"type": "mcq", "q": "Case: a man from a distant land leaves for home without tawaf al-ṣadar. What is its ruling?", "choices": ["Sunnah", "Wājib", "A pillar", "Permitted only"], "answer": 1, "explanation": "هو واجب إلا على أهل مكة.", "ref": "Q p.68; Lub p.194"},
+  {"type": "mcq", "q": "Case: a pilgrim first reaches ʿArafah at night, shortly before fajr of the 10th, not knowing it is ʿArafah, and passes through. Has he reached Hajj?", "choices": ["Yes", "No, he lacked intention", "No, only daytime counts", "Only if he repeats it next day"], "answer": 0, "explanation": "The time runs to fajr of the day of sacrifice, and ignorance does not harm.", "ref": "Q p.68; Lub p.195"},
+  {"type": "classify", "q": "For a woman in Hajj, sort each.", "categories": ["She does it", "She does not"], "items": [{"text": "Uncovering her face", "category": 0}, {"text": "Ramal in tawaf", "category": 1}, {"text": "Shortening her hair", "category": 0}, {"text": "Raising her voice with the talbiyah", "category": 1}, {"text": "Running between the two markers", "category": 1}], "explanation": "These are her exceptions.", "ref": "Q p.68"},
+  {"type": "short", "q": "Case: a woman could not do tawaf al-ziyarah in the days of sacrifice because of menses. What is due, and how does a man who delays differ?", "model_answer": "She does it when pure and owes nothing. A man who delays past the days has done what is prohibitively disliked and owes a sacrifice according to Abū Ḥanīfah.", "explanation": "The sacrifice is for delay without this excuse.", "ref": "Q p.68; Lub p.192; Jaw p.160"},
+  {"type": "truefalse", "q": "Sending one's baggage to Makkah while staying at Mina to stone is disliked.", "answer": true, "explanation": "It occupies the heart.", "ref": "Q p.68; Lub p.193"},
+  {"type": "mcq", "q": "Review: how are maghrib and ʿishāʾ called at Muzdalifah?", "choices": ["One adhan and two iqamahs", "One adhan and one iqamah", "Two adhans and two iqamahs", "No call"], "answer": 1, "explanation": "ʿIshāʾ is in its own time, so it needs no separate iqamah.", "ref": "Q p.67; Lub p.190"}
+ ]
+}

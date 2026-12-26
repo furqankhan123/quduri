@@ -1,0 +1,15 @@
+{
+ "id": "064-lian",
+ "title": "اللِّعَانُ: lian",
+ "items": [
+  {"type": "mcq", "q": "Who begins the liʿān?", "choices": ["The wife", "Whoever the judge chooses", "The husband", "Both together"], "answer": 2, "explanation": "He is the claimant, so the proof is asked of him first.", "ref": "Q p.167; Lub 3:75"},
+  {"type": "mcq", "q": "Case: a husband refuses to perform liʿān. What does the judge do?", "choices": ["Holds him until he performs it or admits he lied", "Separates them at once", "Dismisses the wife's claim", "Makes her swear first"], "answer": 0, "explanation": "If he admits he lied, he is punished for slander.", "ref": "Q p.167; Lub 3:75"},
+  {"type": "mcq", "q": "Case: a man who was once punished for slander accuses his wife. What follows?", "choices": ["Liʿān", "He is punished for slander", "Nothing at all", "She performs liʿān alone"], "answer": 1, "explanation": "He is not fit to testify, and the defect is his.", "ref": "Q p.167; Lub 3:75"},
+  {"type": "truefalse", "q": "If the wife is insane and her husband accuses her, there is no liʿān.", "answer": true, "explanation": "A stranger slandering her would not be punished.", "ref": "Q p.167; Lub 3:78"},
+  {"type": "mcq", "q": "After both have sworn, what is the separation according to Abū Ḥanīfah and Muḥammad?", "choices": ["A permanent prohibition", "A revocable divorce", "An annulment without the judge", "One irrevocable divorce by the judge's separation"], "answer": 3, "explanation": "Abū Yūsuf held it a permanent prohibition.", "ref": "Q p.167; Lub 3:77"},
+  {"type": "mcq", "q": "Case: a man says to his pregnant wife, \"Your pregnancy is not from me\". According to Abū Ḥanīfah:", "choices": ["Liʿān is due at once", "There is no liʿān", "The child is cut off at birth without liʿān", "He is punished twice"], "answer": 1, "explanation": "The pregnancy is not certain, so it is not yet slander.", "ref": "Q p.168; Lub 3:78"},
+  {"type": "classify", "q": "Sort each denial of a child by its result.", "categories": ["Lineage cut off with liʿān", "Liʿān, but lineage stands"], "items": [{"text": "Denied right after birth", "category": 0}, {"text": "Denied while congratulations are being accepted, none accepted", "category": 0}, {"text": "Denied after he had accepted congratulations and bought the birth things, long afterwards", "category": 1}], "explanation": "Silence and acceptance count as acknowledging the child.", "ref": "Q p.168; Lub 3:79"},
+  {"type": "short", "q": "What happens when a man admits the first twin and denies the second?", "model_answer": "Both are his, and he performs liʿān.", "explanation": "Twins are from one fluid; the denial of the second is an accusation made after acknowledging her chastity.", "ref": "Q p.168; Lub 3:79"},
+  {"type": "mcq", "q": "Review (zihar expiation): which comes first?", "choices": ["Freeing a slave", "Feeding sixty", "Fasting two months", "Any of them"], "answer": 0, "explanation": "Fasting and feeding are for one who cannot do what is before them.", "ref": "Q p.165; Lub 3:70"}
+ ]
+}

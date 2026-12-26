@@ -1,0 +1,15 @@
+{
+ "id": "012-congregation",
+ "title": "الجَمَاعَةُ وَالإِمَامَةُ: congregation and the imam",
+ "items": [
+  {"type": "mcq", "q": "According to the commentators, the congregation for men is held by most of the school's shaykhs to be:", "choices": ["Wājib", "Farḍ on each person", "Disliked at night", "Permitted only"], "answer": 0, "explanation": "The book's words are سنة مؤكدة.", "ref": "Q p.29; Lub p.78; Jaw p.59"},
+  {"type": "mcq", "q": "Who comes first for leading the prayer?", "choices": ["The best reciter", "The one with the finest clothes", "The eldest", "The one most knowledgeable of the sunnah"], "answer": 3, "explanation": "أَعْلَمُهُمْ بِالسُّنَّةِ, then recitation, scruple and age.", "ref": "Q p.29"},
+  {"type": "truefalse", "q": "If a disliked person such as an open sinner leads, the prayer behind him is invalid.", "answer": false, "explanation": "It is disliked but valid.", "ref": "Q p.29"},
+  {"type": "mcq", "q": "Case: exactly two men follow an imam. Where do they stand?", "choices": ["Both on his right", "Behind him", "In front of him", "One on each side"], "answer": 1, "explanation": "فَإِنْ كَانَا اثْنَيْنِ تَقَدَّمَ عَلَيْهِمَا.", "ref": "Q p.29"},
+  {"type": "classify", "q": "Sort these cases.", "categories": ["Following valid", "Following not valid"], "items": [{"text": "One who washed follows one who wiped over socks", "category": 0}, {"text": "Obligatory prayer behind an imam praying voluntary", "category": 1}, {"text": "Voluntary behind obligatory", "category": 0}, {"text": "A reciter behind one who cannot recite enough", "category": 1}, {"text": "A standing man behind a sitting imam who bows and prostrates", "category": 0}], "explanation": "The strong is not built on the weak; the exceptions are in the book.", "ref": "Q p.30; Lub p.82"},
+  {"type": "mcq", "q": "Case: an old woman wishes to attend the ʿishāʾ congregation today. What do the commentators say is the fatwa?", "choices": ["Allowed only at ʿishāʾ", "Obligatory", "Recommended", "Disliked, as for all prayers"], "answer": 3, "explanation": "The book's allowance for old women is corrected by the later fatwa.", "ref": "Lub p.82; Jaw p.61"},
+  {"type": "mcq", "q": "Case: a follower learns after the prayer that the imam was without wudu.", "choices": ["Only the imam repeats", "His prayer stands", "He repeats the prayer", "He only prostrates for forgetfulness"], "answer": 2, "explanation": "أَعَادَ الصَّلَاةَ.", "ref": "Q p.30"},
+  {"type": "short", "q": "What two intentions does a follower need?", "model_answer": "The intention of the prayer itself and the intention of following the imam.", "explanation": "نِيَّتَانِ: نِيَّةُ الصَّلَاةِ وَنِيَّةُ الْمُتَابَعَةِ.", "ref": "Q p.29"},
+  {"type": "mcq", "q": "Review: what does a follower do while the imam recites?", "choices": ["Does not recite", "Recites a sūrah quietly", "Makes the qunūt", "Recites al-Fātiḥah aloud"], "answer": 0, "explanation": "وَلَا يَقْرَأُ الْمُؤْتَمُّ خَلْفَ الْإِمَامِ.", "ref": "Q p.29"}
+ ]
+}

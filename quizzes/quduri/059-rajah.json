@@ -1,0 +1,16 @@
+{
+ "id": "059-rajah",
+ "title": "الرَّجْعَةُ وَالتَّحْلِيلُ: taking back and lawfulness",
+ "items": [
+  {"type": "truefalse", "q": "A wife's consent is required to take her back after a revocable divorce.", "answer": false, "explanation": "رضيت بذلك أو لم ترض.", "ref": "Q p.159; Lub 3:54"},
+  {"type": "mcq", "q": "Taking a wife back without witnesses is:", "choices": ["Void", "Valid only before a judge", "Suspended", "Valid, though witnesses are recommended"], "answer": 3, "explanation": "فإن لم يشهد صحت الرجعة.", "ref": "Q p.159; Lub 3:54"},
+  {"type": "mcq", "q": "Case: after her ʿiddah he says he had taken her back, and she denies it. Whose word is taken?", "choices": ["His", "Hers", "Neither", "Her father's"], "answer": 1, "explanation": "Abū Ḥanīfah requires no oath; fatwa is on the two, who do.", "ref": "Q p.159; Lub 3:55"},
+  {"type": "mcq", "q": "Case: the third menses of a free Muslim woman stops after six days. The right to take her back ends:", "choices": ["When she bathes, or a prayer time passes, or she makes tayammum and prays", "At once", "After ten days only", "When she says so"], "answer": 0, "explanation": "Before ten days the bleeding could return.", "ref": "Q p.159; Lub 3:56"},
+  {"type": "mcq", "q": "Case: after ghusl she finds an entire limb was not washed. The right:", "choices": ["Has ended", "Passes to her guardian", "Remains", "Is suspended for a month"], "answer": 2, "explanation": "A whole limb or more keeps it; less than a limb ends it.", "ref": "Q p.159; Lub 3:56"},
+  {"type": "classify", "q": "Does it make a thrice-divorced woman lawful to the first husband?", "categories": ["Yes", "No"], "items": [{"text": "A second valid marriage, consummated, then divorce", "category": 0}, {"text": "A second marriage without consummation", "category": 1}, {"text": "A master's intercourse with her", "category": 1}, {"text": "A boy near puberty who consummates a valid marriage, then she is free of him", "category": 0}], "explanation": "Valid marriage, intercourse, then divorce or death and ʿiddah.", "ref": "Q pp.159–160; Lub 3:58"},
+  {"type": "mcq", "q": "Marrying her on the stated condition of making her lawful is, according to the commentators:", "choices": ["Recommended", "Prohibitively disliked", "Permitted without dislike", "Obligatory"], "answer": 1, "explanation": "The text says disliked; the commentators specify makrūh taḥrīman.", "ref": "Q p.160; Lub 3:58"},
+  {"type": "truefalse", "q": "Case: a free woman was divorced twice, married another who consummated and divorced her, and returns to the first. He has three divorces on the sound view.", "answer": true, "explanation": "The second husband wipes out fewer than three; Muḥammad disagreed.", "ref": "Q p.160; Lub 3:59"},
+  {"type": "short", "q": "How may a man take back his wife by word, and what may he do by deed?", "model_answer": "By saying 'I have taken you back' or 'I have taken back my wife'; by deed, intercourse, kissing or touching with desire, or looking at her private part with desire (disliked, though valid).", "explanation": "والرجعة أن يقول راجعتك... أو يطأها أو يقبلها.", "ref": "Q p.159; Lub 3:54"},
+  {"type": "mcq", "q": "Review (058): a free husband of a slave woman has how many divorces?", "choices": ["One", "Three", "None", "Two"], "answer": 3, "explanation": "The number follows the woman.", "ref": "Q p.157"}
+ ]
+}

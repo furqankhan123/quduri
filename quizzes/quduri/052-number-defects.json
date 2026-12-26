@@ -1,0 +1,16 @@
+{
+ "id": "052-number-defects",
+ "title": "الْعَدَدُ وَالْعُيُوبُ: number of wives, freedom and defects",
+ "items": [
+  {"type": "mcq", "q": "How many wives may a slave have at most?", "choices": ["One", "Three", "Two", "Four"], "answer": 2, "explanation": "ولا يتزوج العبد أكثر من اثنتين.", "ref": "Q p.149"},
+  {"type": "truefalse", "q": "A man with a free wife may marry a slave woman in addition.", "answer": false, "explanation": "Not a slave over a free woman; a free woman over a slave is allowed.", "ref": "Q p.149; Lub 3:23"},
+  {"type": "mcq", "q": "Case: a free man with four wives divorces one by bāʾin. When may he marry another?", "choices": ["After her ʿiddah ends", "At once", "After one year", "Never"], "answer": 0, "explanation": "حتى تنقضي عدتها.", "ref": "Q pp.149–150"},
+  {"type": "mcq", "q": "Case: a master married off his slave woman and later she is freed. She:", "choices": ["Has a choice only if he is a slave", "Has no choice", "Is separated automatically", "Has a choice, whether the husband is free or slave"], "answer": 3, "explanation": "فلها الخيار حرا كان زوجها أو عبدا.", "ref": "Q p.150"},
+  {"type": "mcq", "q": "Case: a woman asks to be separated from a husband who cannot have intercourse with her. The judge:", "choices": ["Separates them at once", "Gives him a year first", "Refuses", "Orders him to divorce thrice"], "answer": 1, "explanation": "أجله الحاكم حولا.", "ref": "Q p.150; Lub 3:25"},
+  {"type": "classify", "q": "Sort the husband's defect.", "categories": ["Separation at once", "A year's delay", "No choice (sound view)"], "items": [{"text": "Majbūb", "category": 0}, {"text": "Khaṣī", "category": 1}, {"text": "ʿInnīn", "category": 1}, {"text": "Leprosy", "category": 2}, {"text": "Insanity", "category": 2}], "explanation": "Muḥammad would allow a choice for the last two.", "ref": "Q p.150; Lub 3:25"},
+  {"type": "truefalse", "q": "A husband who finds a defect in his wife has a right to cancel the marriage.", "answer": false, "explanation": "وإن كان بالزوجة عيب فلا خيار لزوجها.", "ref": "Q p.150"},
+  {"type": "mcq", "q": "Case: one contract joins a lawful woman and an idol worshipper. What follows?", "choices": ["The lawful one's is valid, the other's void", "Both void", "Both valid", "Suspended"], "answer": 0, "explanation": "صح نكاح التي يحل له نكاحها وبطل نكاح الأخرى.", "ref": "Q p.150; Lub 3:24"},
+  {"type": "short", "q": "What is the nature of the separation for an ʿinnīn, and what dower is due?", "model_answer": "It counts as one bāʾin divorce, and she has the full dower if he was alone with her.", "explanation": "والفرقة تطليقة بائنة ولها كمال المهر إن كان قد خلا بها.", "ref": "Q p.150"},
+  {"type": "mcq", "q": "Review (048): which may not be joined in marriage?", "choices": ["A woman and her husband's former daughter", "Two unrelated women", "A woman and her aunt", "A free woman and a stranger"], "answer": 2, "explanation": "The aunt rule.", "ref": "Q p.145"}
+ ]
+}

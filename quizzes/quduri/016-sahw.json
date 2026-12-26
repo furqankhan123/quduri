@@ -1,0 +1,15 @@
+{
+ "id": "016-sahw",
+ "title": "سُجُودُ السَّهْوِ: the prostration of forgetfulness",
+ "items": [
+  {"type": "mcq", "q": "What is the ruling of the prostration of forgetfulness?", "choices": ["Farḍ", "Disliked", "Recommended", "Wājib"], "answer": 3, "explanation": "سُجُودُ السَّهْوِ وَاجِبٌ.", "ref": "Q p.34"},
+  {"type": "classify", "q": "Does the omission call for the prostration?", "categories": ["Yes", "No"], "items": [{"text": "Leaving the first sitting", "category": 0}, {"text": "Leaving the opening praise", "category": 1}, {"text": "Leaving the qunūt", "category": 0}, {"text": "Leaving a takbīr of bowing", "category": 1}, {"text": "Leaving al-Fātiḥah", "category": 0}], "explanation": "The book's 'sunnah act' means a wājib known from the sunnah.", "ref": "Q p.34; Lub p.95; Jaw p.77"},
+  {"type": "truefalse", "q": "If the imam forgets and does not prostrate, the follower prostrates alone.", "answer": false, "explanation": "The follower does not prostrate if the imam does not.", "ref": "Q p.34"},
+  {"type": "mcq", "q": "Case: a man rises from the second rakʿah without sitting and remembers before he is fully upright. On the view called sounder:", "choices": ["He carries on", "He returns and sits", "He starts again", "He prostrates at once"], "answer": 1, "explanation": "The book's 'nearer to sitting' is one narration.", "ref": "Lub p.97; Jaw p.77"},
+  {"type": "mcq", "q": "Case: a man rises to a fifth rakʿah in ʿishāʾ without the last sitting and remembers before prostrating.", "choices": ["His prayer is void", "He gives the salām standing", "He completes six", "He returns to sit and prostrates for forgetfulness"], "answer": 3, "explanation": "The fifth is dropped.", "ref": "Q p.34"},
+  {"type": "mcq", "q": "Case: he sat the tashahhud in the fourth, stood by mistake and prostrated in the fifth.", "choices": ["He starts again", "His prayer is void", "He adds another rakʿah; his obligatory prayer is complete", "He deletes the fifth and gives the salām"], "answer": 2, "explanation": "The two extra rakʿahs are voluntary.", "ref": "Q p.34; Q p.35"},
+  {"type": "mcq", "q": "Case: a man often doubts, and three seems more likely than four. What does he do?", "choices": ["Build on three, the likelier", "Build on four regardless", "Leave the prayer", "Start again"], "answer": 0, "explanation": "He goes by the stronger likelihood.", "ref": "Q p.35"},
+  {"type": "short", "q": "Give the order of what is done after the first salām for forgetfulness.", "model_answer": "Two prostrations, then the tashahhud, then the salām.", "explanation": "ثُمَّ يَسْجُدُ سَجْدَتَيْنِ ثُمَّ يَتَشَهَّدُ وَيُسَلِّمُ.", "ref": "Q p.34"},
+  {"type": "mcq", "q": "Review: which sunnah prayer may be made up with the obligatory one before midday?", "choices": ["Four before ʿaṣr", "Two of fajr", "Two after maghrib", "Four after ʿishāʾ"], "answer": 1, "explanation": "Only the fajr sunnah, missed with the prayer.", "ref": "Lub p.91"}
+ ]
+}

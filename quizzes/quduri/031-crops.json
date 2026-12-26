@@ -1,0 +1,15 @@
+{
+ "id": "031-crops",
+ "title": "زَكَاةُ الزُّرُوعِ وَالثِّمَارِ: the tithe",
+ "items": [
+  {"type": "mcq", "q": "How much is a wasq?", "choices": ["Five ṣāʿs", "Sixty ṣāʿs", "Two hundred ṣāʿs", "Ten skins"], "answer": 1, "explanation": "وَالْوَسْقُ سِتُّونَ صَاعًا.", "ref": "Q p.58"},
+  {"type": "truefalse", "q": "Abū Ḥanīfah requires a year to pass before the tithe is due.", "answer": false, "explanation": "No year and no niṣāb are required.", "ref": "Lub p.150"},
+  {"type": "mcq", "q": "Case: a field is watered by a camel drawing from a well. What is due?", "choices": ["A tenth", "A quarter of a tenth", "Half a tenth", "Nothing"], "answer": 2, "explanation": "Watering with effort halves the due on both views.", "ref": "Q p.58"},
+  {"type": "mcq", "q": "Case: a man grows leeks. According to Abū Yūsuf and Muḥammad:", "choices": ["No tithe", "A tenth", "Half a tenth", "A tenth only if five wasqs"], "answer": 0, "explanation": "Vegetables do not last, so they owe no tithe on their view.", "ref": "Q p.58; Lub p.151"},
+  {"type": "classify", "q": "According to Abū Ḥanīfah, sort the produce of ordinary tithe land.", "categories": ["Tithe due", "No tithe"], "items": [{"text": "A small amount of barley", "category": 0}, {"text": "Grass growing at the field's edge", "category": 1}, {"text": "Pomegranates", "category": 0}, {"text": "Firewood", "category": 1}], "explanation": "All produce except firewood, reeds and grass.", "ref": "Q p.58; Lub p.150"},
+  {"type": "mcq", "q": "Case: honey is gathered from hives on kharāj land. What tithe is due?", "choices": ["A tenth", "Half a tenth", "A tenth above ten skins", "None"], "answer": 3, "explanation": "Kharāj land carries no tithe.", "ref": "Q p.58; Lub p.152"},
+  {"type": "short", "q": "A field is rain-fed for most of the season and watered by wheel for a short part. What is due?", "model_answer": "A tenth, since the greater part decides.", "explanation": "If the two were equal, half a tenth, though some said three quarters.", "ref": "Lub p.151"},
+  {"type": "mcq", "q": "For saffron, how does Muḥammad set the threshold?", "choices": ["By the value of five wasqs", "Five units of the largest measure used for it", "Any amount", "Two hundred dirhams"], "answer": 1, "explanation": "For saffron, five mann.", "ref": "Q p.58; Lub p.151"},
+  {"type": "mcq", "q": "Review: what is due on gold of twenty mithqāls held for a year?", "choices": ["Half a mithqāl", "One mithqāl", "Two qīrāṭs", "Five dirhams"], "answer": 0, "explanation": "Half a mithqāl.", "ref": "Q p.56"}
+ ]
+}

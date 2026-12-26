@@ -1,0 +1,15 @@
+{
+ "id": "044-violations-rites",
+ "title": "Defects in tawaf and the other rites",
+ "items": [
+  {"type": "mcq", "q": "Tawaf al-ziyarah done in janābah requires:", "choices": ["Ṣadaqah", "A sheep", "A badanah", "Nothing"], "answer": 2, "explanation": "وإن كان جنبا فعليه بدنة.", "ref": "Q p.73; Lub p.207"},
+  {"type": "mcq", "q": "Case: a man did the arrival tawaf without wudu.", "choices": ["A badanah", "A sheep", "Ṣadaqah", "His Hajj is void"], "answer": 2, "explanation": "A lesser rank of tawaf and a lesser impurity.", "ref": "Q p.72; Lub p.207"},
+  {"type": "truefalse", "q": "A pilgrim who leaves out four circuits of tawaf al-ziyarah can settle it with a sheep.", "answer": false, "explanation": "He remains in ihram until he performs them.", "ref": "Q p.73; Lub p.208"},
+  {"type": "mcq", "q": "Case: a pilgrim left out the say altogether. What follows?", "choices": ["His Hajj is void", "A sheep, and his Hajj is complete", "A badanah", "Nothing"], "answer": 1, "explanation": "ومن ترك السعي فعليه شاة وحجه تام.", "ref": "Q p.73; Lub p.209"},
+  {"type": "mcq", "q": "Case: a man leaves ʿArafah after sunset but before the imam.", "choices": ["He owes a dam", "He owes nothing", "His Hajj is missed", "He owes a badanah"], "answer": 1, "explanation": "The meaning of the matn's 'before the imam' is before sunset.", "ref": "Lub p.209; Jaw p.172"},
+  {"type": "classify", "q": "Sort by what is due.", "categories": ["Dam", "Ṣadaqah"], "items": [{"text": "Leaving a whole day's stoning", "category": 0}, {"text": "Leaving one of the three jamrahs on the 11th", "category": 1}, {"text": "Leaving the standing at Muzdalifah without excuse", "category": 0}, {"text": "Leaving two circuits of tawaf al-ṣadar", "category": 1}], "explanation": "A whole rite or its greater part brings a dam; a smaller part ṣadaqah.", "ref": "Q p.73; Lub p.210"},
+  {"type": "truefalse", "q": "According to Abū Ḥanīfah, delaying the shave past the days of sacrifice requires a dam.", "answer": true, "explanation": "The two companions require nothing.", "ref": "Q p.73; Lub p.210"},
+  {"type": "short", "q": "Case: a man did tawaf al-ziyarah in janābah and is still in Makkah. What should he do?", "model_answer": "He must repeat it (obligatory for janābah); then no badanah is due, but if he repeats it after the days of sacrifice he owes a sacrifice for the delay.", "explanation": "Repeating removes the defect.", "ref": "Lub p.207"},
+  {"type": "mcq", "q": "Review: a man who shaved because of a head complaint may choose between a sheep, fasting three days, and:", "choices": ["Feeding six poor three ṣāʿs", "Feeding sixty poor", "Freeing a slave", "Fasting seven days"], "answer": 0, "explanation": "The choice for the excused.", "ref": "Q p.72"}
+ ]
+}

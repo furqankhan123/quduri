@@ -1,0 +1,15 @@
+{
+ "id": "036-excuses-itikaf",
+ "title": "أَعْذَارُ الْفِطْرِ وَالِاعْتِكَافُ: excuses and iʿtikāf",
+ "items": [
+  {"type": "mcq", "q": "What does a very old person who cannot fast do?", "choices": ["Makes up later", "Nothing at all", "Feeds a poor person for each day", "Pays expiation like that of ẓihār"], "answer": 2, "explanation": "As food is given in expiations.", "ref": "Q p.64"},
+  {"type": "truefalse", "q": "A nursing woman who breaks her fast for fear for the child must also pay a fidyah.", "answer": false, "explanation": "She makes up the days only.", "ref": "Q p.64; Lub p.170"},
+  {"type": "mcq", "q": "According to the commentators, what is iʿtikāf in the last ten days of Ramadan?", "choices": ["An emphasised sunnah", "Merely permitted", "Obligatory on all", "Disliked for the young"], "answer": 0, "explanation": "The matn has it as recommended; it is obligatory if vowed, emphasised sunnah in the last ten, recommended otherwise.", "ref": "Lub p.175; Jaw p.145"},
+  {"type": "mcq", "q": "Case: a woman's period ends at mid-morning in Ramadan. What does she do?", "choices": ["Eats freely all day", "Holds back the rest of the day and makes it up", "Fasts it and it counts", "Pays expiation"], "answer": 1, "explanation": "She holds back out of respect for the time; the day cannot count.", "ref": "Q p.64; Jaw p.144"},
+  {"type": "mcq", "q": "Case: a man eats saḥūr thinking it is night, then learns dawn had broken. What follows?", "choices": ["His fast counts", "Make-up and expiation", "Expiation only", "Make-up without expiation"], "answer": 3, "explanation": "There was no intent to break the fast.", "ref": "Q p.64"},
+  {"type": "truefalse", "q": "One who alone sees the crescent of Fiṭr should end his fast.", "answer": false, "explanation": "He does not break it.", "ref": "Q p.64"},
+  {"type": "classify", "q": "Sort each act of a person in iʿtikāf.", "categories": ["Allowed", "Not allowed"], "items": [{"text": "Leaving for the Friday prayer", "category": 0}, {"text": "Kissing his wife", "category": 1}, {"text": "Buying food in the mosque without bringing goods in", "category": 0}, {"text": "Keeping silent as an act of worship", "category": 1}], "explanation": "Silence as worship is disliked; touching and kissing are forbidden.", "ref": "Q p.65; Lub p.177"},
+  {"type": "short", "q": "A man dies owing Ramadan days. When must his guardian feed for him, and how much?", "model_answer": "When he left an instruction (carried out from a third of the estate): for each day half a ṣāʿ of wheat, or a ṣāʿ of dates or barley.", "explanation": "Without an instruction the heirs are not bound.", "ref": "Q p.64; Lub p.171"},
+  {"type": "mcq", "q": "Review: what is due for deliberately eating on a Ramadan day?", "choices": ["Make-up only", "Expiation only", "Make-up and expiation", "Feeding a poor person"], "answer": 2, "explanation": "The offence is complete.", "ref": "Q p.63"}
+ ]
+}

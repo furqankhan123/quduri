@@ -1,0 +1,16 @@
+{
+ "id": "027-zakah-camels",
+ "title": "الزَّكَاةُ وَزَكَاةُ الْإِبِلِ: who pays zakah, and camels",
+ "items": [
+  {"type": "mcq", "q": "Zakah is described as wājib. What is meant?", "choices": ["Sunnah", "Farḍ, since there is no doubt about it", "Recommended", "A duty only when a collector asks"], "answer": 1, "explanation": "The wording is wājib; what is meant is farḍ.", "ref": "Lub p.136"},
+  {"type": "truefalse", "q": "A debt removes zakah only if it covers the whole of a person's wealth.", "answer": false, "explanation": "The matn speaks of a debt surrounding the wealth, but a debt that leaves less than a niṣāb is enough.", "ref": "Lub p.137; Jaw p.115"},
+  {"type": "classify", "q": "Sort each item by whether zakah can be due on it.", "categories": ["No zakah", "Zakah may be due"], "items": [{"text": "The house one lives in", "category": 0}, {"text": "Five grazing camels kept for a year", "category": 1}, {"text": "Weapons in use", "category": 0}, {"text": "A craftsman's tools", "category": 0}], "explanation": "What is taken up by basic needs and does not grow is exempt.", "ref": "Q p.51; Lub p.137"},
+  {"type": "mcq", "q": "Case: a man gives all his wealth to the poor and never thinks of zakah. What follows?", "choices": ["He still owes the zakah", "The duty of its zakah falls from him", "His charity is void", "He owes half"], "answer": 1, "explanation": "The due portion was part of what he gave, so no separate intention is needed.", "ref": "Q p.51; Lub p.138"},
+  {"type": "mcq", "q": "Case: Ḥasan has had 40 grazing camels for a full year. What is due?", "choices": ["A bint makhāḍ", "A ḥiqqah", "A bint labūn", "Eight sheep"], "answer": 2, "explanation": "36 to 45 camels owe one bint labūn.", "ref": "Q p.52"},
+  {"type": "mcq", "q": "Case: a man has 130 camels. What is due?", "choices": ["Two ḥiqqahs and two sheep", "Three ḥiqqahs", "Two ḥiqqahs and a bint labūn", "Two bint labūn and two sheep"], "answer": 0, "explanation": "After 120 the scale restarts alongside the two ḥiqqahs.", "ref": "Q p.52; Lub p.139"},
+  {"type": "mcq", "q": "Case: a man has 186 camels. What is due?", "choices": ["Four ḥiqqahs", "Three ḥiqqahs and a bint makhāḍ", "Two ḥiqqahs and three sheep", "Three ḥiqqahs and a bint labūn"], "answer": 3, "explanation": "After 150 the restart includes a bint labūn at 36 above it.", "ref": "Q p.52; Lub p.140"},
+  {"type": "truefalse", "q": "A male camel may be given in place of a female due only by its value.", "answer": true, "explanation": "Camels differ here from cattle and sheep.", "ref": "Lub p.140; Jaw p.117"},
+  {"type": "short", "q": "Case: a child owns a large sum for a whole year. Is zakah due, and why?", "model_answer": "No. Acts of worship are not addressed to a child.", "explanation": "The book excludes the child and the insane.", "ref": "Q p.51; Lub p.137"},
+  {"type": "mcq", "q": "Review: which of these makes ghusl obligatory?", "choices": ["Madhy", "A mouthful of vomit", "The meeting of the two circumcised parts without emission", "Deep sleep"], "answer": 2, "explanation": "Madhy and vomit concern wudu only.", "ref": "Q p.12"}
+ ]
+}

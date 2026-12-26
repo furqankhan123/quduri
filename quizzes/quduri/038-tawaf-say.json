@@ -1,0 +1,16 @@
+{
+ "id": "038-tawaf-say",
+ "title": "الطَّوَافُ وَالسَّعْيُ: ihram restrictions, tawaf and say",
+ "items": [
+  {"type": "classify", "q": "Sort each act for a man in ihram.", "categories": ["Allowed", "Not allowed"], "items": [{"text": "Bathing", "category": 0}, {"text": "Cutting the nails", "category": 1}, {"text": "Shading himself in a house", "category": 0}, {"text": "Covering his face", "category": 1}, {"text": "Tying a money belt", "category": 0}], "explanation": "Bathing, shade and the money belt are permitted; cutting nails and covering the face are not.", "ref": "Q p.66; Lub p.183"},
+  {"type": "mcq", "q": "Case: a muhrim wishes to wear a garment once dyed with saffron and since washed so that no scent spreads.", "choices": ["He may wear it", "He may not, because of the colour", "He may only after ihram ends", "He may wear it if he pays charity"], "answer": 0, "explanation": "The ban is for the scent, not the colour.", "ref": "Q p.66; Lub p.183"},
+  {"type": "mcq", "q": "In which circuits of the tawaf is ramal done?", "choices": ["All seven", "The first three", "The last three", "The first and last"], "answer": 1, "explanation": "ويرمل في الأشواط الثلاثة الأول.", "ref": "Q p.66"},
+  {"type": "mcq", "q": "What is the ruling of the two rakʿahs after tawaf, according to the commentators?", "choices": ["Merely permitted", "Recommended", "Wājib", "Disliked at the Station"], "answer": 2, "explanation": "The matn only has him pray them; the commentators call them wājib.", "ref": "Lub p.186; Jaw p.154"},
+  {"type": "truefalse", "q": "The people of Makkah have no arrival tawaf.", "answer": true, "explanation": "وليس على أهل مكة طواف القدوم: they have not arrived from anywhere.", "ref": "Q p.66; Lub p.186"},
+  {"type": "mcq", "q": "Case: a pilgrim cannot reach the Black Stone without pushing others. What should he do?", "choices": ["Push, since kissing is obligatory", "Give up the tawaf", "Face it, say takbīr and tahlīl, or touch it with something if he can", "Kiss the Yemeni corner instead"], "answer": 2, "explanation": "Kissing is sunnah; not hurting a Muslim is obligatory.", "ref": "Lub p.184; Jaw p.153"},
+  {"type": "mcq", "q": "Case: a man walks from al-Ṣafā to al-Marwah, back, and to al-Marwah again. How many laps has he done?", "choices": ["One", "Two", "Three", "Six"], "answer": 2, "explanation": "Each crossing is one lap on the sound view; seven begin at al-Ṣafā and end at al-Marwah.", "ref": "Q p.66; Jaw p.154"},
+  {"type": "truefalse", "q": "A woman in ihram should cover her face and leave her head uncovered.", "answer": false, "explanation": "She covers her head and does not cover her face.", "ref": "Jaw p.152"},
+  {"type": "short", "q": "Name the occasions on which the talbiyah is repeated often.", "model_answer": "After the prayers, whenever he climbs a height, descends a valley, meets riders, and before dawn.", "explanation": "These are changes of state, as takbīr marks them in prayer.", "ref": "Q p.66; Lub p.183"},
+  {"type": "mcq", "q": "Review: where does a man living in Makkah take ihram for Umrah?", "choices": ["In the Sanctuary", "In the ḥill", "At Dhū al-Ḥulayfah", "At Yalamlam"], "answer": 1, "explanation": "وفي العمرة الحل.", "ref": "Q p.66"}
+ ]
+}

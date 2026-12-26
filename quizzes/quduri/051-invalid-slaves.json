@@ -1,0 +1,16 @@
+{
+ "id": "051-invalid-slaves",
+ "title": "الْمَهْرُ وَالنِّكَاحُ الْفَاسِدُ: conditions, suspended and defective marriages",
+ "items": [
+  {"type": "mcq", "q": "Case: a free man marries a woman on a year of serving her. What does she receive?", "choices": ["His service", "Nothing", "Ten dirhams", "The mahr al-mithl"], "answer": 3, "explanation": "فلها مهر مثلها; a slave's service would be valid.", "ref": "Q p.147; Lub 3:18"},
+  {"type": "truefalse", "q": "Marriage for a fixed time is valid and the time limit alone is void, on the text's ruling.", "answer": false, "explanation": "ونكاح المتعة والنكاح المؤقت باطل. Zufar alone held the limit void and the marriage valid.", "ref": "Q pp.148–149; Lub 3:20"},
+  {"type": "mcq", "q": "Who is guardian of an insane woman who has a father and a son, on the relied-on view?", "choices": ["The father", "The son", "Her uncle", "The judge"], "answer": 1, "explanation": "Abū Ḥanīfah and Abū Yūsuf: the son; Muḥammad: the father.", "ref": "Q pp.147–148; Lub 3:19"},
+  {"type": "mcq", "q": "Case: a man marries on a thousand on condition he will not move her from her town, then moves her. She gets:", "choices": ["The mahr al-mithl", "The thousand only", "Nothing", "Half the thousand"], "answer": 0, "explanation": "The condition was broken; she is not given less than the thousand.", "ref": "Q p.148; Lub 3:20"},
+  {"type": "classify", "q": "Sort by what she receives.", "categories": ["The item (or its value)", "The mahr al-mithl"], "items": [{"text": "An undescribed horse", "category": 0}, {"text": "An undescribed cloth", "category": 1}, {"text": "Teaching the Qurʾān by a free husband", "category": 1}], "explanation": "A named kind of animal is valid; a cloth without more is too unknown.", "ref": "Q p.148; Lub 3:20"},
+  {"type": "mcq", "q": "Case: a man marries off a woman without her consent. The contract is:", "choices": ["Void", "Binding", "Suspended on her approval", "Valid after consummation only"], "answer": 2, "explanation": "فإن أجازه جاز وإن رده بطل applies likewise here.", "ref": "Q p.149; Lub 3:21"},
+  {"type": "mcq", "q": "Case: a judge separates a couple in a defective marriage after consummation. What is owed?", "choices": ["The named dower in full always", "Mahr al-mithl, not exceeding the named", "Nothing", "Half the named"], "answer": 1, "explanation": "With ʿiddah and established lineage.", "ref": "Q p.149; Lub 3:22"},
+  {"type": "truefalse", "q": "A guardian may stand surety for the dower, and she may claim from him or the husband.", "answer": true, "explanation": "وإذا ضمن الولي المهر صح ضمانه.", "ref": "Q p.149; Lub 3:22"},
+  {"type": "short", "q": "By which women, and in which qualities, is the mahr al-mithl measured?", "model_answer": "By her sisters, paternal aunts and paternal uncle's daughters (not her mother or maternal aunt unless of her father's tribe), matched in age, beauty, chastity, wealth, reason, religion, town and time.", "explanation": "Commentators add virginity, learning and character.", "ref": "Q p.149; Lub 3:23"},
+  {"type": "mcq", "q": "Review (050): when is half a named dower due?", "choices": ["After consummation", "On the husband's death", "Never", "On divorce before consummation and seclusion"], "answer": 3, "explanation": "فلها نصف المسمى.", "ref": "Q p.147"}
+ ]
+}

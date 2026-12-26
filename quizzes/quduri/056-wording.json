@@ -1,0 +1,16 @@
+{
+ "id": "056-wording",
+ "title": "أَلْفَاظُ الطَّلَاقِ: plain and indirect words",
+ "items": [
+  {"type": "truefalse", "q": "A sleeper's words of divorce take effect.", "answer": false, "explanation": "ولا يقع طلاق الصبي والمجنون والنائم.", "ref": "Q p.155; Lub 3:40"},
+  {"type": "mcq", "q": "Case: a man says أنت طالق and intends three. What results?", "choices": ["One revocable", "Three", "One bāʾin", "Nothing"], "answer": 0, "explanation": "Plain words give one revocable divorce only.", "ref": "Q p.155; Lub 3:41"},
+  {"type": "classify", "q": "Sort the words.", "categories": ["Revocable (with intention)", "Bāʾin (with intention)"], "items": [{"text": "اعتدي", "category": 0}, {"text": "أنت بائن", "category": 1}, {"text": "استبرئي رحمك", "category": 0}, {"text": "الحقي بأهلك", "category": 1}, {"text": "أنت واحدة", "category": 0}], "explanation": "Only three indirect words are revocable.", "ref": "Q pp.155–156; Lub 3:41"},
+  {"type": "mcq", "q": "Case: in a calm moment, with no talk of divorce, a man says أنت حرة without intention. What follows?", "choices": ["One bāʾin", "One revocable", "Three", "Nothing"], "answer": 3, "explanation": "Indirect words need intention or a showing situation.", "ref": "Q p.156; Lub 3:43"},
+  {"type": "mcq", "q": "Case: he says أنت طالق أشد الطلاق. The divorce is:", "choices": ["Revocable", "Bāʾin", "Void", "Suspended"], "answer": 1, "explanation": "Severity makes it bāʾin.", "ref": "Q p.156; Lub 3:44"},
+  {"type": "mcq", "q": "Which statement does not take effect?", "choices": ["Your hand is divorced", "Your neck is divorced", "Half of you is divorced", "Your face is divorced"], "answer": 0, "explanation": "وإن قال يدك أو رجلك طالق لم يقع.", "ref": "Q p.156; Lub 3:45"},
+  {"type": "truefalse", "q": "Case: a man pronounces half a divorce; it counts as one full divorce.", "answer": true, "explanation": "كانت طلقة واحدة.", "ref": "Q p.156; Lub 3:45"},
+  {"type": "truefalse", "q": "The divorce of a man under compulsion takes effect.", "answer": true, "explanation": "وطلاق المكره والسكران واقع.", "ref": "Q p.156; Jaw 2:38"},
+  {"type": "short", "q": "How does a mute divorce, and what is the condition?", "model_answer": "By a sign that is understood as his speech.", "explanation": "ويقع طلاق الأخرس بالإشارة.", "ref": "Q p.156; Jaw 2:39"},
+  {"type": "mcq", "q": "Review (055): which divorce is innovated?", "choices": ["One in a clean period", "One a month for a woman who does not menstruate", "Three with one word", "One of an unconsummated wife"], "answer": 2, "explanation": "Three at once is innovated, though it takes effect.", "ref": "Q p.154"}
+ ]
+}

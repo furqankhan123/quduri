@@ -1,0 +1,16 @@
+{
+ "id": "047-hady",
+ "title": "الهَدْي: the sacrificial offering",
+ "items": [
+  {"type": "mcq", "q": "What is the least that may be offered as hady?", "choices": ["A cow", "A sheep", "A camel", "Food for six poor"], "answer": 1, "explanation": "الهدي أدناه شاة.", "ref": "Q p.76"},
+  {"type": "classify", "q": "Sort the animals.", "categories": ["Accepted", "Not accepted"], "items": [{"text": "A jadhaʿ of sheep", "category": 0}, {"text": "A lame one that cannot walk to the slaughter place", "category": 1}, {"text": "A very thin one", "category": 1}, {"text": "A thaniyy of cattle", "category": 0}, {"text": "One with its tail cut off", "category": 1}], "explanation": "These follow the matn's list.", "ref": "Q p.76; Lub p.222"},
+  {"type": "mcq", "q": "Which violation cannot be met by a sheep?", "choices": ["Shaving a quarter of the head", "Tawaf al-ziyarah in janābah", "Leaving the say", "Perfuming a limb"], "answer": 1, "explanation": "That and intercourse after the standing need a large animal.", "ref": "Q p.76; Lub p.223"},
+  {"type": "truefalse", "q": "Seven may share a camel even if one of them only wants meat.", "answer": false, "explanation": "It then fails for the others too.", "ref": "Q p.76; Lub p.223"},
+  {"type": "mcq", "q": "From which may the owner eat?", "choices": ["The offering for a violation", "The offering for prevention", "The qiran offering", "A vowed offering"], "answer": 2, "explanation": "Voluntary, tamattuʿ and qiran only.", "ref": "Q p.76; Lub p.223"},
+  {"type": "mcq", "q": "Case: a voluntary offering has reached the Sanctuary on the 8th. On the sound view:", "choices": ["It may be slaughtered then, though the 10th is better", "It may only be slaughtered on the 10th", "It must be taken to ʿArafah first", "It may be slaughtered outside the Sanctuary"], "answer": 0, "explanation": "The matn ties it to the day of sacrifice; the commentators' sound view is wider.", "ref": "Lub p.224; Jaw p.181"},
+  {"type": "truefalse", "q": "The butcher may be paid with part of the animal.", "answer": false, "explanation": "ولا يعطي أجرة الجزار منها.", "ref": "Q p.76; Lub p.225"},
+  {"type": "short", "q": "Case: an obligatory offering is badly damaged on the way. What must the owner do?", "model_answer": "Provide another in its place; he may do what he likes with the damaged one.", "explanation": "The duty remains on him.", "ref": "Q p.77; Lub p.226"},
+  {"type": "mcq", "q": "Which offering is not garlanded?", "choices": ["The tamattuʿ offering", "The voluntary offering", "The offering for prevention", "The qiran offering"], "answer": 2, "explanation": "Offerings for prevention and violations are not garlanded.", "ref": "Q p.77; Lub p.227"},
+  {"type": "mcq", "q": "Review: a man who misses the standing at ʿArafah owes:", "choices": ["A sacrifice and Hajj next year", "Hajj next year with no sacrifice", "Only a sacrifice", "Nothing further"], "answer": 1, "explanation": "He leaves ihram by tawaf and say.", "ref": "Q p.75"}
+ ]
+}

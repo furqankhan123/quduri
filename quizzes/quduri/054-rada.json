@@ -1,0 +1,16 @@
+{
+ "id": "054-rada",
+ "title": "الرَّضَاعُ: suckling",
+ "items": [
+  {"type": "truefalse", "q": "Only repeated or large amounts of suckling create a prohibition.", "answer": false, "explanation": "قليل الرضاع وكثيره سواء.", "ref": "Q p.152; Lub 3:31"},
+  {"type": "mcq", "q": "What is the suckling period with Abū Ḥanīfah?", "choices": ["Two years", "Three years", "Thirty months", "Eighteen months"], "answer": 2, "explanation": "His two companions say two years.", "ref": "Q p.152; Lub 3:31"},
+  {"type": "mcq", "q": "Which may a man marry through suckling but not through lineage?", "choices": ["His son's wife", "The mother of his sister", "His father's wife", "His own mother"], "answer": 1, "explanation": "إلا أم أخته من الرضاع.", "ref": "Q p.152; Lub 3:32"},
+  {"type": "mcq", "q": "Case: a boy and a girl, months apart, both suckled from one woman within the period. May they marry?", "choices": ["Yes", "Only if the milk was little", "Only with a judge's leave", "No"], "answer": 3, "explanation": "وكل صبيين اجتمعا على ثدي واحد لم يجز.", "ref": "Q p.152; Jaw 2:28"},
+  {"type": "classify", "q": "Does it create a prohibition (with Abū Ḥanīfah)?", "categories": ["Yes", "No"], "items": [{"text": "Milk mostly milk, mixed with water", "category": 0}, {"text": "Milk mixed with food, milk dominant", "category": 1}, {"text": "A man's milk", "category": 1}, {"text": "A virgin's milk", "category": 0}, {"text": "Two children drinking from a sheep", "category": 1}], "explanation": "Food differs from water and medicine.", "ref": "Q pp.152–153; Lub 3:34"},
+  {"type": "mcq", "q": "Case: a grown wife, with no consummation yet, deliberately suckles the infant wife. What of the infant's dower?", "choices": ["Nothing", "All, paid by the grown wife", "Half, recovered from the grown wife", "Half, with no recovery"], "answer": 2, "explanation": "The grown one gets no dower; both are forbidden to him.", "ref": "Q p.153; Lub 3:36"},
+  {"type": "mcq", "q": "Which proves suckling?", "choices": ["A man and two women", "One woman", "Four women alone", "The husband's doubt"], "answer": 0, "explanation": "Women alone are not accepted.", "ref": "Q p.153; Lub 3:36"},
+  {"type": "truefalse", "q": "Case: milk taken from a woman after her death and poured into an infant's mouth creates the prohibition.", "answer": true, "explanation": "تعلق به التحريم.", "ref": "Q p.153; Lub 3:34"},
+  {"type": "short", "q": "What is laban al-faḥl?", "model_answer": "The milk due to the husband: a girl suckled by his wife is forbidden to him, his fathers and sons, and he is her father by suckling.", "explanation": "وهو أن ترضع المرأة صبية فتحرم هذه الصبية على زوجها.", "ref": "Q p.152; Lub 3:33"},
+  {"type": "mcq", "q": "Review (053): a woman who accepts Islam in the land of war is severed after:", "choices": ["At once", "A year", "Her husband's refusal before a judge", "Three menstrual periods"], "answer": 3, "explanation": "حتى تحيض ثلاث حيض.", "ref": "Q p.150"}
+ ]
+}

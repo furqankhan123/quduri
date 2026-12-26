@@ -1,0 +1,16 @@
+{
+ "id": "007-anjas",
+ "title": "الأَنْجَاس وَالاسْتِنْجَاء: removing filth; istinja",
+ "items": [
+  {"type": "mcq", "q": "From which three must filth be removed for prayer?", "choices": ["Body, clothing and place of prayer", "Body, house and vessel", "Clothing, shoes and mat only", "Hands, face and feet"], "answer": 0, "explanation": "تَطْهِيرُ النَّجَاسَةِ وَاجِبٌ مِنْ بَدَنِ الْمُصَلِّي وَثَوْبِهِ وَالْمَكَانِ.", "ref": "Q p.21"},
+  {"type": "mcq", "q": "Case: a sword has blood on it. How is it cleaned on the view in the matn?", "choices": ["Washing three times", "Leaving it in the sun", "Wiping is enough", "Rubbing with earth and washing"], "answer": 2, "explanation": "Mirrors and swords need only wiping.", "ref": "Q p.21"},
+  {"type": "truefalse", "q": "Ground that was soiled, then dried with no trace left, may be used for tayammum.", "answer": false, "explanation": "One may pray on it, but not make tayammum from it.", "ref": "Q p.21"},
+  {"type": "mcq", "q": "Case: a man's garment has heavy filth of more than a dirham. His prayer in it is:", "choices": ["Valid", "Valid but disliked", "Not valid", "Valid if it is less than a quarter"], "answer": 2, "explanation": "A dirham or less is overlooked; more is not.", "ref": "Q p.21"},
+  {"type": "classify", "q": "Sort by how it is cleaned.", "categories": ["Must be washed", "Rubbing or wiping is enough"], "items": [{"text": "Wet semen on a robe", "category": 0}, {"text": "Dry semen on a robe", "category": 1}, {"text": "Blood on a mirror", "category": 1}, {"text": "Urine on a robe", "category": 0}], "explanation": "Washing is the rule; drying and smooth surfaces give the exceptions.", "ref": "Q p.21"},
+  {"type": "mcq", "q": "On the sound view, using water after stones in istinja is:", "choices": ["Disliked", "A sunnah", "Obligatory in every case", "Without merit"], "answer": 1, "explanation": "The wording is that water is better; the fatwa is that it is a sunnah.", "ref": "Q p.21; Jaw p.40"},
+  {"type": "truefalse", "q": "If filth spreads well past the exit, stones are not enough.", "answer": true, "explanation": "فَإِنْ تَجَاوَزَتِ النَّجَاسَةُ مَخْرَجَهَا لَمْ يَجُزْ فِيهِ إِلَّا الْمَاءُ.", "ref": "Q p.21; Lub p.54"},
+  {"type": "mcq", "q": "Which may be used for istinja?", "choices": ["Bone", "Dung", "A clean clod of earth", "Bread"], "answer": 2, "explanation": "What serves the purpose of a stone is allowed; bone, dung and food are not used.", "ref": "Q p.21; Lub p.54"},
+  {"type": "short", "q": "Review: how long may the menstrual period last at least and at most, and what is bleeding outside these?", "model_answer": "Three days to ten days with their nights; outside them it is irregular bleeding.", "explanation": "From unit 006.", "ref": "Q p.19"},
+  {"type": "short", "q": "How are visible and invisible filth washed away?", "model_answer": "Visible: until its substance is gone, overlooking a trace hard to remove. Invisible: until the washer thinks it likely the place is pure.", "explanation": "The two methods of washing.", "ref": "Q p.21; Lub p.53"}
+ ]
+}

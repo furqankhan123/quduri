@@ -1,0 +1,14 @@
+{
+ "id": "062-zihar",
+ "title": "الظِّهَارُ: zihar",
+ "items": [
+  {"type": "mcq", "q": "What does zihar forbid until expiation is made?", "choices": ["Intercourse only", "Intercourse, touching and kissing", "Living in one house", "Speaking to her"], "answer": 1, "explanation": "وَلَا يَحِلُّ لَهُ وَطْؤُهَا وَلَا لَمْسُهَا وَلَا تَقْبِيلُهَا حَتَّى يُكَفِّرَ.", "ref": "Q p.165; Lub 3:67"},
+  {"type": "mcq", "q": "What is the going back that makes expiation due?", "choices": ["Repeating the words", "Divorcing her", "Resolving to have intercourse with her", "Four months passing"], "answer": 2, "explanation": "أَنْ يَعْزِمَ عَلَى وَطْئِهَا.", "ref": "Q p.165; Lub 3:68"},
+  {"type": "mcq", "q": "Case: a man has intercourse before making expiation. What does he owe?", "choices": ["He repents and owes the one expiation", "Two expiations on the relied view", "Nothing further at all", "A divorce"], "answer": 0, "explanation": "He seeks forgiveness and does not return to it until he expiates.", "ref": "Q p.165; Lub 3:68"},
+  {"type": "truefalse", "q": "Likening a wife to his foster mother in this way is zihar.", "answer": true, "explanation": "Suckling makes her forbidden forever.", "ref": "Q p.165; Lub 3:68"},
+  {"type": "classify", "q": "A man says \"You are to me like my mother\". Sort by the result.", "categories": ["Zihar", "Irrevocable divorce", "Nothing follows"], "items": [{"text": "He meant zihar", "category": 0}, {"text": "He meant divorce", "category": 1}, {"text": "He meant to honour her", "category": 2}, {"text": "He meant nothing", "category": 2}], "explanation": "The wording is not explicit, so intention decides.", "ref": "Q p.165; Lub 3:69"},
+  {"type": "truefalse", "q": "A man can make zihar of a slave woman he owns.", "answer": false, "explanation": "Zihar is only from a wife.", "ref": "Q p.165; Lub 3:69"},
+  {"type": "short", "q": "A man uses one sentence of zihar for all his wives. What is the result?", "model_answer": "He has made zihar of all of them and owes a separate expiation for each.", "explanation": "Each is separately forbidden, and each expiation ends one prohibition.", "ref": "Q p.165; Lub 3:69"},
+  {"type": "mcq", "q": "Review (khul): a Muslim woman makes khul for wine. What results?", "choices": ["Revocable divorce", "Nothing", "Irrevocable separation and she owes nothing", "She owes the value of the wine"], "answer": 2, "explanation": "The void return gives him nothing and the word khul still separates irrevocably.", "ref": "Q p.163; Lub 3:65"}
+ ]
+}

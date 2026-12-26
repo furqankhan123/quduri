@@ -1,0 +1,17 @@
+{
+ "id": "053-conversion-equity",
+ "title": "اخْتِلَافُ الدِّينِ وَالْقَسْمُ: conversion, apostasy and sharing",
+ "items": [
+  {"type": "mcq", "q": "Case: a woman accepts Islam in the land of Islam and her husband is not Muslim. What happens first?", "choices": ["Immediate separation", "The judge offers him Islam", "She waits a year", "Nothing changes"], "answer": 1, "explanation": "عرض عليه القاضي الإسلام.", "ref": "Q p.150; Lub 3:26"},
+  {"type": "mcq", "q": "A man accepts Islam and his wife is of the People of the Book. The marriage:", "choices": ["Ends", "Is suspended", "Needs a new dower", "Stands"], "answer": 3, "explanation": "فهما على نكاحهما.", "ref": "Q p.150; Lub 3:27"},
+  {"type": "truefalse", "q": "Separation because a fire-worshipping wife refuses Islam counts as a divorce.", "answer": false, "explanation": "ولم تكن هذه الفرقة طلاقا.", "ref": "Q p.150; Lub 3:26"},
+  {"type": "mcq", "q": "Case: a woman accepts Islam in dār al-ḥarb and menstruates. She is severed after:", "choices": ["One period", "A year", "Three periods", "At once"], "answer": 2, "explanation": "حتى تحيض ثلاث حيض.", "ref": "Q p.150; Lub 3:27"},
+  {"type": "classify", "q": "Are they severed?", "categories": ["Severed", "Marriage stands"], "items": [{"text": "One comes to us as a Muslim from the land of war", "category": 0}, {"text": "Both are taken captive", "category": 1}, {"text": "One is taken captive", "category": 0}, {"text": "Both apostatise and return together", "category": 1}], "explanation": "Change of land severs; what befalls both together does not.", "ref": "Q pp.150–151; Lub 3:27"},
+  {"type": "mcq", "q": "Case: a wife apostatises before consummation. What dower has she?", "choices": ["None", "All", "Half", "Mahr al-mithl"], "answer": 0, "explanation": "فلا مهر لها.", "ref": "Q pp.150–151; Lub 3:28"},
+  {"type": "mcq", "q": "A child's father is of the People of the Book and its mother a fire worshipper. The child is counted:", "choices": ["Fire worshipper", "Without religion", "According to the mother", "Of the Book"], "answer": 3, "explanation": "فالولد كتابي.", "ref": "Q p.151; Lub 3:29"},
+  {"type": "mcq", "q": "Case: a man with a free wife and a slave wife shares nine nights. The free wife gets:", "choices": ["Nine", "Six", "Four and a half", "Three"], "answer": 1, "explanation": "Two thirds to the free wife.", "ref": "Q p.151"},
+  {"type": "truefalse", "q": "A wife who gave her turn to a co-wife may take it back.", "answer": true, "explanation": "ولها أن ترجع في ذلك.", "ref": "Q p.151; Lub 3:30"},
+  {"type": "short", "q": "What is the rule of sharing while travelling?", "model_answer": "No share is due; the husband takes whom he wishes, and it is better to draw lots.", "explanation": "ولا حق لهن في القسم حالة السفر.", "ref": "Q p.151; Lub 3:30"},
+  {"type": "mcq", "q": "Review (052): how long is an ʿinnīn given?", "choices": ["A year", "A month", "Three months", "Two years"], "answer": 0, "explanation": "أجله الحاكم حولا.", "ref": "Q p.150"}
+ ]
+}

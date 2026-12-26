@@ -1,0 +1,15 @@
+{
+ "id": "060-ila",
+ "title": "الإِيلَاءُ: ila",
+ "items": [
+  {"type": "mcq", "q": "Which oath makes a husband a mūlī with a free wife?", "choices": ["Not to approach her for two months", "Not to approach her for four months", "Not to speak to her for a year", "Not to approach her tonight"], "answer": 1, "explanation": "An oath for less than four months is not ila.", "ref": "Q p.162; Lub 3:61"},
+  {"type": "mcq", "q": "Case: a man swears ila and then has intercourse in the second month. What follows?", "choices": ["One irrevocable divorce", "Nothing", "Expiation, and the ila ends", "Three divorces"], "answer": 2, "explanation": "He has broken his oath within the period.", "ref": "Q p.161; Lub 3:60"},
+  {"type": "mcq", "q": "Case: four months pass after an ila without any return. What follows?", "choices": ["One irrevocable divorce", "One revocable divorce", "A judge must be asked before anything happens", "Expiation only"], "answer": 0, "explanation": "بَانَتْ مِنْهُ بِتَطْلِيقَةٍ.", "ref": "Q p.161; Lub 3:60"},
+  {"type": "truefalse", "q": "Ila sworn against an irrevocably divorced woman is valid.", "answer": false, "explanation": "No marriage remains, so she has no right that he is withholding.", "ref": "Q p.162; Lub 3:61"},
+  {"type": "classify", "q": "A husband says \"You are forbidden to me\". Sort the intention he states by the result given in the book.", "categories": ["Divorce", "Zihar", "Oath (ila)"], "items": [{"text": "\"I meant divorce\"", "category": 0}, {"text": "\"I meant zihar\"", "category": 1}, {"text": "\"I meant to make her forbidden\"", "category": 2}, {"text": "\"I meant nothing\"", "category": 2}], "explanation": "Where custom uses the phrase for divorce, the later jurists give an irrevocable divorce even without intention.", "ref": "Q p.162; Lub 3:63"},
+  {"type": "mcq", "q": "Case: a sick man who cannot have intercourse says \"I have returned to her\", then recovers before the period ends. What now?", "choices": ["The spoken return stands", "The spoken return is void and his return must be intercourse", "She is divorced at once", "A new period of two months starts"], "answer": 1, "explanation": "Once he is able, the substitute lapses.", "ref": "Q p.162; Lub 3:62"},
+  {"type": "truefalse", "q": "For a slave wife the period of ila is two months.", "answer": true, "explanation": "وَمُدَّةُ إِيلَاءِ الْأَمَةِ شَهْرَانِ.", "ref": "Q p.162; Lub 3:62"},
+  {"type": "short", "q": "A man swore forever, was separated after four months, and married her again. Explain what follows.", "model_answer": "The oath still stands and the ila returns. Intercourse requires expiation; if four months pass without it, another divorce falls.", "explanation": "A perpetual oath is not ended by the separation.", "ref": "Q p.161; Lub 3:60"},
+  {"type": "mcq", "q": "Review: which of these is obligatory in wiping the head in wudu?", "choices": ["The whole head", "The amount of the forelock area", "The ears with new water", "Three wipes"], "answer": 1, "explanation": "The obligatory amount is that of the forelock area.", "ref": "Q p.1; Lub p.6"}
+ ]
+}

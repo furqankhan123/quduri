@@ -1,0 +1,15 @@
+{
+ "id": "063-zihar-kaffarah",
+ "title": "كَفَّارَةُ الظِّهَارِ: the expiation for zihar",
+ "items": [
+  {"type": "mcq", "q": "What is the order of the expiation?", "choices": ["Feeding, fasting, freeing", "Freeing, fasting, feeding", "Any one of the three by choice", "Fasting, freeing, feeding"], "answer": 1, "explanation": "Each later form is for one who cannot do the earlier.", "ref": "Q p.165; Lub 3:70"},
+  {"type": "classify", "q": "Sort by whether freeing this slave counts.", "categories": ["Counts", "Does not count"], "items": [{"text": "A slave hard of hearing who hears a shout", "category": 0}, {"text": "A blind slave", "category": 1}, {"text": "An unbelieving slave", "category": 0}, {"text": "A mudabbar", "category": 1}, {"text": "A slave with both thumbs cut off", "category": 1}], "explanation": "Total loss of an ability, or a slave already due freedom, disqualifies.", "ref": "Q p.165; Lub 3:70"},
+  {"type": "mcq", "q": "Case: during his two months a man falls ill and breaks one day. What must he do?", "choices": ["Add one day at the end", "Feed one poor person", "Start the two months again", "Nothing"], "answer": 2, "explanation": "Consecutiveness is lost, with or without excuse.", "ref": "Q p.166; Lub 3:72"},
+  {"type": "mcq", "q": "Case: a man has intercourse with that wife at night during the fast. By the view judged correct:", "choices": ["He restarts the fast", "He continues, as night is not fasting time", "He must now free two slaves", "The zihar is cancelled"], "answer": 0, "explanation": "The fast must be before intimacy and free of it; Abū Yūsuf differed.", "ref": "Q p.166; Lub 3:72"},
+  {"type": "mcq", "q": "Case: he gives one poor man sixty portions in a single day. How much counts?", "choices": ["All sixty", "Thirty", "Nothing", "One day only"], "answer": 3, "explanation": "لَمْ يَجْزِهِ إِلَّا عَنْ يَوْمِهِ.", "ref": "Q p.166; Lub 3:73"},
+  {"type": "truefalse", "q": "A slave who makes zihar may expiate only by fasting.", "answer": true, "explanation": "He owns nothing to free or give.", "ref": "Q p.166; Lub 3:73"},
+  {"type": "truefalse", "q": "Intercourse during the feeding of the sixty makes him start the feeding again.", "answer": false, "explanation": "He does not restart, although intimacy before expiation remains forbidden.", "ref": "Q p.166; Lub 3:73"},
+  {"type": "short", "q": "What does each poor person receive, and what may replace it?", "model_answer": "Half a ṣāʿ of wheat, or a ṣāʿ of dates or barley, or the value; or he may give them a filling lunch and supper.", "explanation": "Feeding may be by giving or by allowing them to eat.", "ref": "Q p.166; Lub 3:73"},
+  {"type": "mcq", "q": "Review (zihar): when does the expiation become due?", "choices": ["When the words are said", "When he resolves on intercourse", "After four months", "When she asks for divorce"], "answer": 1, "explanation": "That is the going back.", "ref": "Q p.165; Lub 3:68"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "067-wife",
+ "title": "نَفَقَةُ الزَّوْجَةِ: the wife's maintenance",
+ "items": [
+  {"type": "mcq", "q": "By the fatwa view, whose condition sets the amount of maintenance?", "choices": ["The husband's only", "The wife's only", "Both spouses'", "The wife's father's"], "answer": 2, "explanation": "يُعْتَبَرُ ذَلِكَ بِحَالِهِمَا جَمِيعًا.", "ref": "Q p.172; Lub 3:92"},
+  {"type": "mcq", "q": "Case: a wife leaves his house without permission or right. Her maintenance:", "choices": ["Stops until she returns", "Continues", "Is halved", "Ends permanently"], "answer": 0, "explanation": "The loss of being held for him is from her side.", "ref": "Q p.172; Lub 3:92"},
+  {"type": "truefalse", "q": "A wife who refuses to move until her prompt dower is paid loses maintenance.", "answer": false, "explanation": "She is holding back by right.", "ref": "Q p.172; Lub 3:92"},
+  {"type": "classify", "q": "Sort each woman.", "categories": ["Maintenance owed", "Not owed"], "items": [{"text": "Irrevocably divorced, in her waiting period", "category": 0}, {"text": "Widow", "category": 1}, {"text": "Ill in the husband's house", "category": 0}, {"text": "Imprisoned for a debt", "category": 1}], "explanation": "Widowhood and loss of availability end it.", "ref": "Q p.172; Lub 3:93"},
+  {"type": "mcq", "q": "Case: a well-off husband's wife asks maintenance for two servants. By the view judged correct he pays for:", "choices": ["Two", "One", "None", "As many as she had before"], "answer": 1, "explanation": "Abū Yūsuf held two.", "ref": "Q p.172; Lub 3:95"},
+  {"type": "mcq", "q": "What may a husband never prevent her relatives from doing?", "choices": ["Living in the home", "Seeing and speaking to her", "Entering daily", "Taking her away"], "answer": 1, "explanation": "Cutting kinship is not permitted. On the sound view her parents may also enter weekly and other close relatives yearly.", "ref": "Q p.173; Lub 3:96; Jaw 2:86"},
+  {"type": "truefalse", "q": "A judge separates a couple when the husband cannot afford maintenance.", "answer": false, "explanation": "She is told to borrow on his account.", "ref": "Q p.173; Lub 3:96"},
+  {"type": "short", "q": "Where must the husband lodge his wife?", "model_answer": "In a separate home without his relatives unless she agrees, and without his child by another woman who understands intimacy.", "explanation": "Sharing it would harm her.", "ref": "Q p.172; Lub 3:95"},
+  {"type": "mcq", "q": "Review (lineage): what is the longest term of pregnancy?", "choices": ["Nine months", "One year", "Two years", "Four years"], "answer": 2, "explanation": "وَأَكْثَرُ مُدَّةِ الْحَمْلِ سَنَتَانِ.", "ref": "Q p.171; Lub 3:90"}
+ ]
+}

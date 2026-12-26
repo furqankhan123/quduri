@@ -1,0 +1,15 @@
+{
+ "id": "029-horses",
+ "title": "زَكَاةُ الْخَيْلِ وَأَحْكَامُ السَّوَائِمِ: horses and livestock rules",
+ "items": [
+  {"type": "mcq", "q": "Who holds that there is no zakah on horses?", "choices": ["Abū Ḥanīfah", "Zufar", "Abū Yūsuf and Muḥammad", "No one"], "answer": 2, "explanation": "Abū Ḥanīfah gives the owner a choice between a dīnār a head and zakah on their value.", "ref": "Q p.55"},
+  {"type": "truefalse", "q": "Mules and donkeys owe zakah when kept for trade.", "answer": true, "explanation": "They then count as trade goods.", "ref": "Q p.55; Lub p.144"},
+  {"type": "mcq", "q": "Case: an owner lacks the age required and offers a lower one plus the difference. What may the collector do?", "choices": ["He must accept it", "He may refuse and demand the due age", "He takes it without the difference", "Zakah is postponed a year"], "answer": 0, "explanation": "This is payment by value, so he is made to accept.", "ref": "Lub p.144"},
+  {"type": "mcq", "q": "Case: a man's sheep graze five months and are fed by him for seven. What is due?", "choices": ["The full zakah", "Half", "A value payment only", "No zakah"], "answer": 3, "explanation": "Feeding for half the year or more removes it.", "ref": "Q p.55"},
+  {"type": "mcq", "q": "Case: a man's livestock die in a disease after the year ended and before he paid. What follows?", "choices": ["He owes it as a debt", "The zakah falls", "He pays half", "He pays next year double"], "answer": 1, "explanation": "Loss after the duty removes it; using the wealth up himself would not.", "ref": "Q p.55; Jaw p.121"},
+  {"type": "classify", "q": "Sort by whether zakah is due.", "categories": ["No zakah", "Zakah due"], "items": [{"text": "Ploughing oxen", "category": 0}, {"text": "Thirty grazing cows for a year", "category": 1}, {"text": "Lambs with no older sheep (Abū Ḥanīfah)", "category": 0}, {"text": "Donkeys for trade reaching a niṣāb in value", "category": 1}], "explanation": "Working animals and young ones alone carry none.", "ref": "Q p.55"},
+  {"type": "truefalse", "q": "The collector may take the finest animals of the herd.", "answer": false, "explanation": "He takes the middle quality, neither the best nor the worst.", "ref": "Q p.55"},
+  {"type": "short", "q": "A man with a niṣāb wants to pay before the year ends. Is it valid?", "model_answer": "Yes. It counts as zakah if the niṣāb is complete at the year's end and the wealth has not vanished altogether in between.", "explanation": "Advance payment is allowed once a niṣāb is owned.", "ref": "Q p.55; Jaw p.121"},
+  {"type": "mcq", "q": "Review: how many sheep are due on 201 sheep?", "choices": ["Two", "Four", "Three", "Five"], "answer": 2, "explanation": "One above 200 makes three.", "ref": "Q p.54"}
+ ]
+}

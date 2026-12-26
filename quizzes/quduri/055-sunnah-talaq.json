@@ -1,0 +1,16 @@
+{
+ "id": "055-sunnah-talaq",
+ "title": "طَلَاقُ السُّنَّةِ وَالْبِدْعَةِ: the manners of divorce",
+ "items": [
+  {"type": "mcq", "q": "Which is the best form of divorce?", "choices": ["Three at once", "One in a clean period without intercourse, then leaving her until her ʿiddah ends", "Three in three clean periods", "One during menses"], "answer": 1, "explanation": "فأحسن الطلاق أن يطلق تطليقة واحدة في طهر لم يجامعها فيه.", "ref": "Q p.154; Lub 3:37"},
+  {"type": "truefalse", "q": "Three divorces in one word do not take effect because they are innovated.", "answer": false, "explanation": "They take effect, she is severed, and he is sinful.", "ref": "Q p.154; Lub 3:37"},
+  {"type": "classify", "q": "Sort each divorce of a consummated wife.", "categories": ["Sunnah (incl. best)", "Innovated"], "items": [{"text": "One in a clean period without intercourse", "category": 0}, {"text": "Two with one word", "category": 1}, {"text": "One in each of three clean periods", "category": 0}, {"text": "Three in one clean period", "category": 1}], "explanation": "Gathering divorces is the innovation.", "ref": "Q p.154; Lub 3:37"},
+  {"type": "mcq", "q": "Case: a man wishes to divorce a bride before consummation while she is menstruating. On the text:", "choices": ["Permitted as to time", "Forbidden", "Only with a judge", "Only after a month"], "answer": 0, "explanation": "The sunnah of time applies to the consummated wife only.", "ref": "Q p.154; Lub 3:38"},
+  {"type": "mcq", "q": "Case: a husband divorces his wife during menses. On the sounder view he:", "choices": ["Need do nothing", "May not take her back", "Must take her back", "Must give two more"], "answer": 2, "explanation": "The text says recommended; the commentators say obligatory.", "ref": "Q p.155; Lub 3:39; Jaw 2:32"},
+  {"type": "mcq", "q": "For a wife too old to menstruate, three sunnah divorces are spaced by:", "choices": ["A week", "A month", "A year", "No gap"], "answer": 1, "explanation": "فإذا مضى شهر طلقها أخرى.", "ref": "Q p.154"},
+  {"type": "truefalse", "q": "Case: a pregnant wife may be divorced right after intercourse.", "answer": true, "explanation": "وطلاق الحامل يجوز عقيب الجماع.", "ref": "Q p.154; Lub 3:39"},
+  {"type": "mcq", "q": "How many sunnah divorces does Muḥammad allow for a pregnant wife?", "choices": ["Two", "Three", "None", "One"], "answer": 3, "explanation": "Abū Ḥanīfah and Abū Yūsuf allow three.", "ref": "Q pp.154–155; Lub 3:39"},
+  {"type": "short", "q": "State the two sides of the sunnah in divorce and whom each concerns.", "model_answer": "Number (one at a time) concerns the consummated and unconsummated alike; time (a clean period without intercourse) concerns only the consummated wife.", "explanation": "والسنة في الطلاق من وجهين.", "ref": "Q p.154; Lub 3:38"},
+  {"type": "mcq", "q": "Review (054): which proves suckling?", "choices": ["A woman alone", "The mother's statement", "Two men, or a man and two women", "A rumour"], "answer": 2, "explanation": "Women alone are not accepted.", "ref": "Q p.153"}
+ ]
+}

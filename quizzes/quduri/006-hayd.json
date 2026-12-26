@@ -1,0 +1,16 @@
+{
+ "id": "006-hayd",
+ "title": "الحَيْض: menstruation and related bleeding",
+ "items": [
+  {"type": "mcq", "q": "What are the least and the most days of menstruation?", "choices": ["One and seven", "Three and ten", "Three and fifteen", "Five and ten"], "answer": 1, "explanation": "أَقَلُّ الْحَيْضِ ثَلَاثَةُ أَيَّامٍ... وَأَكْثَرُهُ عَشَرَةُ أَيَّامٍ.", "ref": "Q p.19"},
+  {"type": "truefalse", "q": "A menstruating woman must make up both the fasts and the prayers she missed.", "answer": false, "explanation": "She makes up the fasts, not the prayers.", "ref": "Q p.19"},
+  {"type": "mcq", "q": "Case: a woman with a habit of seven days bleeds for thirteen days. How many are menstruation?", "choices": ["Seven", "Ten", "Thirteen", "Three"], "answer": 0, "explanation": "Past ten days she is returned to her habit.", "ref": "Q p.19; Lub p.45"},
+  {"type": "mcq", "q": "Case: her bleeding stops after five days, but her habit is seven. She has bathed. Her husband:", "choices": ["May approach her at once", "Waits until the seven days pass", "Waits forty days", "Waits until the next month"], "answer": 1, "explanation": "A return of blood within the habit is likely, so caution is taken.", "ref": "Lub p.44; Jaw p.31"},
+  {"type": "classify", "q": "Sort by ruling.", "categories": ["Forbidden during menstruation", "Allowed with irregular bleeding"], "items": [{"text": "Fasting while the blood is menstrual", "category": 0}, {"text": "Praying with a fresh wudu for the time", "category": 1}, {"text": "Going round the House while menstruating", "category": 0}, {"text": "Intercourse during irregular bleeding", "category": 1}], "explanation": "Irregular bleeding prevents neither prayer, fasting nor intercourse.", "ref": "Q p.19; Q p.20"},
+  {"type": "mcq", "q": "When does the wudu of a person with dripping urine become void, on the view in the matn?", "choices": ["After each prayer", "When the prayer time ends", "After one day", "Only when healed"], "answer": 1, "explanation": "فَإِذَا خَرَجَ الْوَقْتُ بَطَلَ وُضُوءُهُمْ.", "ref": "Q p.20"},
+  {"type": "mcq", "q": "What is the maximum of post-natal bleeding?", "choices": ["Ten days", "Fifteen days", "Forty days", "Sixty days"], "answer": 2, "explanation": "There is no minimum; the maximum is forty.", "ref": "Q p.20"},
+  {"type": "truefalse", "q": "Blood seen by a pregnant woman is counted as irregular bleeding.", "answer": true, "explanation": "وَالدَّمُ الَّذِي تَرَاهُ الْحَامِلُ... اسْتِحَاضَةٌ.", "ref": "Q p.20"},
+  {"type": "short", "q": "Review: may a person who needs ghusl wipe over leather socks, and may she recite the Qurʾan?", "model_answer": "No to both: wiping is not for one who owes ghusl, and neither a menstruating woman nor one in major impurity recites.", "explanation": "Links unit 005 with this unit.", "ref": "Q p.17; Q p.19"},
+  {"type": "short", "q": "How may someone in a state of impurity take hold of a muṣḥaf?", "model_answer": "Only in a separate cover, such as a bag, not by the binding.", "explanation": "إِلَّا أَنْ يَأْخُذَهُ بِغِلَافِهِ.", "ref": "Q p.19; Lub p.43"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "032-recipients",
+ "title": "مَصَارِفُ الزَّكَاةِ: who may receive zakah",
+ "items": [
+  {"type": "mcq", "q": "Which of the eight classes has lapsed?", "choices": ["Debtors", "Those whose hearts were to be reconciled", "Travellers", "Collectors"], "answer": 1, "explanation": "Allah strengthened Islam and made it independent of them.", "ref": "Q p.59; Jaw p.128"},
+  {"type": "mcq", "q": "In the book's wording, who is the miskīn?", "choices": ["One who has a little", "A debtor", "A stranded traveller", "One who has nothing"], "answer": 3, "explanation": "The faqīr has a little; the miskīn nothing.", "ref": "Q p.59"},
+  {"type": "truefalse", "q": "The owner must divide his zakah among all the classes.", "answer": false, "explanation": "He may confine it to one class.", "ref": "Q p.59; Lub p.155"},
+  {"type": "classify", "q": "Sort each possible recipient.", "categories": ["May receive", "May not receive"], "items": [{"text": "One's poor grandmother", "category": 1}, {"text": "One's poor sister", "category": 0}, {"text": "A poor freed slave of the family of ʿAlī", "category": 1}, {"text": "A healthy labourer owning less than a niṣāb", "category": 0}], "explanation": "Ascendants and Banū Hāshim with their freed slaves are excluded.", "ref": "Q p.59; Q p.60; Jaw p.132"},
+  {"type": "mcq", "q": "Case: a man wants to buy a shroud for a poor dead neighbour from his zakah. What is the ruling?", "choices": ["Valid", "Valid if the family agrees", "Not valid, since no one is made owner", "Valid for half"], "answer": 2, "explanation": "Zakah requires making someone the owner.", "ref": "Q p.59; Lub p.155"},
+  {"type": "mcq", "q": "Case: a woman pays a stranger after inquiry, then learns he is rich. According to Abū Ḥanīfah and Muḥammad:", "choices": ["It counts", "She must pay again", "Half counts", "It counts only if he returns it"], "answer": 0, "explanation": "She made the effort to find out. Abū Yūsuf requires repeating.", "ref": "Q p.60; Jaw p.131"},
+  {"type": "mcq", "q": "Case: a man gives zakah and then learns the recipient was his own slave. What follows?", "choices": ["It counts for all", "It is not valid by agreement", "Only Abū Yūsuf rejects it", "It counts as half"], "answer": 1, "explanation": "No one else was made owner.", "ref": "Q p.60; Lub p.157"},
+  {"type": "short", "q": "When may zakah be moved to another town without dislike?", "model_answer": "When it is sent to one's relatives or to people in greater need than those of one's own town.", "explanation": "Otherwise it is disliked, though it counts.", "ref": "Q p.60; Lub p.157"},
+  {"type": "truefalse", "q": "A wife may give zakah to her poor husband according to Abū Ḥanīfah.", "answer": false, "explanation": "His two companions allow it; the imam's view is preferred.", "ref": "Q p.59; Lub p.156"},
+  {"type": "mcq", "q": "Review: what is due on a rain-watered crop according to Abū Ḥanīfah?", "choices": ["Half a tenth", "A quarter of a tenth", "A tenth", "Nothing below five wasqs"], "answer": 2, "explanation": "A tenth, little or much.", "ref": "Q p.58"}
+ ]
+}

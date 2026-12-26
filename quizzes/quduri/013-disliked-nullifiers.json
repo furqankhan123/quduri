@@ -1,0 +1,15 @@
+{
+ "id": "013-disliked-nullifiers",
+ "title": "مَكْرُوهَاتُ الصَّلَاةِ وَمُفْسِدَاتُهَا: disliked acts and what breaks the prayer",
+ "items": [
+  {"type": "classify", "q": "Sort each act according to the commentators.", "categories": ["Disliked", "Breaks the prayer"], "items": [{"text": "Cracking the fingers", "category": 0}, {"text": "Eating", "category": 1}, {"text": "Returning a greeting aloud", "category": 1}, {"text": "Placing the hand on the hip", "category": 0}, {"text": "Speaking by mistake", "category": 1}], "explanation": "Eating and greeting appear among the disliked acts, but they break the prayer.", "ref": "Q p.30; Lub p.84; Jaw p.64"},
+  {"type": "mcq", "q": "Pebbles make prostration impossible. What is allowed?", "choices": ["Turning them as often as wished", "Levelling them once", "Leaving the prayer", "Nothing at all"], "answer": 1, "explanation": "فَيُسَوِّيهِ مَرَّةً وَاحِدَةً.", "ref": "Q p.30"},
+  {"type": "mcq", "q": "Case: a man turns only his neck so that his face leaves the qiblah. What is the ruling?", "choices": ["He must renew wudu", "Nothing", "Disliked", "Prayer void"], "answer": 2, "explanation": "Turning the chest away would void it.", "ref": "Jaw p.63"},
+  {"type": "mcq", "q": "Case: a man's wudu breaks involuntarily during prayer. Which is correct?", "choices": ["He may build after wudu, but starting again is better", "He may continue without wudu", "His earlier prayers are void", "He must start again"], "answer": 0, "explanation": "وَالِاسْتِئْنَافُ أَفْضَلُ.", "ref": "Q p.30"},
+  {"type": "truefalse", "q": "One who laughs aloud in prayer may make wudu and build on his prayer.", "answer": false, "explanation": "He renews wudu and starts the prayer again.", "ref": "Q p.30"},
+  {"type": "mcq", "q": "Case: a man weeps aloud in prayer at the mention of the Fire.", "choices": ["It is void only if aloud enough", "He must prostrate for forgetfulness", "His prayer is void", "His prayer is not broken"], "answer": 3, "explanation": "Weeping from such mention shows humility; from pain it would break prayer.", "ref": "Lub p.85; Jaw p.65"},
+  {"type": "mcq", "q": "Case: after sitting the length of the tashahhud, a man praying with tayammum sees water. For Abū Ḥanīfah:", "choices": ["The prayer is complete", "The prayer is void", "Only the salām is owed", "He must prostrate for forgetfulness"], "answer": 1, "explanation": "The two companions say it is complete.", "ref": "Q p.30"},
+  {"type": "short", "q": "What is the root of the disagreement in the twelve cases?", "model_answer": "For Abū Ḥanīfah, leaving the prayer by one's own act is obligatory, so a happening after the tashahhud is like one in the middle; the two companions do not hold that it is obligatory.", "explanation": "The commentators give this root.", "ref": "Lub p.87; Jaw p.65"},
+  {"type": "mcq", "q": "Review: who may not follow whom?", "choices": ["One who washed behind one who wiped", "A standing man behind a sitting imam", "A voluntary worshipper behind an obligatory one", "An obligatory worshipper behind a voluntary one"], "answer": 3, "explanation": "The strong is not built on the weak.", "ref": "Q p.30; Lub p.82"}
+ ]
+}

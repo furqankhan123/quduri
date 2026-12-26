@@ -1,0 +1,15 @@
+{
+ "id": "011-recitation-witr",
+ "title": "القِرَاءَةُ وَالوِتْرُ: recitation and witr",
+ "items": [
+  {"type": "classify", "q": "Sort the imam's recitation.", "categories": ["Aloud", "Quiet"], "items": [{"text": "Fajr", "category": 0}, {"text": "First two rakʿahs of ʿishāʾ", "category": 0}, {"text": "Third rakʿah of maghrib", "category": 1}, {"text": "Ẓuhr", "category": 1}, {"text": "ʿAṣr", "category": 1}], "explanation": "Aloud only in fajr and the first two of maghrib and ʿishāʾ among the five.", "ref": "Q p.28; Q p.29"},
+  {"type": "mcq", "q": "How is witr prayed?", "choices": ["Two rakʿahs, salām, then one", "Three rakʿahs with no salām between them", "One rakʿah only", "Four rakʿahs"], "answer": 1, "explanation": "ثَلَاثُ رَكَعَاتٍ لَا يُفْصَلُ بَيْنَهَا بِسَلَامٍ.", "ref": "Q p.29"},
+  {"type": "truefalse", "q": "The qunūt of witr is said after bowing in the last half of Ramaḍān only.", "answer": false, "explanation": "It is said before bowing, all year.", "ref": "Q p.29"},
+  {"type": "mcq", "q": "For Abū Ḥanīfah, on the sounder narration, witr is:", "choices": ["A recommended extra", "Permitted only", "Farḍ with denial counted as unbelief", "Wājib"], "answer": 3, "explanation": "His two companions hold it sunnah.", "ref": "Lub p.75; Jaw p.57"},
+  {"type": "mcq", "q": "Case: a follower recites behind his imam in ẓuhr. On the sounder view:", "choices": ["He must prostrate for forgetfulness", "His prayer is invalid", "It is valid but what he did is strongly disliked", "It is recommended"], "answer": 2, "explanation": "وَلَا يَقْرَأُ الْمُؤْتَمُّ خَلْفَ الْإِمَامِ.", "ref": "Q p.29; Lub p.78"},
+  {"type": "mcq", "q": "Case: a man praying fajr alone asks whether he may recite quietly.", "choices": ["Yes, though aloud is better", "Yes, and quiet is better", "He should not recite", "No, aloud is obligatory for him"], "answer": 0, "explanation": "The one alone chooses; aloud resembles the congregation.", "ref": "Q p.29; Lub p.75"},
+  {"type": "mcq", "q": "Case: a man makes a habit of one sūrah for fajr and thinks no other would be valid.", "choices": ["Recommended", "Disliked", "His prayer is void", "Obligatory"], "answer": 1, "explanation": "Fixing a sūrah in this way is disliked.", "ref": "Q p.29; Lub p.77"},
+  {"type": "short", "q": "What do the two companions give as the least recitation, and why do the commentators favour it?", "model_answer": "Three short verses or one long verse; it is the careful choice in worship.", "explanation": "The book contrasts it with Abū Ḥanīfah's view.", "ref": "Q p.29; Lub p.77"},
+  {"type": "mcq", "q": "Review: on the view the fatwa follows, prostrating on the nose alone without excuse is:", "choices": ["Wājib", "Valid", "Not valid", "Preferred"], "answer": 2, "explanation": "The fatwa is on the two companions' view.", "ref": "Lub p.70; Jaw p.53"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "030-silver-gold-goods",
+ "title": "زَكَاةُ الْفِضَّةِ وَالذَّهَبِ وَالْعُرُوضِ: silver, gold and goods",
+ "items": [
+  {"type": "mcq", "q": "What is due on exactly two hundred dirhams held for a year?", "choices": ["Ten dirhams", "Five dirhams", "Two and a half dirhams", "One dirham"], "answer": 1, "explanation": "A quarter of a tenth.", "ref": "Q p.56; Lub p.146"},
+  {"type": "mcq", "q": "What is the niṣāb of gold?", "choices": ["Twenty mithqāls", "Four mithqāls", "Forty mithqāls", "Two hundred mithqāls"], "answer": 0, "explanation": "On twenty, half a mithqāl is due.", "ref": "Q p.56"},
+  {"type": "truefalse", "q": "A woman's gold ornaments carry no zakah if their use is permitted.", "answer": false, "explanation": "Zakah is due on ornaments of gold and silver whether their use is permitted or not.", "ref": "Q p.56; Lub p.148"},
+  {"type": "mcq", "q": "Case: a man holds 250 dirhams for a year. According to Abū Ḥanīfah what is due?", "choices": ["Five dirhams", "Five and a quarter", "Seven", "Six dirhams"], "answer": 3, "explanation": "Five on the 200, one on the first forty of the excess, and nothing on the remaining ten.", "ref": "Q p.56; Lub p.146"},
+  {"type": "mcq", "q": "Case: a merchant's cloth reaches a niṣāb if valued in silver but not in gold. How is it valued?", "choices": ["In gold", "In either", "In silver", "It is not valued until sold"], "answer": 2, "explanation": "The valuation that gives a niṣāb and benefits the poor is used.", "ref": "Q p.57; Lub p.149"},
+  {"type": "truefalse", "q": "A fall below the niṣāb in the middle of the year removes the zakah.", "answer": false, "explanation": "If it is complete at both ends, a shortfall between does not matter.", "ref": "Q p.57"},
+  {"type": "classify", "q": "A coin is mixed with alloy. Sort how it is treated.", "categories": ["As silver", "As goods"], "items": [{"text": "Seven tenths silver", "category": 0}, {"text": "One fifth silver", "category": 1}, {"text": "Three fifths silver", "category": 0}, {"text": "Three tenths silver", "category": 1}], "explanation": "The larger part decides.", "ref": "Q p.56; Lub p.147"},
+  {"type": "short", "q": "How do Abū Ḥanīfah and his companions differ over adding gold to silver?", "model_answer": "Abū Ḥanīfah adds by value; Abū Yūsuf and Muḥammad add by parts, the fraction of a niṣāb each makes.", "explanation": "It matters when value and fraction differ.", "ref": "Q p.57; Lub p.149"},
+  {"type": "mcq", "q": "Review: what may the collector take from a herd?", "choices": ["The best animals", "The middle quality", "The poorest", "Whatever the owner refuses"], "answer": 1, "explanation": "Neither the best nor the worst.", "ref": "Q p.55"}
+ ]
+}

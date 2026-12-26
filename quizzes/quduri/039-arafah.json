@@ -1,0 +1,16 @@
+{
+ "id": "039-arafah",
+ "title": "عَرَفَة: Mina, Arafah and Muzdalifah",
+ "items": [
+  {"type": "mcq", "q": "How are ẓuhr and ʿaṣr called when joined behind the imam at ʿArafah?", "choices": ["Two adhans, two iqamahs", "One adhan, one iqamah", "One adhan, two iqamahs", "No adhan, two iqamahs"], "answer": 2, "explanation": "بأذان وإقامتين: ʿaṣr is ahead of its time, so it has its own iqamah.", "ref": "Q p.67; Lub p.188"},
+  {"type": "mcq", "q": "Case: a pilgrim prays alone in his tent at ʿArafah. According to Abū Ḥanīfah, he:", "choices": ["Joins the two prayers", "Prays each in its own time", "Prays only ẓuhr", "Joins them in ʿaṣr time"], "answer": 1, "explanation": "The joining requires the imam; the two companions differed.", "ref": "Q p.67; Lub p.189"},
+  {"type": "truefalse", "q": "All of ʿArafah is a place of standing, without exception.", "answer": false, "explanation": "The valley of ʿUranah is excepted.", "ref": "Q p.67"},
+  {"type": "mcq", "q": "What is the ruling of the standing at Muzdalifah?", "choices": ["A pillar of Hajj", "Wājib", "Merely permitted", "Disliked before sunrise"], "answer": 1, "explanation": "It is wājib, not a pillar; leaving it without excuse requires a sacrifice.", "ref": "Lub p.190; Jaw p.158"},
+  {"type": "mcq", "q": "Case: a man left ʿArafah's limit before sunset and did not return. What is due?", "choices": ["Nothing", "His Hajj is void", "A sacrifice", "Repeating the prayers"], "answer": 2, "explanation": "Leaving the limit before sunset requires a sacrifice.", "ref": "Jaw p.157"},
+  {"type": "mcq", "q": "When does the talbiyah stop?", "choices": ["On leaving ʿArafah", "On reaching Muzdalifah", "With the first pebble at Jamrat al-ʿAqabah", "After tawaf al-ziyārah"], "answer": 2, "explanation": "ويقطع التلبية مع أول حصاة.", "ref": "Q p.67"},
+  {"type": "classify", "q": "After stoning and shaving on the day of sacrifice, sort each.", "categories": ["Now lawful", "Still forbidden"], "items": [{"text": "Wearing a shirt", "category": 0}, {"text": "Intercourse", "category": 1}, {"text": "Using perfume", "category": 0}, {"text": "Kissing his wife", "category": 1}], "explanation": "Everything is lawful except women and what leads to intercourse.", "ref": "Q p.67; Jaw p.159"},
+  {"type": "short", "q": "Case: a pilgrim wants to stone al-ʿAqabah. Describe how he does it.", "model_answer": "From the bottom of the valley, seven small pebbles one at a time, saying takbīr with each, without pausing there; the talbiyah ends with the first.", "explanation": "This is the matn's description.", "ref": "Q p.67; Lub p.190"},
+  {"type": "truefalse", "q": "For one leaving ihram, shaving is better than shortening.", "answer": true, "explanation": "والحلق أفضل.", "ref": "Q p.67"},
+  {"type": "mcq", "q": "Review: how many circuits of the arrival tawaf have ramal?", "choices": ["Three", "Four", "Seven", "None"], "answer": 0, "explanation": "The first three circuits.", "ref": "Q p.66"}
+ ]
+}

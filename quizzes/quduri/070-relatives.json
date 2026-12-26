@@ -1,0 +1,15 @@
+{
+ "id": "070-relatives",
+ "title": "نَفَقَةُ الأَقَارِبِ: maintenance of relatives",
+ "items": [
+  {"type": "mcq", "q": "Case: a well-off man's parents are poor and of another religion. Must he maintain them?", "choices": ["No", "Yes", "Only his mother", "Only if they cannot walk"], "answer": 1, "explanation": "Parents are maintained despite a difference of religion.", "ref": "Q p.174; Lub 3:104"},
+  {"type": "classify", "q": "A well-off man has these poor relatives of his religion. Sort them.", "categories": ["Owed maintenance", "Not owed"], "items": [{"text": "A small nephew", "category": 0}, {"text": "An adult sister", "category": 0}, {"text": "A blind uncle", "category": 0}, {"text": "A healthy adult brother", "category": 1}, {"text": "A female cousin", "category": 1}], "explanation": "The relative must be one he could not marry, and in real need.", "ref": "Q p.174; Lub 3:105"},
+  {"type": "mcq", "q": "How is maintenance divided among relatives who owe it?", "choices": ["Equally in all cases", "By age", "By the shares of inheritance", "By the judge's choice"], "answer": 2, "explanation": "وَيَجِبُ ذَلِكَ عَلَى مِقْدَارِ الْمِيرَاثِ.", "ref": "Q p.174; Lub 3:106"},
+  {"type": "mcq", "q": "On the fatwa view, who bears the maintenance of a poor adult daughter whose parents have means?", "choices": ["The father alone", "Father two thirds, mother one third", "Both equally", "The mother alone"], "answer": 0, "explanation": "The wording of the matn is thirds; the fatwa is on the standard narration that puts it all on the father.", "ref": "Q p.174; Lub 3:106"},
+  {"type": "truefalse", "q": "According to Abū Ḥanīfah, a father may sell his absent son's land for his maintenance.", "answer": false, "explanation": "He may sell movable goods only.", "ref": "Q p.174; Lub 3:108"},
+  {"type": "mcq", "q": "Case: a stranger holding an absent son's money spends it on the parents without the judge's leave. He:", "choices": ["Owes nothing", "Is liable for it", "Recovers it from the parents", "Is rewarded from the property"], "answer": 1, "explanation": "He had authority only to keep it.", "ref": "Q p.174; Lub 3:109"},
+  {"type": "mcq", "q": "Case: a master refuses to maintain a slave who has no earnings and can be sold. What follows?", "choices": ["The slave is freed", "The master is forced to sell him", "The slave borrows from other people", "Nothing"], "answer": 1, "explanation": "وَإِنْ لَمْ يَكُنْ لَهُمَا كَسْبٌ أُجْبِرَ الْمَوْلَى عَلَى بَيْعِهِمَا.", "ref": "Q p.174; Lub 3:110"},
+  {"type": "short", "q": "When does maintenance ordered for relatives not lapse with time?", "model_answer": "When the judge has allowed borrowing against the one who owes it (short periods under a month also do not lapse).", "explanation": "It is for present need, unlike the wife's.", "ref": "Q p.174; Lub 3:109"},
+  {"type": "mcq", "q": "Review (custody): who comes after the mother?", "choices": ["The father's mother", "The mother's mother", "The maternal aunt", "The full sister"], "answer": 1, "explanation": "فَأُمُّ الْأُمِّ أَوْلَى مِنْ أُمِّ الْأَبِ.", "ref": "Q p.173; Lub 3:101"}
+ ]
+}

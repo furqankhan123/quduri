@@ -1,0 +1,16 @@
+{
+ "id": "021-eid",
+ "title": "صَلَاةُ العِيدَيْن: the two Eids",
+ "items": [
+  {"type": "mcq", "q": "What is the ruling of the Eid prayer on the sound view in the commentaries?", "choices": ["Wajib", "Merely permitted", "A communal duty only", "Obligatory like Zuhr"], "answer": 0, "explanation": "The sound view is that it is wajib; some called it sunnah.", "ref": "Lub p.115; Jaw p.93"},
+  {"type": "mcq", "q": "When is it recommended to eat on al-Adha?", "choices": ["Before leaving home", "On the way", "After finishing the prayer", "After Asr"], "answer": 2, "explanation": "وَيُؤَخِّرَ الْأَكْلَ حَتَّى يَفْرُغَ مِنَ الصَّلَاةِ.", "ref": "Q p.42"},
+  {"type": "mcq", "q": "In the second rak'ah of the Eid prayer the three extra takbirs come:", "choices": ["Before the recitation", "After the recitation, before the takbir of bowing", "After bowing", "After the prostrations"], "answer": 1, "explanation": "He begins with recitation, then three takbirs, then a fourth for bowing.", "ref": "Q p.41"},
+  {"type": "truefalse", "q": "A man who misses the Eid prayer with the imam makes it up alone.", "answer": false, "explanation": "لَمْ يَقْضِهَا.", "ref": "Q p.41; Lub p.117"},
+  {"type": "mcq", "q": "Case: witnesses of the new moon reach the imam after midday. What is done?", "choices": ["Pray at once", "Cancel the prayer for the year", "Pray after Asr", "Pray the next day"], "answer": 3, "explanation": "The time has passed, and delay to the next day is allowed for this.", "ref": "Q p.41; Lub p.117"},
+  {"type": "mcq", "q": "Case: rain prevents the prayer of al-Fitr on the first and the second day. What follows?", "choices": ["It is prayed on the third", "It is not prayed after the second", "Each prays it alone", "It is added to Friday"], "answer": 1, "explanation": "لَمْ يُصَلِّهَا بَعْدَهُ.", "ref": "Q p.41; Lub p.117"},
+  {"type": "mcq", "q": "According to the view relied on, the takbir of tashriq ends after:", "choices": ["Fajr of the day of sacrifice", "Asr of the day of sacrifice", "Asr of the last day of tashriq", "Isha of the twelfth"], "answer": 2, "explanation": "The fatwa is on the view of Abu Yusuf and Muhammad.", "ref": "Lub p.118; Jaw p.95"},
+  {"type": "classify", "q": "Sort by Eid.", "categories": ["Al-Fitr", "Al-Adha"], "items": [{"text": "Eat before the prayer", "category": 0}, {"text": "Takbir aloud on the way (all agree)", "category": 1}, {"text": "Sermon on the sacrifice", "category": 1}, {"text": "Sermon on the charity of fitr", "category": 0}], "explanation": "Each Eid has its own morning practice and sermon.", "ref": "Q p.41; Q p.42; Jaw p.94"},
+  {"type": "short", "q": "Case: a man asks how many prayers have the takbir of tashriq on each view, and which to act on.", "model_answer": "Abu Hanifah: eight, from Fajr of Arafah to Asr of the sacrifice day. His companions: twenty-three, to Asr of the last day of tashriq. The fatwa is on the companions' view.", "explanation": "Both begin at Fajr of Arafah.", "ref": "Q p.42; Lub p.118"},
+  {"type": "mcq", "q": "Review (Friday): which adhan makes it necessary to leave trade and head for the Friday prayer?", "choices": ["The first", "The one before the pulpit only", "The iqamah", "Neither"], "answer": 0, "explanation": "At the first adhan people leave buying and selling.", "ref": "Q p.40; Lub p.113"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "034-intention-moon",
+ "title": "كِتَابُ الصَّوْمِ: intention, moon sighting and the fast",
+ "items": [
+  {"type": "mcq", "q": "Which fast is valid only with an intention made in the night?", "choices": ["Ramadan", "A voluntary fast", "A make-up of Ramadan", "A vow for a named day"], "answer": 2, "explanation": "Fasts owed without a set time need a night intention.", "ref": "Q p.62"},
+  {"type": "truefalse", "q": "Looking for the crescent on the 29th of Shaʿbān is obligatory according to the commentators.", "answer": true, "explanation": "The matn's word ينبغي is explained as obligation.", "ref": "Lub p.163; Jaw p.137"},
+  {"type": "mcq", "q": "Case: the sky is clouded and one upright woman says she saw the crescent of Ramadan. What follows?", "choices": ["Her report is rejected", "It is accepted and people fast", "A second witness is needed", "Only she fasts"], "answer": 1, "explanation": "With an obstacle in the sky one upright witness is enough.", "ref": "Q p.62"},
+  {"type": "mcq", "q": "Case: a man alone saw the crescent, the ruler rejected him, and he did not fast. What does he owe?", "choices": ["Make-up and expiation", "Nothing", "Expiation only", "Make-up only"], "answer": 3, "explanation": "He had to fast, but the rejection leaves a doubt that removes expiation.", "ref": "Lub p.163; Jaw p.137"},
+  {"type": "classify", "q": "Sort each act of a fasting person.", "categories": ["Fast stands", "Make-up due"], "items": [{"text": "Eating in forgetfulness", "category": 0}, {"text": "Applying kohl", "category": 0}, {"text": "Swallowing iron", "category": 1}, {"text": "A wet dream", "category": 0}, {"text": "Emission caused by touching", "category": 1}], "explanation": "Forgetfulness and what is neither intercourse nor its meaning leave the fast intact.", "ref": "Q p.62; Lub p.165"},
+  {"type": "mcq", "q": "Case: vomit comes up on its own and fills a fasting man's mouth, and he does not swallow it. His fast:", "choices": ["Stands", "Is broken, make-up only", "Is broken, with expiation", "Is broken only if he rinses"], "answer": 0, "explanation": "Vomit that overcomes a person does not break the fast.", "ref": "Q p.62; Lub p.166"},
+  {"type": "truefalse", "q": "A kiss is always disliked for the fasting person.", "answer": false, "explanation": "There is no harm if he is safe from going further; it is disliked if not.", "ref": "Q p.62"},
+  {"type": "short", "q": "With a clear sky, what testimony establishes Ramadan?", "model_answer": "A large group whose report gives knowledge; their number is left to the ruler. A report from Abū Ḥanīfah accepts two men or a man and two women.", "explanation": "One lone sighting among many looking is likely a mistake.", "ref": "Q p.62; Lub p.164; Jaw p.138"},
+  {"type": "mcq", "q": "Review: who owes ṣadaqat al-fiṭr for a young child without wealth?", "choices": ["The mother", "The child later", "No one", "The father who owns a niṣāb"], "answer": 3, "explanation": "A man pays for himself and his young children.", "ref": "Q p.61"}
+ ]
+}

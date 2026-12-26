@@ -1,0 +1,15 @@
+{
+ "id": "015-nawafil",
+ "title": "النَّوَافِلُ: voluntary prayers",
+ "items": [
+  {"type": "classify", "q": "Sort these according to the commentators.", "categories": ["Emphasised sunnah", "Recommended"], "items": [{"text": "Two before fajr", "category": 0}, {"text": "Four before ʿaṣr", "category": 1}, {"text": "Four before ẓuhr", "category": 0}, {"text": "Two after maghrib", "category": 0}, {"text": "Four before ʿishāʾ", "category": 1}], "explanation": "All are worded as sunnah; the commentators grade them.", "ref": "Q p.33; Lub p.90; Lub p.91"},
+  {"type": "mcq", "q": "Which sunnah prayer is the strongest?", "choices": ["Two after ʿishāʾ", "Four after ʿishāʾ", "Four before ʿaṣr", "Two of fajr"], "answer": 3, "explanation": "It is said to be close to wājib.", "ref": "Lub p.91; Jaw p.71"},
+  {"type": "mcq", "q": "For Abū Ḥanīfah, the most rakʿahs prayed by night with one salām without dislike are:", "choices": ["Two", "Four", "Eight", "Twelve"], "answer": 2, "explanation": "His companions say two.", "ref": "Q p.33"},
+  {"type": "truefalse", "q": "In the last two rakʿahs of an obligatory prayer one may recite, glorify or be silent.", "answer": true, "explanation": "وَهُوَ مُخَيَّرٌ فِي الْأُخْرَيَيْنِ, though reciting is better.", "ref": "Q p.33; Lub p.92"},
+  {"type": "mcq", "q": "Case: a man intends four voluntary rakʿahs, sits after two, then spoils the last two. What does he make up?", "choices": ["Two", "Four", "Eight", "Nothing"], "answer": 0, "explanation": "The first pair was complete.", "ref": "Q p.33"},
+  {"type": "mcq", "q": "Case: an old man starts a voluntary prayer standing and then sits without excuse. For Abū Ḥanīfah:", "choices": ["Not valid", "Valid", "He must restart", "He must prostrate for forgetfulness"], "answer": 1, "explanation": "The two companions allow it only with an excuse.", "ref": "Q p.33; Lub p.94"},
+  {"type": "mcq", "q": "Case: a traveller outside the town prays voluntary rakʿahs on his mount. How does he prostrate?", "choices": ["He omits it", "By dismounting", "By a nod lower than the bowing nod", "By a nod higher than the bowing nod"], "answer": 2, "explanation": "He nods in the direction the mount faces.", "ref": "Q p.33; Jaw p.75"},
+  {"type": "short", "q": "Which sunnah may be made up after its time, and when?", "model_answer": "The two rakʿahs of fajr, when missed together with the obligatory prayer and made up with it that day before midday.", "explanation": "The others are not made up on their own.", "ref": "Lub p.91; Jaw p.71"},
+  {"type": "mcq", "q": "Review: how many missed prayers lift the required order?", "choices": ["Six", "Twelve", "Three", "Five"], "answer": 0, "explanation": "Six, as the commentators explain the book's 'exceed six'.", "ref": "Lub p.88; Jaw p.67"}
+ ]
+}

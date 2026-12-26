@@ -1,0 +1,16 @@
+{
+ "id": "026-martyr-kabah",
+ "title": "الشَّهِيد وَالصَّلَاة فِي الكَعْبَة: the martyr; prayer in the Kabah",
+ "items": [
+  {"type": "mcq", "q": "What is done for the martyr?", "choices": ["Washed and not prayed over", "Neither washed nor prayed over", "Shrouded and prayed over, not washed", "Washed, shrouded and prayed over"], "answer": 2, "explanation": "فَيُكَفَّنُ وَيُصَلَّى عَلَيْهِ وَلَا يُغَسَّلُ.", "ref": "Q p.49"},
+  {"type": "classify", "q": "Sort what is removed from the martyr and what stays.", "categories": ["Removed", "Stays"], "items": [{"text": "His weapons", "category": 0}, {"text": "His leather socks", "category": 0}, {"text": "His blood", "category": 1}, {"text": "A padded garment", "category": 0}, {"text": "His ordinary clothes", "category": 1}], "explanation": "Fur, leather socks, padding and weapons are removed.", "ref": "Q p.49"},
+  {"type": "mcq", "q": "Case: a wounded fighter is carried to safety, is treated and dies that evening. What is done?", "choices": ["He is washed", "He is left unwashed", "He is not prayed over", "He is buried without shroud"], "answer": 0, "explanation": "He enjoyed something of life (irtithath), so he is washed.", "ref": "Q p.49"},
+  {"type": "truefalse", "q": "A man executed in retaliation is washed and prayed over.", "answer": true, "explanation": "He was not killed unjustly.", "ref": "Q p.49; Lub p.134"},
+  {"type": "mcq", "q": "A rebel killed in the fighting is:", "choices": ["Prayed over as a martyr", "Not prayed over", "Washed and prayed over", "Prayed over only by the ruler"], "answer": 1, "explanation": "لَمْ يُصَلَّ عَلَيْهِ.", "ref": "Q p.49; Lub p.135"},
+  {"type": "mcq", "q": "Case: inside the Kabah a follower stands with his back to the imam's face. His prayer:", "choices": ["Is valid", "Is valid but disliked", "Is valid only for voluntary prayer", "Is not valid"], "answer": 3, "explanation": "He is ahead of the imam.", "ref": "Q p.50; Lub p.135"},
+  {"type": "truefalse", "q": "Obligatory prayer is valid inside the Kabah in the Hanafi school.", "answer": true, "explanation": "Both obligatory and voluntary prayer are valid. Malik allowed only voluntary.", "ref": "Q p.50; Jaw p.113"},
+  {"type": "short", "q": "Case: a man asks about praying on the roof of the Kabah. Answer him.", "model_answer": "It is valid, but it is disliked because it lacks reverence and has been forbidden.", "explanation": "جَازَتْ صَلَاتُهُ.", "ref": "Q p.50; Jaw p.113"},
+  {"type": "mcq", "q": "Which martyr is washed according to Abu Hanifah?", "choices": ["One killed by a sword", "One in major impurity", "One killed by robbers", "One wearing armour"], "answer": 1, "explanation": "So also a child; Abu Yusuf and Muhammad differed.", "ref": "Q p.49; Lub p.134"},
+  {"type": "mcq", "q": "Review (funeral): after the walī has prayed over the dead:", "choices": ["Anyone may repeat it", "It must be repeated at the grave", "No one else prays after him", "Only women may"], "answer": 2, "explanation": "وَإِنْ صَلَّى الْوَلِيُّ لَمْ يَجُزْ لِأَحَدٍ أَنْ يُصَلِّيَ بَعْدَهُ.", "ref": "Q p.48"}
+ ]
+}

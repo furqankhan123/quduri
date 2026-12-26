@@ -1,0 +1,16 @@
+{
+ "id": "050-mahr",
+ "title": "الْمَهْرُ: the dower",
+ "items": [
+  {"type": "mcq", "q": "What is the least dower?", "choices": ["Ten dirhams", "Five dirhams", "A quarter dinar", "No minimum"], "answer": 0, "explanation": "وأقل المهر عشرة دراهم.", "ref": "Q p.147; Lub 3:14"},
+  {"type": "truefalse", "q": "A marriage contracted without naming a dower is invalid.", "answer": false, "explanation": "It is valid; dower is owed by the law itself.", "ref": "Q p.147; Lub 3:14"},
+  {"type": "mcq", "q": "Case: a dower of 200 dirhams is named and he divorces before consummation or seclusion. She gets:", "choices": ["Nothing", "200", "100", "The mahr al-mithl"], "answer": 2, "explanation": "فلها نصف المسمى.", "ref": "Q p.147; Lub 3:15"},
+  {"type": "mcq", "q": "Case: no dower was named and the husband dies before consummation. She gets:", "choices": ["The mutʿah", "The mahr al-mithl", "Half the mahr al-mithl", "Ten dirhams"], "answer": 1, "explanation": "Death has the effect of consummation here.", "ref": "Q p.147; Lub 3:15"},
+  {"type": "mcq", "q": "For which divorced woman is the mutʿah obligatory?", "choices": ["Every divorced woman", "Divorced after consummation", "Divorced before consummation with a named dower", "Divorced before consummation with no dower named"], "answer": 3, "explanation": "The text's wording says the mutʿah is recommended for all except her; the commentators say hers is obligatory.", "ref": "Q p.147; Lub 3:17; Jaw 2:16"},
+  {"type": "classify", "q": "Does it spoil a seclusion?", "categories": ["Spoils it", "Does not"], "items": [{"text": "Fasting in Ramadan", "category": 0}, {"text": "A voluntary fast (sound narration)", "category": 1}, {"text": "Menstruation", "category": 0}, {"text": "Iḥrām for a voluntary ʿumrah", "category": 0}], "explanation": "Ramadan fasting, iḥrām, menstruation and preventing illness spoil it.", "ref": "Q p.147; Lub 3:17; Jaw 2:15"},
+  {"type": "mcq", "q": "Case: a Muslim names wine as the dower. What is the ruling?", "choices": ["The marriage is void", "She has the value of the wine", "The marriage is valid and she has the mahr al-mithl", "She has ten dirhams only"], "answer": 2, "explanation": "فالنكاح جائز ولها مهر مثلها.", "ref": "Q p.147; Lub 3:16"},
+  {"type": "truefalse", "q": "Case: a wife gives up part of her named dower. The reduction is valid.", "answer": true, "explanation": "وإن حطت عنه من مهرها صح الحط.", "ref": "Q p.147; Lub 3:16"},
+  {"type": "short", "q": "What is the ruling when two men give women in marriage each in exchange for the other?", "model_answer": "Both contracts are valid and each woman is owed the mahr al-mithl.", "explanation": "فالعقدان جائزان ولكل واحدة منهما مهر مثلها.", "ref": "Q p.147; Lub 3:18"},
+  {"type": "mcq", "q": "Review (049): how does a previously married woman show consent?", "choices": ["Words", "Silence", "Laughter", "Weeping"], "answer": 0, "explanation": "فلا بد من رضاها بالقول.", "ref": "Q p.146"}
+ ]
+}

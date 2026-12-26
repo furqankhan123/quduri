@@ -1,0 +1,15 @@
+{
+ "id": "014-qada-times",
+ "title": "قَضَاءُ الفَوَائِتِ وَأَوْقَاتُ الكَرَاهَةِ: making up prayers; the barred times",
+ "items": [
+  {"type": "mcq", "q": "When may the current prayer be put before a missed one?", "choices": ["Only on Fridays", "Never", "When one fears losing the current prayer's time", "Whenever one prefers"], "answer": 2, "explanation": "إِلَّا أَنْ يَخَافَ فَوَاتَ صَلَاةِ الْوَقْتِ.", "ref": "Q p.31"},
+  {"type": "mcq", "q": "According to the commentators, the order lapses when the missed prayers reach:", "choices": ["Six", "Ten", "A full month", "Two"], "answer": 0, "explanation": "The book's words are 'exceed six'; the commentators explain that six suffices.", "ref": "Q p.31; Lub p.88; Jaw p.67"},
+  {"type": "mcq", "q": "Case: a man missed two prayers today and there is ample time. How does he make them up?", "choices": ["In any order", "In the order they fell due", "Only the later one", "After the current prayer"], "answer": 1, "explanation": "They are few, so the order holds.", "ref": "Q p.31"},
+  {"type": "mcq", "q": "Which prayer is valid at sunset?", "choices": ["Today's fajr", "Yesterday's ʿaṣr", "Today's ʿaṣr", "A missed ẓuhr"], "answer": 2, "explanation": "إِلَّا عَصْرَ يَوْمِهِ.", "ref": "Q p.32; Jaw p.69"},
+  {"type": "truefalse", "q": "After the ʿaṣr prayer one may still make up a missed obligatory prayer.", "answer": true, "explanation": "Only voluntary and similar prayers are disliked then.", "ref": "Q p.32"},
+  {"type": "mcq", "q": "Case: after the dawn has risen, a man wants to pray four voluntary rakʿahs before fajr.", "choices": ["Disliked beyond the two rakʿahs of fajr", "Obligatory", "Allowed without limit", "Recommended"], "answer": 0, "explanation": "More than the two rakʿahs of fajr is disliked.", "ref": "Q p.32"},
+  {"type": "mcq", "q": "Case: a man finishes ṭawāf after ʿaṣr. What of the two rakʿahs of ṭawāf?", "choices": ["They are dropped", "Prays them before ʿaṣr", "Prays them at once", "Does not pray them until sunset has passed"], "answer": 3, "explanation": "وَلَا يُصَلِّي رَكْعَتَيِ الطَّوَافِ.", "ref": "Q p.32; Lub p.89"},
+  {"type": "short", "q": "Why is no voluntary prayer prayed before maghrib?", "model_answer": "Because it would delay maghrib, which is recommended to be hastened.", "explanation": "The fault is not in the time itself.", "ref": "Lub p.90; Jaw p.70"},
+  {"type": "mcq", "q": "Review: what does a man do who eats forgetfully while praying?", "choices": ["Continues", "His prayer is broken", "Only prostrates for forgetfulness", "Nothing is owed"], "answer": 1, "explanation": "Eating breaks the prayer, forgetfully or not.", "ref": "Lub p.84; Jaw p.64"}
+ ]
+}

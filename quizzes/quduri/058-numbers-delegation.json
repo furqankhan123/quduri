@@ -1,0 +1,16 @@
+{
+ "id": "058-numbers-delegation",
+ "title": "عَدَدُ الطَّلَاقِ وَالتَّفْوِيضُ: number, delegation and exceptions",
+ "items": [
+  {"type": "mcq", "q": "A free man is married to a slave woman. How many divorces has she?", "choices": ["Two", "One", "Three", "Four"], "answer": 0, "explanation": "The count follows the woman.", "ref": "Q p.157; Lub 3:48"},
+  {"type": "mcq", "q": "Case: before consummation he says 'You are divorced, one and one.' How many fall?", "choices": ["Two", "Three", "One", "None"], "answer": 2, "explanation": "She is severed by the first.", "ref": "Q p.157; Lub 3:49"},
+  {"type": "classify", "q": "To an unconsummated wife, how many fall?", "categories": ["One", "Two"], "items": [{"text": "واحدة قبل واحدة", "category": 0}, {"text": "واحدة قبلها واحدة", "category": 1}, {"text": "واحدة بعدها واحدة", "category": 0}, {"text": "واحدة مع واحدة", "category": 1}], "explanation": "It depends on whether the second is placed with or after the first.", "ref": "Q p.157; Lub 3:49"},
+  {"type": "truefalse", "q": "'You are divorced in Mecca' waits until she reaches Mecca.", "answer": false, "explanation": "It falls at once everywhere; only 'when you enter Mecca' waits.", "ref": "Q p.157; Lub 3:50"},
+  {"type": "mcq", "q": "Case: told 'Choose yourself' (intending divorce), she says 'I choose myself' in the sitting. The result is:", "choices": ["One revocable", "One bāʾin", "Three", "Nothing"], "answer": 1, "explanation": "Not three, even if he intended it.", "ref": "Q p.158; Lub 3:51"},
+  {"type": "mcq", "q": "He says to a man 'Divorce my wife.' When may the man act?", "choices": ["Only in that sitting", "Only tomorrow", "Never without her consent", "In the sitting and after"], "answer": 3, "explanation": "It is agency; 'if you wish' would limit it to the sitting.", "ref": "Q p.158; Lub 3:52"},
+  {"type": "truefalse", "q": "Case: a man divorces bāʾin in his final illness, without her asking, and dies after her ʿiddah has ended. She inherits.", "answer": false, "explanation": "She inherits only if he dies within the ʿiddah.", "ref": "Q p.158; Lub 3:52"},
+  {"type": "mcq", "q": "'You are divorced three except two' results in:", "choices": ["Three", "Two", "One", "None"], "answer": 2, "explanation": "طلقت واحدة.", "ref": "Q p.158; Lub 3:53"},
+  {"type": "short", "q": "What happens if a husband comes to own a share of his wife?", "model_answer": "They are separated (without divorce).", "explanation": "وقعت الفرقة بينهما.", "ref": "Q p.158; Lub 3:53"},
+  {"type": "mcq", "q": "Review (057): which word of condition repeats the divorce?", "choices": ["كلما", "إن", "متى", "إذا"], "answer": 0, "explanation": "إلا في كلما.", "ref": "Q p.156"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "035-breaking-fast",
+ "title": "مَا يُفْسِدُ الصَّوْمَ: expiation and excuses",
+ "items": [
+  {"type": "mcq", "q": "The expiation for deliberately breaking a Ramadan fast is like that of:", "choices": ["An oath", "Ẓihār", "Accidental killing of game", "Shaving in iḥrām"], "answer": 1, "explanation": "مِثْلُ كَفَّارَةِ الظِّهَارِ.", "ref": "Q p.63"},
+  {"type": "classify", "q": "Sort each breach on a Ramadan day.", "categories": ["Make-up and expiation", "Make-up only"], "items": [{"text": "Deliberate drinking", "category": 0}, {"text": "Medicine taken through the nose", "category": 1}, {"text": "Deliberate intercourse without emission", "category": 0}, {"text": "Emission from contact short of intercourse", "category": 1}], "explanation": "Expiation needs the complete offence.", "ref": "Q p.63; Lub p.167"},
+  {"type": "truefalse", "q": "Deliberately breaking a fast of make-up requires expiation.", "answer": false, "explanation": "There is no expiation outside Ramadan.", "ref": "Q p.63"},
+  {"type": "mcq", "q": "Case: water goes into a fasting man's ear while bathing. What follows?", "choices": ["Make-up", "Expiation", "His fast stands", "Make-up and expiation"], "answer": 2, "explanation": "The ruling about ear drops concerns medicine or oil, not water.", "ref": "Lub p.167; Jaw p.141"},
+  {"type": "mcq", "q": "Case: a mother has no one else who can chew food for her infant. What may she do?", "choices": ["Nothing, or she breaks her fast", "Chew it but make up the day", "Chew it and pay a fidyah", "Chew it, without dislike for her need"], "answer": 3, "explanation": "The dislike applies only when she can avoid it.", "ref": "Q p.63; Lub p.169"},
+  {"type": "mcq", "q": "Case: a sick man dies in the same illness without having recovered. The missed days:", "choices": ["Are not owed", "Are all owed", "Are half owed", "Are owed by his son as fasting"], "answer": 0, "explanation": "He never reached other days in which to make them up.", "ref": "Q p.63; Lub p.169"},
+  {"type": "truefalse", "q": "For a traveller not harmed by it, fasting is better.", "answer": true, "explanation": "Breaking and making up remains allowed.", "ref": "Q p.63"},
+  {"type": "short", "q": "A man has not made up last year's days and the new Ramadan arrives. What does he do?", "model_answer": "He fasts the new Ramadan, then makes up the old days, with no fidyah.", "explanation": "Make-up may be delayed.", "ref": "Q p.63; Jaw p.143"},
+  {"type": "mcq", "q": "Review: which fast needs an intention from the night?", "choices": ["Ramadan", "An open vow", "A voluntary fast", "A vow for a set day"], "answer": 1, "explanation": "It is a debt not tied to a time.", "ref": "Q p.62"}
+ ]
+}

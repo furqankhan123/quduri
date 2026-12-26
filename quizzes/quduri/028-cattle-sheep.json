@@ -1,0 +1,15 @@
+{
+ "id": "028-cattle-sheep",
+ "title": "صَدَقَةُ الْبَقَرِ وَالْغَنَمِ: cattle, sheep and goats",
+ "items": [
+  {"type": "mcq", "q": "What is the niṣāb of cattle?", "choices": ["Five", "Thirty", "Forty", "Sixty"], "answer": 1, "explanation": "Below thirty nothing is due.", "ref": "Q p.53"},
+  {"type": "truefalse", "q": "Buffaloes are counted as cattle.", "answer": true, "explanation": "وَالْجَوَامِيسُ وَالْبَقَرُ سَوَاءٌ.", "ref": "Q p.53; Lub p.142"},
+  {"type": "mcq", "q": "Case: a man has 70 grazing cows for a year. What is due?", "choices": ["Two musinnahs", "Three tabīʿs", "A musinnah and a tabīʿ", "Two tabīʿs"], "answer": 2, "explanation": "Seventy is forty and thirty.", "ref": "Q p.53"},
+  {"type": "mcq", "q": "Case: a man has 50 cows. According to Abū Yūsuf and Muḥammad, what is due?", "choices": ["One musinnah only", "A musinnah and a quarter", "Two tabīʿs", "Nothing at all"], "answer": 0, "explanation": "They give nothing for the extra until sixty. Some call this the view for fatwa, while others prefer Abū Ḥanīfah's proportional one.", "ref": "Q p.53; Lub p.141; Lub p.142"},
+  {"type": "mcq", "q": "Case: a shepherd has 121 sheep. What is due?", "choices": ["One", "Three", "Four", "Two"], "answer": 3, "explanation": "One above 120 makes the due two.", "ref": "Q p.54"},
+  {"type": "mcq", "q": "Case: a man has 399 goats. What is due?", "choices": ["Four", "Three", "Two", "Five"], "answer": 1, "explanation": "Three continues up to 399; four begins at 400.", "ref": "Q p.54; Lub p.142"},
+  {"type": "classify", "q": "Sort each herd by the number of animals due.", "categories": ["Nothing", "One", "Two"], "items": [{"text": "39 sheep", "category": 0}, {"text": "120 goats", "category": 1}, {"text": "200 sheep", "category": 2}, {"text": "29 cows", "category": 0}, {"text": "60 cows", "category": 2}], "explanation": "Apply the two scales.", "ref": "Q p.53; Q p.54"},
+  {"type": "short", "q": "What age must a sheep or goat given as zakah be?", "model_answer": "It must be a thanī, one that has completed a year. A jadhaʿ is not taken on the apparent view.", "explanation": "A report from Abū Ḥanīfah allows a jadhaʿ of sheep.", "ref": "Lub p.142; Jaw p.118"},
+  {"type": "mcq", "q": "Review: how many camels owe one bint makhāḍ?", "choices": ["20 to 24", "25 to 35", "36 to 45", "46 to 60"], "answer": 1, "explanation": "Twenty-five to thirty-five.", "ref": "Q p.52"}
+ ]
+}

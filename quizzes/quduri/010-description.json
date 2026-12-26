@@ -1,0 +1,16 @@
+{
+ "id": "010-description",
+ "title": "صِفَةُ الصَّلَاةِ: how the prayer is performed",
+ "items": [
+  {"type": "classify", "q": "Sort each act by its rank according to the commentators.", "categories": ["Farḍ", "Wājib", "Neither"], "items": [{"text": "Bowing", "category": 0}, {"text": "Reciting al-Fātiḥah", "category": 1}, {"text": "The last sitting", "category": 0}, {"text": "The first sitting", "category": 1}, {"text": "Raising the hands at the opening", "category": 2}], "explanation": "All beyond the six is worded as sunnah; the commentators say some of these are wājib.", "ref": "Q p.27; Lub p.66; Jaw p.50"},
+  {"type": "mcq", "q": "How high does a man raise his hands at the opening takbīr?", "choices": ["To the chest", "To the shoulders", "Until the thumbs are level with the earlobes", "Above the head"], "answer": 2, "explanation": "حَتَّى يُحَاذِيَ بِإِبْهَامَيْهِ شَحْمَتَيْ أُذُنَيْهِ.", "ref": "Q p.27"},
+  {"type": "mcq", "q": "Case: a man opens the prayer with \"Allah is most majestic\". For Abū Ḥanīfah and Muḥammad:", "choices": ["It has begun, though this is disliked", "It has begun and this is recommended", "He must prostrate for forgetfulness only", "His prayer has not begun"], "answer": 0, "explanation": "It suffices, with strong dislike.", "ref": "Q p.27; Lub p.67"},
+  {"type": "mcq", "q": "Case: a man with a healthy forehead prostrates on his nose alone. On the view the fatwa follows:", "choices": ["It is valid and preferred", "It is not valid without an excuse", "It is valid only in voluntary prayer", "It is valid"], "answer": 1, "explanation": "The fatwa is on the two companions' view; Abū Ḥanīfah had accepted it.", "ref": "Lub p.70; Jaw p.53"},
+  {"type": "truefalse", "q": "The follower says āmīn quietly.", "answer": true, "explanation": "وَيَقُولُهَا الْمُؤْتَمُّ وَيُخْفُونَهَا.", "ref": "Q p.27"},
+  {"type": "mcq", "q": "Which is left out in the second rakʿah?", "choices": ["The second prostration", "Al-Fātiḥah", "The opening praise and the taʿawwudh", "Bowing"], "answer": 2, "explanation": "إِلَّا أَنَّهُ لَا يَسْتَفْتِحُ وَلَا يَتَعَوَّذُ.", "ref": "Q p.28"},
+  {"type": "mcq", "q": "Case: in the first sitting a man deliberately goes on past the tashahhud with blessings. What is said of this?", "choices": ["It is disliked", "It is obligatory", "It breaks his wudu", "It is recommended"], "answer": 0, "explanation": "Nothing is added in the first sitting; doing so on purpose is disliked, by mistake calls for the prostration.", "ref": "Q p.28; Lub p.73"},
+  {"type": "truefalse", "q": "In the last sitting one may ask in words like everyday speech with people.", "answer": false, "explanation": "وَلَا يَدْعُو بِمَا يُشْبِهُ كَلَامَ النَّاسِ.", "ref": "Q p.28"},
+  {"type": "short", "q": "Name the six obligations of prayer.", "model_answer": "The opening takbīr, standing, recitation, bowing, prostration, and the last sitting as long as the tashahhud.", "explanation": "فَرَائِضُ الصَّلَاةِ سِتَّةٌ.", "ref": "Q p.27"},
+  {"type": "mcq", "q": "Review: what must a man with no garment do?", "choices": ["Pray only while standing", "Skip the prayer", "Delay until he has one", "Pray, preferably sitting and nodding"], "answer": 3, "explanation": "Sitting is better; standing is accepted.", "ref": "Q p.26"}
+ ]
+}

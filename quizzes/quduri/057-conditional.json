@@ -1,0 +1,16 @@
+{
+ "id": "057-conditional",
+ "title": "تَعْلِيقُ الطَّلَاقِ: conditional divorce",
+ "items": [
+  {"type": "mcq", "q": "A man says to a stranger: إن تزوجتك فأنت طالق. When does it take effect?", "choices": ["At once", "After he marries her", "Never", "After consummation"], "answer": 1, "explanation": "وقع عقيب النكاح.", "ref": "Q p.156; Lub 3:46"},
+  {"type": "truefalse", "q": "Case: he says to a woman not his wife, 'If you enter the house, you are divorced', marries her, and she enters. She is divorced.", "answer": false, "explanation": "He did not own the marriage and did not tie it to marriage.", "ref": "Q p.156; Lub 3:46"},
+  {"type": "mcq", "q": "Which word of condition makes the divorce repeat?", "choices": ["إن", "متى", "إذا", "كلما"], "answer": 3, "explanation": "إلا في كلما.", "ref": "Q p.156; Lub 3:47"},
+  {"type": "mcq", "q": "Case: after the pledge he divorces her once, and the condition then happens while she is no longer his. What follows?", "choices": ["A second divorce falls", "Nothing falls and the pledge remains", "Nothing falls and the pledge is used up", "She returns to him"], "answer": 2, "explanation": "انحلت اليمين ولم يقع شيء.", "ref": "Q p.157; Lub 3:47"},
+  {"type": "mcq", "q": "Husband and wife differ whether the condition happened (it could be seen by others). Whose word is taken?", "choices": ["His, unless she brings proof", "Hers without proof", "The neighbour's alone", "Neither"], "answer": 0, "explanation": "فالقول قول الزوج إلا أن تقيم البينة.", "ref": "Q p.157; Lub 3:47"},
+  {"type": "mcq", "q": "Case: 'If you menstruate, you are divorced and so is Zaynab.' She says she has; he does not believe her. Who is divorced?", "choices": ["Both", "Only Zaynab", "Neither", "Only the speaker"], "answer": 3, "explanation": "Her word counts for herself only.", "ref": "Q p.157; Lub 3:48"},
+  {"type": "truefalse", "q": "With 'If you menstruate', the divorce is ruled from the start of the blood once it has lasted three days.", "answer": true, "explanation": "حكمنا بوقوع الطلاق من حين حاضت.", "ref": "Q p.157; Lub 3:48"},
+  {"type": "classify", "q": "When does she become divorced?", "categories": ["After three days of blood", "When she becomes clean"], "items": [{"text": "إذا حضت فأنت طالق", "category": 0}, {"text": "إذا حضت حيضة فأنت طالق", "category": 1}], "explanation": "A 'menstruation' means a complete one.", "ref": "Q p.157; Lub 3:48"},
+  {"type": "short", "q": "Under what two conditions is it valid to tie a divorce to a condition?", "model_answer": "The one pledging holds the marriage, or he ties the divorce to the marriage.", "explanation": "ولا يصح إضافة الطلاق إلا أن يكون الحالف مالكا أو يضيفه إلى ملك.", "ref": "Q p.156"},
+  {"type": "mcq", "q": "Review (056): 'Your foot is divorced' results in:", "choices": ["One divorce", "Nothing", "Three", "A bāʾin divorce"], "answer": 1, "explanation": "The hand and foot do not stand for the whole.", "ref": "Q p.156"}
+ ]
+}

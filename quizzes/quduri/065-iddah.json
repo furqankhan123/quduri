@@ -1,0 +1,15 @@
+{
+ "id": "065-iddah",
+ "title": "العِدَّةُ وَالإِحْدَادُ: iddah and mourning",
+ "items": [
+  {"type": "mcq", "q": "What does the school mean by the aqrāʾ of the waiting period?", "choices": ["Clean intervals", "Menstrual periods", "Lunar months", "Weeks"], "answer": 1, "explanation": "Menses show that the womb is empty.", "ref": "Q p.169; Lub 3:80"},
+  {"type": "classify", "q": "Sort each woman by her waiting period.", "categories": ["Three periods", "Three months", "Four months and ten days", "Until birth"], "items": [{"text": "Free divorced woman who menstruates", "category": 0}, {"text": "Free divorced girl too young to menstruate", "category": 1}, {"text": "Free widow who is not pregnant", "category": 2}, {"text": "Pregnant widow", "category": 3}], "explanation": "Pregnancy ends with birth in all these cases.", "ref": "Q p.169; Lub 3:80"},
+  {"type": "mcq", "q": "Case: a man irrevocably divorces his wife in his final illness, and she inherits from him. Her period is:", "choices": ["Three periods only", "The longer of the two terms", "The shorter of the two terms", "Three months"], "answer": 1, "explanation": "Both are observed by way of caution; Abū Yūsuf held three periods.", "ref": "Q p.169; Lub 3:81"},
+  {"type": "mcq", "q": "Case: a slave wife is freed while waiting after a revocable divorce. What happens?", "choices": ["Her period ends at once", "It stays as a slave's", "It moves to that of a free woman", "She starts a death period"], "answer": 2, "explanation": "The marriage still stands in a revocable divorce.", "ref": "Q p.169; Lub 3:81"},
+  {"type": "truefalse", "q": "If a woman learns of her husband's death after the period has passed, she must start it from the day she learns.", "answer": false, "explanation": "It begins at the death, so it has already ended.", "ref": "Q p.170; Lub 3:84"},
+  {"type": "truefalse", "q": "Proposing openly to a widow in her waiting period is forbidden, though a hint is allowed.", "answer": true, "explanation": "The book's wording is that it should not be done; the commentators say it is forbidden. A divorced woman may not even be hinted to.", "ref": "Q p.170; Lub 3:85; Jaw 2:79"},
+  {"type": "mcq", "q": "Which woman may go out by day during her waiting period?", "choices": ["The revocably divorced", "The irrevocably divorced", "The widow", "None of them"], "answer": 2, "explanation": "She has no maintenance and must see to her livelihood; she still sleeps at home.", "ref": "Q p.170; Lub 3:86"},
+  {"type": "short", "q": "What does a woman in mourning leave?", "model_answer": "Perfume, adornment, oil, kohl (except for a need), henna, and clothes dyed with safflower or saffron.", "explanation": "It is due on the adult Muslim widow and irrevocably divorced woman.", "ref": "Q p.170; Lub 3:85"},
+  {"type": "mcq", "q": "Review (liʿān): what ends the marriage after both have sworn?", "choices": ["The oaths themselves", "The judge's separation", "Her waiting period", "A new expiation"], "answer": 1, "explanation": "Until the judge separates them the marriage stands.", "ref": "Q p.167; Lub 3:77"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "009-adhan-shurut",
+ "title": "الأَذَانُ وَشُرُوطُ الصَّلَاةِ: the call to prayer and the preconditions",
+ "items": [
+  {"type": "mcq", "q": "For which prayers is the adhān sunnah?", "choices": ["The five prayers and the Friday prayer", "Only the Friday prayer", "The five prayers and the funeral prayer", "All prayers, including Eid and witr"], "answer": 0, "explanation": "لِلصَّلَوَاتِ الْخَمْسِ وَالْجُمُعَةِ دُونَ مَا سِوَاهَا.", "ref": "Q p.25; Lub p.59"},
+  {"type": "truefalse", "q": "Giving the iqāmah without wudu is disliked.", "answer": true, "explanation": "وَيُكْرَهُ أَنْ يُقِيمَ عَلَى غَيْرِ وُضُوءٍ.", "ref": "Q p.25"},
+  {"type": "mcq", "q": "Case: a muʾadhdhin gives the adhān in a state of major impurity. What follows?", "choices": ["Nothing; it is fully sound", "It is repeated", "The prayer after it is invalid", "Only the iqāmah is affected"], "answer": 1, "explanation": "It is disliked and the adhān is repeated.", "ref": "Q p.25; Lub p.60; Jaw p.45"},
+  {"type": "mcq", "q": "Case: a man missed four prayers and makes them up at one sitting. What may he do for the last three?", "choices": ["Neither adhān nor iqāmah is allowed", "He must give the adhān for each", "Give both, or only the iqāmah", "Give the adhān only"], "answer": 2, "explanation": "The first has both; for the rest he chooses.", "ref": "Q p.25; Lub p.60"},
+  {"type": "mcq", "q": "A man's ʿawrah is:", "choices": ["Below the navel to the knee, the knee included", "Only the private parts", "Below the navel to just above the knee", "From the navel to below the shins"], "answer": 0, "explanation": "وَالرُّكْبَةُ مِنَ الْعَوْرَةِ.", "ref": "Q p.26; Lub p.61"},
+  {"type": "mcq", "q": "Case: a man has no garment at all. Which is better?", "choices": ["Delaying until he finds one, even past the time", "Lying down", "Standing with full bowing and prostration", "Sitting, nodding for bowing and prostration"], "answer": 3, "explanation": "Both are accepted; sitting is better because it covers more.", "ref": "Q p.26; Jaw p.47"},
+  {"type": "mcq", "q": "Case: less than a quarter of a man's only garment is pure and he has nothing to wash it with. Which is better?", "choices": ["Praying uncovered", "Praying in the garment, though he may choose", "Leaving the prayer", "Praying and repeating it later"], "answer": 1, "explanation": "He chooses, and praying in it is better; he does not repeat.", "ref": "Lub p.62; Jaw p.47"},
+  {"type": "truefalse", "q": "A man who judges the qiblah, prays, and only afterwards learns he was wrong must repeat the prayer.", "answer": false, "explanation": "No repetition after finishing; if he learns during it, he turns.", "ref": "Q p.26"},
+  {"type": "short", "q": "What must hold between the intention and the opening takbīr, and what must the intention state in an obligatory prayer?", "model_answer": "No unrelated act may separate them; for an obligatory prayer the particular prayer must be specified in the heart.", "explanation": "Saying it with the tongue is only a help.", "ref": "Q p.26; Lub p.63"},
+  {"type": "mcq", "q": "Review: when does the time of ʿaṣr end?", "choices": ["When the twilight goes", "At one shadow-length", "When the sun yellows", "At sunset"], "answer": 3, "explanation": "وَآخِرُ وَقْتِهَا مَا لَمْ تَغْرُبِ الشَّمْسُ.", "ref": "Q p.23"}
+ ]
+}

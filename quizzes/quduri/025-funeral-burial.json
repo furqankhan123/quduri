@@ -1,0 +1,16 @@
+{
+ "id": "025-funeral-burial",
+ "title": "صَلَاةُ الجِنَازَة وَالدَّفْن: the funeral prayer and burial",
+ "items": [
+  {"type": "mcq", "q": "How many takbirs does the funeral prayer have?", "choices": ["Three", "Five", "Four", "Seven"], "answer": 2, "explanation": "Praise follows the first, blessing the second, supplication the third, salam the fourth.", "ref": "Q p.48; Lub p.130"},
+  {"type": "mcq", "q": "After the third takbir one:", "choices": ["Recites a surah", "Sends blessing on the Prophet", "Gives salam", "Supplicates for oneself, the dead and the Muslims"], "answer": 3, "explanation": "يَدْعُو فِيهَا لِنَفْسِهِ وَلِلْمَيِّتِ وَلِلْمُسْلِمِينَ.", "ref": "Q p.48"},
+  {"type": "truefalse", "q": "After the walī has prayed over the dead, others may pray over him again (apart from the ruler's right).", "answer": false, "explanation": "لَمْ يَجُزْ لِأَحَدٍ أَنْ يُصَلِّيَ بَعْدَهُ.", "ref": "Q p.48; Jaw p.107"},
+  {"type": "mcq", "q": "Case: the ruler is absent, and both the neighbourhood imam and the son are present. Who is it recommended to put forward?", "choices": ["The neighbourhood imam", "The son", "The eldest present", "Whoever washed the body"], "answer": 0, "explanation": "The order is ruler, neighbourhood imam, then walī.", "ref": "Q p.48; Lub p.129"},
+  {"type": "mcq", "q": "Case: a man was buried without prayer a few days ago and the body is thought still whole. What is done?", "choices": ["Nothing", "He is dug up", "They pray at his grave", "Each gives charity instead"], "answer": 2, "explanation": "The limit is the likely breaking up of the body, not a number of days, on the sound view.", "ref": "Q p.48; Lub p.129"},
+  {"type": "classify", "q": "Sort what is used or done at the grave.", "categories": ["Done or allowed", "Disliked"], "items": [{"text": "Reeds with the unbaked bricks", "category": 0}, {"text": "Baked brick", "category": 1}, {"text": "Wood", "category": 1}, {"text": "Humping the grave", "category": 0}, {"text": "Sitting before the bier is set down", "category": 1}], "explanation": "Baked brick and wood are meant for strong building.", "ref": "Q p.48"},
+  {"type": "mcq", "q": "A child is born showing no sign of life. It is:", "choices": ["Prayed over in the usual way", "Wrapped in a cloth and not prayed over", "Left unwrapped", "Named and prayed over at the grave"], "answer": 1, "explanation": "أُدْرِجَ فِي خِرْقَةٍ وَلَمْ يُصَلَّ عَلَيْهِ.", "ref": "Q p.48"},
+  {"type": "short", "q": "Case: a learner asks what he says when laying the body in the niche and which way he turns it.", "model_answer": "In the name of Allah and on the way of the Messenger of Allah. He turns the body to the qiblah, on its right side, and unties the knot.", "explanation": "بِاسْمِ اللَّهِ وَعَلَى مِلَّةِ رَسُولِ اللَّهِ.", "ref": "Q p.48; Lub p.132"},
+  {"type": "truefalse", "q": "Recitation and tashahhud are parts of the funeral prayer.", "answer": false, "explanation": "There is neither.", "ref": "Lub p.130"},
+  {"type": "mcq", "q": "Review (washing): the sunnah shroud of a man is:", "choices": ["Five pieces", "Two pieces", "One piece", "Three pieces"], "answer": 3, "explanation": "Izar, qamis and lifafah.", "ref": "Q p.47"}
+ ]
+}

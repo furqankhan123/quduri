@@ -1,0 +1,15 @@
+{
+ "id": "068-absent-children",
+ "title": "نَفَقَةُ الْغَائِبِ وَالصِّغَارِ: the absent husband and small children",
+ "items": [
+  {"type": "mcq", "q": "For whom does the judge fix maintenance from an absent man's property?", "choices": ["All his relatives", "His wife only", "His wife, small children and parents", "His creditors and wife"], "answer": 2, "explanation": "Their maintenance is due even before any ruling.", "ref": "Q p.173; Lub 3:96"},
+  {"type": "mcq", "q": "Case: a husband paid nothing for six months; no amount had been fixed or agreed. Her claim for those months:", "choices": ["Is lost", "Is paid in full", "Is halved", "Passes to his heirs"], "answer": 0, "explanation": "It becomes a debt only by a ruling or agreement.", "ref": "Q p.173; Lub 3:97"},
+  {"type": "truefalse", "q": "If the husband pays a year in advance and dies after a month, the fatwa view is that the rest is taken back.", "answer": false, "explanation": "Nothing is taken back; Muḥammad differed.", "ref": "Q p.173; Lub 3:98"},
+  {"type": "mcq", "q": "Case: a judge set a poor man's rate, and the husband then becomes well off and she claims. What happens?", "choices": ["The rate stays", "She is given the well-off rate", "They are separated", "The past months are doubled"], "answer": 1, "explanation": "Maintenance changes with means.", "ref": "Q p.173; Lub 3:97"},
+  {"type": "truefalse", "q": "A judge forces every mother to suckle her child.", "answer": false, "explanation": "It is a religious duty; a judge forces her only if the child takes no other.", "ref": "Q p.173; Lub 3:99"},
+  {"type": "classify", "q": "May the father hire the mother to suckle their child?", "categories": ["Not allowed", "Allowed"], "items": [{"text": "While she is his wife", "category": 0}, {"text": "In the waiting period of a revocable divorce", "category": 0}, {"text": "After her waiting period has ended", "category": 1}], "explanation": "While the marriage holds it is already due from her religiously.", "ref": "Q p.173; Lub 3:100"},
+  {"type": "mcq", "q": "Case: a divorced mother, her period over, asks more than a strange nurse. The father:", "choices": ["Must pay what she asks", "Is not compelled to", "Loses the child's custody", "Pays half the difference"], "answer": 1, "explanation": "He is not to be harmed by paying more than a stranger's fee.", "ref": "Q p.173; Lub 3:100"},
+  {"type": "short", "q": "When is past maintenance claimable?", "model_answer": "When the judge had fixed an amount, or the couple had agreed on one.", "explanation": "Otherwise it lapses with time.", "ref": "Q p.173; Lub 3:97"},
+  {"type": "mcq", "q": "Review (wife): what follows if the husband cannot pay?", "choices": ["They are separated", "She borrows on his account", "His father divorces her", "Nothing is owed"], "answer": 1, "explanation": "يُقَالُ لَهَا: اسْتَدِينِي عَلَيْهِ.", "ref": "Q p.173; Lub 3:96"}
+ ]
+}

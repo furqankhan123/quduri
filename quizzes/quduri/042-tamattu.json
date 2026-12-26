@@ -1,0 +1,15 @@
+{
+ "id": "042-tamattu",
+ "title": "التَّمَتُّع: Umrah then Hajj",
+ "items": [
+  {"type": "mcq", "q": "When does a mutamattiʿ stop the talbiyah in his Umrah?", "choices": ["At the miqat", "When he begins the tawaf", "After the say", "After shaving"], "answer": 1, "explanation": "ويقطع التلبية إذا ابتدأ بالطواف.", "ref": "Q p.71; Lub p.199"},
+  {"type": "mcq", "q": "Case: a mutamattiʿ without an animal has finished tawaf and say and shortened his hair. His state is:", "choices": ["Still in ihram until the 10th", "Released from the Umrah", "In qiran", "Obliged to leave Makkah"], "answer": 1, "explanation": "وقد حل من عمرته.", "ref": "Q p.71; Lub p.199"},
+  {"type": "truefalse", "q": "A mutamattiʿ who drove an animal stays in ihram after his Umrah until he takes ihram for Hajj.", "answer": true, "explanation": "ولم يتحلل حتى يحرم بالحج يوم التروية.", "ref": "Q p.71; Lub p.200"},
+  {"type": "mcq", "q": "Who does not approve of ishʿār?", "choices": ["Abū Yūsuf", "Muḥammad", "Abū Ḥanīfah", "Both companions"], "answer": 2, "explanation": "ولا يشعرها عند أبي حنيفة.", "ref": "Q p.71; Lub p.200"},
+  {"type": "truefalse", "q": "The people of Makkah may perform tamattu.", "answer": false, "explanation": "They have ifrad only.", "ref": "Q p.71; Lub p.200"},
+  {"type": "mcq", "q": "Case: a man made five circuits of his Umrah in Ramaḍān, the rest in Shawwāl, then did Hajj that year. He is:", "choices": ["A mutamattiʿ", "Not a mutamattiʿ", "A qarin", "Obliged to repeat the Umrah"], "answer": 1, "explanation": "Four or more circuits before the months count as the whole Umrah.", "ref": "Q p.71; Lub p.202"},
+  {"type": "classify", "q": "Sort the months.", "categories": ["In the months of Hajj", "Outside them"], "items": [{"text": "Shawwāl", "category": 0}, {"text": "Ramaḍān", "category": 1}, {"text": "Dhū al-Qaʿdah", "category": 0}, {"text": "The 5th of Dhū al-Ḥijjah", "category": 0}, {"text": "The 20th of Dhū al-Ḥijjah", "category": 1}], "explanation": "Shawwāl, Dhū al-Qaʿdah and ten days of Dhū al-Ḥijjah.", "ref": "Q p.71; Lub p.202"},
+  {"type": "short", "q": "Case: a woman's menses start as she is about to take ihram. What does she do?", "model_answer": "She bathes, takes ihram and performs what the pilgrim performs, but no tawaf until she is pure.", "explanation": "The bath is for being clean.", "ref": "Q p.71; Lub p.202"},
+  {"type": "mcq", "q": "Review: a qarin without an animal fasts how many days during Hajj?", "choices": ["Three", "Seven", "Ten", "One"], "answer": 0, "explanation": "Three in Hajj, ending on ʿArafah, and seven afterwards.", "ref": "Q p.70"}
+ ]
+}

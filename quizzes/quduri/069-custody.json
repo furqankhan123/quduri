@@ -1,0 +1,15 @@
+{
+ "id": "069-custody",
+ "title": "الحَضَانَةُ: custody",
+ "items": [
+  {"type": "mcq", "q": "After the mother, who has the better right to custody?", "choices": ["The father's mother", "The full sister", "The mother's mother", "The paternal aunt"], "answer": 2, "explanation": "This authority comes from the mothers' side.", "ref": "Q p.173; Lub 3:101"},
+  {"type": "mcq", "q": "Which sister comes first?", "choices": ["The sister by the father", "The full sister", "The sister by the mother", "The eldest"], "answer": 1, "explanation": "She is related in two ways.", "ref": "Q p.173; Lub 3:102"},
+  {"type": "truefalse", "q": "A grandmother who marries the child's grandfather loses custody.", "answer": false, "explanation": "He stands in the father's place and will care for the child.", "ref": "Q p.174; Lub 3:102"},
+  {"type": "mcq", "q": "Case: a divorced mother marries a man unrelated to her small son. Custody:", "choices": ["Passes to the next entitled woman", "Stays with her", "Goes straight to the father", "Is shared"], "answer": 0, "explanation": "Her right falls; it returns if that marriage ends.", "ref": "Q p.174; Lub 3:102"},
+  {"type": "mcq", "q": "Until when does the boy stay with his mother?", "choices": ["Until puberty", "Until two years", "Until he eats, dresses and cleans himself alone", "Until she remarries only"], "answer": 2, "explanation": "Al-Khaṣṣāf put it at seven years.", "ref": "Q p.174; Lub 3:103"},
+  {"type": "mcq", "q": "On the fatwa view, a girl stays with her mother until:", "choices": ["Menstruation", "The age at which she is desired", "Seven years", "Marriage"], "answer": 1, "explanation": "The wording of the matn is until menstruation; the fatwa follows Muḥammad's view.", "ref": "Q p.174; Lub 3:103"},
+  {"type": "truefalse", "q": "A non-Muslim mother keeps her Muslim child until it understands religions and unbelief is feared for it.", "answer": true, "explanation": "وَالذِّمِّيَّةُ أَحَقُّ بِوَلَدِهَا الْمُسْلِمِ.", "ref": "Q p.174; Lub 3:103"},
+  {"type": "short", "q": "When may a divorced mother move with the child to a distant town?", "model_answer": "When it is her home town and the husband married her there.", "explanation": "Both conditions are needed.", "ref": "Q p.174; Lub 3:104"},
+  {"type": "mcq", "q": "Review (absent husband): for whom is maintenance fixed from his property?", "choices": ["Wife, small children and parents", "Brothers and sisters", "All relatives", "Wife only"], "answer": 0, "explanation": "Theirs is due before any ruling.", "ref": "Q p.173; Lub 3:96"}
+ ]
+}

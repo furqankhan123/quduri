@@ -1,0 +1,16 @@
+{
+ "id": "005-khuffayn",
+ "title": "المَسْحُ عَلَى الخُفَّيْن: wiping over leather socks",
+ "items": [
+  {"type": "mcq", "q": "How long may a resident wipe?", "choices": ["Five prayers only", "One day and night", "Two days", "Three days and nights"], "answer": 1, "explanation": "فَإِنْ كَانَ مُقِيمًا مَسَحَ يَوْمًا وَلَيْلَةً.", "ref": "Q p.17"},
+  {"type": "mcq", "q": "When does the period begin?", "choices": ["When the socks are put on", "At the first wiping", "From the breaking of wudu after wearing them", "At the next prayer time"], "answer": 2, "explanation": "وَابْتِدَاؤُهَا عَقِيبَ الْحَدَثِ.", "ref": "Q p.17; Lub p.37"},
+  {"type": "truefalse", "q": "A person who needs ghusl may wipe over his leather socks instead of washing his feet.", "answer": false, "explanation": "Wiping is not for one who owes ghusl.", "ref": "Q p.17"},
+  {"type": "mcq", "q": "Case: a man washes his feet, puts on the socks, then completes the rest of wudu before anything breaks it. May he wipe later?", "choices": ["Yes", "No, wudu had to be complete first", "Only if travelling", "Only once"], "answer": 0, "explanation": "The purification need only be complete when the impurity occurs.", "ref": "Lub p.37; Jaw p.26"},
+  {"type": "mcq", "q": "Case: a resident began wiping, then set out on a journey after ten hours. He may wipe:", "choices": ["Only the rest of one day and night", "Three days and nights in total", "Three further days after the first", "Not at all"], "answer": 1, "explanation": "A resident who travels before a day and night completes three.", "ref": "Q p.18"},
+  {"type": "mcq", "q": "Case: a woman's period of wiping ends while she still has wudu. What must she do before praying?", "choices": ["Repeat the whole wudu", "Take off the socks and wash her feet", "Wipe again", "Nothing"], "answer": 1, "explanation": "Only the feet are washed.", "ref": "Q p.18; Jaw p.28"},
+  {"type": "classify", "q": "May one wipe over these instead of washing, on the relied-on view?", "categories": ["Yes", "No"], "items": [{"text": "A jurmūq meeting its conditions", "category": 0}, {"text": "Thick stockings that keep water out", "category": 0}, {"text": "A turban", "category": 1}, {"text": "Gloves", "category": 1}, {"text": "A splint over a wound that wiping would harm", "category": 0}], "explanation": "The fatwa allows thick stockings; head coverings and gloves are excluded.", "ref": "Q p.18; Jaw p.28; Jaw p.29"},
+  {"type": "truefalse", "q": "A splint may be wiped only if it was tied while in wudu.", "answer": false, "explanation": "وَيَجُوزُ الْمَسْحُ عَلَى الْجَبَائِرِ وَإِنْ شَدَّهَا عَلَى غَيْرِ وُضُوءٍ.", "ref": "Q p.18"},
+  {"type": "mcq", "q": "Review: which of these ends tayammum but is not on the list of things that break wudu?", "choices": ["Vomit filling the mouth", "Seeing water one is able to use", "Sleeping lying down", "Flowing blood"], "answer": 1, "explanation": "From unit 004.", "ref": "Q p.15"},
+  {"type": "short", "q": "What is the obligatory amount of wiping, and what tear prevents it?", "model_answer": "Three of the smallest fingers of the hand; a tear showing the amount of three of the smallest toes.", "explanation": "Both amounts are three, measured differently.", "ref": "Q p.17; Lub p.38"}
+ ]
+}

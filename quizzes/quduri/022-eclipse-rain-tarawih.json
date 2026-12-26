@@ -1,0 +1,16 @@
+{
+ "id": "022-eclipse-rain-tarawih",
+ "title": "الكُسُوف وَالِاسْتِسْقَاء وَالتَّرَاوِيح: eclipse, rain and Ramadan night prayer",
+ "items": [
+  {"type": "mcq", "q": "How many bowings are in each rak'ah of the solar eclipse prayer?", "choices": ["Two", "Three", "One", "None"], "answer": 2, "explanation": "فِي كُلِّ رَكْعَةٍ رُكُوعٌ وَاحِدٌ. Al-Shafi'i says two.", "ref": "Q p.43; Jaw p.96"},
+  {"type": "truefalse", "q": "A khutbah is part of the eclipse prayer.", "answer": false, "explanation": "وَلَيْسَ فِي الْكُسُوفِ خُطْبَةٌ.", "ref": "Q p.43"},
+  {"type": "mcq", "q": "Case: the moon is eclipsed at night. What do people do?", "choices": ["Each prays by himself", "The imam leads them", "Wait until Fajr", "Give a khutbah"], "answer": 0, "explanation": "There is no congregation for it.", "ref": "Q p.43; Lub p.120"},
+  {"type": "mcq", "q": "Case: the imam who leads the Friday prayer is absent during a solar eclipse. What follows?", "choices": ["The prayer is dropped", "People pray it singly", "They pray it as Zuhr", "They must appoint the eldest"], "answer": 1, "explanation": "فَإِنْ لَمْ يَجْمَعْ صَلَّاهَا النَّاسُ فُرَادَى.", "ref": "Q p.43"},
+  {"type": "mcq", "q": "What does Abu Hanifah hold about asking for rain?", "choices": ["Two rak'ahs with khutbah are sunnah", "It is obligatory in congregation", "It is disliked altogether", "No sunnah prayer in congregation; it is supplication and seeking forgiveness"], "answer": 3, "explanation": "If people pray singly it is allowed.", "ref": "Q p.44; Lub p.120"},
+  {"type": "classify", "q": "In the rain prayer of Abu Yusuf and Muhammad, sort what is done and not done.", "categories": ["Done", "Not done"], "items": [{"text": "The imam turns his cloak", "category": 0}, {"text": "The people turn their cloaks", "category": 1}, {"text": "Loud recitation", "category": 0}, {"text": "Non-Muslim subjects attend", "category": 1}], "explanation": "Only the imam turns the cloak.", "ref": "Q p.44; Lub p.121"},
+  {"type": "mcq", "q": "According to the commentators, the tarawih prayer is:", "choices": ["An emphasised sunnah", "Merely recommended", "Obligatory", "Permitted only"], "answer": 0, "explanation": "The wording recommended (يُسْتَحَبُّ) refers to gathering for it.", "ref": "Jaw p.97"},
+  {"type": "truefalse", "q": "Witr is prayed in congregation throughout the year.", "answer": false, "explanation": "Only in Ramadan; outside it, this is disliked.", "ref": "Q p.45; Lub p.122"},
+  {"type": "short", "q": "Case: a new attendee asks how the tarawih is arranged behind the imam. Describe it.", "model_answer": "After Isha, five tarwihahs, each with two salams, a sitting the length of a tarwihah between each two, then witr in congregation.", "explanation": "خَمْسُ تَرْوِيحَاتٍ.", "ref": "Q p.45"},
+  {"type": "mcq", "q": "Review (Eid): a man misses the Eid prayer with the imam. He:", "choices": ["Makes it up alone", "Does not make it up", "Prays it after Asr", "Adds it to Zuhr"], "answer": 1, "explanation": "وَمَنْ فَاتَتْهُ صَلَاةُ الْعِيدِ مَعَ الْإِمَامِ لَمْ يَقْضِهَا.", "ref": "Q p.41"}
+ ]
+}

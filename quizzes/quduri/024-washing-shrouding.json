@@ -1,0 +1,16 @@
+{
+ "id": "024-washing-shrouding",
+ "title": "الجَنَائِز: washing and shrouding the dead",
+ "items": [
+  {"type": "mcq", "q": "What do the commentators give as the chosen way to place a dying person?", "choices": ["On his left side", "On his back toward the qiblah", "Sitting up", "Face down"], "answer": 1, "explanation": "The wording is on the right side (عَلَى شِقِّهِ الْأَيْمَنِ), which they call the sunnah; lying on the back is chosen as easier.", "ref": "Q p.47; Lub p.125; Jaw p.101"},
+  {"type": "truefalse", "q": "The dying person should be told to say the testimony and urged until he does.", "answer": false, "explanation": "It is said in his hearing; he is not ordered, lest he be distressed.", "ref": "Lub p.125; Jaw p.101"},
+  {"type": "mcq", "q": "Which part of wudu is left out when washing the dead?", "choices": ["Washing the face", "Washing the arms", "Rinsing the mouth and nose", "Washing the feet"], "answer": 2, "explanation": "وَلَا يُمَضْمَضُ وَلَا يُسْتَنْشَقُ.", "ref": "Q p.47"},
+  {"type": "mcq", "q": "Case: something leaves the body when the belly is stroked. What is done?", "choices": ["The whole washing is repeated", "Wudu is repeated", "Nothing at all", "It is washed off and the washing is not repeated"], "answer": 3, "explanation": "فَإِنْ خَرَجَ مِنْهُ شَيْءٌ غَسَلَهُ وَلَا يُعِيدُ غُسْلَهُ.", "ref": "Q p.47"},
+  {"type": "classify", "q": "Sort the shroud pieces.", "categories": ["Both man and woman", "Woman only"], "items": [{"text": "Izar", "category": 0}, {"text": "Qamis", "category": 0}, {"text": "Khimar", "category": 1}, {"text": "Breast cloth", "category": 1}, {"text": "Lifafah", "category": 0}], "explanation": "A man has three pieces and a woman five.", "ref": "Q p.47; Q p.48"},
+  {"type": "mcq", "q": "Case: the family wraps a man in a single sheet though more is easily available. This is:", "choices": ["Disliked", "The sunnah", "Recommended", "The same as three"], "answer": 0, "explanation": "One piece is for necessity only.", "ref": "Lub p.128; Jaw p.105"},
+  {"type": "mcq", "q": "Which side of the lifafah is folded over first?", "choices": ["The right", "The left", "Either", "The top"], "answer": 1, "explanation": "The left first, then the right, so the right lies on top.", "ref": "Q p.48"},
+  {"type": "truefalse", "q": "The nails of the dead are trimmed before shrouding.", "answer": false, "explanation": "وَلَا يُقَصُّ ظُفْرُهُ.", "ref": "Q p.48"},
+  {"type": "short", "q": "Case: you must wash a man with water and sidr. Describe the order after wudu as the commentators complete it.", "model_answer": "Wash head and beard; lay him on the left side and wash until water reaches what is underneath; then on the right side likewise; sit him up and stroke the belly, washing off what comes; then a third washing on the left side. Then dry him.", "explanation": "The third washing completes the sunnah of three.", "ref": "Q p.47; Lub p.127"},
+  {"type": "mcq", "q": "Review (danger): in the prayer in danger, fighting at length during prayer:", "choices": ["Is allowed", "Voids the prayer", "Requires a prostration of forgetfulness", "Is recommended"], "answer": 1, "explanation": "فَإِنْ فَعَلُوا ذَلِكَ بَطَلَتْ صَلَاتُهُمْ.", "ref": "Q p.46"}
+ ]
+}

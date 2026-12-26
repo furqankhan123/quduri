@@ -1,0 +1,16 @@
+{
+ "id": "004-tayammum",
+ "title": "التَّيَمُّم: tayammum",
+ "items": [
+  {"type": "mcq", "q": "How many strikes is tayammum, and for what?", "choices": ["One, for face and hands", "Two: face, then arms to the elbows", "Three: face, right arm, left arm", "Two: face, then feet"], "answer": 1, "explanation": "وَالتَّيَمُّمُ ضَرْبَتَانِ.", "ref": "Q p.15"},
+  {"type": "truefalse", "q": "Intention is obligatory in tayammum.", "answer": true, "explanation": "وَالنِّيَّةُ فَرْضٌ فِي التَّيَمُّمِ.", "ref": "Q p.15"},
+  {"type": "classify", "q": "May tayammum be done with these, according to Abū Ḥanīfah and Muḥammad?", "categories": ["Yes", "No"], "items": [{"text": "Sand", "category": 0}, {"text": "Stone", "category": 0}, {"text": "Ash", "category": 1}, {"text": "Gypsum", "category": 0}, {"text": "Iron", "category": 1}], "explanation": "What is of the kind of earth neither melts like metal nor becomes ash by burning.", "ref": "Q p.15; Lub p.31"},
+  {"type": "mcq", "q": "Case: a man with an illness that water would worsen has water beside him. What may he do?", "choices": ["He must use the water", "Make tayammum", "Delay the prayer until he is well", "Pray without purification"], "answer": 1, "explanation": "Fear that the illness will worsen permits tayammum.", "ref": "Q p.15"},
+  {"type": "mcq", "q": "Case: the time of a daily prayer is nearly over and wudu would take it past. He should:", "choices": ["Make tayammum and pray", "Make wudu and pray it as a make-up", "Pray without purification", "Leave it"], "answer": 1, "explanation": "No tayammum for shortness of time, since the prayer can be made up.", "ref": "Q p.16"},
+  {"type": "mcq", "q": "Case: a man, not the guardian, fears missing a funeral prayer in town while making wudu. He:", "choices": ["May make tayammum", "Must make wudu and miss it", "Must pray ẓuhr instead", "May pray without either"], "answer": 0, "explanation": "A missed funeral prayer has no substitute for him.", "ref": "Q p.16; Jaw p.24"},
+  {"type": "mcq", "q": "Case: a traveller prayed with tayammum, then remembered water in his baggage after the time. According to Abū Ḥanīfah and Muḥammad he:", "choices": ["Repeats it", "Does not repeat it", "Repeats it only if the water is plentiful", "Repeats all that day's prayers"], "answer": 1, "explanation": "The wording speaks of remembering within the time; the ruling is the same after it.", "ref": "Q p.16; Jaw p.25"},
+  {"type": "truefalse", "q": "Abū Yūsuf allows tayammum only with earth and sand.", "answer": true, "explanation": "وَقَالَ أَبُو يُوسُفَ: لَا يَجُوزُ إِلَّا بِالتُّرَابِ وَالرَّمْلِ خَاصَّةً.", "ref": "Q p.15"},
+  {"type": "mcq", "q": "Review: a cat has drunk from a vessel. Its leftover is:", "choices": ["Impure", "Doubtful", "Disliked", "As good as any water, with no dislike for anyone"], "answer": 2, "explanation": "From unit 003.", "ref": "Q p.14"},
+  {"type": "short", "q": "What ends tayammum?", "model_answer": "Everything that breaks wudu, and seeing enough water when one is able to use it.", "explanation": "وَيَنْقُضُ التَّيَمُّمَ كُلُّ شَيْءٍ يَنْقُضُ الْوُضُوءَ.", "ref": "Q p.15; Lub p.32"}
+ ]
+}

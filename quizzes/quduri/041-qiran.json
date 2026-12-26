@@ -1,0 +1,15 @@
+{
+ "id": "041-qiran",
+ "title": "القِرَان: joining Hajj and Umrah",
+ "items": [
+  {"type": "mcq", "q": "Which form is best according to our school?", "choices": ["Ifrad", "Tamattuʿ", "Qiran", "All are equal"], "answer": 2, "explanation": "القران أفضل عندنا من التمتع والإفراد.", "ref": "Q p.70; Lub p.196"},
+  {"type": "truefalse", "q": "A qarin shaves his head after the say of the Umrah, then begins the Hajj acts.", "answer": false, "explanation": "He does not shave, since the acts of Hajj remain; doing so brings two sacrifices.", "ref": "Lub p.197; Jaw p.163"},
+  {"type": "mcq", "q": "What may he slaughter for qiran?", "choices": ["Only a camel", "A sheep, a cow, a camel or a seventh of a camel", "Only a sheep", "A bird or a sheep"], "answer": 1, "explanation": "These are listed in the matn.", "ref": "Q p.70"},
+  {"type": "mcq", "q": "Case: a qarin without an animal reaches the day of sacrifice without having fasted the three days. He now:", "choices": ["Fasts them in the days of tashriq", "Fasts ten days at home", "Must offer the sacrifice", "Owes nothing"], "answer": 2, "explanation": "لم يجزه إلا الدم.", "ref": "Q p.70; Lub p.197"},
+  {"type": "truefalse", "q": "The seven days may be fasted in Makkah after finishing the Hajj.", "answer": true, "explanation": "وإن صامها بمكة بعد فراغه من الحج جاز.", "ref": "Q p.70; Lub p.197"},
+  {"type": "classify", "q": "A qarin stood at ʿArafah before entering Makkah. Sort each.", "categories": ["Now due", "Fallen away"], "items": [{"text": "The sacrifice of qiran", "category": 1}, {"text": "A sacrifice for abandoning the Umrah", "category": 0}, {"text": "Making up the Umrah", "category": 0}], "explanation": "His qiran is broken: the thanks sacrifice falls, the other two are due.", "ref": "Q p.70; Lub p.198"},
+  {"type": "mcq", "q": "Case: a qarin sets out towards ʿArafah, then turns back and performs his Umrah before the standing. Was the Umrah abandoned by setting out?", "choices": ["Yes", "No", "Yes, but no sacrifice", "Only if he set out after midday"], "answer": 1, "explanation": "Setting out alone does not abandon it, on the sound view.", "ref": "Lub p.198; Jaw p.164"},
+  {"type": "short", "q": "Set out the order of the acts of qiran after ihram, up to the sacrifice.", "model_answer": "Umrah tawaf (ramal in the first three) and its say; without shaving, the arrival tawaf and say for Hajj; the standing and following rites; stoning on the day of sacrifice; then slaughter.", "explanation": "The Umrah's acts are done first.", "ref": "Q p.70; Lub p.197"},
+  {"type": "mcq", "q": "Review: which tawaf is wājib on leaving Makkah for outsiders?", "choices": ["Qudūm", "Ziyarah", "Ṣadar", "None"], "answer": 2, "explanation": "هذا طواف الصدر هو واجب إلا على أهل مكة.", "ref": "Q p.68"}
+ ]
+}

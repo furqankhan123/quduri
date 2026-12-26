@@ -1,0 +1,15 @@
+{
+ "id": "061-khul",
+ "title": "الخُلْعُ: khul",
+ "items": [
+  {"type": "mcq", "q": "What falls when a husband accepts khul?", "choices": ["One revocable divorce", "Three divorces", "One irrevocable divorce", "An oath of ila"], "answer": 2, "explanation": "وَقَعَ بِالْخُلْعِ تَطْلِيقَةٌ بَائِنَةٌ.", "ref": "Q p.163; Lub 3:64"},
+  {"type": "mcq", "q": "Case: the aversion is from the husband, and the wife offers him money. For him to take it is:", "choices": ["Disliked", "Obligatory", "Recommended", "Without any objection"], "answer": 0, "explanation": "He has already distressed her and should not add to it by taking property.", "ref": "Q p.163; Lub 3:64"},
+  {"type": "truefalse", "q": "If the aversion is hers and he takes more than the dower he gave, it does not stand in law.", "answer": false, "explanation": "It is disliked, but it stands in law.", "ref": "Q p.163; Lub 3:64"},
+  {"type": "mcq", "q": "Case: a husband divorces his wife in return for a pig. She is a Muslim and accepts. What results?", "choices": ["Irrevocable divorce and she owes its value", "Revocable divorce and he gets nothing", "No divorce at all", "Irrevocable divorce and she returns the dower"], "answer": 1, "explanation": "A void return in divorce leaves the plain word of divorce, which is revocable.", "ref": "Q p.163; Lub 3:65"},
+  {"type": "mcq", "q": "Case: she says \"Release me for the dirhams in my hand\" and her hand is empty. She owes:", "choices": ["Nothing", "Her whole dower", "One dirham", "Three dirhams"], "answer": 3, "explanation": "She named a plural, and the least plural is three.", "ref": "Q p.163; Lub 3:66"},
+  {"type": "classify", "q": "In each case she asked for three divorces and he gave one. Sort by the result according to Abū Ḥanīfah.", "categories": ["She owes a third", "She owes nothing"], "items": [{"text": "\"Three for a thousand\" (بِأَلْف)", "category": 0}, {"text": "\"Three on condition of a thousand\" (عَلَى أَلْف)", "category": 1}], "explanation": "The first divides the price over the divorces; a condition is not divided.", "ref": "Q p.163; Lub 3:66"},
+  {"type": "truefalse", "q": "According to Abū Ḥanīfah, khul cancels a loan that one spouse gave the other.", "answer": false, "explanation": "Only rights belonging to the marriage are cancelled.", "ref": "Lub 3:67"},
+  {"type": "short", "q": "State the three views on what khul cancels.", "model_answer": "Abū Ḥanīfah: khul and mubāraʾah cancel all marital rights (waiting-period maintenance only if named). Abū Yūsuf: mubāraʾah does so, khul only what is named. Muḥammad: neither cancels more than what is named.", "explanation": "Abū Ḥanīfah's view is judged correct.", "ref": "Q p.164; Lub 3:67"},
+  {"type": "mcq", "q": "Review (ila): four months pass after an ila with no return. What falls?", "choices": ["One irrevocable divorce", "One revocable divorce", "Khul", "Nothing"], "answer": 0, "explanation": "بَانَتْ مِنْهُ بِتَطْلِيقَةٍ.", "ref": "Q p.161; Lub 3:60"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "045-game",
+ "title": "الصَّيْد: hunting in ihram and the Haram",
+ "items": [
+  {"type": "mcq", "q": "According to Abū Ḥanīfah and Abū Yūsuf, how is the penalty for game fixed?", "choices": ["Always a sheep", "By a like animal", "By its value, set by upright men", "By fasting only"], "answer": 2, "explanation": "The value is set where it was killed or nearest to it, then the muhrim chooses.", "ref": "Q p.73; Lub p.211"},
+  {"type": "truefalse", "q": "A muhrim who kills game forgetfully owes nothing.", "answer": false, "explanation": "The deliberate and forgetful are alike.", "ref": "Q p.73"},
+  {"type": "mcq", "q": "Case: a muhrim pulls out a bird's feathers so that it can no longer escape. He owes:", "choices": ["The loss in value only", "The full value", "A sheep always", "Nothing, as it lives"], "answer": 1, "explanation": "Removing its means of escape is like destroying it.", "ref": "Q p.73; Lub p.214"},
+  {"type": "classify", "q": "Sort by whether a penalty is due from a muhrim who kills it.", "categories": ["No penalty", "Penalty or charity"], "items": [{"text": "A scorpion", "category": 0}, {"text": "A locust", "category": 1}, {"text": "A flea", "category": 0}, {"text": "A tamed gazelle", "category": 1}, {"text": "A snake", "category": 0}], "explanation": "Harmful creatures and vermin carry nothing; a locust brings a small charity; a tame gazelle is still game.", "ref": "Q p.73; Q p.74"},
+  {"type": "mcq", "q": "Case: a lion attacks a muhrim and he kills it.", "choices": ["A penalty up to a sheep", "A badanah", "Nothing", "Fasting three days"], "answer": 2, "explanation": "وإن صال السبع على محرم فقتله فلا شيء عليه.", "ref": "Q p.74; Lub p.215"},
+  {"type": "mcq", "q": "Case: a man not in ihram hunts a deer for himself outside the Sanctuary, and a muhrim neither helped nor asked him. May the muhrim eat it?", "choices": ["Yes", "No, it is carrion", "Only if he pays its value", "Only after Hajj"], "answer": 0, "explanation": "He neither guided to it nor ordered it.", "ref": "Q p.74; Lub p.216"},
+  {"type": "truefalse", "q": "Game slaughtered by a muhrim is carrion and may not be eaten.", "answer": true, "explanation": "فذبيحته ميتة لا يحل أكلها.", "ref": "Q p.74"},
+  {"type": "short", "q": "Case: a qarin uses perfume on a whole limb. What does he owe, and what is the one exception to this doubling named in the matn?", "model_answer": "Two sacrifices, one for Hajj and one for Umrah. The exception: passing the miqat without ihram and then entering ihram for both, which brings one.", "explanation": "His violation falls on two ihrams.", "ref": "Q p.74; Lub p.217"},
+  {"type": "mcq", "q": "Two men not in ihram together kill an animal of the Sanctuary. What is due?", "choices": ["A penalty on each", "One penalty between them", "Nothing", "Fasting by each"], "answer": 1, "explanation": "It is like compensation for property.", "ref": "Q p.74; Lub p.218"},
+  {"type": "mcq", "q": "Review: tawaf al-ziyarah without wudu requires:", "choices": ["Ṣadaqah", "A sheep", "A badanah", "Nothing"], "answer": 1, "explanation": "A badanah is for janābah.", "ref": "Q p.72; Lub p.207"}
+ ]
+}

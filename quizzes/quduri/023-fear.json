@@ -1,0 +1,16 @@
+{
+ "id": "023-fear",
+ "title": "صَلَاةُ الخَوْف: the prayer in danger",
+ "items": [
+  {"type": "mcq", "q": "According to the commentators, what is the condition for the prayer in danger?", "choices": ["The fear must be extreme", "The real presence of an enemy or similar danger", "A long journey", "The ruler's permission"], "answer": 1, "explanation": "The wording is اشْتَدَّ الْخَوْفُ, but severity is not a condition.", "ref": "Lub p.123"},
+  {"type": "mcq", "q": "In a two-rak'ah prayer, how many rak'ahs does each group pray behind the imam?", "choices": ["Two", "One and a half", "One", "None"], "answer": 2, "explanation": "One with the imam and one on their own.", "ref": "Q p.46"},
+  {"type": "truefalse", "q": "The first group recites when completing its remaining rak'ah.", "answer": false, "explanation": "It completes بِغَيْرِ قِرَاءَةٍ; the second recites.", "ref": "Q p.46; Lub p.124"},
+  {"type": "mcq", "q": "Case: a resident imam leads Isha in danger. Each group prays with him:", "choices": ["Two rak'ahs", "One rak'ah", "Three and one", "Four"], "answer": 0, "explanation": "He divides the four equally.", "ref": "Q p.46"},
+  {"type": "mcq", "q": "In Maghrib the imam leads:", "choices": ["The first group one, the second two", "Each group one and a half", "Each group three", "The first group two, the second one"], "answer": 3, "explanation": "Half a rak'ah cannot be divided, and the first group has precedence.", "ref": "Q p.46; Jaw p.101"},
+  {"type": "mcq", "q": "Case: during the prayer a man rides off to the enemy line instead of walking. What follows?", "choices": ["His prayer continues", "His prayer is void", "Only that rak'ah is repeated", "He makes a prostration of forgetfulness"], "answer": 1, "explanation": "Riding is much action.", "ref": "Lub p.124; Jaw p.100"},
+  {"type": "classify", "q": "Sort by effect on the prayer.", "categories": ["Allowed", "Voids it"], "items": [{"text": "Walking to face the enemy", "category": 0}, {"text": "Fighting at length", "category": 1}, {"text": "Gesturing when mounted in severe danger", "category": 0}, {"text": "Riding while leaving the line of prayer", "category": 1}], "explanation": "Walking is needed; much action is not.", "ref": "Q p.46; Lub p.124"},
+  {"type": "short", "q": "Case: riders cannot dismount and cannot face the qiblah. How do they pray?", "model_answer": "Mounted, each on his own, gesturing for bowing and prostration, toward whatever direction they can.", "explanation": "صَلُّوا رُكْبَانًا وُحْدَانًا.", "ref": "Q p.46; Lub p.125"},
+  {"type": "truefalse", "q": "Abu Yusuf held that the prayer in danger is not lawful after the Prophet's time.", "answer": true, "explanation": "Abu Hanifah and Muhammad held that it remains.", "ref": "Lub p.123; Jaw p.100"},
+  {"type": "mcq", "q": "Review (eclipse): in the solar eclipse prayer there is:", "choices": ["A khutbah", "Two bowings in each rak'ah", "Congregation with the Friday imam and no khutbah", "An adhan"], "answer": 2, "explanation": "One bowing, no khutbah.", "ref": "Q p.43"}
+ ]
+}

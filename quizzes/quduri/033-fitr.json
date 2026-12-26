@@ -1,0 +1,15 @@
+{
+ "id": "033-fitr",
+ "title": "صَدَقَةُ الْفِطْرِ: the charity of fiṭr",
+ "items": [
+  {"type": "mcq", "q": "When does fiṭr become due?", "choices": ["At sunset on the last day of Ramadan", "At the start of Ramadan", "At the break of dawn on the day of Fiṭr", "After the Eid prayer"], "answer": 2, "explanation": "وَوُجُوبُ الْفِطْرَةِ يَتَعَلَّقُ بِطُلُوعِ الْفَجْرِ.", "ref": "Q p.61"},
+  {"type": "mcq", "q": "How much wheat is due per person?", "choices": ["Half a ṣāʿ", "One ṣāʿ", "Two ṣāʿs", "A quarter of a ṣāʿ"], "answer": 0, "explanation": "Half a ṣāʿ of wheat; a ṣāʿ of dates or barley.", "ref": "Q p.61"},
+  {"type": "truefalse", "q": "A man owes fiṭr on behalf of his wife.", "answer": false, "explanation": "He does not, though paying for her without being asked suffices her.", "ref": "Q p.61; Lub p.159"},
+  {"type": "classify", "q": "Sort the persons for whom a free, well-off Muslim man must or need not pay.", "categories": ["Must pay", "Need not pay"], "items": [{"text": "His young son with no wealth", "category": 0}, {"text": "His adult daughter", "category": 1}, {"text": "His non-Muslim service slave", "category": 0}, {"text": "A slave held for trade", "category": 1}], "explanation": "Self, young children and service slaves.", "ref": "Q p.61"},
+  {"type": "mcq", "q": "Case: a man becomes Muslim after dawn on Eid. What fiṭr does he owe for that year?", "choices": ["The full amount", "Half", "It is due next day", "None"], "answer": 3, "explanation": "He was not eligible at the moment it became due.", "ref": "Q p.61"},
+  {"type": "mcq", "q": "Case: a poor man's child is born just before dawn on Eid, and the man owns no niṣāb. What is due?", "choices": ["Half a ṣāʿ of wheat", "Nothing", "A ṣāʿ of barley", "The value of a ṣāʿ"], "answer": 1, "explanation": "The duty is on one who owns a niṣāb beyond his needs.", "ref": "Q p.61; Lub p.158"},
+  {"type": "truefalse", "q": "If fiṭr is not paid on the day of Eid, the duty lapses.", "answer": false, "explanation": "It does not lapse and must be paid.", "ref": "Q p.61; Jaw p.135"},
+  {"type": "short", "q": "When is it recommended to give fiṭr, and why?", "model_answer": "On the day of Fiṭr before going out to the prayer place, so that the poor can attend the prayer free of the need to ask.", "explanation": "Earlier payment is also valid.", "ref": "Q p.61; Lub p.161"},
+  {"type": "mcq", "q": "Review: which of these may receive zakah?", "choices": ["One's father", "One's wife", "One's poor brother", "A rich man's young son"], "answer": 2, "explanation": "Relatives outside the line of ascent and descent may receive.", "ref": "Q p.59; Jaw p.132"}
+ ]
+}

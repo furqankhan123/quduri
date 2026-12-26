@@ -1,0 +1,15 @@
+{
+ "id": "017-sick",
+ "title": "صَلَاةُ المَرِيضِ: the prayer of the sick",
+ "items": [
+  {"type": "mcq", "q": "How is prostration shown by one who can only nod?", "choices": ["With the eyes", "It is left out", "Lower than the nod of bowing", "Higher than the nod of bowing"], "answer": 2, "explanation": "وَجَعَلَ السُّجُودَ أَخْفَضَ مِنَ الرُّكُوعِ.", "ref": "Q p.36"},
+  {"type": "truefalse", "q": "A sick man who cannot prostrate should have a cushion raised to his forehead.", "answer": false, "explanation": "وَلَا يَرْفَعُ إِلَى وَجْهِهِ شَيْئًا يَسْجُدُ عَلَيْهِ.", "ref": "Q p.36"},
+  {"type": "mcq", "q": "Case: a man cannot sit at all. Which way of lying is better?", "choices": ["On his back with feet toward the qiblah", "Face down", "Any way, facing away from the qiblah", "On the left side"], "answer": 0, "explanation": "The side with the face to the qiblah is also valid, but the back is better.", "ref": "Q p.36; Lub p.100"},
+  {"type": "mcq", "q": "Case: a man can stand but cannot bow or prostrate. What applies?", "choices": ["He may not pray", "He must lie down", "He must stand throughout", "He need not stand, and may pray sitting and nodding"], "answer": 3, "explanation": "لَمْ يَلْزَمْهُ الْقِيَامُ.", "ref": "Q p.36"},
+  {"type": "mcq", "q": "Case: a man sitting with full bowing and prostration recovers in the middle of prayer. What does he do?", "choices": ["Starts again", "Continues standing", "Finishes sitting and repeats", "Stops"], "answer": 1, "explanation": "Muḥammad differed.", "ref": "Q p.36; Lub p.101"},
+  {"type": "mcq", "q": "Case: a woman was unconscious through eight prayer times.", "choices": ["She makes up one", "She makes up all eight", "She makes up five", "She makes up nothing"], "answer": 3, "explanation": "More than a day and night of prayers is not made up.", "ref": "Q p.36"},
+  {"type": "truefalse", "q": "One unable to nod with his head should nod with his eyebrows.", "answer": false, "explanation": "The prayer is put off.", "ref": "Q p.36"},
+  {"type": "short", "q": "A man had been nodding and then becomes able to bow and prostrate. What is the ruling, and what qualification do the commentators add?", "model_answer": "He starts the prayer again; this applies if he had performed a nodded bowing and prostration, but if he became able only after the opening he may continue.", "explanation": "The matn words the restart generally.", "ref": "Q p.36; Jaw p.80"},
+  {"type": "mcq", "q": "Review: in doubt about the number of rakʿahs for the first time, one should:", "choices": ["Prostrate only", "Build on the smaller number", "Start the prayer again", "Ignore the doubt"], "answer": 2, "explanation": "اسْتَأْنَفَ الصَّلَاةَ.", "ref": "Q p.35"}
+ ]
+}

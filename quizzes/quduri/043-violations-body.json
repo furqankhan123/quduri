@@ -1,0 +1,16 @@
+{
+ "id": "043-violations-body",
+ "title": "الجِنَايَات: scent, clothing, hair and intercourse",
+ "items": [
+  {"type": "mcq", "q": "What is due for perfuming a whole limb?", "choices": ["Ṣadaqah", "A dam", "Fasting only", "Nothing"], "answer": 1, "explanation": "فإذا طيب عضوا كاملا فما زاد فعليه دم.", "ref": "Q p.72; Lub p.203"},
+  {"type": "classify", "q": "Sort by what is due (without excuse).", "categories": ["Dam", "Ṣadaqah"], "items": [{"text": "Shaving a third of the head", "category": 0}, {"text": "Covering the head for an hour", "category": 1}, {"text": "Cutting all the nails of one hand", "category": 0}, {"text": "Perfuming less than a limb", "category": 1}], "explanation": "A quarter of the head, a whole hand or a full day brings a dam.", "ref": "Q p.72; Lub p.204"},
+  {"type": "mcq", "q": "Case: a sick man wears a shirt out of need. He may:", "choices": ["Do nothing", "Only offer a sheep", "Choose a sheep, feeding six poor three ṣāʿs, or three days' fasting", "Fast ten days"], "answer": 2, "explanation": "With an excuse he has a choice.", "ref": "Q p.72; Lub p.205"},
+  {"type": "mcq", "q": "Case: a pilgrim has intercourse after the standing at ʿArafah and before shaving.", "choices": ["His Hajj is spoiled; a sheep", "His Hajj stands; a badanah", "His Hajj stands; a sheep", "His Hajj is spoiled; a badanah"], "answer": 1, "explanation": "لم يفسد حجه وعليه بدنة.", "ref": "Q p.72; Lub p.206"},
+  {"type": "truefalse", "q": "One whose Hajj is spoiled by intercourse stops his rites at once and goes home.", "answer": false, "explanation": "He continues like one whose Hajj is sound and then makes it up.", "ref": "Q p.72; Lub p.206"},
+  {"type": "mcq", "q": "Case: a man in Umrah has intercourse after five circuits of tawaf.", "choices": ["Umrah spoiled; make it up", "Sheep; Umrah not spoiled", "Badanah; Umrah spoiled", "Nothing due"], "answer": 1, "explanation": "After four circuits it is not spoiled.", "ref": "Q p.72; Lub p.207"},
+  {"type": "truefalse", "q": "Intercourse done forgetfully carries the same ruling as when done deliberately.", "answer": true, "explanation": "ومن جامع ناسيا كمن جامع عامدا.", "ref": "Q p.72"},
+  {"type": "short", "q": "Case: a man shaves the cupping places. What is due, and who differs?", "model_answer": "A dam according to Abū Ḥanīfah (relied on); ṣadaqah according to Abū Yūsuf and Muḥammad.", "explanation": "وإن حلق مواضع المحاجم فعليه دم عند أبي حنيفة.", "ref": "Q p.72; Lub p.204"},
+  {"type": "mcq", "q": "Where must the sheep chosen for an excused violation be slaughtered?", "choices": ["Anywhere", "In the Sanctuary", "At ʿArafah", "At home"], "answer": 1, "explanation": "Fasting and charity may be anywhere; slaughter is in the Sanctuary.", "ref": "Lub p.205"},
+  {"type": "mcq", "q": "Review: a mutamattiʿ who did not drive an animal returns home after Umrah and shaving. His tamattuʿ is:", "choices": ["Kept", "Broken", "Turned into qiran", "Kept if he returns within a month"], "answer": 1, "explanation": "بطل تمتعه.", "ref": "Q p.71"}
+ ]
+}

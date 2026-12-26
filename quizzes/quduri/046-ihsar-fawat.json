@@ -1,0 +1,15 @@
+{
+ "id": "046-ihsar-fawat",
+ "title": "الإِحْصَارُ وَالفَوَات: being prevented and missing Hajj",
+ "items": [
+  {"type": "mcq", "q": "Where may the sacrifice of one prevented be slaughtered?", "choices": ["Where he was stopped, wherever it is", "Only in the Sanctuary", "Only at ʿArafah", "At home"], "answer": 1, "explanation": "ولا يجوز ذبح دم الإحصار إلا في الحرم.", "ref": "Q p.75; Lub p.219"},
+  {"type": "mcq", "q": "Case: a qarin is prevented by an enemy. He sends:", "choices": ["One sheep", "Two sacrifices", "A badanah only", "Nothing"], "answer": 1, "explanation": "He has two ihrams.", "ref": "Q p.75; Lub p.219"},
+  {"type": "classify", "q": "What must be made up?", "categories": ["A Hajj and an Umrah", "Only an Umrah", "A Hajj and two Umrahs"], "items": [{"text": "Prevented from Hajj alone", "category": 0}, {"text": "Prevented from Umrah", "category": 1}, {"text": "Prevented in qiran", "category": 2}], "explanation": "This is the matn's list.", "ref": "Q p.75; Lub p.219"},
+  {"type": "mcq", "q": "Case: the obstacle goes and the man can reach both the animal and the Hajj.", "choices": ["He may still release himself", "He must go on", "He chooses either", "He owes a second animal"], "answer": 1, "explanation": "لم يجز له التحلل ولزمه المضي.", "ref": "Q p.75; Lub p.220"},
+  {"type": "truefalse", "q": "A man in Makkah who is kept from the standing but able to make tawaf counts as prevented.", "answer": false, "explanation": "Prevention in Makkah requires being kept from both.", "ref": "Q p.75; Lub p.220"},
+  {"type": "mcq", "q": "Case: a pilgrim reaches ʿArafah after fajr of the day of sacrifice. What follows?", "choices": ["His Hajj is complete with a sacrifice", "He does tawaf and say, leaves ihram, repeats Hajj next year, no sacrifice", "He sends an animal to the Sanctuary", "He waits in ihram a year"], "answer": 1, "explanation": "This is missing the Hajj.", "ref": "Q p.75; Lub p.221"},
+  {"type": "truefalse", "q": "Umrah can be missed like Hajj.", "answer": false, "explanation": "It has no fixed time.", "ref": "Q p.75; Lub p.221"},
+  {"type": "short", "q": "Name the days on which Umrah is disliked and its four acts.", "model_answer": "The day of ʿArafah, the day of sacrifice and the three days of tashriq. Acts: ihram, tawaf, say, and shaving or shortening.", "explanation": "These are the closing lines of the chapter.", "ref": "Q p.75; Lub p.221"},
+  {"type": "mcq", "q": "Review: a muhrim's sale of game is:", "choices": ["Valid", "Void", "Valid with a penalty", "Suspended"], "answer": 1, "explanation": "فالبيع باطل.", "ref": "Q p.74"}
+ ]
+}
