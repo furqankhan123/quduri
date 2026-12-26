@@ -4,6 +4,8 @@ Mukhtasar al-Quduri, the first Wifaq portion (Thanawiyyah Ammah year 2): from th
 
 **This is a study aid, not a source of fatwa.** Translations, i'rab, lessons and quizzes are AI-generated and may be wrong. No teacher has checked them. Ask a scholar before acting on a ruling.
 
+Live: https://furqankhan123.github.io/quduri/
+
 ## Run
 In this folder:
 
