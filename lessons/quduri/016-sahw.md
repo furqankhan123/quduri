@@ -85,10 +85,10 @@ If he does not know whether he prayed three or four:
 | Fifth prostrated after sitting | add a sixth; prayer complete |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Before or after the salām | Ours: after, as better. Al-Shāfiʿī: before. Mālik: before for omission, after for addition.^[Jaw p.76.] |
-| Fifth prostrated without sitting | Abū Ḥanīfah and Abū Yūsuf: turns voluntary. Muḥammad: void altogether.^[Jaw p.78.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Before or after the salām | Ours: after, as better. Al-Shāfiʿī: before. Mālik: before for omission, after for addition.^[Jaw p.76.] | After the salām, as better.^[Lub p.94; Jaw p.76.] |
+| Fifth prostrated without sitting | Abū Ḥanīfah and Abū Yūsuf: turns voluntary. Muḥammad: void altogether.^[Jaw p.78.] | Not stated |
 
 ## Worked cases
 1. **An imam forgets the qunūt.** He and the followers prostrate for forgetfulness.^[Q p.34.]

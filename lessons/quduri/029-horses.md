@@ -81,12 +81,12 @@ If the wealth is lost after zakah became due, the zakah falls.^[Q p.55.] This is
 | Advance payment | valid with a niṣāb |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Horses | Abū Ḥanīfah (and Zufar): due. Abū Yūsuf and Muḥammad: none. Many say the fatwa is on the two; others, including al-Sarakhsī and al-Qudūrī in *al-Tajrīd*, call Abū Ḥanīfah's view correct or better.^[Lub p.143; Jaw p.119.] |
-| Young animals alone | Abū Ḥanīfah and Muḥammad: nothing. Abū Yūsuf: one of them. Zufar: as for adults. The first is preferred.^[Lub p.144; Jaw p.119; Jaw p.120.] |
-| The ʿafw | Abū Ḥanīfah and Abū Yūsuf: zakah attaches to the niṣāb only. Muḥammad and Zufar: to both, so losing some of it reduces the due.^[Q p.55; Lub p.145; Jaw p.121.] |
-| Day on which value is reckoned | Abū Ḥanīfah: day of duty. The two: day of payment. For grazing animals all agree on the day of payment.^[Lub p.144.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Horses | Abū Ḥanīfah (and Zufar): due. Abū Yūsuf and Muḥammad: none. Many say the fatwa is on the two; others, including al-Sarakhsī and al-Qudūrī in *al-Tajrīd*, call Abū Ḥanīfah's view correct or better.^[Lub p.143; Jaw p.119.] | They differ: many put the fatwā on the two companions';^[Lub p.143; Jaw p.119.] others call Abū Ḥanīfah's sound or better.^[Lub p.143; Jaw p.119.] |
+| Young animals alone | Abū Ḥanīfah and Muḥammad: nothing. Abū Yūsuf: one of them. Zufar: as for adults. The first is preferred.^[Lub p.144; Jaw p.119; Jaw p.120.] | Abū Ḥanīfah and Muḥammad's; preferred.^[Lub p.144.] |
+| The ʿafw | Abū Ḥanīfah and Abū Yūsuf: zakah attaches to the niṣāb only. Muḥammad and Zufar: to both, so losing some of it reduces the due.^[Q p.55; Lub p.145; Jaw p.121.] | Not stated |
+| Day on which value is reckoned | Abū Ḥanīfah: day of duty. The two: day of payment. For grazing animals all agree on the day of payment.^[Lub p.144.] | Not stated |
 
 ## Worked cases
 1. **Ṭāriq has nine camels for a year, then four die.** Abū Ḥanīfah and Abū Yūsuf: a whole sheep is still due. Muḥammad and Zufar: five ninths of a sheep.^[Jaw p.121.]

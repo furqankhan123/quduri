@@ -114,11 +114,11 @@ After 150 it starts again, and this time a bint labūn stage is included.^[Q p.5
 From then on each fifty repeats the pattern used after 150.^[Q p.52; Lub p.140.] At 200 one may also give five bint labūn.^[Jaw p.117.]
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| The passing of the year | Abū Ḥanīfah and Abū Yūsuf: a condition of having to pay, which is the sound view. Muḥammad: a condition of the duty itself.^[Jaw p.114.] |
-| Insanity during the year | Abū Ḥanīfah (sound report): he must be sane at its start and end. Abū Yūsuf: for most of it. Muḥammad: for any part of it.^[Jaw p.114.] |
-| Giving part of the niṣāb without intending zakah | Muḥammad: the zakah of that part falls. Abū Yūsuf: it does not.^[Jaw p.115; Jaw p.116.] |
+| Point | Views | Selected view |
+|---|---|---|
+| The passing of the year | Abū Ḥanīfah and Abū Yūsuf: a condition of having to pay, which is the sound view. Muḥammad: a condition of the duty itself.^[Jaw p.114.] | Abū Ḥanīfah and Abū Yūsuf's; called sound.^[Jaw p.114.] |
+| Insanity during the year | Abū Ḥanīfah (sound report): he must be sane at its start and end. Abū Yūsuf: for most of it. Muḥammad: for any part of it.^[Jaw p.114.] | Not stated |
+| Giving part of the niṣāb without intending zakah | Muḥammad: the zakah of that part falls. Abū Yūsuf: it does not.^[Jaw p.115; Jaw p.116.] | Not stated |
 
 ## Worked cases
 1. **Khālid has a niṣāb and a little more, but owes so much that less than a niṣāb is left free.** Nothing is due, though the debt does not cover all his wealth.^[Lub p.137; Jaw p.115.]

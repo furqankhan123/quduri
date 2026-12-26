@@ -86,11 +86,11 @@ Below forty nothing is due. The scale is in the table below.^[Q p.54; Lub p.142.
 ^[Q p.54; Lub p.142.]
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Cattle between 40 and 60 | Abū Ḥanīfah (*al-Aṣl*): due in proportion. This is preferred by the author of *al-Hidāyah* and relied on by al-Nasafī and al-Maḥbūbī. Abū Yūsuf and Muḥammad: nothing until sixty; a report from Abū Ḥanīfah agrees, others call it the most balanced view and say the fatwa is on it.^[Lub p.141; Lub p.142.] A further report from Abū Ḥanīfah: nothing until fifty, then a musinnah and a quarter, or with a third of a tabīʿ.^[Jaw p.118.] |
-| Young sheep below a year on their own | Abū Ḥanīfah and Muḥammad: nothing. Abū Yūsuf: zakah is due.^[Jaw p.118.] |
-| A jadhaʿ of sheep as payment | The apparent view: not accepted. A report from Abū Ḥanīfah: accepted.^[Jaw p.118.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Cattle between 40 and 60 | Abū Ḥanīfah (*al-Aṣl*): due in proportion. This is preferred by the author of *al-Hidāyah* and relied on by al-Nasafī and al-Maḥbūbī. Abū Yūsuf and Muḥammad: nothing until sixty; a report from Abū Ḥanīfah agrees, others call it the most balanced view and say the fatwa is on it.^[Lub p.141; Lub p.142.] A further report from Abū Ḥanīfah: nothing until fifty, then a musinnah and a quarter, or with a third of a tabīʿ.^[Jaw p.118.] | They differ: Abū Ḥanīfah's proportional view is preferred and relied on^[Lub p.141.]; the two companions' view is also called the most balanced with the fatwā on it, and "chosen".^[Lub p.141; Lub p.142.] |
+| Young sheep below a year on their own | Abū Ḥanīfah and Muḥammad: nothing. Abū Yūsuf: zakah is due.^[Jaw p.118.] | Abū Ḥanīfah and Muḥammad's; preferred.^[Lub p.144.] |
+| A jadhaʿ of sheep as payment | The apparent view: not accepted. A report from Abū Ḥanīfah: accepted.^[Jaw p.118.] | Not accepted; called the apparent view.^[Jaw p.118.] |
 
 ## Worked cases
 1. **Aḥmad has 35 grazing cows for a year.** One tabīʿ or tabīʿah.^[Q p.53.]

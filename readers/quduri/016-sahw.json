@@ -259,8 +259,8 @@
      "gloss": "the qunūt",
      "irab": "maʿṭūf on the word قِرَاءَةَ, manṣūb by fatḥa.",
      "punct": false,
-     "flag": "It may be read الْقُنُوتِ, maʿṭūf on فَاتِحَةِ.",
-     "sentenceRole": "معطوف"
+     "sentenceRole": "معطوف",
+     "alt": "It may be read الْقُنُوتِ, maʿṭūf on فَاتِحَةِ."
     },
     {
      "ar": "أَوِ",
@@ -274,8 +274,8 @@
      "gloss": "the tashahhud",
      "irab": "maʿṭūf on the word قِرَاءَةَ, manṣūb by fatḥa.",
      "punct": false,
-     "flag": "It may be read التَّشَهُّدِ, maʿṭūf on فَاتِحَةِ.",
-     "sentenceRole": "معطوف"
+     "sentenceRole": "معطوف",
+     "alt": "It may be read التَّشَهُّدِ, maʿṭūf on فَاتِحَةِ."
     },
     {
      "ar": "أَوْ",

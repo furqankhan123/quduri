@@ -74,10 +74,10 @@ A divorced mother may not take the child to another town so far that the father 
 | Girl | age of being desired (fatwa); book: menstruation | age of being desired |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Girl with mother or grandmother | Standard narration: until menstruation. Muḥammad: until she is desired; the fatwa is on this.^[Lub 3:103.] |
-| Sister by the father and maternal aunt | One narration: the aunt first (also Muḥammad and Zufar). Another: the sister.^[Jaw 2:90.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Girl with mother or grandmother | Standard narration: until menstruation. Muḥammad: until she is desired.^[Lub 3:103.] | Muḥammad's; fatwa is on it.^[Lub 3:103.] |
+| Sister by the father and maternal aunt | One narration: the aunt first (also Muḥammad and Zufar). Another: the sister.^[Jaw 2:90.] | Not stated |
 
 ## Worked cases
 1. **A mother marries a man unrelated to the child.** She loses custody.^[Lub 3:102.]

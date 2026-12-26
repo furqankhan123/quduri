@@ -1,1 +1,2444 @@
-{}
+{
+ "الطَّهَارَة": {
+  "arabic": "الطَّهَارَة",
+  "translit": "ṭahārah",
+  "meaning": "purification (the act) / purity (the state)",
+  "lesson": "001-wudu-ghusl"
+ },
+ "الفَرْض": {
+  "arabic": "الفَرْض",
+  "translit": "farḍ",
+  "meaning": "obligatory: the act is not valid without it",
+  "lesson": "001-wudu-ghusl"
+ },
+ "السُّنَّة": {
+  "arabic": "السُّنَّة",
+  "translit": "sunnah",
+  "meaning": "what the Prophet, may Allah bless him and grant him peace, kept to, leaving it at times",
+  "lesson": "001-wudu-ghusl"
+ },
+ "المُسْتَحَبّ": {
+  "arabic": "المُسْتَحَبّ",
+  "translit": "mustaḥabb",
+  "meaning": "recommended",
+  "lesson": "001-wudu-ghusl"
+ },
+ "الوُضُوء": {
+  "arabic": "الوُضُوء",
+  "translit": "wuḍūʾ",
+  "meaning": "the lesser washing for prayer",
+  "lesson": "001-wudu-ghusl"
+ },
+ "الغُسْل": {
+  "arabic": "الغُسْل",
+  "translit": "ghusl",
+  "meaning": "washing the whole body",
+  "lesson": "001-wudu-ghusl"
+ },
+ "النَّاصِيَة": {
+  "arabic": "النَّاصِيَة",
+  "translit": "nāṣiyah",
+  "meaning": "the forelock area at the front of the head",
+  "lesson": "001-wudu-ghusl"
+ },
+ "السَّبِيلَان": {
+  "arabic": "السَّبِيلَان",
+  "translit": "al-sabīlān",
+  "meaning": "the two passages, front and back",
+  "lesson": "001-wudu-ghusl"
+ },
+ "الحَدَث": {
+  "arabic": "الحَدَث",
+  "translit": "ḥadath",
+  "meaning": "the state that requires wudu or ghusl",
+  "lesson": "001-wudu-ghusl"
+ },
+ "المَنِيّ / المَذْي / الوَدْي": {
+  "arabic": "المَنِيّ / المَذْي / الوَدْي",
+  "translit": "manī / madhy / wady",
+  "meaning": "semen / pre-seminal fluid / a thick fluid after urine",
+  "lesson": "001-wudu-ghusl"
+ },
+ "الأَحْدَاث": {
+  "arabic": "الأَحْدَاث",
+  "translit": "al-aḥdāth",
+  "meaning": "states that require wudu or ghusl",
+  "lesson": "002-water"
+ },
+ "طَبْعُ المَاء": {
+  "arabic": "طَبْعُ المَاء",
+  "translit": "ṭabʿ al-māʾ",
+  "meaning": "the nature of water: thin and flowing",
+  "lesson": "002-water"
+ },
+ "النَّجَاسَة": {
+  "arabic": "النَّجَاسَة",
+  "translit": "najāsah",
+  "meaning": "filth that makes a thing impure",
+  "lesson": "002-water"
+ },
+ "المَاءُ الجَارِي": {
+  "arabic": "المَاءُ الجَارِي",
+  "translit": "al-māʾ al-jārī",
+  "meaning": "running water",
+  "lesson": "002-water"
+ },
+ "الغَدِير": {
+  "arabic": "الغَدِير",
+  "translit": "al-ghadīr",
+  "meaning": "a pool left behind by floodwater",
+  "lesson": "002-water"
+ },
+ "المَاءُ المُسْتَعْمَل": {
+  "arabic": "المَاءُ المُسْتَعْمَل",
+  "translit": "al-māʾ al-mustaʿmal",
+  "meaning": "used water",
+  "lesson": "002-water"
+ },
+ "الإِهَاب": {
+  "arabic": "الإِهَاب",
+  "translit": "ihāb",
+  "meaning": "a hide not yet tanned",
+  "lesson": "002-water"
+ },
+ "الدِّبَاغ": {
+  "arabic": "الدِّبَاغ",
+  "translit": "dibāgh",
+  "meaning": "tanning",
+  "lesson": "002-water"
+ },
+ "البِئْر": {
+  "arabic": "البِئْر",
+  "translit": "biʾr",
+  "meaning": "well",
+  "lesson": "003-wells"
+ },
+ "النَّزْح": {
+  "arabic": "النَّزْح",
+  "translit": "nazḥ",
+  "meaning": "drawing water out of a well",
+  "lesson": "003-wells"
+ },
+ "الدَّلْو": {
+  "arabic": "الدَّلْو",
+  "translit": "dalw",
+  "meaning": "bucket",
+  "lesson": "003-wells"
+ },
+ "البِئْرُ المَعِين": {
+  "arabic": "البِئْرُ المَعِين",
+  "translit": "al-biʾr al-maʿīn",
+  "meaning": "a well fed from below that cannot be emptied",
+  "lesson": "003-wells"
+ },
+ "التَّفَسُّخ": {
+  "arabic": "التَّفَسُّخ",
+  "translit": "tafassukh",
+  "meaning": "falling apart of a carcass",
+  "lesson": "003-wells"
+ },
+ "السُّؤْر": {
+  "arabic": "السُّؤْر",
+  "translit": "suʾr",
+  "meaning": "what is left after a creature drinks",
+  "lesson": "003-wells"
+ },
+ "المَشْكُوك": {
+  "arabic": "المَشْكُوك",
+  "translit": "mashkūk",
+  "meaning": "doubtful",
+  "lesson": "003-wells"
+ },
+ "التَّيَمُّم": {
+  "arabic": "التَّيَمُّم",
+  "translit": "tayammum",
+  "meaning": "purification with clean earth in place of water",
+  "lesson": "004-tayammum"
+ },
+ "الصَّعِيد": {
+  "arabic": "الصَّعِيد",
+  "translit": "ṣaʿīd",
+  "meaning": "the surface of the earth",
+  "lesson": "004-tayammum"
+ },
+ "الضَّرْبَة": {
+  "arabic": "الضَّرْبَة",
+  "translit": "ḍarbah",
+  "meaning": "a strike of the hands on the earth",
+  "lesson": "004-tayammum"
+ },
+ "المِيل": {
+  "arabic": "المِيل",
+  "translit": "mīl",
+  "meaning": "a distance of about four thousand paces",
+  "lesson": "004-tayammum"
+ },
+ "الجَنَابَة": {
+  "arabic": "الجَنَابَة",
+  "translit": "janābah",
+  "meaning": "major impurity",
+  "lesson": "004-tayammum"
+ },
+ "الرَّحْل": {
+  "arabic": "الرَّحْل",
+  "translit": "raḥl",
+  "meaning": "a traveller's baggage",
+  "lesson": "004-tayammum"
+ },
+ "الخُفّ": {
+  "arabic": "الخُفّ",
+  "translit": "khuff",
+  "meaning": "leather sock covering the foot and ankle",
+  "lesson": "005-khuffayn"
+ },
+ "المُقِيم": {
+  "arabic": "المُقِيم",
+  "translit": "muqīm",
+  "meaning": "resident",
+  "lesson": "005-khuffayn"
+ },
+ "المُسَافِر": {
+  "arabic": "المُسَافِر",
+  "translit": "musāfir",
+  "meaning": "traveller",
+  "lesson": "005-khuffayn"
+ },
+ "الخَرْق": {
+  "arabic": "الخَرْق",
+  "translit": "kharq",
+  "meaning": "tear",
+  "lesson": "005-khuffayn"
+ },
+ "الجُرْمُوق": {
+  "arabic": "الجُرْمُوق",
+  "translit": "jurmūq",
+  "meaning": "an over-shoe worn on top of the khuff",
+  "lesson": "005-khuffayn"
+ },
+ "الجَوْرَب": {
+  "arabic": "الجَوْرَب",
+  "translit": "jawrab",
+  "meaning": "a stocking",
+  "lesson": "005-khuffayn"
+ },
+ "الجَبَائِر": {
+  "arabic": "الجَبَائِر",
+  "translit": "jabāʾir",
+  "meaning": "splints or bandages",
+  "lesson": "005-khuffayn"
+ },
+ "الحَيْض": {
+  "arabic": "الحَيْض",
+  "translit": "ḥayḍ",
+  "meaning": "menstruation",
+  "lesson": "006-hayd"
+ },
+ "الاسْتِحَاضَة": {
+  "arabic": "الاسْتِحَاضَة",
+  "translit": "istiḥāḍah",
+  "meaning": "irregular bleeding outside menstruation and post-natal bleeding",
+  "lesson": "006-hayd"
+ },
+ "النِّفَاس": {
+  "arabic": "النِّفَاس",
+  "translit": "nifās",
+  "meaning": "post-natal bleeding",
+  "lesson": "006-hayd"
+ },
+ "الطُّهْر": {
+  "arabic": "الطُّهْر",
+  "translit": "ṭuhr",
+  "meaning": "the clean interval",
+  "lesson": "006-hayd"
+ },
+ "العَادَة": {
+  "arabic": "العَادَة",
+  "translit": "ʿādah",
+  "meaning": "a woman's usual number of days",
+  "lesson": "006-hayd"
+ },
+ "المُصْحَف": {
+  "arabic": "المُصْحَف",
+  "translit": "muṣḥaf",
+  "meaning": "a written copy of the Qurʾan",
+  "lesson": "006-hayd"
+ },
+ "سَلَسُ البَوْل": {
+  "arabic": "سَلَسُ البَوْل",
+  "translit": "salas al-bawl",
+  "meaning": "uncontrolled dripping of urine",
+  "lesson": "006-hayd"
+ },
+ "الأَنْجَاس": {
+  "arabic": "الأَنْجَاس",
+  "translit": "anjās",
+  "meaning": "kinds of filth",
+  "lesson": "007-anjas"
+ },
+ "المُغَلَّظَة": {
+  "arabic": "المُغَلَّظَة",
+  "translit": "mughallaẓah",
+  "meaning": "heavy filth",
+  "lesson": "007-anjas"
+ },
+ "المُخَفَّفَة": {
+  "arabic": "المُخَفَّفَة",
+  "translit": "mukhaffafah",
+  "meaning": "light filth",
+  "lesson": "007-anjas"
+ },
+ "الدِّرْهَم": {
+  "arabic": "الدِّرْهَم",
+  "translit": "dirham",
+  "meaning": "the coin used as a measure",
+  "lesson": "007-anjas"
+ },
+ "الفَرْك": {
+  "arabic": "الفَرْك",
+  "translit": "fark",
+  "meaning": "rubbing off a dried substance",
+  "lesson": "007-anjas"
+ },
+ "الاسْتِنْجَاء": {
+  "arabic": "الاسْتِنْجَاء",
+  "translit": "istinjāʾ",
+  "meaning": "cleaning the private parts after relieving oneself",
+  "lesson": "007-anjas"
+ },
+ "الفَجْر الثَّانِي": {
+  "arabic": "الفَجْر الثَّانِي",
+  "translit": "al-fajr al-thānī",
+  "meaning": "the true dawn: light spread across the horizon",
+  "lesson": "008-prayer-times"
+ },
+ "الزَّوَال": {
+  "arabic": "الزَّوَال",
+  "translit": "zawāl",
+  "meaning": "the sun's passing its highest point",
+  "lesson": "008-prayer-times"
+ },
+ "فَيْء الزَّوَال": {
+  "arabic": "فَيْء الزَّوَال",
+  "translit": "fayʾ al-zawāl",
+  "meaning": "the shadow a thing already has at midday",
+  "lesson": "008-prayer-times"
+ },
+ "الشَّفَق": {
+  "arabic": "الشَّفَق",
+  "translit": "shafaq",
+  "meaning": "the twilight after sunset",
+  "lesson": "008-prayer-times"
+ },
+ "الإِسْفَار": {
+  "arabic": "الإِسْفَار",
+  "translit": "isfār",
+  "meaning": "delaying dawn prayer until it is light",
+  "lesson": "008-prayer-times"
+ },
+ "الإِبْرَاد": {
+  "arabic": "الإِبْرَاد",
+  "translit": "ibrād",
+  "meaning": "delaying noon prayer until the heat eases",
+  "lesson": "008-prayer-times"
+ },
+ "الوِتْر": {
+  "arabic": "الوِتْر",
+  "translit": "witr",
+  "meaning": "the odd-numbered prayer of the night",
+  "lesson": "008-prayer-times"
+ },
+ "الأَذَان": {
+  "arabic": "الأَذَان",
+  "translit": "adhān",
+  "meaning": "the set call announcing the prayer time",
+  "lesson": "009-adhan-shurut"
+ },
+ "الإِقَامَة": {
+  "arabic": "الإِقَامَة",
+  "translit": "iqāmah",
+  "meaning": "the call that opens the prayer; in travel rulings, intending to stay",
+  "lesson": "009-adhan-shurut"
+ },
+ "التَّرْجِيع": {
+  "arabic": "التَّرْجِيع",
+  "translit": "tarjīʿ",
+  "meaning": "repeating the two testimonies aloud after saying them quietly",
+  "lesson": "009-adhan-shurut"
+ },
+ "التَّرَسُّل / الحَدْر": {
+  "arabic": "التَّرَسُّل / الحَدْر",
+  "translit": "tarassul / ḥadr",
+  "meaning": "saying it slowly / quickly",
+  "lesson": "009-adhan-shurut"
+ },
+ "الشَّرْط": {
+  "arabic": "الشَّرْط",
+  "translit": "sharṭ",
+  "meaning": "a condition: the prayer is not sound without it, though it is not part of it",
+  "lesson": "009-adhan-shurut"
+ },
+ "العَوْرَة": {
+  "arabic": "العَوْرَة",
+  "translit": "ʿawrah",
+  "meaning": "what must be covered",
+  "lesson": "009-adhan-shurut"
+ },
+ "القِبْلَة": {
+  "arabic": "القِبْلَة",
+  "translit": "qiblah",
+  "meaning": "the direction of the Kaʿbah",
+  "lesson": "009-adhan-shurut"
+ },
+ "التَّحَرِّي": {
+  "arabic": "التَّحَرِّي",
+  "translit": "taḥarrī",
+  "meaning": "working out the direction by one's own effort",
+  "lesson": "009-adhan-shurut"
+ },
+ "التَّحْرِيمَة": {
+  "arabic": "التَّحْرِيمَة",
+  "translit": "taḥrīmah",
+  "meaning": "the opening takbīr",
+  "lesson": "010-description"
+ },
+ "القِيَام": {
+  "arabic": "القِيَام",
+  "translit": "qiyām",
+  "meaning": "standing",
+  "lesson": "010-description"
+ },
+ "القَعْدَة الأَخِيرَة": {
+  "arabic": "القَعْدَة الأَخِيرَة",
+  "translit": "al-qaʿdah al-akhīrah",
+  "meaning": "the last sitting",
+  "lesson": "010-description"
+ },
+ "الوَاجِب": {
+  "arabic": "الوَاجِب",
+  "translit": "wājib",
+  "meaning": "necessary in practice, below what is farḍ",
+  "lesson": "010-description"
+ },
+ "الاِسْتِفْتَاح": {
+  "arabic": "الاِسْتِفْتَاح",
+  "translit": "istiftāḥ",
+  "meaning": "the opening praise, \"subḥānaka...\"",
+  "lesson": "010-description"
+ },
+ "التَّعَوُّذ": {
+  "arabic": "التَّعَوُّذ",
+  "translit": "taʿawwudh",
+  "meaning": "seeking Allah's protection from Satan",
+  "lesson": "010-description"
+ },
+ "التَّشَهُّد": {
+  "arabic": "التَّشَهُّد",
+  "translit": "tashahhud",
+  "meaning": "the testimony said when sitting",
+  "lesson": "010-description"
+ },
+ "الضَّبْعَان": {
+  "arabic": "الضَّبْعَان",
+  "translit": "al-ḍabʿān",
+  "meaning": "the upper arms",
+  "lesson": "010-description"
+ },
+ "الجَهْر / الإِخْفَاء": {
+  "arabic": "الجَهْر / الإِخْفَاء",
+  "translit": "jahr / ikhfāʾ",
+  "meaning": "reciting aloud / quietly",
+  "lesson": "011-recitation-witr"
+ },
+ "المُنْفَرِد": {
+  "arabic": "المُنْفَرِد",
+  "translit": "munfarid",
+  "meaning": "one praying alone",
+  "lesson": "011-recitation-witr"
+ },
+ "المُؤْتَمّ": {
+  "arabic": "المُؤْتَمّ",
+  "translit": "muʾtamm",
+  "meaning": "one following an imam",
+  "lesson": "011-recitation-witr"
+ },
+ "القُنُوت": {
+  "arabic": "القُنُوت",
+  "translit": "qunūt",
+  "meaning": "the supplication said standing in witr",
+  "lesson": "011-recitation-witr"
+ },
+ "الجَمَاعَة": {
+  "arabic": "الجَمَاعَة",
+  "translit": "jamāʿah",
+  "meaning": "prayer in congregation",
+  "lesson": "012-congregation"
+ },
+ "الإِمَامَة": {
+  "arabic": "الإِمَامَة",
+  "translit": "imāmah",
+  "meaning": "leading the prayer",
+  "lesson": "012-congregation"
+ },
+ "الاِقْتِدَاء": {
+  "arabic": "الاِقْتِدَاء",
+  "translit": "iqtidāʾ",
+  "meaning": "following an imam",
+  "lesson": "012-congregation"
+ },
+ "الأَعْرَابِيّ": {
+  "arabic": "الأَعْرَابِيّ",
+  "translit": "aʿrābī",
+  "meaning": "a desert dweller",
+  "lesson": "012-congregation"
+ },
+ "الفَاسِق": {
+  "arabic": "الفَاسِق",
+  "translit": "fāsiq",
+  "meaning": "an open sinner",
+  "lesson": "012-congregation"
+ },
+ "الأُمِّيّ": {
+  "arabic": "الأُمِّيّ",
+  "translit": "ummī",
+  "meaning": "here: one who does not know enough Qurʾān for a valid prayer",
+  "lesson": "012-congregation"
+ },
+ "المُفْتَرِض / المُتَنَفِّل": {
+  "arabic": "المُفْتَرِض / المُتَنَفِّل",
+  "translit": "muftariḍ / mutanaffil",
+  "meaning": "one praying an obligatory / voluntary prayer",
+  "lesson": "012-congregation"
+ },
+ "العَبَث": {
+  "arabic": "العَبَث",
+  "translit": "ʿabath",
+  "meaning": "idle fiddling",
+  "lesson": "013-disliked-nullifiers"
+ },
+ "التَّخَصُّر": {
+  "arabic": "التَّخَصُّر",
+  "translit": "takhaṣṣur",
+  "meaning": "placing the hand on the hip",
+  "lesson": "013-disliked-nullifiers"
+ },
+ "السَّدْل": {
+  "arabic": "السَّدْل",
+  "translit": "sadl",
+  "meaning": "letting a garment hang loose without wrapping it",
+  "lesson": "013-disliked-nullifiers"
+ },
+ "الإِقْعَاء": {
+  "arabic": "الإِقْعَاء",
+  "translit": "iqʿāʾ",
+  "meaning": "sitting on the buttocks with knees raised",
+  "lesson": "013-disliked-nullifiers"
+ },
+ "البِنَاء": {
+  "arabic": "البِنَاء",
+  "translit": "bināʾ",
+  "meaning": "building on the part of the prayer already done",
+  "lesson": "013-disliked-nullifiers"
+ },
+ "الاِسْتِئْنَاف": {
+  "arabic": "الاِسْتِئْنَاف",
+  "translit": "istiʾnāf",
+  "meaning": "starting again",
+  "lesson": "013-disliked-nullifiers"
+ },
+ "الاِسْتِخْلَاف": {
+  "arabic": "الاِسْتِخْلَاف",
+  "translit": "istikhlāf",
+  "meaning": "the imam's putting someone in his place",
+  "lesson": "013-disliked-nullifiers"
+ },
+ "الفَائِتَة": {
+  "arabic": "الفَائِتَة",
+  "translit": "fāʾitah",
+  "meaning": "a missed prayer",
+  "lesson": "014-qada-times"
+ },
+ "القَضَاء": {
+  "arabic": "القَضَاء",
+  "translit": "qaḍāʾ",
+  "meaning": "performing it after its time",
+  "lesson": "014-qada-times"
+ },
+ "التَّرْتِيب": {
+  "arabic": "التَّرْتِيب",
+  "translit": "tartīb",
+  "meaning": "keeping the order",
+  "lesson": "014-qada-times"
+ },
+ "صَلَاة الوَقْت": {
+  "arabic": "صَلَاة الوَقْت",
+  "translit": "ṣalāt al-waqt",
+  "meaning": "the prayer whose time it now is",
+  "lesson": "014-qada-times"
+ },
+ "الاِسْتِوَاء": {
+  "arabic": "الاِسْتِوَاء",
+  "translit": "istiwāʾ",
+  "meaning": "the sun's standing at midday",
+  "lesson": "014-qada-times"
+ },
+ "التَّنَفُّل": {
+  "arabic": "التَّنَفُّل",
+  "translit": "tanafful",
+  "meaning": "praying a voluntary prayer",
+  "lesson": "014-qada-times"
+ },
+ "النَّافِلَة": {
+  "arabic": "النَّافِلَة",
+  "translit": "nāfilah",
+  "meaning": "a prayer beyond the obligatory and wājib",
+  "lesson": "015-nawafil"
+ },
+ "السُّنَّة المُؤَكَّدَة": {
+  "arabic": "السُّنَّة المُؤَكَّدَة",
+  "translit": "sunnah muʾakkadah",
+  "meaning": "an emphasised sunnah",
+  "lesson": "015-nawafil"
+ },
+ "التَّسْلِيمَة": {
+  "arabic": "التَّسْلِيمَة",
+  "translit": "taslīmah",
+  "meaning": "a salām ending a prayer",
+  "lesson": "015-nawafil"
+ },
+ "الشَّفْع": {
+  "arabic": "الشَّفْع",
+  "translit": "shafʿ",
+  "meaning": "a pair of rakʿahs",
+  "lesson": "015-nawafil"
+ },
+ "الإِيمَاء": {
+  "arabic": "الإِيمَاء",
+  "translit": "īmāʾ",
+  "meaning": "nodding or gesturing in place of bowing and prostration",
+  "lesson": "015-nawafil"
+ },
+ "السَّهْو": {
+  "arabic": "السَّهْو",
+  "translit": "sahw",
+  "meaning": "forgetfulness, inattention",
+  "lesson": "016-sahw"
+ },
+ "القَعْدَة الأُولَى / الأَخِيرَة": {
+  "arabic": "القَعْدَة الأُولَى / الأَخِيرَة",
+  "translit": "al-qaʿdah al-ūlā / al-akhīrah",
+  "meaning": "the first / last sitting",
+  "lesson": "016-sahw"
+ },
+ "المَسْبُوق": {
+  "arabic": "المَسْبُوق",
+  "translit": "masbūq",
+  "meaning": "one who joined after the imam had begun",
+  "lesson": "016-sahw"
+ },
+ "الشَّكّ": {
+  "arabic": "الشَّكّ",
+  "translit": "shakk",
+  "meaning": "doubt",
+  "lesson": "016-sahw"
+ },
+ "غَالِب الظَّنّ": {
+  "arabic": "غَالِب الظَّنّ",
+  "translit": "ghālib al-ẓann",
+  "meaning": "the stronger likelihood",
+  "lesson": "016-sahw"
+ },
+ "اليَقِين": {
+  "arabic": "اليَقِين",
+  "translit": "yaqīn",
+  "meaning": "certainty, here the smaller number",
+  "lesson": "016-sahw"
+ },
+ "التَّعَذُّر": {
+  "arabic": "التَّعَذُّر",
+  "translit": "taʿadhdhur",
+  "meaning": "being unable",
+  "lesson": "017-sick"
+ },
+ "الاِسْتِلْقَاء": {
+  "arabic": "الاِسْتِلْقَاء",
+  "translit": "istilqāʾ",
+  "meaning": "lying on the back",
+  "lesson": "017-sick"
+ },
+ "الإِغْمَاء": {
+  "arabic": "الإِغْمَاء",
+  "translit": "ighmāʾ",
+  "meaning": "losing consciousness",
+  "lesson": "017-sick"
+ },
+ "البِنَاء / الاِسْتِئْنَاف": {
+  "arabic": "البِنَاء / الاِسْتِئْنَاف",
+  "translit": "bināʾ / istiʾnāf",
+  "meaning": "continuing / starting again",
+  "lesson": "017-sick"
+ },
+ "سُجُود التِّلَاوَة": {
+  "arabic": "سُجُود التِّلَاوَة",
+  "translit": "sujūd al-tilāwah",
+  "meaning": "the prostration due because of reciting certain verses",
+  "lesson": "018-tilawah"
+ },
+ "التَّالِي": {
+  "arabic": "التَّالِي",
+  "translit": "al-tālī",
+  "meaning": "the one who recites",
+  "lesson": "018-tilawah"
+ },
+ "السَّامِع": {
+  "arabic": "السَّامِع",
+  "translit": "al-sāmiʿ",
+  "meaning": "the one who hears",
+  "lesson": "018-tilawah"
+ },
+ "المَجْلِس": {
+  "arabic": "المَجْلِس",
+  "translit": "al-majlis",
+  "meaning": "the sitting or setting one is in",
+  "lesson": "018-tilawah"
+ },
+ "التَّدَاخُل": {
+  "arabic": "التَّدَاخُل",
+  "translit": "tadākhul",
+  "meaning": "one prostration standing for several causes",
+  "lesson": "018-tilawah"
+ },
+ "القَصْر": {
+  "arabic": "القَصْر",
+  "translit": "qaṣr",
+  "meaning": "shortening a four-rakʿah prayer to two",
+  "lesson": "019-traveller"
+ },
+ "المِصْر": {
+  "arabic": "المِصْر",
+  "translit": "miṣr",
+  "meaning": "town",
+  "lesson": "019-traveller"
+ },
+ "الوَطَن": {
+  "arabic": "الوَطَن",
+  "translit": "waṭan",
+  "meaning": "home place",
+  "lesson": "019-traveller"
+ },
+ "المِصْر الجَامِع": {
+  "arabic": "المِصْر الجَامِع",
+  "translit": "al-miṣr al-jāmiʿ",
+  "meaning": "a full town",
+  "lesson": "020-jumuah"
+ },
+ "فِنَاء المِصْر": {
+  "arabic": "فِنَاء المِصْر",
+  "translit": "fināʾ al-miṣr",
+  "meaning": "the outskirts serving the town",
+  "lesson": "020-jumuah"
+ },
+ "السُّلْطَان": {
+  "arabic": "السُّلْطَان",
+  "translit": "sulṭān",
+  "meaning": "the ruler",
+  "lesson": "020-jumuah"
+ },
+ "الخُطْبَة": {
+  "arabic": "الخُطْبَة",
+  "translit": "khuṭbah",
+  "meaning": "the sermon",
+  "lesson": "020-jumuah"
+ },
+ "السَّعْي": {
+  "arabic": "السَّعْي",
+  "translit": "saʿy",
+  "meaning": "on Friday, setting out for the prayer; in Hajj, going between al-Ṣafā and al-Marwah",
+  "lesson": "020-jumuah"
+ },
+ "المَعْذُور": {
+  "arabic": "المَعْذُور",
+  "translit": "maʿdhūr",
+  "meaning": "one with an excuse",
+  "lesson": "020-jumuah"
+ },
+ "المُصَلَّى": {
+  "arabic": "المُصَلَّى",
+  "translit": "muṣallā",
+  "meaning": "the prayer ground",
+  "lesson": "021-eid"
+ },
+ "الفِطْر": {
+  "arabic": "الفِطْر",
+  "translit": "al-fiṭr",
+  "meaning": "the Eid that ends the fast",
+  "lesson": "021-eid"
+ },
+ "الأَضْحَى": {
+  "arabic": "الأَضْحَى",
+  "translit": "al-aḍḥā",
+  "meaning": "the Eid of sacrifice",
+  "lesson": "021-eid"
+ },
+ "التَّكْبِيرَات الزَّوَائِد": {
+  "arabic": "التَّكْبِيرَات الزَّوَائِد",
+  "translit": "al-takbīrāt al-zawāʾid",
+  "meaning": "the extra takbīrs",
+  "lesson": "021-eid"
+ },
+ "تَكْبِير التَّشْرِيق": {
+  "arabic": "تَكْبِير التَّشْرِيق",
+  "translit": "takbīr al-tashrīq",
+  "meaning": "the takbīr said after obligatory prayers around the sacrifice",
+  "lesson": "021-eid"
+ },
+ "صَدَقَة الفِطْر": {
+  "arabic": "صَدَقَة الفِطْر",
+  "translit": "ṣadaqat al-fiṭr",
+  "meaning": "the charity due at the end of Ramaḍān",
+  "lesson": "021-eid"
+ },
+ "الكُسُوف": {
+  "arabic": "الكُسُوف",
+  "translit": "kusūf",
+  "meaning": "eclipse of the sun",
+  "lesson": "022-eclipse-rain-tarawih"
+ },
+ "الخُسُوف": {
+  "arabic": "الخُسُوف",
+  "translit": "khusūf",
+  "meaning": "eclipse of the moon",
+  "lesson": "022-eclipse-rain-tarawih"
+ },
+ "الِاسْتِسْقَاء": {
+  "arabic": "الِاسْتِسْقَاء",
+  "translit": "istisqāʾ",
+  "meaning": "asking for rain",
+  "lesson": "022-eclipse-rain-tarawih"
+ },
+ "التَّرْوِيحَة": {
+  "arabic": "التَّرْوِيحَة",
+  "translit": "tarwīḥah",
+  "meaning": "a set of four rakʿahs, followed by rest",
+  "lesson": "022-eclipse-rain-tarawih"
+ },
+ "التَّرَاوِيح": {
+  "arabic": "التَّرَاوِيح",
+  "translit": "tarāwīḥ",
+  "meaning": "the night prayer of Ramaḍān",
+  "lesson": "022-eclipse-rain-tarawih"
+ },
+ "صَلَاةُ الخَوْف": {
+  "arabic": "صَلَاةُ الخَوْف",
+  "translit": "ṣalāt al-khawf",
+  "meaning": "prayer in a state of danger",
+  "lesson": "023-fear"
+ },
+ "الطَّائِفَة": {
+  "arabic": "الطَّائِفَة",
+  "translit": "ṭāʾifah",
+  "meaning": "group",
+  "lesson": "023-fear"
+ },
+ "اللَّاحِق": {
+  "arabic": "اللَّاحِق",
+  "translit": "lāḥiq",
+  "meaning": "one who began with the imam and missed a later part",
+  "lesson": "023-fear"
+ },
+ "المُحْتَضَر": {
+  "arabic": "المُحْتَضَر",
+  "translit": "muḥtaḍar",
+  "meaning": "one at the point of death",
+  "lesson": "024-washing-shrouding"
+ },
+ "التَّلْقِين": {
+  "arabic": "التَّلْقِين",
+  "translit": "talqīn",
+  "meaning": "saying the testimony of faith near the dying",
+  "lesson": "024-washing-shrouding"
+ },
+ "السِّدْر / الحُرْض": {
+  "arabic": "السِّدْر / الحُرْض",
+  "translit": "sidr / ḥurḍ",
+  "meaning": "lote leaves / a cleansing plant (ushnān)",
+  "lesson": "024-washing-shrouding"
+ },
+ "الحَنُوط": {
+  "arabic": "الحَنُوط",
+  "translit": "ḥanūṭ",
+  "meaning": "a compound perfume for the dead",
+  "lesson": "024-washing-shrouding"
+ },
+ "اللِّفَافَة": {
+  "arabic": "اللِّفَافَة",
+  "translit": "lifāfah",
+  "meaning": "the outer wrapping sheet",
+  "lesson": "024-washing-shrouding"
+ },
+ "الإِزَار": {
+  "arabic": "الإِزَار",
+  "translit": "izār",
+  "meaning": "the waist-wrap; for the dead it covers from head to foot",
+  "lesson": "024-washing-shrouding"
+ },
+ "الخِمَار": {
+  "arabic": "الخِمَار",
+  "translit": "khimār",
+  "meaning": "head covering",
+  "lesson": "024-washing-shrouding"
+ },
+ "المَسَاجِد": {
+  "arabic": "المَسَاجِد",
+  "translit": "masājid",
+  "meaning": "the parts of the body that touch the ground in prostration",
+  "lesson": "024-washing-shrouding"
+ },
+ "فَرْض الكِفَايَة": {
+  "arabic": "فَرْض الكِفَايَة",
+  "translit": "farḍ al-kifāyah",
+  "meaning": "a duty that falls from all when some perform it",
+  "lesson": "025-funeral-burial"
+ },
+ "الوَلِيّ": {
+  "arabic": "الوَلِيّ",
+  "translit": "walī",
+  "meaning": "the person with authority: next of kin at a funeral; guardian in marriage",
+  "lesson": "025-funeral-burial"
+ },
+ "إِمَام الحَيّ": {
+  "arabic": "إِمَام الحَيّ",
+  "translit": "imām al-ḥayy",
+  "meaning": "the imam of the neighbourhood",
+  "lesson": "025-funeral-burial"
+ },
+ "اللَّحْد": {
+  "arabic": "اللَّحْد",
+  "translit": "laḥd",
+  "meaning": "a niche cut in the qiblah side of the grave",
+  "lesson": "025-funeral-burial"
+ },
+ "اللَّبِن / الآجُرّ": {
+  "arabic": "اللَّبِن / الآجُرّ",
+  "translit": "labin / ājurr",
+  "meaning": "unbaked brick / baked brick",
+  "lesson": "025-funeral-burial"
+ },
+ "تَسْنِيم القَبْر": {
+  "arabic": "تَسْنِيم القَبْر",
+  "translit": "tasnīm",
+  "meaning": "raising the grave in a hump",
+  "lesson": "025-funeral-burial"
+ },
+ "الِاسْتِهْلَال": {
+  "arabic": "الِاسْتِهْلَال",
+  "translit": "istihlāl",
+  "meaning": "showing signs of life at birth",
+  "lesson": "025-funeral-burial"
+ },
+ "الشَّهِيد": {
+  "arabic": "الشَّهِيد",
+  "translit": "shahīd",
+  "meaning": "martyr (with the special burial rulings)",
+  "lesson": "026-martyr-kabah"
+ },
+ "الدِّيَة": {
+  "arabic": "الدِّيَة",
+  "translit": "diyah",
+  "meaning": "blood money",
+  "lesson": "026-martyr-kabah"
+ },
+ "الِارْتِثَاث": {
+  "arabic": "الِارْتِثَاث",
+  "translit": "irtithāth",
+  "meaning": "enjoying something of life after being wounded",
+  "lesson": "026-martyr-kabah"
+ },
+ "البُغَاة": {
+  "arabic": "البُغَاة",
+  "translit": "bughāh",
+  "meaning": "rebels against the ruler",
+  "lesson": "026-martyr-kabah"
+ },
+ "قُطَّاع الطَّرِيق": {
+  "arabic": "قُطَّاع الطَّرِيق",
+  "translit": "quṭṭāʿ al-ṭarīq",
+  "meaning": "highway robbers",
+  "lesson": "026-martyr-kabah"
+ },
+ "الحَدّ / القِصَاص": {
+  "arabic": "الحَدّ / القِصَاص",
+  "translit": "ḥadd / qiṣāṣ",
+  "meaning": "fixed penalty / retaliation",
+  "lesson": "026-martyr-kabah"
+ },
+ "الزَّكَاة": {
+  "arabic": "الزَّكَاة",
+  "translit": "zakāh",
+  "meaning": "giving a set portion of certain wealth to a certain person for Allah's sake",
+  "lesson": "027-zakah-camels"
+ },
+ "النِّصَاب": {
+  "arabic": "النِّصَاب",
+  "translit": "niṣāb",
+  "meaning": "the minimum amount on which zakah is due",
+  "lesson": "027-zakah-camels"
+ },
+ "الْحَوْل": {
+  "arabic": "الْحَوْل",
+  "translit": "ḥawl",
+  "meaning": "a full year",
+  "lesson": "027-zakah-camels"
+ },
+ "السَّائِمَة": {
+  "arabic": "السَّائِمَة",
+  "translit": "sāʾimah",
+  "meaning": "an animal that lives by free grazing for most of the year",
+  "lesson": "027-zakah-camels"
+ },
+ "الذَّوْد": {
+  "arabic": "الذَّوْد",
+  "translit": "dhawd",
+  "meaning": "a group of camels, three to nine",
+  "lesson": "027-zakah-camels"
+ },
+ "بِنْت مَخَاض": {
+  "arabic": "بِنْت مَخَاض",
+  "translit": "bint makhāḍ",
+  "meaning": "she-camel in her second year",
+  "lesson": "027-zakah-camels"
+ },
+ "بِنْت لَبُون": {
+  "arabic": "بِنْت لَبُون",
+  "translit": "bint labūn",
+  "meaning": "she-camel in her third year",
+  "lesson": "027-zakah-camels"
+ },
+ "حِقَّة": {
+  "arabic": "حِقَّة",
+  "translit": "ḥiqqah",
+  "meaning": "she-camel in her fourth year",
+  "lesson": "027-zakah-camels"
+ },
+ "جَذَعَة": {
+  "arabic": "جَذَعَة",
+  "translit": "jadhaʿah",
+  "meaning": "she-camel in her fifth year",
+  "lesson": "027-zakah-camels"
+ },
+ "تَبِيع / تَبِيعَة": {
+  "arabic": "تَبِيع / تَبِيعَة",
+  "translit": "tabīʿ / tabīʿah",
+  "meaning": "male / female calf that has completed one year",
+  "lesson": "028-cattle-sheep"
+ },
+ "مُسِنّ / مُسِنَّة": {
+  "arabic": "مُسِنّ / مُسِنَّة",
+  "translit": "musinn / musinnah",
+  "meaning": "male / female that has completed two years",
+  "lesson": "028-cattle-sheep"
+ },
+ "الْجَوَامِيس": {
+  "arabic": "الْجَوَامِيس",
+  "translit": "jawāmīs",
+  "meaning": "buffaloes",
+  "lesson": "028-cattle-sheep"
+ },
+ "الثَّنِيّ": {
+  "arabic": "الثَّنِيّ",
+  "translit": "thanī",
+  "meaning": "sheep or goat that has completed a year",
+  "lesson": "028-cattle-sheep"
+ },
+ "الضَّأْن / الْمَعْز": {
+  "arabic": "الضَّأْن / الْمَعْز",
+  "translit": "ḍaʾn / maʿz",
+  "meaning": "sheep / goats",
+  "lesson": "028-cattle-sheep"
+ },
+ "الْفُصْلَان / الْحُمْلَان / الْعَجَاجِيل": {
+  "arabic": "الْفُصْلَان / الْحُمْلَان / الْعَجَاجِيل",
+  "translit": "fuṣlān / ḥumlān / ʿajājīl",
+  "meaning": "young camels / lambs / calves under a year",
+  "lesson": "029-horses"
+ },
+ "الْمُصَدِّق": {
+  "arabic": "الْمُصَدِّق",
+  "translit": "muṣaddiq",
+  "meaning": "the zakah collector",
+  "lesson": "029-horses"
+ },
+ "الْعَوَامِل": {
+  "arabic": "الْعَوَامِل",
+  "translit": "ʿawāmil",
+  "meaning": "working animals",
+  "lesson": "029-horses"
+ },
+ "الْعَلُوفَة": {
+  "arabic": "الْعَلُوفَة",
+  "translit": "ʿalūfah",
+  "meaning": "animals fed by the owner for half the year or more",
+  "lesson": "029-horses"
+ },
+ "الْعَفْو": {
+  "arabic": "الْعَفْو",
+  "translit": "ʿafw",
+  "meaning": "the number between two steps of the scale",
+  "lesson": "029-horses"
+ },
+ "رُذَالَة": {
+  "arabic": "رُذَالَة",
+  "translit": "rudhālah",
+  "meaning": "the poorest of the stock",
+  "lesson": "029-horses"
+ },
+ "الْوَرِق": {
+  "arabic": "الْوَرِق",
+  "translit": "wariq",
+  "meaning": "minted silver",
+  "lesson": "030-silver-gold-goods"
+ },
+ "الْمِثْقَال": {
+  "arabic": "الْمِثْقَال",
+  "translit": "mithqāl",
+  "meaning": "the weight used for gold, twenty qīrāṭs",
+  "lesson": "030-silver-gold-goods"
+ },
+ "الْقِيرَاط": {
+  "arabic": "الْقِيرَاط",
+  "translit": "qīrāṭ",
+  "meaning": "a small weight; the legal dirham is fourteen of them",
+  "lesson": "030-silver-gold-goods"
+ },
+ "التِّبْر": {
+  "arabic": "التِّبْر",
+  "translit": "tibr",
+  "meaning": "unminted gold or silver",
+  "lesson": "030-silver-gold-goods"
+ },
+ "عُرُوض التِّجَارَة": {
+  "arabic": "عُرُوض التِّجَارَة",
+  "translit": "ʿurūḍ al-tijārah",
+  "meaning": "goods held for trade, anything other than gold and silver money",
+  "lesson": "030-silver-gold-goods"
+ },
+ "الضَّمّ": {
+  "arabic": "الضَّمّ",
+  "translit": "ḍamm",
+  "meaning": "adding one kind of wealth to another",
+  "lesson": "030-silver-gold-goods"
+ },
+ "الْعُشْر": {
+  "arabic": "الْعُشْر",
+  "translit": "ʿushr",
+  "meaning": "a tenth of the produce",
+  "lesson": "031-crops"
+ },
+ "أَرْض الْعُشْر / أَرْض الْخَرَاج": {
+  "arabic": "أَرْض الْعُشْر / أَرْض الْخَرَاج",
+  "translit": "tithe land / kharāj land",
+  "meaning": "land that owes the tithe / land that owes land tax",
+  "lesson": "031-crops"
+ },
+ "سَيْحًا": {
+  "arabic": "سَيْحًا",
+  "translit": "sayḥan",
+  "meaning": "watered by flowing water",
+  "lesson": "031-crops"
+ },
+ "الْغَرْب / الدَّالِيَة / السَّانِيَة": {
+  "arabic": "الْغَرْب / الدَّالِيَة / السَّانِيَة",
+  "translit": "gharb / dāliyah / sāniyah",
+  "meaning": "a large bucket / a water wheel / a camel drawing water",
+  "lesson": "031-crops"
+ },
+ "الْوَسْق": {
+  "arabic": "الْوَسْق",
+  "translit": "wasq",
+  "meaning": "sixty ṣāʿs of the Prophet's ṣāʿ, may Allah bless him and grant him peace",
+  "lesson": "031-crops"
+ },
+ "الْخَضْرَوَات": {
+  "arabic": "الْخَضْرَوَات",
+  "translit": "khaḍrawāt",
+  "meaning": "fruit and vegetables that do not keep",
+  "lesson": "031-crops"
+ },
+ "الْفَقِير": {
+  "arabic": "الْفَقِير",
+  "translit": "faqīr",
+  "meaning": "one who has a little, below a niṣāb",
+  "lesson": "032-recipients"
+ },
+ "الْمِسْكِين": {
+  "arabic": "الْمِسْكِين",
+  "translit": "miskīn",
+  "meaning": "one who has nothing",
+  "lesson": "032-recipients"
+ },
+ "الْعَامِل": {
+  "arabic": "الْعَامِل",
+  "translit": "ʿāmil",
+  "meaning": "the appointed collector",
+  "lesson": "032-recipients"
+ },
+ "الرِّقَاب": {
+  "arabic": "الرِّقَاب",
+  "translit": "riqāb",
+  "meaning": "slaves buying their freedom",
+  "lesson": "032-recipients"
+ },
+ "الْغَارِم": {
+  "arabic": "الْغَارِم",
+  "translit": "ghārim",
+  "meaning": "a debtor",
+  "lesson": "032-recipients"
+ },
+ "ابْن السَّبِيل": {
+  "arabic": "ابْن السَّبِيل",
+  "translit": "ibn al-sabīl",
+  "meaning": "a traveller cut off from his wealth",
+  "lesson": "032-recipients"
+ },
+ "التَّمْلِيك": {
+  "arabic": "التَّمْلِيك",
+  "translit": "tamlīk",
+  "meaning": "making the recipient the owner",
+  "lesson": "032-recipients"
+ },
+ "الذِّمِّيّ": {
+  "arabic": "الذِّمِّيّ",
+  "translit": "dhimmī",
+  "meaning": "a non-Muslim living under Muslim protection",
+  "lesson": "032-recipients"
+ },
+ "صَدَقَة الْفِطْر": {
+  "arabic": "صَدَقَة الْفِطْر",
+  "translit": "ṣadaqat al-fiṭr",
+  "meaning": "the charity due at the end of Ramadan",
+  "lesson": "033-fitr"
+ },
+ "الْبُرّ": {
+  "arabic": "الْبُرّ",
+  "translit": "burr",
+  "meaning": "wheat",
+  "lesson": "033-fitr"
+ },
+ "الصَّاع": {
+  "arabic": "الصَّاع",
+  "translit": "ṣāʿ",
+  "meaning": "a dry measure",
+  "lesson": "033-fitr"
+ },
+ "الرِّطْل": {
+  "arabic": "الرِّطْل",
+  "translit": "riṭl",
+  "meaning": "a weight",
+  "lesson": "033-fitr"
+ },
+ "الْمُصَلَّى": {
+  "arabic": "الْمُصَلَّى",
+  "translit": "muṣallā",
+  "meaning": "the place of the Eid prayer",
+  "lesson": "033-fitr"
+ },
+ "الصَّوْم": {
+  "arabic": "الصَّوْم",
+  "translit": "ṣawm",
+  "meaning": "holding back from food, drink and intercourse by day with intention",
+  "lesson": "034-intention-moon"
+ },
+ "النَّذْر": {
+  "arabic": "النَّذْر",
+  "translit": "nadhr",
+  "meaning": "a vow",
+  "lesson": "034-intention-moon"
+ },
+ "الْهِلَال": {
+  "arabic": "الْهِلَال",
+  "translit": "hilāl",
+  "meaning": "the new crescent",
+  "lesson": "034-intention-moon"
+ },
+ "الْعِلَّة": {
+  "arabic": "الْعِلَّة",
+  "translit": "ʿillah",
+  "meaning": "cloud, dust or the like that hinders sighting",
+  "lesson": "034-intention-moon"
+ },
+ "الْعَدْل": {
+  "arabic": "الْعَدْل",
+  "translit": "ʿadl",
+  "meaning": "an upright person, whose good deeds outweigh his bad",
+  "lesson": "034-intention-moon"
+ },
+ "ذَرَعَهُ الْقَيْء": {
+  "arabic": "ذَرَعَهُ الْقَيْء",
+  "translit": "dharaʿahu al-qayʾ",
+  "meaning": "vomit overcame him",
+  "lesson": "034-intention-moon"
+ },
+ "اسْتَقَاءَ": {
+  "arabic": "اسْتَقَاءَ",
+  "translit": "istaqāʾa",
+  "meaning": "he made himself vomit",
+  "lesson": "034-intention-moon"
+ },
+ "الْقَضَاء": {
+  "arabic": "الْقَضَاء",
+  "translit": "qaḍāʾ",
+  "meaning": "making up the day",
+  "lesson": "035-breaking-fast"
+ },
+ "الْكَفَّارَة": {
+  "arabic": "الْكَفَّارَة",
+  "translit": "kaffārah",
+  "meaning": "expiation",
+  "lesson": "035-breaking-fast"
+ },
+ "احْتَقَنَ / اسْتَعَطَ": {
+  "arabic": "احْتَقَنَ / اسْتَعَطَ",
+  "translit": "iḥtaqana / istaʿaṭa",
+  "meaning": "to take medicine through the back passage / the nose",
+  "lesson": "035-breaking-fast"
+ },
+ "الْجَائِفَة / الْآمَّة": {
+  "arabic": "الْجَائِفَة / الْآمَّة",
+  "translit": "jāʾifah / āmmah",
+  "meaning": "a wound reaching the belly / the brain",
+  "lesson": "035-breaking-fast"
+ },
+ "الْإِحْلِيل": {
+  "arabic": "الْإِحْلِيل",
+  "translit": "iḥlīl",
+  "meaning": "the urinary passage of the male organ",
+  "lesson": "035-breaking-fast"
+ },
+ "الْعِلْك": {
+  "arabic": "الْعِلْك",
+  "translit": "ʿilk",
+  "meaning": "chewing gum such as mastic",
+  "lesson": "035-breaking-fast"
+ },
+ "الشَّيْخ الْفَانِي": {
+  "arabic": "الشَّيْخ الْفَانِي",
+  "translit": "al-shaykh al-fānī",
+  "meaning": "a very old person no longer able to fast",
+  "lesson": "036-excuses-itikaf"
+ },
+ "الْإِمْسَاك": {
+  "arabic": "الْإِمْسَاك",
+  "translit": "imsāk",
+  "meaning": "holding back for the rest of the day",
+  "lesson": "036-excuses-itikaf"
+ },
+ "السَّحُور / تَسَحَّرَ": {
+  "arabic": "السَّحُور / تَسَحَّرَ",
+  "translit": "saḥūr / tasaḥḥara",
+  "meaning": "the pre-dawn meal / to eat it",
+  "lesson": "036-excuses-itikaf"
+ },
+ "الِاعْتِكَاف": {
+  "arabic": "الِاعْتِكَاف",
+  "translit": "iʿtikāf",
+  "meaning": "staying in a mosque with fasting and the intention of iʿtikāf",
+  "lesson": "036-excuses-itikaf"
+ },
+ "حَاجَة الْإِنْسَان": {
+  "arabic": "حَاجَة الْإِنْسَان",
+  "translit": "ḥājat al-insān",
+  "meaning": "the need to relieve oneself",
+  "lesson": "036-excuses-itikaf"
+ },
+ "الحَجّ": {
+  "arabic": "الحَجّ",
+  "translit": "ḥajj",
+  "meaning": "a visit to a particular place at a particular time with particular acts",
+  "lesson": "037-ihram"
+ },
+ "الزَّاد وَالرَّاحِلَة": {
+  "arabic": "الزَّاد وَالرَّاحِلَة",
+  "translit": "zād wa rāḥilah",
+  "meaning": "provisions and a mount",
+  "lesson": "037-ihram"
+ },
+ "المَحْرَم": {
+  "arabic": "المَحْرَم",
+  "translit": "maḥram",
+  "meaning": "a man a woman can never marry",
+  "lesson": "037-ihram"
+ },
+ "المِيقَات": {
+  "arabic": "المِيقَات",
+  "translit": "mīqāt",
+  "meaning": "the point not to be passed, when heading to Makkah for Hajj or Umrah, without ihram",
+  "lesson": "037-ihram"
+ },
+ "الحِلّ": {
+  "arabic": "الحِلّ",
+  "translit": "ḥill",
+  "meaning": "the land outside the Sanctuary",
+  "lesson": "037-ihram"
+ },
+ "الإِحْرَام": {
+  "arabic": "الإِحْرَام",
+  "translit": "iḥrām",
+  "meaning": "entering the state in which certain permitted things become forbidden",
+  "lesson": "037-ihram"
+ },
+ "التَّلْبِيَة": {
+  "arabic": "التَّلْبِيَة",
+  "translit": "talbiyah",
+  "meaning": "the call \"labbayka\"",
+  "lesson": "037-ihram"
+ },
+ "المُفْرِد": {
+  "arabic": "المُفْرِد",
+  "translit": "mufrid",
+  "meaning": "one who makes ihram for Hajj alone",
+  "lesson": "037-ihram"
+ },
+ "الطَّوَاف": {
+  "arabic": "الطَّوَاف",
+  "translit": "ṭawāf",
+  "meaning": "circling the House",
+  "lesson": "038-tawaf-say"
+ },
+ "الشَّوْط": {
+  "arabic": "الشَّوْط",
+  "translit": "shawṭ",
+  "meaning": "one circuit or one lap",
+  "lesson": "038-tawaf-say"
+ },
+ "الاِسْتِلَام": {
+  "arabic": "الاِسْتِلَام",
+  "translit": "istilām",
+  "meaning": "touching the Black Stone with the palms",
+  "lesson": "038-tawaf-say"
+ },
+ "الاِضْطِبَاع": {
+  "arabic": "الاِضْطِبَاع",
+  "translit": "iḍṭibāʿ",
+  "meaning": "passing the upper sheet under the right arm and over the left shoulder",
+  "lesson": "038-tawaf-say"
+ },
+ "الرَّمَل": {
+  "arabic": "الرَّمَل",
+  "translit": "ramal",
+  "meaning": "walking quickly with short steps, moving the shoulders",
+  "lesson": "038-tawaf-say"
+ },
+ "الحَطِيم": {
+  "arabic": "الحَطِيم",
+  "translit": "ḥaṭīm",
+  "meaning": "the curved enclosed space that is partly part of the House",
+  "lesson": "038-tawaf-say"
+ },
+ "طَوَاف القُدُوم": {
+  "arabic": "طَوَاف القُدُوم",
+  "translit": "ṭawāf al-qudūm",
+  "meaning": "the arrival tawaf",
+  "lesson": "038-tawaf-say"
+ },
+ "الهِمْيَان": {
+  "arabic": "الهِمْيَان",
+  "translit": "himyān",
+  "meaning": "a money belt",
+  "lesson": "038-tawaf-say"
+ },
+ "يَوْم التَّرْوِيَة": {
+  "arabic": "يَوْم التَّرْوِيَة",
+  "translit": "yawm al-tarwiyah",
+  "meaning": "8 Dhū al-Ḥijjah",
+  "lesson": "039-arafah"
+ },
+ "المَوْقِف": {
+  "arabic": "المَوْقِف",
+  "translit": "mawqif",
+  "meaning": "place of standing",
+  "lesson": "039-arafah"
+ },
+ "الإِفَاضَة": {
+  "arabic": "الإِفَاضَة",
+  "translit": "ifāḍah",
+  "meaning": "setting out in a body from ʿArafah or Muzdalifah",
+  "lesson": "039-arafah"
+ },
+ "الغَلَس": {
+  "arabic": "الغَلَس",
+  "translit": "ghalas",
+  "meaning": "the darkness of early dawn",
+  "lesson": "039-arafah"
+ },
+ "الجَمْرَة": {
+  "arabic": "الجَمْرَة",
+  "translit": "jamrah",
+  "meaning": "a place where pebbles are thrown",
+  "lesson": "039-arafah"
+ },
+ "حَصَى الخَذْف": {
+  "arabic": "حَصَى الخَذْف",
+  "translit": "ḥaṣā al-khadhf",
+  "meaning": "small pebbles for flicking",
+  "lesson": "039-arafah"
+ },
+ "التَّقْصِير": {
+  "arabic": "التَّقْصِير",
+  "translit": "taqṣīr",
+  "meaning": "shortening the hair",
+  "lesson": "039-arafah"
+ },
+ "طَوَاف الزِّيَارَة": {
+  "arabic": "طَوَاف الزِّيَارَة",
+  "translit": "ṭawāf al-ziyārah",
+  "meaning": "the visiting tawaf, the obligatory one",
+  "lesson": "040-completion"
+ },
+ "طَوَاف الصَّدَر": {
+  "arabic": "طَوَاف الصَّدَر",
+  "translit": "ṭawāf al-ṣadar",
+  "meaning": "the farewell tawaf",
+  "lesson": "040-completion"
+ },
+ "النَّفْر": {
+  "arabic": "النَّفْر",
+  "translit": "nafr",
+  "meaning": "leaving Mina",
+  "lesson": "040-completion"
+ },
+ "الثَّقَل": {
+  "arabic": "الثَّقَل",
+  "translit": "thaqal",
+  "meaning": "baggage and servants",
+  "lesson": "040-completion"
+ },
+ "المُحَصَّب": {
+  "arabic": "المُحَصَّب",
+  "translit": "al-muḥaṣṣab",
+  "meaning": "a valley bed outside Makkah",
+  "lesson": "040-completion"
+ },
+ "القِرَان": {
+  "arabic": "القِرَان",
+  "translit": "qirān",
+  "meaning": "one ihram for Umrah and Hajj together",
+  "lesson": "041-qiran"
+ },
+ "الإِفْرَاد": {
+  "arabic": "الإِفْرَاد",
+  "translit": "ifrād",
+  "meaning": "Hajj alone",
+  "lesson": "041-qiran"
+ },
+ "التَّمَتُّع": {
+  "arabic": "التَّمَتُّع",
+  "translit": "tamattuʿ",
+  "meaning": "Umrah, then Hajj, in the Hajj months of one year, with a release between",
+  "lesson": "041-qiran"
+ },
+ "البَدَنَة": {
+  "arabic": "البَدَنَة",
+  "translit": "badanah",
+  "meaning": "a large sacrificial animal",
+  "lesson": "041-qiran"
+ },
+ "رَفْض العُمْرَة": {
+  "arabic": "رَفْض العُمْرَة",
+  "translit": "rafḍ al-ʿumrah",
+  "meaning": "abandoning the Umrah",
+  "lesson": "041-qiran"
+ },
+ "الهَدْي": {
+  "arabic": "الهَدْي",
+  "translit": "hady",
+  "meaning": "an animal brought to the Sanctuary for sacrifice",
+  "lesson": "042-tamattu"
+ },
+ "التَّقْلِيد": {
+  "arabic": "التَّقْلِيد",
+  "translit": "taqlīd",
+  "meaning": "hanging leather or a sandal on the animal's neck",
+  "lesson": "042-tamattu"
+ },
+ "الإِشْعَار": {
+  "arabic": "الإِشْعَار",
+  "translit": "ishʿār",
+  "meaning": "cutting the side of the camel's hump to mark it",
+  "lesson": "042-tamattu"
+ },
+ "الإِلْمَام": {
+  "arabic": "الإِلْمَام",
+  "translit": "ilmām",
+  "meaning": "coming back to stay with one's family",
+  "lesson": "042-tamattu"
+ },
+ "الجِنَايَة": {
+  "arabic": "الجِنَايَة",
+  "translit": "jināyah",
+  "meaning": "doing what ihram forbids",
+  "lesson": "043-violations-body"
+ },
+ "الدَّم": {
+  "arabic": "الدَّم",
+  "translit": "dam",
+  "meaning": "a sacrifice (usually a sheep)",
+  "lesson": "043-violations-body"
+ },
+ "الصَّدَقَة": {
+  "arabic": "الصَّدَقَة",
+  "translit": "ṣadaqah",
+  "meaning": "charity; in Hajj penalties, unnamed, half a ṣāʿ of wheat",
+  "lesson": "043-violations-body"
+ },
+ "المَحَاجِم": {
+  "arabic": "المَحَاجِم",
+  "translit": "maḥājim",
+  "meaning": "the places of cupping on the neck",
+  "lesson": "043-violations-body"
+ },
+ "المُحْدِث": {
+  "arabic": "المُحْدِث",
+  "translit": "muḥdith",
+  "meaning": "one without wudu",
+  "lesson": "044-violations-rites"
+ },
+ "الجُنُب": {
+  "arabic": "الجُنُب",
+  "translit": "junub",
+  "meaning": "one owing ghusl",
+  "lesson": "044-violations-rites"
+ },
+ "الصَّيْد": {
+  "arabic": "الصَّيْد",
+  "translit": "ṣayd",
+  "meaning": "a land animal or bird wild by its original nature",
+  "lesson": "045-game"
+ },
+ "الجَزَاء": {
+  "arabic": "الجَزَاء",
+  "translit": "jazāʾ",
+  "meaning": "the penalty owed",
+  "lesson": "045-game"
+ },
+ "ذَوَا عَدْل": {
+  "arabic": "ذَوَا عَدْل",
+  "translit": "dhawā ʿadl",
+  "meaning": "two upright men",
+  "lesson": "045-game"
+ },
+ "النَّظِير": {
+  "arabic": "النَّظِير",
+  "translit": "naẓīr",
+  "meaning": "a like animal",
+  "lesson": "045-game"
+ },
+ "العَنَاق / الجَفْرَة": {
+  "arabic": "العَنَاق / الجَفْرَة",
+  "translit": "ʿanāq / jafrah",
+  "meaning": "young female goats, the first older than the second",
+  "lesson": "045-game"
+ },
+ "حَيِّز الاِمْتِنَاع": {
+  "arabic": "حَيِّز الاِمْتِنَاع",
+  "translit": "ḥayyiz al-imtināʿ",
+  "meaning": "the ability to escape capture",
+  "lesson": "045-game"
+ },
+ "صَال": {
+  "arabic": "صَال",
+  "translit": "ṣāla",
+  "meaning": "attacked",
+  "lesson": "045-game"
+ },
+ "الإِحْصَار": {
+  "arabic": "الإِحْصَار",
+  "translit": "iḥṣār",
+  "meaning": "being kept from completing the two pillars",
+  "lesson": "046-ihsar-fawat"
+ },
+ "المُحْصَر": {
+  "arabic": "المُحْصَر",
+  "translit": "muḥṣar",
+  "meaning": "the one prevented",
+  "lesson": "046-ihsar-fawat"
+ },
+ "التَّحَلُّل": {
+  "arabic": "التَّحَلُّل",
+  "translit": "taḥallul",
+  "meaning": "leaving ihram",
+  "lesson": "046-ihsar-fawat"
+ },
+ "الفَوَات": {
+  "arabic": "الفَوَات",
+  "translit": "fawāt",
+  "meaning": "missing the Hajj",
+  "lesson": "046-ihsar-fawat"
+ },
+ "أَيَّام التَّشْرِيق": {
+  "arabic": "أَيَّام التَّشْرِيق",
+  "translit": "ayyām al-tashrīq",
+  "meaning": "the three days after the day of sacrifice",
+  "lesson": "046-ihsar-fawat"
+ },
+ "الثَّنِيّ / الجَذَع": {
+  "arabic": "الثَّنِيّ / الجَذَع",
+  "translit": "thaniyy / jadhaʿ",
+  "meaning": "an animal of full age / a younger one",
+  "lesson": "047-hady"
+ },
+ "العَجْفَاء": {
+  "arabic": "العَجْفَاء",
+  "translit": "ʿajfāʾ",
+  "meaning": "very thin",
+  "lesson": "047-hady"
+ },
+ "النَّحْر / الذَّبْح": {
+  "arabic": "النَّحْر / الذَّبْح",
+  "translit": "naḥr / dhabḥ",
+  "meaning": "slaughter at the base of the neck / by cutting the throat",
+  "lesson": "047-hady"
+ },
+ "الجِلَال وَالخِطَام": {
+  "arabic": "الجِلَال وَالخِطَام",
+  "translit": "jilāl, khiṭām",
+  "meaning": "covering and halter",
+  "lesson": "047-hady"
+ },
+ "عَطِبَ": {
+  "arabic": "عَطِبَ",
+  "translit": "ʿaṭiba",
+  "meaning": "perished, or came close to perishing",
+  "lesson": "047-hady"
+ },
+ "النِّكَاح": {
+  "arabic": "النِّكَاح",
+  "translit": "nikāḥ",
+  "meaning": "marriage; in law a contract giving the right of intimacy",
+  "lesson": "048-mahram"
+ },
+ "الإيجَاب / القَبُول": {
+  "arabic": "الإيجَاب / القَبُول",
+  "translit": "ījāb / qabūl",
+  "meaning": "offer / acceptance",
+  "lesson": "048-mahram"
+ },
+ "الذِّمِّيَّة": {
+  "arabic": "الذِّمِّيَّة",
+  "translit": "dhimmiyyah",
+  "meaning": "a non-Muslim woman living under Muslim protection",
+  "lesson": "048-mahram"
+ },
+ "الرَّضَاع": {
+  "arabic": "الرَّضَاع",
+  "translit": "raḍāʿ",
+  "meaning": "suckling, which creates kinship for marriage",
+  "lesson": "048-mahram"
+ },
+ "الطَّلَاق البَائِن": {
+  "arabic": "الطَّلَاق البَائِن",
+  "translit": "ṭalāq bāʾin",
+  "meaning": "a divorce that ends the marriage tie",
+  "lesson": "048-mahram"
+ },
+ "العِدَّة": {
+  "arabic": "العِدَّة",
+  "translit": "ʿiddah",
+  "meaning": "the waiting period",
+  "lesson": "048-mahram"
+ },
+ "الكِتَابِيَّة": {
+  "arabic": "الكِتَابِيَّة",
+  "translit": "kitābiyyah",
+  "meaning": "a woman of a people with a revealed book",
+  "lesson": "048-mahram"
+ },
+ "المَجُوسِيَّة / الوَثَنِيَّة": {
+  "arabic": "المَجُوسِيَّة / الوَثَنِيَّة",
+  "translit": "majūsiyyah / wathaniyyah",
+  "meaning": "a fire worshipper / an idol worshipper",
+  "lesson": "048-mahram"
+ },
+ "العَصَبَة": {
+  "arabic": "العَصَبَة",
+  "translit": "ʿaṣabah",
+  "meaning": "male-line relatives, in the order used in inheritance",
+  "lesson": "049-wali-kafaah"
+ },
+ "البِكْر / الثَّيِّب": {
+  "arabic": "البِكْر / الثَّيِّب",
+  "translit": "bikr / thayyib",
+  "meaning": "a woman not previously married / one who has been",
+  "lesson": "049-wali-kafaah"
+ },
+ "خِيَار البُلُوغ": {
+  "arabic": "خِيَار البُلُوغ",
+  "translit": "khiyār al-bulūgh",
+  "meaning": "the choice on reaching maturity to keep or cancel the marriage",
+  "lesson": "049-wali-kafaah"
+ },
+ "الكَفَاءَة": {
+  "arabic": "الكَفَاءَة",
+  "translit": "kafāʾah",
+  "meaning": "suitability of the husband to the wife",
+  "lesson": "049-wali-kafaah"
+ },
+ "مَهْر المِثْل": {
+  "arabic": "مَهْر المِثْل",
+  "translit": "mahr al-mithl",
+  "meaning": "the dower usual for a woman like her",
+  "lesson": "049-wali-kafaah"
+ },
+ "الغَيْبَة المُنْقَطِعَة": {
+  "arabic": "الغَيْبَة المُنْقَطِعَة",
+  "translit": "al-ghaybah al-munqaṭiʿah",
+  "meaning": "an absence that cuts off contact",
+  "lesson": "049-wali-kafaah"
+ },
+ "المَهْر": {
+  "arabic": "المَهْر",
+  "translit": "mahr",
+  "meaning": "dower, owed by the husband to the wife",
+  "lesson": "050-mahr"
+ },
+ "المُسَمَّى": {
+  "arabic": "المُسَمَّى",
+  "translit": "musammā",
+  "meaning": "the dower named",
+  "lesson": "050-mahr"
+ },
+ "المُتْعَة": {
+  "arabic": "المُتْعَة",
+  "translit": "mutʿah",
+  "meaning": "a gift to a divorced woman: three garments",
+  "lesson": "050-mahr"
+ },
+ "الخَلْوَة الصَّحِيحَة": {
+  "arabic": "الخَلْوَة الصَّحِيحَة",
+  "translit": "khalwah ṣaḥīḥah",
+  "meaning": "a seclusion with nothing preventing intercourse",
+  "lesson": "050-mahr"
+ },
+ "المَجْبُوب": {
+  "arabic": "المَجْبُوب",
+  "translit": "majbūb",
+  "meaning": "a man whose genitals have been cut off",
+  "lesson": "050-mahr"
+ },
+ "الشِّغَار": {
+  "arabic": "الشِّغَار",
+  "translit": "shighār",
+  "meaning": "exchanging women in marriage in place of dower",
+  "lesson": "050-mahr"
+ },
+ "نِكَاح المُتْعَة": {
+  "arabic": "نِكَاح المُتْعَة",
+  "translit": "nikāḥ al-mutʿah",
+  "meaning": "a marriage for enjoyment for a term, for a payment",
+  "lesson": "051-invalid-slaves"
+ },
+ "النِّكَاح المُؤَقَّت": {
+  "arabic": "النِّكَاح المُؤَقَّت",
+  "translit": "al-nikāḥ al-muʾaqqat",
+  "meaning": "a marriage limited to a time",
+  "lesson": "051-invalid-slaves"
+ },
+ "المَوْقُوف": {
+  "arabic": "المَوْقُوف",
+  "translit": "mawqūf",
+  "meaning": "suspended until the one concerned approves",
+  "lesson": "051-invalid-slaves"
+ },
+ "النِّكَاح الفَاسِد": {
+  "arabic": "النِّكَاح الفَاسِد",
+  "translit": "al-nikāḥ al-fāsid",
+  "meaning": "a marriage lacking a condition of validity",
+  "lesson": "051-invalid-slaves"
+ },
+ "الضَّمَان": {
+  "arabic": "الضَّمَان",
+  "translit": "ḍamān",
+  "meaning": "standing surety",
+  "lesson": "051-invalid-slaves"
+ },
+ "الأَمَة / الحُرَّة": {
+  "arabic": "الأَمَة / الحُرَّة",
+  "translit": "amah / ḥurrah",
+  "meaning": "female slave / free woman",
+  "lesson": "052-number-defects"
+ },
+ "المُكَاتَبَة": {
+  "arabic": "المُكَاتَبَة",
+  "translit": "mukātabah",
+  "meaning": "a slave woman under contract to buy her freedom",
+  "lesson": "052-number-defects"
+ },
+ "خِيَار العِتْق": {
+  "arabic": "خِيَار العِتْق",
+  "translit": "khiyār al-ʿitq",
+  "meaning": "the choice given on being freed",
+  "lesson": "052-number-defects"
+ },
+ "العِنِّين": {
+  "arabic": "العِنِّين",
+  "translit": "ʿinnīn",
+  "meaning": "a man unable to have intercourse",
+  "lesson": "052-number-defects"
+ },
+ "المَجْبُوب / الخَصِيّ": {
+  "arabic": "المَجْبُوب / الخَصِيّ",
+  "translit": "majbūb / khaṣī",
+  "meaning": "one whose member is cut off / a castrated man",
+  "lesson": "052-number-defects"
+ },
+ "الجُذَام / البَرَص": {
+  "arabic": "الجُذَام / البَرَص",
+  "translit": "judhām / baraṣ",
+  "meaning": "leprosy / a whitening skin disease",
+  "lesson": "052-number-defects"
+ },
+ "دَار الحَرْب": {
+  "arabic": "دَار الحَرْب",
+  "translit": "dār al-ḥarb",
+  "meaning": "land at war with the Muslims",
+  "lesson": "053-conversion-equity"
+ },
+ "البَيْنُونَة": {
+  "arabic": "البَيْنُونَة",
+  "translit": "baynūnah",
+  "meaning": "the severing of the marriage",
+  "lesson": "053-conversion-equity"
+ },
+ "السَّبْي": {
+  "arabic": "السَّبْي",
+  "translit": "saby",
+  "meaning": "being taken captive",
+  "lesson": "053-conversion-equity"
+ },
+ "الرِّدَّة": {
+  "arabic": "الرِّدَّة",
+  "translit": "riddah",
+  "meaning": "leaving Islam",
+  "lesson": "053-conversion-equity"
+ },
+ "المُرْتَدّ": {
+  "arabic": "المُرْتَدّ",
+  "translit": "murtadd",
+  "meaning": "one who has left Islam",
+  "lesson": "053-conversion-equity"
+ },
+ "القَسْم": {
+  "arabic": "القَسْم",
+  "translit": "qasm",
+  "meaning": "sharing nights and provision among wives",
+  "lesson": "053-conversion-equity"
+ },
+ "القُرْعَة": {
+  "arabic": "القُرْعَة",
+  "translit": "qurʿah",
+  "meaning": "drawing lots",
+  "lesson": "053-conversion-equity"
+ },
+ "المُرْضِعَة": {
+  "arabic": "المُرْضِعَة",
+  "translit": "murḍiʿah",
+  "meaning": "the woman who suckles",
+  "lesson": "054-rada"
+ },
+ "المُرْضَع / المُرْضَعَة": {
+  "arabic": "المُرْضَع / المُرْضَعَة",
+  "translit": "murḍaʿ / murḍaʿah",
+  "meaning": "the child suckled (boy / girl)",
+  "lesson": "054-rada"
+ },
+ "لَبَنُ الفَحْل": {
+  "arabic": "لَبَنُ الفَحْل",
+  "translit": "laban al-faḥl",
+  "meaning": "milk due to the husband, which makes him a father",
+  "lesson": "054-rada"
+ },
+ "أَوْجَرَ": {
+  "arabic": "أَوْجَرَ",
+  "translit": "awjara",
+  "meaning": "to pour into the mouth",
+  "lesson": "054-rada"
+ },
+ "البِكْر": {
+  "arabic": "البِكْر",
+  "translit": "bikr",
+  "meaning": "a virgin",
+  "lesson": "054-rada"
+ },
+ "أَحْسَنُ الطَّلَاق": {
+  "arabic": "أَحْسَنُ الطَّلَاق",
+  "translit": "aḥsan al-ṭalāq",
+  "meaning": "the best form of divorce",
+  "lesson": "055-sunnah-talaq"
+ },
+ "طَلَاقُ السُّنَّة": {
+  "arabic": "طَلَاقُ السُّنَّة",
+  "translit": "ṭalāq al-sunnah",
+  "meaning": "divorce according to the sunnah",
+  "lesson": "055-sunnah-talaq"
+ },
+ "طَلَاقُ البِدْعَة": {
+  "arabic": "طَلَاقُ البِدْعَة",
+  "translit": "ṭalāq al-bidʿah",
+  "meaning": "innovated divorce",
+  "lesson": "055-sunnah-talaq"
+ },
+ "المَدْخُول بِهَا": {
+  "arabic": "المَدْخُول بِهَا",
+  "translit": "al-madkhūl bihā",
+  "meaning": "a wife with whom the marriage was consummated",
+  "lesson": "055-sunnah-talaq"
+ },
+ "المُرَاجَعَة": {
+  "arabic": "المُرَاجَعَة",
+  "translit": "murājaʿah",
+  "meaning": "taking the wife back",
+  "lesson": "055-sunnah-talaq"
+ },
+ "الصَّرِيح": {
+  "arabic": "الصَّرِيح",
+  "translit": "ṣarīḥ",
+  "meaning": "a plain expression of divorce",
+  "lesson": "056-wording"
+ },
+ "الكِنَايَة": {
+  "arabic": "الكِنَايَة",
+  "translit": "kināyah",
+  "meaning": "an indirect expression that may mean divorce or something else",
+  "lesson": "056-wording"
+ },
+ "الرَّجْعِيّ": {
+  "arabic": "الرَّجْعِيّ",
+  "translit": "rajʿī",
+  "meaning": "a revocable divorce",
+  "lesson": "056-wording"
+ },
+ "البَائِن": {
+  "arabic": "البَائِن",
+  "translit": "bāʾin",
+  "meaning": "an irrevocable (severing) divorce",
+  "lesson": "056-wording"
+ },
+ "دَلَالَةُ الحَال": {
+  "arabic": "دَلَالَةُ الحَال",
+  "translit": "dalālat al-ḥāl",
+  "meaning": "what the situation indicates",
+  "lesson": "056-wording"
+ },
+ "مُذَاكَرَةُ الطَّلَاق": {
+  "arabic": "مُذَاكَرَةُ الطَّلَاق",
+  "translit": "mudhākarat al-ṭalāq",
+  "meaning": "a talk in which divorce is being discussed",
+  "lesson": "056-wording"
+ },
+ "المُكْرَه": {
+  "arabic": "المُكْرَه",
+  "translit": "mukrah",
+  "meaning": "one under compulsion",
+  "lesson": "056-wording"
+ },
+ "التَّعْلِيق": {
+  "arabic": "التَّعْلِيق",
+  "translit": "taʿlīq",
+  "meaning": "suspending a divorce on a condition",
+  "lesson": "057-conditional"
+ },
+ "اليَمِين": {
+  "arabic": "اليَمِين",
+  "translit": "yamīn",
+  "meaning": "here, the binding pledge made by the conditional divorce",
+  "lesson": "057-conditional"
+ },
+ "انْحِلَالُ اليَمِين": {
+  "arabic": "انْحِلَالُ اليَمِين",
+  "translit": "inḥilāl al-yamīn",
+  "meaning": "the pledge being used up",
+  "lesson": "057-conditional"
+ },
+ "المِلْك": {
+  "arabic": "المِلْك",
+  "translit": "milk",
+  "meaning": "the husband's hold, the marriage itself",
+  "lesson": "057-conditional"
+ },
+ "البَيِّنَة": {
+  "arabic": "البَيِّنَة",
+  "translit": "bayyinah",
+  "meaning": "proof by witnesses",
+  "lesson": "057-conditional"
+ },
+ "التَّفْوِيض": {
+  "arabic": "التَّفْوِيض",
+  "translit": "tafwīḍ",
+  "meaning": "handing the decision to the wife",
+  "lesson": "058-numbers-delegation"
+ },
+ "التَّوْكِيل": {
+  "arabic": "التَّوْكِيل",
+  "translit": "tawkīl",
+  "meaning": "appointing an agent",
+  "lesson": "058-numbers-delegation"
+ },
+ "مَرَضُ المَوْت": {
+  "arabic": "مَرَضُ المَوْت",
+  "translit": "maraḍ al-mawt",
+  "meaning": "the final illness",
+  "lesson": "058-numbers-delegation"
+ },
+ "الاسْتِثْنَاء": {
+  "arabic": "الاسْتِثْنَاء",
+  "translit": "istithnāʾ",
+  "meaning": "exception; here also \"if Allah wills\"",
+  "lesson": "058-numbers-delegation"
+ },
+ "الشِّقْص": {
+  "arabic": "الشِّقْص",
+  "translit": "shiqṣ",
+  "meaning": "a share, part",
+  "lesson": "058-numbers-delegation"
+ },
+ "الرَّجْعَة": {
+  "arabic": "الرَّجْعَة",
+  "translit": "rajʿah",
+  "meaning": "taking back a revocably divorced wife during ʿiddah",
+  "lesson": "059-rajah"
+ },
+ "الإِشْهَاد": {
+  "arabic": "الإِشْهَاد",
+  "translit": "ishhād",
+  "meaning": "calling witnesses",
+  "lesson": "059-rajah"
+ },
+ "التَّشَوُّف": {
+  "arabic": "التَّشَوُّف",
+  "translit": "tashawwuf",
+  "meaning": "a woman's making herself attractive to be seen",
+  "lesson": "059-rajah"
+ },
+ "التَّحْلِيل": {
+  "arabic": "التَّحْلِيل",
+  "translit": "taḥlīl",
+  "meaning": "making a woman lawful again to her first husband",
+  "lesson": "059-rajah"
+ },
+ "المُرَاهِق": {
+  "arabic": "المُرَاهِق",
+  "translit": "murāhiq",
+  "meaning": "a boy near puberty",
+  "lesson": "059-rajah"
+ },
+ "الهَدْم": {
+  "arabic": "الهَدْم",
+  "translit": "hadm",
+  "meaning": "wiping out earlier divorces",
+  "lesson": "059-rajah"
+ },
+ "الإِيلَاء": {
+  "arabic": "الإِيلَاء",
+  "translit": "īlāʾ",
+  "meaning": "an oath not to approach one's wife for a set period",
+  "lesson": "060-ila"
+ },
+ "المُولِي": {
+  "arabic": "المُولِي",
+  "translit": "mūlī",
+  "meaning": "the man who swears it",
+  "lesson": "060-ila"
+ },
+ "الفَيْء": {
+  "arabic": "الفَيْء",
+  "translit": "fayʾ",
+  "meaning": "the return that ends the ila",
+  "lesson": "060-ila"
+ },
+ "الحِنْث": {
+  "arabic": "الحِنْث",
+  "translit": "ḥinth",
+  "meaning": "breaking an oath",
+  "lesson": "060-ila"
+ },
+ "الكَفَّارَة": {
+  "arabic": "الكَفَّارَة",
+  "translit": "kaffārah",
+  "meaning": "expiation",
+  "lesson": "060-ila"
+ },
+ "البَائِنَة / الرَّجْعِيَّة": {
+  "arabic": "البَائِنَة / الرَّجْعِيَّة",
+  "translit": "bāʾinah / rajʿiyyah",
+  "meaning": "irrevocably / revocably divorced woman",
+  "lesson": "060-ila"
+ },
+ "الظِّهَار": {
+  "arabic": "الظِّهَار",
+  "translit": "ẓihār",
+  "meaning": "likening one's wife to a woman forbidden to him",
+  "lesson": "060-ila"
+ },
+ "الخُلْع": {
+  "arabic": "الخُلْع",
+  "translit": "khulʿ",
+  "meaning": "ending the marriage, with the wife's acceptance, by the word khul or its like",
+  "lesson": "061-khul"
+ },
+ "النُّشُوز": {
+  "arabic": "النُّشُوز",
+  "translit": "nushūz",
+  "meaning": "aversion and ill treatment from a spouse; a wife's leaving the house without permission and without right",
+  "lesson": "061-khul"
+ },
+ "العِوَض / البَدَل": {
+  "arabic": "العِوَض / البَدَل",
+  "translit": "ʿiwaḍ / badal",
+  "meaning": "the return given",
+  "lesson": "061-khul"
+ },
+ "المُبَارَأَة": {
+  "arabic": "المُبَارَأَة",
+  "translit": "mubāraʾah",
+  "meaning": "mutual release from the marriage",
+  "lesson": "061-khul"
+ },
+ "البَائِن / الرَّجْعِي": {
+  "arabic": "البَائِن / الرَّجْعِي",
+  "translit": "bāʾin / rajʿī",
+  "meaning": "irrevocable / revocable",
+  "lesson": "061-khul"
+ },
+ "المُظَاهِر": {
+  "arabic": "المُظَاهِر",
+  "translit": "muẓāhir",
+  "meaning": "the man who does so",
+  "lesson": "062-zihar"
+ },
+ "العَوْد": {
+  "arabic": "العَوْد",
+  "translit": "ʿawd",
+  "meaning": "the \"going back\" that makes expiation due",
+  "lesson": "062-zihar"
+ },
+ "المَحَارِم": {
+  "arabic": "المَحَارِم",
+  "translit": "maḥārim",
+  "meaning": "women he may never marry",
+  "lesson": "062-zihar"
+ },
+ "الرَّقَبَة": {
+  "arabic": "الرَّقَبَة",
+  "translit": "raqabah",
+  "meaning": "a slave to be freed",
+  "lesson": "063-zihar-kaffarah"
+ },
+ "المَسِيس": {
+  "arabic": "المَسِيس",
+  "translit": "masīs",
+  "meaning": "intimacy with the wife",
+  "lesson": "063-zihar-kaffarah"
+ },
+ "المُدَبَّر": {
+  "arabic": "المُدَبَّر",
+  "translit": "mudabbar",
+  "meaning": "a slave to be free at the master's death",
+  "lesson": "063-zihar-kaffarah"
+ },
+ "أُمّ الوَلَد": {
+  "arabic": "أُمّ الوَلَد",
+  "translit": "umm al-walad",
+  "meaning": "a slave woman who bore her master a child",
+  "lesson": "063-zihar-kaffarah"
+ },
+ "المُكَاتَب": {
+  "arabic": "المُكَاتَب",
+  "translit": "mukātab",
+  "meaning": "a slave buying his freedom",
+  "lesson": "063-zihar-kaffarah"
+ },
+ "مُتَتَابِعَيْن": {
+  "arabic": "مُتَتَابِعَيْن",
+  "translit": "mutatābiʿayn",
+  "meaning": "consecutive (two months)",
+  "lesson": "063-zihar-kaffarah"
+ },
+ "اللِّعَان": {
+  "arabic": "اللِّعَان",
+  "translit": "liʿān",
+  "meaning": "sworn testimonies with a curse from him and wrath from her",
+  "lesson": "064-lian"
+ },
+ "القَذْف": {
+  "arabic": "القَذْف",
+  "translit": "qadhf",
+  "meaning": "accusing of fornication",
+  "lesson": "064-lian"
+ },
+ "الحَدّ": {
+  "arabic": "الحَدّ",
+  "translit": "ḥadd",
+  "meaning": "the fixed punishment",
+  "lesson": "064-lian"
+ },
+ "نَفْيُ الْوَلَد": {
+  "arabic": "نَفْيُ الْوَلَد",
+  "translit": "nafy al-walad",
+  "meaning": "denying that a child is his",
+  "lesson": "064-lian"
+ },
+ "أَهْلُ الشَّهَادَة": {
+  "arabic": "أَهْلُ الشَّهَادَة",
+  "translit": "ahl al-shahādah",
+  "meaning": "those fit to testify",
+  "lesson": "064-lian"
+ },
+ "الأَقْرَاء": {
+  "arabic": "الأَقْرَاء",
+  "translit": "aqrāʾ",
+  "meaning": "menstrual periods",
+  "lesson": "065-iddah"
+ },
+ "الآيِسَة": {
+  "arabic": "الآيِسَة",
+  "translit": "āyisah",
+  "meaning": "a woman past the age of menstruation",
+  "lesson": "065-iddah"
+ },
+ "المَبْتُوتَة": {
+  "arabic": "المَبْتُوتَة",
+  "translit": "mabtūtah",
+  "meaning": "an irrevocably divorced woman",
+  "lesson": "065-iddah"
+ },
+ "أَبْعَد الأَجَلَيْن": {
+  "arabic": "أَبْعَد الأَجَلَيْن",
+  "translit": "abʿad al-ajalayn",
+  "meaning": "the longer of two terms",
+  "lesson": "065-iddah"
+ },
+ "الإِحْدَاد": {
+  "arabic": "الإِحْدَاد",
+  "translit": "iḥdād",
+  "meaning": "mourning",
+  "lesson": "065-iddah"
+ },
+ "النَّسَب": {
+  "arabic": "النَّسَب",
+  "translit": "nasab",
+  "meaning": "lineage",
+  "lesson": "066-lineage"
+ },
+ "الرَّجْعِيَّة": {
+  "arabic": "الرَّجْعِيَّة",
+  "translit": "rajʿiyyah",
+  "meaning": "revocably divorced woman",
+  "lesson": "066-lineage"
+ },
+ "الفِرَاش": {
+  "arabic": "الفِرَاش",
+  "translit": "firāsh",
+  "meaning": "the marital bed that attributes a child to the husband",
+  "lesson": "066-lineage"
+ },
+ "الْحَبَلُ الظَّاهِر": {
+  "arabic": "الْحَبَلُ الظَّاهِر",
+  "translit": "al-ḥabal al-ẓāhir",
+  "meaning": "evident pregnancy",
+  "lesson": "066-lineage"
+ },
+ "النَّفَقَة": {
+  "arabic": "النَّفَقَة",
+  "translit": "nafaqah",
+  "meaning": "maintenance: food, clothing and lodging",
+  "lesson": "067-wife"
+ },
+ "السُّكْنَى": {
+  "arabic": "السُّكْنَى",
+  "translit": "suknā",
+  "meaning": "lodging",
+  "lesson": "067-wife"
+ },
+ "المَهْر المُعَجَّل": {
+  "arabic": "المَهْر المُعَجَّل",
+  "translit": "al-mahr al-muʿajjal",
+  "meaning": "the part of the dower due at once",
+  "lesson": "067-wife"
+ },
+ "الإِعْسَار": {
+  "arabic": "الإِعْسَار",
+  "translit": "iʿsār",
+  "meaning": "being unable to pay",
+  "lesson": "067-wife"
+ },
+ "الكَفِيل": {
+  "arabic": "الكَفِيل",
+  "translit": "kafīl",
+  "meaning": "a surety",
+  "lesson": "068-absent-children"
+ },
+ "فَرْض القَاضِي": {
+  "arabic": "فَرْض القَاضِي",
+  "translit": "farḍ al-qāḍī",
+  "meaning": "the judge's fixing of an amount",
+  "lesson": "068-absent-children"
+ },
+ "الصُّلْح": {
+  "arabic": "الصُّلْح",
+  "translit": "ṣulḥ",
+  "meaning": "agreement on an amount",
+  "lesson": "068-absent-children"
+ },
+ "الرَّضِيع": {
+  "arabic": "الرَّضِيع",
+  "translit": "raḍīʿ",
+  "meaning": "a suckling infant",
+  "lesson": "068-absent-children"
+ },
+ "التَّبْوِئَة": {
+  "arabic": "التَّبْوِئَة",
+  "translit": "tabwiʾah",
+  "meaning": "a master's letting his slave woman live with her husband",
+  "lesson": "068-absent-children"
+ },
+ "الحَضَانَة": {
+  "arabic": "الحَضَانَة",
+  "translit": "ḥaḍānah",
+  "meaning": "the care and upbringing of a small child",
+  "lesson": "069-custody"
+ },
+ "الغُلَام / الجَارِيَة": {
+  "arabic": "الغُلَام / الجَارِيَة",
+  "translit": "ghulām / jāriyah",
+  "meaning": "boy / girl",
+  "lesson": "069-custody"
+ },
+ "ذُو الرَّحِمِ المَحْرَم": {
+  "arabic": "ذُو الرَّحِمِ المَحْرَم",
+  "translit": "dhū al-raḥim al-maḥram",
+  "meaning": "a blood relative one could never marry",
+  "lesson": "070-relatives"
+ },
+ "الزَّمِن": {
+  "arabic": "الزَّمِن",
+  "translit": "zamin",
+  "meaning": "a chronically disabled person",
+  "lesson": "070-relatives"
+ },
+ "العَقَار / المَتَاع": {
+  "arabic": "العَقَار / المَتَاع",
+  "translit": "ʿaqār / matāʿ",
+  "meaning": "land and buildings / movable goods",
+  "lesson": "070-relatives"
+ },
+ "الاسْتِدَانَة": {
+  "arabic": "الاسْتِدَانَة",
+  "translit": "istidānah",
+  "meaning": "borrowing against the one who owes",
+  "lesson": "070-relatives"
+ },
+ "ضَمِنَ": {
+  "arabic": "ضَمِنَ",
+  "translit": "ḍamina",
+  "meaning": "to be liable to repay",
+  "lesson": "070-relatives"
+ }
+}

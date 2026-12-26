@@ -75,12 +75,12 @@ It is recommended to give it before going to the Eid prayer, so that the poor ca
 | Raisins | one ṣāʿ (see below) |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Raisins | The matn has a ṣāʿ. A report from Abū Ḥanīfah makes it half a ṣāʿ like wheat; his companions, and another report from him, a full ṣāʿ.^[Lub p.160; Jaw p.134.] |
-| Size of the ṣāʿ | Abū Ḥanīfah and Muḥammad: 8 riṭls. Abū Yūsuf: 5⅓.^[Q p.61.] |
-| A child's or insane person's own wealth | Abū Ḥanīfah and Abū Yūsuf: paid from it. Muḥammad and Zufar: not; the father pays from his own.^[Jaw p.133.] |
-| Slaves shared between two | Abū Ḥanīfah: nothing. The two: each pays for the whole slaves in his share.^[Lub p.159; Jaw p.133; Jaw p.134.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Raisins | The matn has a ṣāʿ. A report from Abū Ḥanīfah makes it half a ṣāʿ like wheat; his companions, and another report from him, a full ṣāʿ.^[Lub p.160; Jaw p.134.] | Not stated |
+| Size of the ṣāʿ | Abū Ḥanīfah and Muḥammad: 8 riṭls. Abū Yūsuf: 5⅓.^[Q p.61.] | Abū Ḥanīfah and Muḥammad's (8 riṭls); called sound.^[Lub p.160.] |
+| A child's or insane person's own wealth | Abū Ḥanīfah and Abū Yūsuf: paid from it. Muḥammad and Zufar: not; the father pays from his own.^[Jaw p.133.] | Abū Ḥanīfah and Abū Yūsuf's; preferred and followed by later authorities.^[Lub p.159.] |
+| Slaves shared between two | Abū Ḥanīfah: nothing. The two: each pays for the whole slaves in his share.^[Lub p.159; Jaw p.133; Jaw p.134.] | Not stated |
 
 ## Worked cases
 1. **A baby is born an hour after dawn on Eid.** No fiṭr is due for it.^[Q p.61.]

@@ -100,10 +100,10 @@ A prayer missed on a journey is made up at home as two; one missed at home is ma
 | Missed at home, made up on a journey | 4 |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Sinful journey | Ḥanafīs: the concession applies. Al-Shāfiʿī: it does not.^[Jaw p.88.] |
-| Travelling in the last moments of a prayer time | The Ḥanafī imams: he shortens even if only the time of the opening takbīr is left. Zufar: only if there is time for two rakʿahs.^[Jaw p.86.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Sinful journey | Ḥanafīs: the concession applies. Al-Shāfiʿī: it does not.^[Jaw p.88.] | Not stated |
+| Travelling in the last moments of a prayer time | The Ḥanafī imams: he shortens even if only the time of the opening takbīr is left. Zufar: only if there is time for two rakʿahs.^[Jaw p.86.] | Not stated |
 
 ## Worked cases
 1. **Ṭāriq sets out for a town three days away and reaches the last houses of his city at Ẓuhr.** Once past them he prays two.^[Q p.38; Lub p.106.]

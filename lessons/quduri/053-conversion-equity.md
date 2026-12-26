@@ -106,14 +106,14 @@ In travel there is no share: he takes whom he wishes, but it is better to draw l
 | One captured or emigrates Muslim | severed |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Husband refuses Islam | Abū Ḥanīfah, Muḥammad: bāʾin divorce (sound). Abū Yūsuf: not divorce.^[Lub 3:26.] |
-| Emigrant woman's ʿiddah | Abū Ḥanīfah: none (sound). The two: she has one.^[Lub 3:28.] |
-| Husband's apostasy | Abū Ḥanīfah, Abū Yūsuf: not divorce. Muḥammad: divorce.^[Lub 3:28.] |
-| Marriage in an unbeliever's ʿiddah | Abū Ḥanīfah: kept (sound). Abū Yūsuf, Muḥammad, Zufar: not.^[Lub 3:29; Jaw 2:25.] |
-| Both apostatise | Stands; Zufar: void.^[Jaw 2:24.] |
-| New wife's extra nights | None; al-Shāfiʿī gives them.^[Jaw 2:26.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Husband refuses Islam | Abū Ḥanīfah, Muḥammad: bāʾin divorce. Abū Yūsuf: not divorce.^[Lub 3:26.] | Abū Ḥanīfah and Muḥammad’s; called correct.^[Lub 3:26] |
+| Emigrant woman's ʿiddah | Abū Ḥanīfah: none. The two: she has one.^[Lub 3:28.] | Abū Ḥanīfah’s; called correct.^[Lub 3:28] |
+| Husband's apostasy | Abū Ḥanīfah, Abū Yūsuf: not divorce. Muḥammad: divorce.^[Lub 3:28.] | Abū Ḥanīfah and Abū Yūsuf’s; relied on.^[Lub 3:28] |
+| Marriage in an unbeliever's ʿiddah | Abū Ḥanīfah: kept. Abū Yūsuf, Muḥammad, Zufar: not.^[Lub 3:29; Jaw 2:25.] | Abū Ḥanīfah’s; called correct and relied on.^[Lub 3:29] |
+| Both apostatise | Stands; Zufar: void.^[Jaw 2:24.] | Not stated |
+| New wife's extra nights | None; al-Shāfiʿī gives them.^[Jaw 2:26.] | Not stated |
 
 ## Worked cases
 1. **A woman becomes Muslim; her husband, asked, refuses.** The judge separates them.^[Q p.150.]

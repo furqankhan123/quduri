@@ -71,10 +71,10 @@ According to Abū Ḥanīfah the tithe is on the lessor; according to the two, o
 | Bucket, wheel, camel | half a tenth |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Niṣāb and lasting produce | Abū Ḥanīfah: neither required. Abū Yūsuf and Muḥammad: both.^[Q p.58; Lub p.151.] |
-| When the tithe becomes due | Abū Ḥanīfah and Zufar: when the fruit appears and is safe from spoiling. Abū Yūsuf: when ready for harvest. Muḥammad: when harvested and gathered on the threshing floor.^[Jaw p.126.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Niṣāb and lasting produce | Abū Ḥanīfah: neither required. Abū Yūsuf and Muḥammad: both.^[Q p.58; Lub p.151.] | Abū Ḥanīfah's; called sound, and his proof is preferred.^[Lub p.151.] |
+| When the tithe becomes due | Abū Ḥanīfah and Zufar: when the fruit appears and is safe from spoiling. Abū Yūsuf: when ready for harvest. Muḥammad: when harvested and gathered on the threshing floor.^[Jaw p.126.] | Not stated |
 
 ## Worked cases
 1. **Yaḥyā's rain-fed land gives one wasq of wheat.** Abū Ḥanīfah: a tenth. The two: nothing.^[Q p.58.]

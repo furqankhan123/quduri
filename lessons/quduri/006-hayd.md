@@ -107,14 +107,14 @@ It has no minimum; the maximum is forty days, and what exceeds that is irregular
 | Intercourse | forbidden | allowed |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Least menstruation | Three days; Abū Yūsuf: two days and most of the third.^[Jaw p.29.] |
-| Clean interval within the days | The matn's view is Abū Yūsuf's. Muḥammad distinguishes by the length of the gap. One authority holds the fatwa is on Muḥammad's.^[Jaw p.32.] |
-| Intercourse after ten days, before the bath | Allowed; Zufar and al-Shāfiʿī: not until she bathes.^[Jaw p.32.] |
-| When the excused person's wudu ends | Abū Ḥanīfah and Muḥammad: at the end of the time. Abū Yūsuf: at entry or end. Zufar: at entry only.^[Jaw p.34.] |
-| Maximum post-natal bleeding | Forty days; al-Shāfiʿī: sixty.^[Jaw p.35.] |
-| Twins | Abū Ḥanīfah and Abū Yūsuf: from the first. Muḥammad and Zufar: from the second.^[Q p.20.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Least menstruation | Three days; Abū Yūsuf: two days and most of the third.^[Jaw p.29.] | Not stated |
+| Clean interval within the days | The matn's view is Abū Yūsuf's. Muḥammad distinguishes by the length of the gap.^[Jaw p.32.] | Divided. Abū Yūsuf's: easier, and many later jurists gave fatwa on it.^[Lub p.45; Jaw p.32.] Muḥammad's: one work calls it sounder, with the fatwa on it.^[Jaw p.32.] |
+| Intercourse after ten days, before the bath | Allowed; Zufar and al-Shāfiʿī: not until she bathes.^[Jaw p.32.] | Not stated |
+| When the excused person's wudu ends | Abū Ḥanīfah and Muḥammad: at the end of the time. Abū Yūsuf: at entry or end. Zufar: at entry only.^[Jaw p.34.] | Abū Ḥanīfah and Muḥammad's, called sound for wudu made for the ʿīd prayer.^[Lub p.46.] |
+| Maximum post-natal bleeding | Forty days; al-Shāfiʿī: sixty.^[Jaw p.35.] | Not stated |
+| Twins | Abū Ḥanīfah and Abū Yūsuf: from the first. Muḥammad and Zufar: from the second.^[Q p.20.] | From the first: the sound view, relied on by the authorities.^[Lub p.49.] |
 
 ## Worked cases
 1. **Maryam bleeds for two days only.** It is irregular bleeding, so she owes the prayers.^[Q p.19.]

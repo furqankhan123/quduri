@@ -92,12 +92,12 @@ After she becomes clean, menstruates again and becomes clean again, he may choos
 | Pregnant | any time; three by months (two imams) |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Pregnant wife | Abū Ḥanīfah, Abū Yūsuf: three, a month apart (relied on). Muḥammad and Zufar: one only.^[Lub 3:39.] |
-| Divorcing again after taking her back | The two: after another menses and clean period. Abū Ḥanīfah (and Zufar): may in the next clean period.^[Jaw 2:32.] |
-| Unconsummated wife in menses | May be divorced; Zufar says not.^[Jaw 2:32.] |
-| No-menses wife, gap after intercourse | None needed; Zufar: a month.^[Jaw 2:32.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Pregnant wife | Abū Ḥanīfah, Abū Yūsuf: three, a month apart. Muḥammad and Zufar: one only.^[Lub 3:39.] | Abū Ḥanīfah's and Abū Yūsuf's; relied on by al-Maḥbūbī, al-Nasafī and others.^[Lub 3:39.] |
+| Divorcing again after taking her back | The two: after another menses and clean period. Abū Ḥanīfah (and Zufar): may in the next clean period.^[Jaw 2:32.] | Not stated; the book's ruling is called the well-known narration (ẓāhir al-riwāyah) from Abū Ḥanīfah.^[Lub 3:40.] |
+| Unconsummated wife in menses | May be divorced; Zufar says not.^[Jaw 2:32.] | Not stated |
+| No-menses wife, gap after intercourse | None needed; Zufar: a month.^[Jaw 2:32.] | Not stated |
 
 ## Worked cases
 1. **Ḥasan tells his wife in a clean period, without intercourse, "You are divorced" once and leaves her.** This is the best form.^[Q p.154.]

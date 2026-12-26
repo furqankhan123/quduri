@@ -78,10 +78,10 @@ The root of the difference: for Abū Ḥanīfah, leaving the prayer by one's own
 | fiddling, cracking fingers, hand on hip, sadl, tied hair, turning the face, iqʿāʾ | speech, eating, drinking, returning greeting aloud, turning the chest, sleeping with wet dream, laughing aloud |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| The twelve cases after the tashahhud | Abū Ḥanīfah: void. Abū Yūsuf and Muḥammad: complete.^[Q p.30.] |
-| Whether a sigh of blowing with sound breaks prayer | The two (Abū Ḥanīfah and Muḥammad): yes. Abū Yūsuf: no.^[Jaw p.65.] |
+| Point | Views | Selected view |
+|---|---|---|
+| The twelve cases after the tashahhud | Abū Ḥanīfah: void. Abū Yūsuf and Muḥammad: complete.^[Q p.30.] | Abū Ḥanīfah's: its evidence is preferred in the commentaries and it is relied on.^[Lub p.87.] |
+| Whether a sigh of blowing with sound breaks prayer | The two (Abū Ḥanīfah and Muḥammad): yes. Abū Yūsuf: no.^[Jaw p.65.] | Not stated |
 
 ## Worked cases
 1. **Hamza's nose bleeds in ẓuhr.** He leaves at once, makes wudu and may build, though starting again is better.^[Q p.30; Lub p.85.]

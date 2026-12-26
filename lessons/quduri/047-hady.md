@@ -102,11 +102,11 @@ Voluntary, tamattuʿ and qiran offerings are garlanded (also a vowed one); offer
 | Violations, prevention | no | any time | no^[Lub p.223; Lub p.224; Lub p.226.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Part of an ear lost | Abū Ḥanīfah and Muḥammad: a third or less is accepted. Abū Yūsuf is reported differently.^[Jaw p.180.] |
-| Sharers with different acts of worship | Ours: accepted. Zufar: they must be the same.^[Jaw p.181.] |
-| Time of other offerings | Ours: any time. al-Shāfiʿī: only on the day of sacrifice.^[Jaw p.181.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Part of an ear lost | Abū Ḥanīfah and Muḥammad: a third or less is accepted. Abū Yūsuf is reported differently.^[Jaw p.180.] | Not stated |
+| Sharers with different acts of worship | Ours: accepted. Zufar: they must be the same.^[Jaw p.181.] | Not stated |
+| Time of other offerings | Ours: any time. al-Shāfiʿī: only on the day of sacrifice.^[Jaw p.181.] | Not stated |
 
 ## Worked cases
 1. **Seven share a cow; one wants only meat.** It fails for all.^[Q p.76.]

@@ -94,13 +94,13 @@ Abū Ḥanīfah allows the joining only with the chief imam: one praying alone o
 | Shaving rather than shortening | better^[Q p.67.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Joining at ʿArafah by one alone | Abū Ḥanīfah: no. Abū Yūsuf and Muḥammad: yes.^[Q p.67; Lub p.189.] |
-| Maghrib prayed on the road | Abū Ḥanīfah and Muḥammad: not valid, repeat. Abū Yūsuf: valid, but he did wrong.^[Lub p.190.] |
-| Returning to ʿArafah before sunset after leaving early | The sacrifice falls away; Zufar says it does not.^[Jaw p.157.] |
-| Sermons of Hajj | Three, a day apart (7th, 9th, 11th); Zufar: on three days running (8th, 9th, 10th).^[Jaw p.155.] |
-| Last time for stoning al-ʿAqabah that day | Abū Ḥanīfah: sunset. Abū Yūsuf: midday, after which it is made up.^[Jaw p.158.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Joining at ʿArafah by one alone | Abū Ḥanīfah: no. Abū Yūsuf and Muḥammad: yes.^[Q p.67; Lub p.189.] | Abū Ḥanīfah’s; called correct and relied on.^[Lub p.189] |
+| Maghrib prayed on the road | Abū Ḥanīfah and Muḥammad: not valid, repeat. Abū Yūsuf: valid, but he did wrong.^[Lub p.190.] | Abū Ḥanīfah and Muḥammad’s; relied on by al-Maḥbūbī and al-Nasafī.^[Lub p.190] |
+| Returning to ʿArafah before sunset after leaving early | The sacrifice falls away; Zufar says it does not.^[Jaw p.157.] | It falls away; called correct.^[Jaw p.172; Lub p.209] |
+| Sermons of Hajj | Three, a day apart (7th, 9th, 11th); Zufar: on three days running (8th, 9th, 10th).^[Jaw p.155.] | Not stated |
+| Last time for stoning al-ʿAqabah that day | Abū Ḥanīfah: sunset. Abū Yūsuf: midday, after which it is made up.^[Jaw p.158.] | Not stated |
 
 ## Worked cases
 1. **Ahmad prays ẓuhr in his tent at ʿArafah alone.** On the relied view he prays ʿaṣr later, in its own time.^[Lub p.188; Lub p.189.]
@@ -122,5 +122,5 @@ Abū Ḥanīfah allows the joining only with the chief imam: one praying alone o
 
 ## Sources
 - Q: al-Qudūrī, *Mukhtaṣar*, pp. 67–68.
-- Lub: al-Maydānī, *al-Lubāb*, vol. 1, pp. 187–191.
-- Jaw: al-Ḥaddādī, *al-Jawharah al-Nayyirah*, vol. 1, pp. 155–159.
+- Lub: al-Maydānī, *al-Lubāb*, vol. 1, pp. 187–191, 209.
+- Jaw: al-Ḥaddādī, *al-Jawharah al-Nayyirah*, vol. 1, pp. 155–159, 172.

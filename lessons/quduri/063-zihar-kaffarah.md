@@ -95,11 +95,11 @@ If he owes two and frees two slaves without assigning either, both count; so als
 | Feeding sixty | cannot fast | no |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Half of a shared slave, the owner being well off | Abū Ḥanīfah: does not count. His two companions: counts. His view is judged correct.^[Lub 3:71.] |
-| Half, intercourse, then half | Abū Ḥanīfah: does not count. The two companions: counts, as freeing half frees all.^[Lub 3:71; Lub 3:72.] |
-| Intercourse at night or forgetfully during the fast | Abū Ḥanīfah and Muḥammad: restart. Abū Yūsuf: no. The first is judged correct.^[Lub 3:72.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Half of a shared slave, the owner being well off | Abū Ḥanīfah: does not count. His two companions: counts.^[Lub 3:71.] | Abū Ḥanīfah's; called sound.^[Lub 3:71.] |
+| Half, intercourse, then half | Abū Ḥanīfah: does not count. The two companions: counts, as freeing half frees all.^[Lub 3:71; Lub 3:72.] | Abū Ḥanīfah's principle of divisible freeing is the one declared sound.^[Lub 3:72.] |
+| Intercourse at night or forgetfully during the fast | Abū Ḥanīfah and Muḥammad: restart. Abū Yūsuf: no.^[Lub 3:72.] | Abū Ḥanīfah's and Muḥammad's; called sound.^[Lub 3:72.] |
 
 ## Worked cases
 1. **Zayd has no slave and breaks one day of the fast on a journey.** He starts again.^[Lub 3:72.]

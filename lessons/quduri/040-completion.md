@@ -99,12 +99,12 @@ She is like the man in all this, except that:^[Q p.68; Lub p.195; Jaw p.161.]
 | Arrival tawaf when not entering Makkah first | falls away^[Q p.68.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Sacrifice for delaying al-ziyarah | Abū Ḥanīfah: due; this is relied on.^[Lub p.192.] |
-| Stoning before midday on the 13th | Abū Ḥanīfah: allowed. Abū Yūsuf and Muḥammad: not allowed.^[Jaw p.160.] |
-| Time and place of shaving | Abū Ḥanīfah: the days of sacrifice and the Sanctuary. Abū Yūsuf: neither. Muḥammad: the Sanctuary only. Zufar: the time only.^[Jaw p.160.] |
-| Living on near the Kaʿbah (mujāwarah) | Abū Ḥanīfah: disliked. The two companions: not disliked, rather better.^[Jaw p.161.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Sacrifice for delaying al-ziyarah | Abū Ḥanīfah: due.^[Lub p.192.] | Abū Ḥanīfah’s; relied on.^[Lub p.192] |
+| Stoning before midday on the 13th | Abū Ḥanīfah: allowed. Abū Yūsuf and Muḥammad: not allowed.^[Jaw p.160.] | Abū Ḥanīfah’s; chosen by Burhān al-Sharīʿah, al-Nasafī and Ṣadr al-Sharīʿah.^[Lub p.193] |
+| Time and place of shaving | Abū Ḥanīfah: the days of sacrifice and the Sanctuary. Abū Yūsuf: neither. Muḥammad: the Sanctuary only. Zufar: the time only.^[Jaw p.160.] | Not stated |
+| Living on near the Kaʿbah (mujāwarah) | Abū Ḥanīfah: disliked. The two companions: not disliked, rather better.^[Jaw p.161.] | Not stated |
 
 ## Worked cases
 1. **Yusuf did say after his arrival tawaf.** In tawaf al-ziyarah he does no ramal and no say.^[Q p.68.]

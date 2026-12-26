@@ -91,12 +91,12 @@ If a man gives his daughter in marriage on condition that the other give him his
 | Before consummation, dower named | neither |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Less than ten named | She gets ten; Zufar: the mahr al-mithl.^[Jaw 2:13.] |
-| Increase after contract, divorced before consummation | Drops; Abū Yūsuf: halved with the original.^[Lub 3:16.] |
-| Majbūb's seclusion | Abū Ḥanīfah: full dower (sound). The two: half.^[Lub 3:17.] |
-| Exchange marriage | Valid with mahr al-mithl; al-Shāfiʿī: not valid.^[Jaw 2:16.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Less than ten named | She gets ten; Zufar: the mahr al-mithl.^[Jaw 2:13.] | Not stated |
+| Increase after contract, divorced before consummation | Drops; Abū Yūsuf: halved with the original.^[Lub 3:16.] | Not stated |
+| Majbūb's seclusion | Abū Ḥanīfah: full dower. The two: half.^[Lub 3:17.] | Abū Ḥanīfah’s; called correct.^[Lub 3:17] |
+| Exchange marriage | Valid with mahr al-mithl; al-Shāfiʿī: not valid.^[Jaw 2:16.] | Not stated |
 
 ## Worked cases
 1. **A man names five dirhams.** She is owed ten.^[Q p.147.]

@@ -94,12 +94,12 @@ Ihram begins with intention together with the talbiyah (or another remembrance o
 | Talbiyah | ihram is not entered without it or what stands in its place^[Jaw p.151.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| A blind man with provisions, mount and a guide | Abū Ḥanīfah: he need not go himself, but it is due from his property. The two companions: he must go.^[Jaw p.149.] |
-| Maintenance after return | Abū Yūsuf: there should also be a month's maintenance beyond his return; some scholars do not consider this.^[Jaw p.149.] |
-| A safe road | Some: a condition of the duty itself (reported from Abū Ḥanīfah). Others: a condition of performing it, so that one who dies first must leave a bequest; this is called correct.^[Lub p.178; Jaw p.149.] |
-| Perfume whose substance stays after ihram | Allowed; Muḥammad dislikes it.^[Jaw p.151.] |
+| Point | Views | Selected view |
+|---|---|---|
+| A blind man with provisions, mount and a guide | Abū Ḥanīfah: he need not go himself, but it is due from his property. The two companions: he must go.^[Jaw p.149.] | Not stated |
+| Maintenance after return | Abū Yūsuf: there should also be a month's maintenance beyond his return; some scholars do not consider this.^[Jaw p.149.] | Not stated |
+| A safe road | Some: a condition of the duty itself (reported from Abū Ḥanīfah). Others: a condition of performing it, so that one who dies first must leave a bequest.^[Lub p.178; Jaw p.149.] | A condition of performing; called correct.^[Jaw p.149] |
+| Perfume whose substance stays after ihram | Allowed; Muḥammad dislikes it.^[Jaw p.151.] | Not stated |
 
 ## Worked cases
 1. **Hamid has money for the journey only if he leaves his family without maintenance.** Hajj is not yet due on him.^[Q p.66.]

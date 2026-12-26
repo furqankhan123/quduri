@@ -123,13 +123,13 @@ If a husband comes to own his wife or a share of her, or a wife her husband or a
 | "Divorce her if you wish" | yes | |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Whose status fixes the number | The woman's; al-Shāfiʿī: the man's.^[Jaw 2:42.] |
-| Condition first, "one and one" | Abū Ḥanīfah: one. The two: two.^[Lub 3:50.] |
-| Intending three after "Choose" | One bāʾin; al-Shāfiʿī: three.^[Jaw 2:46.] |
-| "Love me in your heart," lying | Abū Ḥanīfah, Abū Yūsuf: falls; Muḥammad: not.^[Jaw 2:47.] |
-| Wife owns husband: can divorce still fall on her | The two: no. Muḥammad: yes, if consummated.^[Jaw 2:49.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Whose status fixes the number | The woman's; al-Shāfiʿī: the man's.^[Jaw 2:42.] | Not stated |
+| Condition first, "one and one" | Abū Ḥanīfah: one. The two: two.^[Lub 3:50.] | Not stated |
+| Intending three after "Choose" | One bāʾin; al-Shāfiʿī: three.^[Jaw 2:46.] | Not stated |
+| "Love me in your heart," lying | Abū Ḥanīfah, Abū Yūsuf: falls; Muḥammad: not.^[Jaw 2:47.] | Not stated |
+| Wife owns husband: can divorce still fall on her | The two: no. Muḥammad: yes, if consummated.^[Jaw 2:49.] | Not stated |
 
 ## Worked cases
 1. **"You are divorced, divorced, divorced" to a bride before consummation.** One falls.^[Q p.157.]

@@ -59,8 +59,8 @@
      "gloss": "even if",
      "irab": "wāw is wāw al-ḥāl; إِنْ is ḥarf sharṭ waṣliyya, needing no stated jawāb; the clause is ḥāl of الْمَرْأَةِ.",
      "punct": false,
-     "flag": "Some grammarians take the wāw as ḥarf ʿaṭf on a suppressed opposite condition.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف شرط",
+     "alt": "Some grammarians take the wāw as ḥarf ʿaṭf on a suppressed opposite condition."
     },
     {
      "ar": "لَمْ",
@@ -276,8 +276,8 @@
      "gloss": "and when",
      "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ (ghayr jāzim).",
      "punct": false,
-     "flag": "Most grammarians parse إِذَا as a ẓarf for the future, containing the sense of sharṭ.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف شرط",
+     "alt": "Most grammarians parse إِذَا as a ẓarf for the future, containing the sense of sharṭ."
     },
     {
      "ar": "اسْتَأْذَنَهَا",
@@ -2034,7 +2034,7 @@
      "gloss": "he completes",
      "irab": "muḍāriʿ manṣūb by an implied أَنْ with fatḥa; fāʿil is a suppressed هُوَ (the husband); the maṣdar muʾawwal is majrūr by حَتَّى.",
      "punct": false,
-     "flag": "It may be read يَتِمَّ with مَهْرُ as its fāʿil: \"until her peers' dower is complete for her\"."
+     "alt": "It may be read يَتِمَّ with مَهْرُ as its fāʿil: \"until her peers' dower is complete for her\"."
     },
     {
      "ar": "لَهَا",

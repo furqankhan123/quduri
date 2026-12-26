@@ -70,10 +70,10 @@ If the danger is so severe that the enemy will not let them pray dismounted, the
 | Severe danger | pray mounted, singly, by gesture |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Is it still lawful after the Prophet, may Allah bless him and grant him peace? | Abū Ḥanīfah and Muḥammad: yes. Abū Yūsuf: no.^[Lub p.123; Jaw p.100.] |
-| Order of the groups | Ḥanafīs: as above. Mālik: the first group finishes while the imam waits, then he leads the second and gives salām, and they complete. Al-Shāfiʿī: similar, but the imam waits and gives salām with them.^[Jaw p.100.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Is it still lawful after the Prophet, may Allah bless him and grant him peace? | Abū Ḥanīfah and Muḥammad: yes. Abū Yūsuf: no.^[Lub p.123; Jaw p.100.] | Not stated |
+| Order of the groups | Ḥanafīs: as above. Mālik: the first group finishes while the imam waits, then he leads the second and gives salām, and they complete. Al-Shāfiʿī: similar, but the imam waits and gives salām with them.^[Jaw p.100.] | Not stated |
 
 ## Worked cases
 1. **A squad of travellers facing an enemy prays ʿAṣr behind one imam.** Each group prays one rakʿah with him and one by itself.^[Q p.46; Lub p.123.]

@@ -12,8 +12,8 @@
      "gloss": "when",
      "irab": "ḥarf sharṭ (ghayr jāzim), mabnī ʿalā al-sukūn.",
      "punct": false,
-     "flag": "Many grammarians parse it as a ẓarf for the future containing the sense of condition, in the position of naṣb by its jawāb.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف شرط",
+     "alt": "Many grammarians parse it as a ẓarf for the future containing the sense of condition, in the position of naṣb by its jawāb."
     },
     {
      "ar": "احْتُضِرَ",
@@ -1042,8 +1042,8 @@
      "gloss": "a waist wrapper",
      "irab": "khabar of a suppressed mubtadaʾ (هِيَ), marfūʿ by ḍamma.",
      "punct": false,
-     "flag": "It may be read إِزَارٍ, majrūr as badal of ثَلَاثَةِ.",
-     "sentenceRole": "خبر"
+     "sentenceRole": "خبر",
+     "alt": "It may be read إِزَارٍ, majrūr as badal of ثَلَاثَةِ."
     },
     {
      "ar": "وَقَمِيصٌ",
@@ -1313,8 +1313,8 @@
      "gloss": "a waist wrapper",
      "irab": "khabar of a suppressed mubtadaʾ (هِيَ), marfūʿ by ḍamma.",
      "punct": false,
-     "flag": "It may be read إِزَارٍ, majrūr as badal of خَمْسَةِ.",
-     "sentenceRole": "خبر"
+     "sentenceRole": "خبر",
+     "alt": "It may be read إِزَارٍ, majrūr as badal of خَمْسَةِ."
     },
     {
      "ar": "وَقَمِيصٌ",

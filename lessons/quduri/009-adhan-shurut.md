@@ -117,13 +117,13 @@ The commentators count six conditions that come before the prayer; the sixth, th
 | Purity, covering, intention, qiblah, time | needed before the prayer |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Adhān for dawn before time | Abū Ḥanīfah and Muḥammad: not allowed. Abū Yūsuf: allowed in the last half of the night.^[Jaw p.45.] |
-| Tarjīʿ | Not in our school; al-Shāfiʿī: it is done.^[Jaw p.44.] |
-| "The prayer has begun" | Twice; Mālik: once.^[Jaw p.44.] |
-| How much uncovering spoils prayer | Abū Ḥanīfah and Muḥammad: a quarter. Abū Yūsuf: a half.^[Jaw p.46.] |
-| Knee | ʿAwrah; al-Shāfiʿī: not.^[Jaw p.46.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Adhān for dawn before time | Abū Ḥanīfah and Muḥammad: not allowed. Abū Yūsuf: allowed in the last half of the night.^[Jaw p.45.] | Not stated |
+| Tarjīʿ | Not in our school; al-Shāfiʿī: it is done.^[Jaw p.44.] | Not stated |
+| "The prayer has begun" | Twice; Mālik: once.^[Jaw p.44.] | Not stated |
+| How much uncovering spoils prayer | Abū Ḥanīfah and Muḥammad: a quarter. Abū Yūsuf: a half.^[Jaw p.46.] | Not stated |
+| Knee | ʿAwrah; al-Shāfiʿī: not.^[Jaw p.46.] | ʿAwrah; the sounder view counts it with the thigh.^[Lub p.62.] |
 
 ## Worked cases
 1. **Khālid gives the ʿaṣr adhān a little before the time.** It does not count and is given again within the time.^[Lub p.60.]

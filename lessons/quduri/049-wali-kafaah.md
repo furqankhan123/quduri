@@ -101,21 +101,21 @@ If a woman marries for less than her mahr al-mithl, the guardians may object wit
 | Anyone else | keep or cancel |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Adult woman without a guardian | Abū Ḥanīfah: valid. Abū Yūsuf and Muḥammad: not without one (return reported).^[Lub 3:8.] Al-Shāfiʿī: a woman's word never contracts it.^[Jaw 2:6.] |
-| Forcing an adult virgin | Not allowed; al-Shāfiʿī allows the father and grandfather.^[Jaw 2:7.] |
-| Zina and silence | Abū Ḥanīfah: silence suffices (sound). The two: speech.^[Lub 3:9.] |
-| Oath over consent | Abū Ḥanīfah: none. The two: oath (fatwa).^[Lub 3:9.] |
-| Minor married by other than father or grandfather | Choice at maturity; Abū Yūsuf: no choice.^[Jaw 2:9.] |
-| Suitability in religion | Considered by Abū Ḥanīfah and Abū Yūsuf (sound); Muḥammad does not, except in gross cases.^[Jaw 2:11.] |
-| Trades | Considered by the two; two narrations from Abū Ḥanīfah.^[Lub 3:13.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Adult woman without a guardian | Abū Ḥanīfah: valid. Abū Yūsuf and Muḥammad: not without one.^[Lub 3:8.] Al-Shāfiʿī: a woman’s word never contracts it.^[Jaw 2:6.] | Abū Ḥanīfah’s, to which Abū Yūsuf is said to have returned (called correct). For an unsuitable husband, the narration that the marriage is not valid is chosen for fatwa.^[Lub 3:8.] |
+| Forcing an adult virgin | Not allowed; al-Shāfiʿī allows the father and grandfather.^[Jaw 2:7.] | Not stated |
+| Zina and silence | Abū Ḥanīfah: silence suffices. The two: speech.^[Lub 3:9.] | Abū Ḥanīfah’s; called correct and relied on.^[Lub 3:9] |
+| Oath over consent | Abū Ḥanīfah: none. The two: oath.^[Lub 3:9.] | The two companions’; fatwa is on it.^[Lub 3:9] |
+| Minor married by other than father or grandfather | Choice at maturity; Abū Yūsuf: no choice.^[Jaw 2:9.] | Not stated |
+| Suitability in religion | Considered by Abū Ḥanīfah and Abū Yūsuf; Muḥammad does not, except in gross cases.^[Jaw 2:11.] | It is considered; called correct.^[Jaw 2:11; Lub 3:13] |
+| Trades | Considered by the two; two narrations from Abū Ḥanīfah.^[Lub 3:13.] | The commentators differ: fatwa is that a weaver, cupper, sweeper or tanner does not match a perfumer, draper or money-changer;^[Lub 3:13.] the apparent narration from Abū Ḥanīfah is that trades are not considered.^[Jaw 2:12.] |
 
 ## Worked cases
 1. **A father asks his adult daughter about Saʿīd, whom she knows, and she is silent.** This is consent.^[Q p.146; Lub 3:8.]
 2. **A cousin, while her father is present, asks her and she is silent.** It is not consent; she must speak.^[Lub 3:9; Jaw 2:7.]
 3. **An uncle marries off a small girl to a suitable man with a full dower.** On maturity she may keep it or cancel it through a judge.^[Lub 3:10; Jaw 2:10.]
-4. **A woman marries a man who cannot pay dower or maintenance.** He is not suitable, and the guardians may seek separation.^[Q pp.146–147.]
+4. **A woman marries a man who cannot pay dower or maintenance.** He is not suitable, and the guardians may seek separation.^[Q pp.146–147.] On the narration chosen for fatwa, if she married him herself the marriage is not valid at all.^[Lub 3:8.]
 
 ## Common confusions
 - **Silence is not consent for everyone:** not for a woman previously married.^[Q p.146.]

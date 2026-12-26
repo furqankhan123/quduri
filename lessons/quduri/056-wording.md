@@ -98,14 +98,14 @@ The divorce of one compelled and of one drunk takes effect. The drunk meant is f
 | With severity | bāʾin | not needed for one |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Intending more than one with plain words | Only one; al-Shāfiʿī: what he intends.^[Jaw 2:33.] |
-| Indirect words other than the three | Bāʾin; al-Shāfiʿī: revocable.^[Jaw 2:34.] |
-| Intending two with other indirect words | One; Zufar: two.^[Jaw 2:34.] |
-| Hand or foot | No divorce; Zufar and al-Shāfiʿī: it counts.^[Jaw 2:37.] |
-| Compelled person | Counts; al-Shāfiʿī: not.^[Jaw 2:38.] |
-| Drunk person | Counts; al-Karkhī and al-Ṭaḥāwī: not.^[Jaw 2:38.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Intending more than one with plain words | Only one; al-Shāfiʿī: what he intends.^[Jaw 2:33.] | Not stated |
+| Indirect words other than the three | Bāʾin; al-Shāfiʿī: revocable.^[Jaw 2:34.] | Not stated |
+| Intending two with other indirect words | One; Zufar: two.^[Jaw 2:34.] | Not stated |
+| Hand or foot | No divorce; Zufar and al-Shāfiʿī: it counts.^[Jaw 2:37.] | Not stated |
+| Compelled person | Counts; al-Shāfiʿī: not.^[Jaw 2:38.] | Not stated |
+| Drunk person | Counts; al-Karkhī and al-Ṭaḥāwī: not.^[Jaw 2:38.] | Not stated |
 
 ## Worked cases
 1. **A man says "You are divorced" intending three.** One revocable divorce.^[Q p.155.]

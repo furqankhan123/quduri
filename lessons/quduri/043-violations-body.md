@@ -106,13 +106,13 @@ The unit ends with tawaf done without purity; it is treated in the next lesson.
 | Nails | a whole hand or foot, or all | a few scattered^[Q p.72.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Perfume on part of a limb | Relied view: ṣadaqah. Muḥammad: a share of a dam by the portion.^[Lub p.203.] |
-| Cupping places | Abū Ḥanīfah: dam. The two companions: ṣadaqah.^[Q p.72.] |
-| Scattered nails | Abū Ḥanīfah and Abū Yūsuf: ṣadaqah. Muḥammad: dam.^[Q p.72.] |
-| Separating in the make-up Hajj | Ours: not required. Zufar, Mālik and al-Shāfiʿī require it, each from a different point.^[Jaw p.170.] |
-| Intercourse in Umrah | al-Shāfiʿī: spoiled in both cases, with a badanah.^[Jaw p.171.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Perfume on part of a limb | The text: ṣadaqah. Muḥammad: a share of a dam by the portion.^[Lub p.203.] | Ṣadaqah, the ẓāhir al-riwāyah; called correct.^[Lub p.203] |
+| Cupping places | Abū Ḥanīfah: dam. The two companions: ṣadaqah.^[Q p.72.] | Abū Ḥanīfah’s; relied on by al-Maḥbūbī and al-Nasafī.^[Lub p.204] |
+| Scattered nails | Abū Ḥanīfah and Abū Yūsuf: ṣadaqah. Muḥammad: dam.^[Q p.72.] | Abū Ḥanīfah and Abū Yūsuf’s; relied on by al-Maḥbūbī and al-Nasafī.^[Lub p.205] |
+| Separating in the make-up Hajj | Ours: not required. Zufar, Mālik and al-Shāfiʿī require it, each from a different point.^[Jaw p.170.] | Not stated |
+| Intercourse in Umrah | al-Shāfiʿī: spoiled in both cases, with a badanah.^[Jaw p.171.] | Not stated |
 
 ## Worked cases
 1. **Hamza, ill, shaves his head.** He chooses among a sheep, feeding six poor, or three days' fasting.^[Q p.72.]

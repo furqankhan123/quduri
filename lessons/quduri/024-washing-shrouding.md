@@ -96,12 +96,12 @@ The cost of the shroud comes from the estate before debts.^[Jaw p.104.]
 Sources for the table.^[Q p.47; Q p.48; Lub p.128; Jaw p.105.]
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Cleaning the private parts before washing | Abū Ḥanīfah and Muḥammad: yes, with a cloth on the hand. Abū Yūsuf: no.^[Jaw p.103.] |
-| If something comes out after washing | Ḥanafīs: wash it off only. Ibn Sīrīn: repeat the washing. Al-Shāfiʿī: repeat the wudu.^[Jaw p.104.] |
-| Husband washing his wife | Ḥanafīs: not allowed. Al-Shāfiʿī: allowed.^[Jaw p.104.] |
-| Placing a woman's hair | Ḥanafīs: on her chest. Al-Shāfiʿī: on her back.^[Jaw p.105.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Cleaning the private parts before washing | Abū Ḥanīfah and Muḥammad: yes, with a cloth on the hand. Abū Yūsuf: no.^[Jaw p.103.] | Not stated |
+| If something comes out after washing | Ḥanafīs: wash it off only. Ibn Sīrīn: repeat the washing. Al-Shāfiʿī: repeat the wudu.^[Jaw p.104.] | Not stated |
+| Husband washing his wife | Ḥanafīs: not allowed. Al-Shāfiʿī: allowed.^[Jaw p.104.] | Not stated |
+| Placing a woman's hair | Ḥanafīs: on her chest. Al-Shāfiʿī: on her back.^[Jaw p.105.] | Not stated |
 
 ## Worked cases
 1. **Something leaves the body after washing.** It is washed away and neither washing nor wudu is repeated.^[Q p.47; Lub p.127.]

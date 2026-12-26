@@ -84,10 +84,10 @@ The days may be separate or consecutive.^[Q p.63.] Consecutive is recommended.^[
 | Any breach outside Ramadan | yes | no |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Drops in the male urinary passage | Abū Ḥanīfah: does not break. Abū Yūsuf: breaks. The first is relied on by several.^[Q p.63; Lub p.168.] |
-| Wet medicine on a deep wound, arrival not certain | Abū Ḥanīfah: breaks. The two: does not.^[Lub p.168.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Drops in the male urinary passage | Abū Ḥanīfah: does not break. Abū Yūsuf: breaks. The first is relied on by several.^[Q p.63; Lub p.168.] | Abū Ḥanīfah's; relied on by several, as the more fitting and the apparent transmitted view.^[Lub p.168; Lub p.169.] |
+| Wet medicine on a deep wound, arrival not certain | Abū Ḥanīfah: breaks. The two: does not.^[Lub p.168.] | The two companions' (if arrival is not certain, the fast stands); called sound.^[Jaw p.141.] |
 
 ## Worked cases
 1. **A man deliberately eats lunch on a Ramadan day he intended at night.** Make-up and expiation.^[Q p.63; Jaw p.140.]

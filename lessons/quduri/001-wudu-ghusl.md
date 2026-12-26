@@ -25,7 +25,9 @@
 
 وَالْمَفْرُوضُ فِي مَسْحِ الرَّأْسِ مِقْدَارُ النَّاصِيَةِ لِمَا رَوَى الْمُغِيرَةُ بْنُ شُعْبَةَ [أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَتَى سُبَاطَةَ قَوْمٍ فَبَالَ وَتَوَضَّأَ وَمَسَحَ عَلَى نَاصِيَتِهِ وَخُفَّيْهِ].
 
-وَسُنَنُ الطَّهَارَةِ: وَغَسْلُ الْيَدَيْنِ قَبْلَ إِدْخَالِهِمَا الْإِنَاءَ إِذَا اسْتَيْقَظَ الْمُتَوَضِّئُ مِنْ نَوْمِهِ وَتَسْمِيَةُ اللَّهِ تَعَالَى فِي ابْتِدَاءِ الْوُضُوءِ وَالسِّوَاكُ وَالْمَضْمَضَةُ وَالِاسْتِنْشَاقُ وَمَسْحُ الْأُذُنَيْنِ وَتَخْلِيلُ اللِّحْيَةِ وَالْأَصَابِعِ وَتَكْرَارُ الْغَسْلِ إِلَى الثَّلَاثِ.
+وَسُنَنُ الطَّهَارَةِ: غَسْلُ الْيَدَيْنِ قَبْلَ إِدْخَالِهِمَا الْإِنَاءَ إِذَا اسْتَيْقَظَ الْمُتَوَضِّئُ مِنْ نَوْمِهِ وَتَسْمِيَةُ اللَّهِ تَعَالَى فِي ابْتِدَاءِ الْوُضُوءِ.
+
+وَالسِّوَاكُ وَالْمَضْمَضَةُ وَالِاسْتِنْشَاقُ وَمَسْحُ الْأُذُنَيْنِ وَتَخْلِيلُ اللِّحْيَةِ وَالْأَصَابِعِ وَتَكْرَارُ الْغَسْلِ إِلَى الثَّلَاثِ.
 
 وَيُسْتَحَبُّ لِلْمُتَوَضِّئِ أَنْ يَنْوِيَ الطَّهَارَةَ وَيَسْتَوْعِبَ رَأْسَهُ بِالْمَسْحِ وَيُرَتِّبَ الْوُضُوءَ فَيَبْدَأَ بِمَا بَدَأَ اللَّهُ تَعَالَى بِذِكْرِهِ وَبِالْمَيَامِنِ.
 
@@ -98,11 +100,11 @@ Madhy and wady do not require ghusl; they require wudu.^[Q p.12; Jaw p.12.]
 | Intercourse without emission | | yes |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Elbows and ankles in washing | Included; Zufar says they are not.^[Lub p.6; Jaw p.4.] |
-| Combing the beard | Abū Yūsuf: sunnah. Abū Ḥanīfah and Muḥammad: permitted.^[Lub p.10.] |
-| Semen that leaves its place with desire but comes out after desire has ended | Abū Ḥanīfah and Muḥammad: ghusl is due. Abū Yūsuf requires desire at the time it comes out too.^[Lub p.16.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Elbows and ankles in washing | Included; Zufar says they are not.^[Lub p.6; Jaw p.4.] | Included: discussing it is called pointless after consensus.^[Lub p.6.] |
+| Combing the beard | Abū Yūsuf: sunnah. Abū Ḥanīfah and Muḥammad: permitted.^[Lub p.10.] | Abū Yūsuf's (sunnah), preferred in one major work.^[Lub p.10.] |
+| Semen that leaves its place with desire but comes out after desire has ended | Abū Ḥanīfah and Muḥammad: ghusl is due. Abū Yūsuf requires desire at the time it comes out too.^[Lub p.16.] | Not stated |
 
 ## Worked cases
 1. **Zayd wipes only the front quarter of his head.** His wudu is valid: the obligatory amount is met. He has left the sunnah of wiping all of it.^[Lub p.6; Lub p.11.]

@@ -98,12 +98,12 @@ Whoever follows an imam and then learns he was without wudu repeats the prayer.^
 | One follower / two | right of imam / behind |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Tayammum leading wudu-holders | Allowed; Muḥammad: not.^[Jaw p.62.] |
-| Standing behind a sitting imam | Allowed; Muḥammad: not.^[Lub p.82; Jaw p.62.] |
-| Bowing behind a nodding imam | Not allowed; Zufar: allowed.^[Jaw p.62.] |
-| Old women going out | As above: Abū Ḥanīfah three prayers, the companions all.^[Q p.29.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Tayammum leading wudu-holders | Allowed; Muḥammad: not.^[Jaw p.62.] | Not stated |
+| Standing behind a sitting imam | Allowed; Muḥammad: not.^[Lub p.82; Jaw p.62.] | Not stated |
+| Bowing behind a nodding imam | Not allowed; Zufar: allowed.^[Jaw p.62.] | Not stated |
+| Old women going out | As above: Abū Ḥanīfah three prayers, the companions all.^[Q p.29.] | Neither: today's fatwa is that it is disliked in all prayers.^[Lub p.82; Jaw p.61.] |
 
 ## Worked cases
 1. **ʿAlī prays with only one other man.** The other stands at his right.^[Q p.29.]

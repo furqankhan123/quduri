@@ -30,7 +30,7 @@
 
 وَإِنْ كَانَتِ الْبِئْرُ مَعِينًا لَا تُنْزَحُ وَوَجَبَ نَزْحُ مَا فِيهَا مِنَ الْمَاءِ أَخْرَجُوا مِقْدَارَ مَا كَانَ فِيهَا مِنَ الْمَاءِ.
 
-وَقَدْ رُوِيَ عَنْ مُحَمَّدِ بْنِ الْحَسَنِ رَحِمَهُ اللَّهُ عَلَيْهِ أَنَّهُ قَالَ: يُنْزَحُ مِنْهَا مِائَتَا دَلْوٍ إِلَى ثَلَاثِمِائَةِ دَلْوٍ.
+وَقَدْ رُوِيَ عَنْ مُحَمَّدِ بْنِ الْحَسَنِ رَحْمَةُ اللَّهِ عَلَيْهِ أَنَّهُ قَالَ: يُنْزَحُ مِنْهَا مِائَتَا دَلْوٍ إِلَى ثَلَاثِمِائَةِ دَلْوٍ.
 
 وَإِذَا وُجِدَ فِي الْبِئْرِ فَأْرَةٌ أَوْ غَيْرُهَا وَلَا يَدْرُونَ مَتَى وَقَعَتْ وَلَمْ تَنْتَفِخْ وَلَمْ تَتَفَسَّخْ أَعَادُوا صَلَاةَ يَوْمٍ وَلَيْلَةٍ إِذَا كَانُوا تَوَضَّئُوا مِنْهَا وَغَسَلُوا كُلَّ شَيْءٍ أَصَابَهُ مَاؤُهَا.
 
@@ -42,9 +42,7 @@
 
 وَسُؤْرُ الْهِرَّةِ وَالدَّجَاجَةِ الْمُخَلَّاةِ وَسِبَاعِ الطَّيْرِ وَمَا يَسْكُنُ فِي الْبُيُوتِ مِثْلَ الْحَيَّةِ وَالْفَأْرَةِ مَكْرُوهٌ.
 
-وَسُؤْرُ الْحِمَارِ وَالْبَغْلِ مَشْكُوكٌ فِيهِمَا.
-
-فَإِنْ لَمْ يَجِدْ غَيْرَهُمَا تَوَضَّأَ بِهِمَا وَتَيَمَّمَ بِأَيِّهِمَا بَدَأَ جَازَ.
+وَسُؤْرُ الْحِمَارِ وَالْبَغْلِ مَشْكُوكٌ فِيهِمَا فَإِنْ لَمْ يَجِدْ غَيْرَهُمَا تَوَضَّأَ بِهِمَا وَتَيَمَّمَ بِأَيِّهِمَا بَدَأَ جَازَ.
 
 ## Explanation
 ### Drawing out a well
@@ -105,15 +103,15 @@ The repeating of prayers concerns those who were in a state of impurity when the
 | Doubtful leftover, nothing else | wudu and tayammum |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Prayers after a find of unknown time | Abū Ḥanīfah: one day, or three if swollen. Abū Yūsuf and Muḥammad: none until the time is known.^[Q p.14; Lub p.28.] |
-| Several mice | Abū Yūsuf: up to four as one; five to nine as a cat; ten as a dog. Muḥammad: three as a cat; six as a dog.^[Jaw p.17.] |
-| A dog taken out alive | One commentator: all the water is drawn. Another: the water is not impure if its mouth did not reach it.^[Jaw p.18; Lub p.26.] |
-| A large bucket used once or twice | Counted; Zufar and al-Ḥasan ibn Ziyād: not accepted.^[Jaw p.18.] |
-| Leftover of the cat | Abū Ḥanīfah and Muḥammad: disliked. Abū Yūsuf: not disliked.^[Jaw p.20.] |
-| Leftover of beasts of prey | Impure with the Ḥanafīs; al-Shāfiʿī: pure.^[Jaw p.19.] |
-| Order with donkey's leftover | Either first; Zufar: wudu first.^[Jaw p.20.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Prayers after a find of unknown time | Abū Ḥanīfah: one day, or three if swollen. Abū Yūsuf and Muḥammad: none until the time is known.^[Q p.14; Lub p.28.] | Divided: one authority chose the two companions'.^[Lub p.28.] Leading jurists relied on Abū Ḥanīfah's, called more cautious.^[Lub p.28.] |
+| Several mice | Abū Yūsuf: up to four as one; five to nine as a cat; ten as a dog. Muḥammad: three as a cat; six as a dog.^[Jaw p.17.] | Not stated |
+| A dog taken out alive | One commentator: all the water is drawn. Another: the water is not impure if its mouth did not reach it.^[Jaw p.18; Lub p.26.] | Not stated |
+| A large bucket used once or twice | Counted; Zufar and al-Ḥasan ibn Ziyād: not accepted.^[Jaw p.18.] | Not stated |
+| Leftover of the cat | Abū Ḥanīfah and Muḥammad: disliked. Abū Yūsuf: not disliked.^[Jaw p.20.] | Not stated |
+| Leftover of beasts of prey | Impure with the Ḥanafīs; al-Shāfiʿī: pure.^[Jaw p.19.] | Not stated |
+| Order with donkey's leftover | Either first; Zufar: wudu first.^[Jaw p.20.] | Either first: the sounder view.^[Lub p.29.] |
 
 ## Worked cases
 1. **A sparrow dies in Zayd's well and is taken out at once.** Twenty buckets must be drawn; up to thirty is better.^[Q p.14; Lub p.25.]

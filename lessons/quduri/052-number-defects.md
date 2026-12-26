@@ -79,12 +79,12 @@ If she married him knowing he was ʿinnīn, she has no choice.^[Lub 3:25; Jaw 2:
 | Defect in wife | none for husband |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Husband's insanity, leprosy, baraṣ | Abū Ḥanīfah, Abū Yūsuf: no choice (sound). Muḥammad: choice.^[Lub 3:25.] |
-| Wife's defects | No choice for husband; al-Shāfiʿī: choice for five defects.^[Jaw 2:21; Jaw 2:22.] |
-| Slave's limit | Two; Mālik: as a free man.^[Jaw 2:21.] |
-| Slave woman of the People of the Book | May be married; al-Shāfiʿī: no.^[Jaw 2:21.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Husband's insanity, leprosy, baraṣ | Abū Ḥanīfah, Abū Yūsuf: no choice. Muḥammad: choice.^[Lub 3:25.] | Abū Ḥanīfah and Abū Yūsuf’s; called correct.^[Lub 3:25] |
+| Wife's defects | No choice for husband; al-Shāfiʿī: choice for five defects.^[Jaw 2:21; Jaw 2:22.] | Not stated |
+| Slave's limit | Two; Mālik: as a free man.^[Jaw 2:21.] | Not stated |
+| Slave woman of the People of the Book | May be married; al-Shāfiʿī: no.^[Jaw 2:21.] | Not stated |
 
 ## Worked cases
 1. **A free man with four wives divorces one finally and wishes to marry that week.** He must wait for her ʿiddah.^[Q pp.149–150.]

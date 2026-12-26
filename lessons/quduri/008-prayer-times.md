@@ -76,12 +76,12 @@ The wording has witr beginning after ʿishāʾ and ending at dawn.^[Q p.24.] The
 | Witr | after ʿishāʾ | true dawn | end of night for one sure to wake |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| End of ẓuhr | Abū Ḥanīfah: two lengths, called the sound view.^[Lub p.55.] Abū Yūsuf, Muḥammad, Zufar and the three other imams: one length; some say the fatwa is on this.^[Lub p.56.] |
-| Twilight | Abū Ḥanīfah: whiteness. The two companions: redness, and it is also narrated from him.^[Jaw p.41.] Some say the fatwa is on redness; others upheld Abū Ḥanīfah's view.^[Lub p.57.] |
-| Witr | Abū Ḥanīfah: obligatory, sharing ʿishāʾ's time. The two companions: sunnah, after ʿishāʾ.^[Jaw p.42.] |
-| Cooling the noon prayer | One account requires congregation in a mosque, a hot land and strong heat.^[Jaw p.42.] Another makes no such distinction.^[Lub p.57.] Al-Shāfiʿī: one praying at home prays early.^[Jaw p.42.] |
+| Point | Views | Selected view |
+|---|---|---|
+| End of ẓuhr | Abū Ḥanīfah: two lengths.^[Lub p.55.] Abū Yūsuf, Muḥammad, Zufar and the three other imams: one length.^[Lub p.56.] | Divided. Two lengths: called sound and chosen by many.^[Lub p.55.] One length: taken by others, with fatwa on it.^[Lub p.56.] |
+| Twilight | Abū Ḥanīfah: whiteness. The two companions: redness, and it is also narrated from him.^[Jaw p.41.] | Divided. Redness: fatwa is on it.^[Lub p.57.] Whiteness: upheld by leading jurists.^[Lub p.57.] Redness is called easier for people, whiteness more cautious.^[Jaw p.42.] |
+| Witr | Abū Ḥanīfah: obligatory, sharing ʿishāʾ's time. The two companions: sunnah, after ʿishāʾ.^[Jaw p.42.] | Abū Ḥanīfah's (wājib), called sounder.^[Lub p.75.] |
+| Cooling the noon prayer | One account requires congregation in a mosque, a hot land and strong heat.^[Jaw p.42.] Another makes no such distinction.^[Lub p.57.] Al-Shāfiʿī: one praying at home prays early.^[Jaw p.42.] | Not stated |
 
 ## Worked cases
 1. **Ḥamzah prays fajr while the light on the horizon is still a vertical streak followed by darkness.** His prayer is before its time, since the time starts with the light spread across the horizon.^[Lub p.55; Jaw p.41.]
@@ -103,5 +103,5 @@ The wording has witr beginning after ʿishāʾ and ending at dawn.^[Q p.24.] The
 
 ## Sources
 - Q: al-Qudūrī, *Mukhtaṣar*, pp. 23–24.
-- Lub: al-Maydānī, *al-Lubāb*, vol. 1, pp. 55–58.
+- Lub: al-Maydānī, *al-Lubāb*, vol. 1, pp. 55–58, 75.
 - Jaw: al-Ḥaddādī, *al-Jawharah al-Nayyirah*, vol. 1, pp. 41–43.

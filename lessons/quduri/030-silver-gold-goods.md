@@ -77,12 +77,12 @@ The value of trade goods is added to gold and silver.^[Q p.57; Lub p.149.] Gold 
 | Trade goods | value of either niṣāb | a quarter of a tenth^[Jaw p.124.] | |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Excess over the niṣāb | Abū Ḥanīfah: only in steps of 40 dirhams or 4 mithqāls. Abū Yūsuf and Muḥammad: in proportion.^[Q p.56; Jaw p.123.] |
-| Adding gold to silver | Abū Ḥanīfah: by value. The two: by parts. The imam's view is preferred by several.^[Lub p.149.] |
-| Currency for valuing goods | Abū Ḥanīfah: the one that gives a niṣāb and serves the poor better. Abū Yūsuf: the money they were bought with. Muḥammad: the common currency.^[Jaw p.124.] |
-| Date of the value | Abū Ḥanīfah: when the year ends. The two: the day of payment.^[Jaw p.124.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Excess over the niṣāb | Abū Ḥanīfah: only in steps of 40 dirhams or 4 mithqāls. Abū Yūsuf and Muḥammad: in proportion.^[Q p.56; Jaw p.123.] | Abū Ḥanīfah's; called sound.^[Lub p.147.] |
+| Adding gold to silver | Abū Ḥanīfah: by value. The two: by parts. The imam's view is preferred by several.^[Lub p.149.] | Abū Ḥanīfah's; preferred, and called better for the poor and more cautious.^[Lub p.149.] |
+| Currency for valuing goods | Abū Ḥanīfah: the one that gives a niṣāb and serves the poor better. Abū Yūsuf: the money they were bought with. Muḥammad: the common currency.^[Jaw p.124.] | Not stated |
+| Date of the value | Abū Ḥanīfah: when the year ends. The two: the day of payment.^[Jaw p.124.] | Not stated |
 
 ## Worked cases
 1. **Ḥāmid has 230 dirhams for a year.** Abū Ḥanīfah: five dirhams only. The two also charge the thirty in proportion.^[Q p.56; Lub p.146.]

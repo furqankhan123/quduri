@@ -84,10 +84,10 @@ The couple are not separated for it. She is told to borrow on his account.^[Q p.
 | held back for prompt dower; ill in his house; divorced, in her waiting period | disobedient; too young; widow; sinful cause of separation; imprisoned, abducted, pilgrimage without him |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Number of servants | Abū Ḥanīfah and Muḥammad: one (judged correct). Abū Yūsuf: two.^[Lub 3:95.] |
-| Abducted wife, or pilgrim with a mahram | Abū Yūsuf: she has maintenance. The relied view: none.^[Lub 3:94.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Number of servants | Abū Ḥanīfah and Muḥammad: one. Abū Yūsuf: two.^[Lub 3:95.] | Abū Ḥanīfah's and Muḥammad's; called sound.^[Lub 3:95.] |
+| Abducted wife, or pilgrim with a mahram | Abū Yūsuf: she has maintenance. The other view: none.^[Lub 3:94.] | No maintenance; this is the relied-on view.^[Lub 3:94.] |
 
 ## Worked cases
 1. **Fāṭimah will not move until her prompt dower is paid.** She is owed maintenance.^[Lub 3:92.]

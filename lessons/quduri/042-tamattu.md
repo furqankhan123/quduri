@@ -94,12 +94,12 @@ If her menses come at the time of ihram, she bathes (to be clean), takes ihram a
 | Sacrifice | due; else 3 + 7 days | the driven animal^[Q p.71.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Ifrad or tamattu | The sound view: tamattu is better. A narration from Abū Ḥanīfah: ifrad.^[Jaw p.164.] |
-| Ishʿār | Abū Ḥanīfah: disliked (some say he meant the excess of people in his time). The two companions: good.^[Lub p.200; Jaw p.165.] |
-| Driver of an animal who goes home | Abū Ḥanīfah and Abū Yūsuf: tamattu stays. Muḥammad: broken.^[Lub p.201.] |
-| Is the day of sacrifice in the Hajj months? | Yes; Abū Yūsuf says no.^[Jaw p.166.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Ifrad or tamattu | Ours: tamattuʿ. A narration from Abū Ḥanīfah: ifrad.^[Jaw p.164.] | Tamattuʿ; called correct.^[Jaw p.164] |
+| Ishʿār | Abū Ḥanīfah: disliked (some say he meant the excess of people in his time). The two companions: good.^[Lub p.200; Jaw p.165.] | The two companions’; the author is said to have held that fatwa is on it.^[Jaw p.166.] Abū Ḥanīfah’s dislike is better read as aimed at the excess of his time.^[Lub p.200.] |
+| Driver of an animal who goes home | Abū Ḥanīfah and Abū Yūsuf: tamattu stays. Muḥammad: broken.^[Lub p.201.] | Not stated |
+| Is the day of sacrifice in the Hajj months? | Yes; Abū Yūsuf says no.^[Jaw p.166.] | Not stated |
 
 ## Worked cases
 1. **Faris, with no animal, does Umrah in Shawwāl, returns to his family, then comes for Hajj.** He is not a mutamattiʿ.^[Lub p.201.]

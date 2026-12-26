@@ -81,11 +81,11 @@ Shaving delayed past the days of sacrifice requires a dam according to Abū Ḥa
 | Most of ziyārah left out | still in ihram^[Lub p.208.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Ṣadar without wudu | Sounder: ṣadaqah. Another narration from Abū Ḥanīfah: a sheep.^[Lub p.208.] |
-| The say | Ours: wājib, a dam. al-Shāfiʿī: farḍ like the visiting tawaf.^[Jaw p.172.] |
-| Delayed shaving and ziyārah | Abū Ḥanīfah: dam. The two companions: nothing.^[Q p.73; Lub p.210.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Ṣadar without wudu | Ṣadaqah. Another narration from Abū Ḥanīfah: a sheep.^[Lub p.208.] | Ṣadaqah; called sounder.^[Lub p.208; Jaw p.172] |
+| The say | Ours: wājib, a dam. al-Shāfiʿī: farḍ like the visiting tawaf.^[Jaw p.172.] | Not stated |
+| Delayed shaving and ziyārah | Abū Ḥanīfah: dam. The two companions: nothing.^[Q p.73; Lub p.210.] | Abū Ḥanīfah’s; called correct.^[Lub p.211] |
 
 ## Worked cases
 1. **Ali performs tawaf al-ziyarah without wudu and repeats it while in Makkah.** No sacrifice is due.^[Lub p.207.]
@@ -105,5 +105,5 @@ Shaving delayed past the days of sacrifice requires a dam according to Abū Ḥa
 
 ## Sources
 - Q: al-Qudūrī, *Mukhtaṣar*, pp. 72–73.
-- Lub: al-Maydānī, *al-Lubāb*, vol. 1, pp. 207–210.
+- Lub: al-Maydānī, *al-Lubāb*, vol. 1, pp. 207–211.
 - Jaw: al-Ḥaddādī, *al-Jawharah al-Nayyirah*, vol. 1, pp. 171–173.

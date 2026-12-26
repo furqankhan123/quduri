@@ -67,13 +67,13 @@ The follower does not recite behind the imam.^[Q p.29.] If he does, it is dislik
 | Follower | no recitation |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Rank of witr | Abū Ḥanīfah: wājib. Two companions: emphasised sunnah.^[Jaw p.57.] |
-| Separating witr by a salām | Not in our school; al-Shāfiʿī holds otherwise.^[Jaw p.57.] |
-| Qunūt | Before bowing all year; al-Shāfiʿī: after bowing, in the second half of Ramaḍān.^[Jaw p.57.] |
-| Qunūt in dawn | Not in our school; al-Shāfiʿī: said.^[Jaw p.57; Jaw p.58.] |
-| Follower's recitation | None. An approval of al-Fātiḥah in quiet prayers is reported from Muḥammad;^[Jaw p.58.] it is called weak.^[Lub p.78.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Rank of witr | Abū Ḥanīfah: wājib. Two companions: emphasised sunnah.^[Jaw p.57.] | Abū Ḥanīfah's (wājib), called sounder.^[Lub p.75.] |
+| Separating witr by a salām | Not in our school; al-Shāfiʿī holds otherwise.^[Jaw p.57.] | Not stated |
+| Qunūt | Before bowing all year; al-Shāfiʿī: after bowing, in the second half of Ramaḍān.^[Jaw p.57.] | Not stated |
+| Qunūt in dawn | Not in our school; al-Shāfiʿī: said.^[Jaw p.57; Jaw p.58.] | Not stated |
+| Follower's recitation | None. An approval of al-Fātiḥah in quiet prayers is reported from Muḥammad.^[Jaw p.58.] | No recitation; the report from Muḥammad is weak.^[Lub p.78.] |
 
 ## Worked cases
 1. **Ṭalḥah prays maghrib alone and recites the first two rakʿahs quietly.** This is allowed; aloud would have been better.^[Jaw p.56.]

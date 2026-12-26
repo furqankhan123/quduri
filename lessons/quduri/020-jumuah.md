@@ -107,14 +107,14 @@ When the imam comes out to the pulpit, people leave off prayer and speech until 
 | Blind | no | valid |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| A sermon of brief remembrance | Abū Ḥanīfah: valid. Abū Yūsuf and Muḥammad: it needs a longer remembrance that can be called a sermon.^[Q p.39; Lub p.110.] |
-| Number besides the imam | Abū Ḥanīfah: three. Abū Yūsuf and Muḥammad: two.^[Q p.39; Lub p.111.] One commentary places Muḥammad with Abū Ḥanīfah on three.^[Jaw p.90.] |
-| When the Ẓuhr is cancelled | Abū Ḥanīfah: on setting out. His two companions: not until he joins the imam.^[Q p.40.] |
-| Joining in the tashahhud | Abū Ḥanīfah and Abū Yūsuf: complete it as Friday. Muḥammad: only if he caught most of the second rakʿah (its bowing); otherwise he completes Ẓuhr.^[Q p.40; Lub p.113.] |
-| A blind man with a guide | Abū Ḥanīfah: not bound. His two companions: bound.^[Jaw p.90.] |
-| Speech before the khuṭbah starts | Abū Ḥanīfah: left from the imam's coming out. His two companions: no harm until he begins.^[Jaw p.92.] |
+| Point | Views | Selected view |
+|---|---|---|
+| A sermon of brief remembrance | Abū Ḥanīfah: valid. Abū Yūsuf and Muḥammad: it needs a longer remembrance that can be called a sermon.^[Q p.39; Lub p.110.] | Not stated |
+| Number besides the imam | Abū Ḥanīfah: three. Abū Yūsuf and Muḥammad: two.^[Q p.39; Lub p.111.] One commentary places Muḥammad with Abū Ḥanīfah on three.^[Jaw p.90.] | Abū Ḥanīfah's (three); his proof is preferred in the commentaries.^[Lub p.111.] |
+| When the Ẓuhr is cancelled | Abū Ḥanīfah: on setting out. His two companions: not until he joins the imam.^[Q p.40.] | Abū Ḥanīfah's; his proof is preferred.^[Lub p.112.] |
+| Joining in the tashahhud | Abū Ḥanīfah and Abū Yūsuf: complete it as Friday. Muḥammad: only if he caught most of the second rakʿah (its bowing); otherwise he completes Ẓuhr.^[Q p.40; Lub p.113.] | Not stated |
+| A blind man with a guide | Abū Ḥanīfah: not bound. His two companions: bound.^[Jaw p.90.] | Not stated |
+| Speech before the khuṭbah starts | Abū Ḥanīfah: left from the imam's coming out. His two companions: no harm until he begins.^[Jaw p.92.] | Not stated |
 
 ## Worked cases
 1. **A village without a governor or judge wants to hold it.** It is not valid there.^[Q p.39; Lub p.109.]

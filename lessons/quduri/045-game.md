@@ -120,12 +120,12 @@ According to Abū Ḥanīfah and Abū Yūsuf, which the commentators call sound:
 | The listed harmful creatures | nothing^[Q p.73.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Form of the penalty | Abū Ḥanīfah and Abū Yūsuf: value, the muhrim chooses. Muḥammad: the like animal; the two judges choose.^[Q p.73; Jaw p.174.] |
-| Fasting when able to pay | Ours: allowed. Zufar: not.^[Jaw p.174.] |
-| Value of a beast of prey | Ours: not above a sheep. Zufar: full value.^[Jaw p.176.] |
-| An attacking beast | Ours: nothing. Zufar: penalty.^[Jaw p.176.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Form of the penalty | Abū Ḥanīfah and Abū Yūsuf: value, the muhrim chooses. Muḥammad: the like animal; the two judges choose.^[Q p.73; Jaw p.174.] | Abū Ḥanīfah and Abū Yūsuf’s; called correct and relied on.^[Lub p.213] |
+| Fasting when able to pay | Ours: allowed. Zufar: not.^[Jaw p.174.] | Not stated |
+| Value of a beast of prey | Ours: not above a sheep. Zufar: full value.^[Jaw p.176.] | Not stated |
+| An attacking beast | Ours: nothing. Zufar: penalty.^[Jaw p.176.] | Not stated |
 
 ## Worked cases
 1. **Jamil, in ihram, points out a deer to a friend who had not seen it, and the friend kills it.** Jamil owes the penalty.^[Q p.73; Jaw p.173.]

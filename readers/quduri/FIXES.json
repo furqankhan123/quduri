@@ -215,6 +215,378 @@
     "gloss": "and is valid"
    },
    "reason": "validity, as in the translation"
+  },
+  {
+   "id": "001-wudu-ghusl",
+   "ar": "وَأَرْجُلَكُمْ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "In the reading with jarr, أَرْجُلِكُمْ follows رُؤُوسِ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "002-water",
+   "ar": "إِذَا",
+   "n": 2,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "A fāʾ would be expected after أَمَّا; the Lubab prints the sentence without it too."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "003-wells",
+   "ar": "وَإِذَا",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "In the standard parsing, إِذَا is a ẓarf for future time containing the sense of sharṭ, attached to its jawāb."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "012-congregation",
+   "ar": "وَيَصُفُّ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read يُصَفُّ, fiʿl majhūl, with الرِّجَالُ as nāʾib al-fāʿil."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "016-sahw",
+   "ar": "الْقُنُوتَ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read الْقُنُوتِ, maʿṭūf on فَاتِحَةِ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "016-sahw",
+   "ar": "التَّشَهُّدَ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read التَّشَهُّدِ, maʿṭūf on فَاتِحَةِ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "022-eclipse-rain-tarawih",
+   "ar": "يَجْمَعْ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read يُجَمِّعْ, \"he holds the congregational prayer\"."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "022-eclipse-rain-tarawih",
+   "ar": "وَيَقْلِبُ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read وَيُقَلِّبُ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "024-washing-shrouding",
+   "ar": "إِذَا",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "Many grammarians parse it as a ẓarf for the future containing the sense of condition, in the position of naṣb by its jawāb."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "024-washing-shrouding",
+   "ar": "إِزَارٌ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read إِزَارٍ, majrūr as badal of ثَلَاثَةِ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "025-funeral-burial",
+   "ar": "يُصَطَّحُ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "With ṣād as printed (also in the Lubab); it is also written with sīn: يُسَطَّحُ, \"it is not made flat\"."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "037-ihram",
+   "ar": "إِذَا",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "Many grammarians parse it as a ẓarf for future time carrying the sense of sharṭ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "037-ihram",
+   "ar": "يَجْزِهِمَا",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read يُجْزِهِمَا, from أَجْزَأَ with the hamza softened."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "037-ihram",
+   "ar": "إِنَّ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read أَنَّ, giving the reason for the talbiyah with an implied lām."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "037-ihram",
+   "ar": "يَقْتُلُ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read يَقْتُلْ, majzūm by لَا al-nāhiya."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "039-arafah",
+   "ar": "فَإِذَا",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "Most grammarians parse إِذَا as a ẓarf of future time containing the sense of condition."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "039-arafah",
+   "ar": "يَجُزْ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read يُجْزِ (it does not suffice), majzūm by deletion of the yāʾ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "039-arafah",
+   "ar": "فَيَبْتَدِئُ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read فَيَبْتَدِئَ, manṣūb in ʿaṭf on يَأْتُوا."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "039-arafah",
+   "ar": "مِثْلَ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read مِثْلِ, majrūr as naʿt of حَصَيَاتٍ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "049-wali-kafaah",
+   "ar": "وَإِنْ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "Some grammarians take the wāw as ḥarf ʿaṭf on a suppressed opposite condition."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "049-wali-kafaah",
+   "ar": "وَإِذَا",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "Most grammarians parse إِذَا as a ẓarf for the future, containing the sense of sharṭ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "049-wali-kafaah",
+   "ar": "يُتِمَّ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read يَتِمَّ with مَهْرُ as its fāʿil: \"until her peers' dower is complete for her\"."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "056-wording",
+   "ar": "صَرِيحٌ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read صَرِيحٍ as badal of ضَرْبَيْنِ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "056-wording",
+   "ar": "مِثْلَ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read مِثْلُ, khabar of a suppressed mubtadaʾ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "056-wording",
+   "ar": "أَنْ",
+   "n": 6,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read إِنْ, ḥarf sharṭ with a suppressed jawāb."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "060-ila",
+   "ar": "إِذَا",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "In the standard manuals إِذَا is also parsed as a ẓarf for future time containing the sense of sharṭ, attached to its jawāb."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "060-ila",
+   "ar": "الْمُولِى",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "Spelled with a final undotted ى in the print; read al-mūlī, the man who swears īlāʾ, not al-mawlā (master)."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "061-khul",
+   "ar": "مِثْلُ",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read مِثْلَ, naʿt of a suppressed mafʿūl muṭlaq."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "064-lian",
+   "ar": "وَإِذَا",
+   "n": 1,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "إِذَا is commonly parsed as a ẓarf implying sharṭ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "024-washing-shrouding",
+   "ar": "إِزَارٌ",
+   "n": 2,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read إِزَارٍ, majrūr as badal of خَمْسَةِ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
+  },
+  {
+   "id": "056-wording",
+   "ar": "مِثْلَ",
+   "n": 2,
+   "unset": [
+    "flag"
+   ],
+   "set": {
+    "alt": "It may be read مِثْلُ, khabar of a suppressed mubtadaʾ."
+   },
+   "reason": "reviewed: another reading or a sound printed form, not an uncertain text"
   }
  ]
 }

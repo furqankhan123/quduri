@@ -59,9 +59,9 @@ Prayer is not allowed at sunrise, at the sun's midday standing, or at sunset; no
 | Before maghrib | | not prayed |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Witr in the order | For Abū Ḥanīfah, praying fajr while remembering one missed witr spoils fajr if time allows; the two companions say fajr is complete, since witr is sunnah.^[Jaw p.68.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Witr in the order | For Abū Ḥanīfah, praying fajr while remembering one missed witr spoils fajr if time allows; the two companions say fajr is complete, since witr is sunnah.^[Jaw p.68.] | Not stated |
 
 ## Worked cases
 1. **Zakariyyā missed ẓuhr and remembers at ʿaṣr with plenty of time.** He prays ẓuhr first, then ʿaṣr.^[Q p.31.]

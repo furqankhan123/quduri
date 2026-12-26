@@ -91,10 +91,10 @@ A child that showed signs of life at birth is named, washed and prayed over. One
 | Newborn with signs of life | named, washed, prayed over |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| A walī against a person named in the dead's will | Ḥanafīs: the walī. Aḥmad: the named person. Mālik: the named person if his supplication is hoped for.^[Jaw p.106.] |
-| Where the followers walk | Ḥanafīs: behind the bier is better. Al-Shāfiʿī: in front.^[Jaw p.108.] |
+| Point | Views | Selected view |
+|---|---|---|
+| A walī against a person named in the dead's will | Ḥanafīs: the walī. Aḥmad: the named person. Mālik: the named person if his supplication is hoped for.^[Jaw p.106.] | Not stated |
+| Where the followers walk | Ḥanafīs: behind the bier is better. Al-Shāfiʿī: in front.^[Jaw p.108.] | Not stated |
 
 ## Worked cases
 1. **A neighbour led the prayer before the son arrived.** The son, as walī, may repeat it.^[Q p.48.]

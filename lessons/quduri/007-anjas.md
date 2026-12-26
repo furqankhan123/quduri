@@ -94,14 +94,14 @@ One does not use bone, dung, food, or the right hand except with an excuse.^[Q p
 | Bone, dung, food, right hand | avoided |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Liquids other than water | Allowed; Muḥammad, Zufar and al-Shāfiʿī: only water.^[Jaw p.36.] |
-| Semen | Impure; al-Shāfiʿī: pure.^[Jaw p.37.] |
-| Ground dried of filth | Pure for prayer; Zufar and al-Shāfiʿī: not.^[Jaw p.37.] |
-| Dung | Abū Ḥanīfah: heavy. Abū Yūsuf and Muḥammad: light, which one commentator calls more evident.^[Lub p.52.] |
-| Urine of eaten animals | Light; Muḥammad: pure.^[Jaw p.38.] |
-| Number of stones | None set; al-Shāfiʿī: three.^[Jaw p.40.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Liquids other than water | Allowed; Muḥammad, Zufar and al-Shāfiʿī: only water.^[Jaw p.36.] | Not stated |
+| Semen | Impure; al-Shāfiʿī: pure.^[Jaw p.37.] | Not stated |
+| Ground dried of filth | Pure for prayer; Zufar and al-Shāfiʿī: not.^[Jaw p.37.] | Not stated |
+| Dung | Abū Ḥanīfah: heavy. Abū Yūsuf and Muḥammad: light.^[Lub p.52.] | The two companions' (light), called more evident by one commentator.^[Lub p.52.] |
+| Urine of eaten animals | Light; Muḥammad: pure.^[Jaw p.38.] | Not stated |
+| Number of stones | None set; al-Shāfiʿī: three.^[Jaw p.40.] | Not stated |
 
 ## Worked cases
 1. **Zayd's robe has less than a dirham of blood.** His prayer is valid, though he should wash it if he can.^[Q p.21; Jaw p.38.]

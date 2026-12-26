@@ -71,9 +71,9 @@ If he said "If you menstruate, you are divorced," seeing blood is not enough; it
 | While she is not | nothing, pledge ends |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| After three under كلما and remarriage | Nothing falls; Zufar: it falls.^[Jaw 2:40.] |
+| Point | Views | Selected view |
+|---|---|---|
+| After three under كلما and remarriage | Nothing falls; Zufar: it falls.^[Jaw 2:40.] | Not stated |
 
 ## Worked cases
 1. **A man says to a woman he has not married, "If you visit your aunt you are divorced," then marries her and she visits.** Nothing.^[Q p.156.]

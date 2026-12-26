@@ -72,10 +72,10 @@ A child's maintenance is due even if his religion differs from the father's, as 
 | Advance at death | not returned |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Advance maintenance on death | Abū Ḥanīfah and Abū Yūsuf: nothing returns (fatwa). Muḥammad: the rest returns.^[Lub 3:98.] |
-| Ruling on proof against an absent husband | The three: not given. Zufar: given, and reported as the practice.^[Lub 3:97.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Advance maintenance on death | Abū Ḥanīfah and Abū Yūsuf: nothing returns. Muḥammad: the rest returns.^[Lub 3:98.] | Abū Ḥanīfah's and Abū Yūsuf's; fatwa is on it.^[Lub 3:98.] |
+| Ruling on proof against an absent husband | The three: not given. Zufar: given.^[Lub 3:97.] | Zufar's; judges act on it and fatwa is given by it.^[Lub 3:97.] |
 
 ## Worked cases
 1. **Zayd travels, leaving money with a friend who admits it and the marriage.** The judge orders from it for wife, small children and parents, and takes a surety from her.^[Lub 3:96.]

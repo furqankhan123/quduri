@@ -255,8 +255,8 @@
      "gloss": "plain (ṣarīḥ) wording",
      "irab": "khabar of a suppressed mubtadaʾ (أَحَدُهُمَا), marfūʿ by ḍamma.",
      "punct": false,
-     "flag": "It may be read صَرِيحٍ as badal of ضَرْبَيْنِ.",
-     "sentenceRole": "خبر"
+     "sentenceRole": "خبر",
+     "alt": "It may be read صَرِيحٍ as badal of ضَرْبَيْنِ."
     },
     {
      "ar": "وَكِنَايَةٌ",
@@ -1787,8 +1787,8 @@
      "gloss": "such as",
      "irab": "ḥāl from the ism of كَانَ, manṣūb by fatḥa, muḍāf.",
      "punct": false,
-     "flag": "It may be read مِثْلُ, khabar of a suppressed mubtadaʾ.",
-     "sentenceRole": "حال"
+     "sentenceRole": "حال",
+     "alt": "It may be read مِثْلُ, khabar of a suppressed mubtadaʾ."
     },
     {
      "ar": "أَنْ",
@@ -2225,8 +2225,8 @@
      "gloss": "that",
      "irab": "ḥarf maṣdarī; the maṣdar muʾawwal is the delayed mubtadaʾ.",
      "punct": false,
-     "flag": "It may be read إِنْ, ḥarf sharṭ with a suppressed jawāb.",
-     "sentenceRole": "أن مصدرية"
+     "sentenceRole": "أن مصدرية",
+     "alt": "It may be read إِنْ, ḥarf sharṭ with a suppressed jawāb."
     },
     {
      "ar": "طَلَّقَ",
@@ -2260,8 +2260,8 @@
      "gloss": "such as",
      "irab": "ḥāl from جُزْءًا, manṣūb, muḍāf.",
      "punct": false,
-     "flag": "It may be read مِثْلُ, khabar of a suppressed mubtadaʾ.",
-     "sentenceRole": "حال"
+     "sentenceRole": "حال",
+     "alt": "It may be read مِثْلُ, khabar of a suppressed mubtadaʾ."
     },
     {
      "ar": "أَنْ",

@@ -98,14 +98,14 @@ One need not search for water unless he thinks it likely that water is near; if 
 | Ends it | whatever breaks wudu; usable water |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Materials | Abū Ḥanīfah and Muḥammad: any kind of earth. Abū Yūsuf: earth and sand only.^[Q p.15.] |
-| Junub fearing cold inside town | Abū Ḥanīfah: tayammum allowed. Abū Yūsuf and Muḥammad: not.^[Lub p.31; Jaw p.21.] |
-| Intention | Obligatory; Zufar says it is not.^[Jaw p.23.] |
-| Several obligatory prayers | Allowed; al-Shāfiʿī: one obligatory prayer for each tayammum.^[Jaw p.24.] |
-| Forgotten water | Abū Ḥanīfah and Muḥammad: no repeating. Abū Yūsuf: repeat.^[Q p.16.] |
-| Asking a companion | Required by Abū Yūsuf and Muḥammad; Abū Ḥanīfah does not require it.^[Jaw p.25; Jaw p.26.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Materials | Abū Ḥanīfah and Muḥammad: any kind of earth. Abū Yūsuf: earth and sand only.^[Q p.15.] | Not stated |
+| Junub fearing cold inside town | Abū Ḥanīfah: tayammum allowed. Abū Yūsuf and Muḥammad: not.^[Lub p.31; Jaw p.21.] | Not stated |
+| Intention | Obligatory; Zufar says it is not.^[Jaw p.23.] | Not stated |
+| Several obligatory prayers | Allowed; al-Shāfiʿī: one obligatory prayer for each tayammum.^[Jaw p.24.] | Not stated |
+| Forgotten water | Abū Ḥanīfah and Muḥammad: no repeating. Abū Yūsuf: repeat.^[Q p.16.] | Not stated |
+| Asking a companion | Required by Abū Yūsuf and Muḥammad; Abū Ḥanīfah does not require it.^[Jaw p.25; Jaw p.26.] | Not stated |
 
 ## Worked cases
 1. **Zayd, travelling, has only enough water for drinking and fears thirst.** He makes tayammum.^[Jaw p.21.]

@@ -63,12 +63,12 @@ If the qarin does not enter Makkah but goes to ʿArafah and stands there, he has
 | Stood at ʿArafah before the Umrah | sacrifice for abandoning, Umrah made up, no qiran sacrifice^[Q p.70.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Which form is best | Ours: qiran. al-Shāfiʿī: ifrad. Mālik: tamattuʿ.^[Jaw p.162.] |
-| Nature of the qiran sacrifice | Ours: thanks. al-Shāfiʿī: a sacrifice of repair, not to be eaten.^[Jaw p.163.] |
-| Slaughtering after shaving | Abū Ḥanīfah: a sacrifice is due. Abū Yūsuf and Muḥammad: nothing.^[Jaw p.163.] |
-| The seven days | Allowed in Makkah after finishing; al-Shāfiʿī: only after reaching home.^[Jaw p.164.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Which form is best | Ours: qiran. al-Shāfiʿī: ifrad. Mālik: tamattuʿ.^[Jaw p.162.] | Not stated |
+| Nature of the qiran sacrifice | Ours: thanks. al-Shāfiʿī: a sacrifice of repair, not to be eaten.^[Jaw p.163.] | Not stated |
+| Slaughtering after shaving | Abū Ḥanīfah: a sacrifice is due. Abū Yūsuf and Muḥammad: nothing.^[Jaw p.163.] | Not stated |
+| The seven days | Allowed in Makkah after finishing; al-Shāfiʿī: only after reaching home.^[Jaw p.164.] | Not stated |
 
 ## Worked cases
 1. **Tariq, a qarin, finishes the Umrah say and has his head shaved.** He is not released and owes two sacrifices.^[Lub p.197; Jaw p.163.]

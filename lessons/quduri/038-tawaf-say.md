@@ -110,13 +110,13 @@ He then stays in Makkah in ihram and performs tawaf whenever he wishes, without 
 | Iḍṭibāʿ, ramal | sunnah^[Jaw p.153.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Washing the head with khiṭmī | Abū Ḥanīfah: a sacrifice (dam) is due. Abū Yūsuf and Muḥammad: charity (ṣadaqah). All agree nothing is due for lote leaves or soap.^[Jaw p.153.] |
-| Money belt fastened with a buckle | Abū Yūsuf is reported to dislike it.^[Jaw p.152.] |
-| Tawaf going to the left (reversed) | It counts, with a sacrifice due; al-Shāfiʿī does not count it.^[Jaw p.153.] |
-| Touching the Yemeni corner | Recommended in the well-known narration; sunnah according to Muḥammad.^[Jaw p.154.] |
-| Count of the say | The sound view: al-Ṣafā to al-Marwah is one lap. al-Ṭaḥāwī would end at al-Ṣafā, making fourteen crossings; this is not correct.^[Jaw p.154.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Washing the head with khiṭmī | Abū Ḥanīfah: a sacrifice (dam) is due. Abū Yūsuf and Muḥammad: charity (ṣadaqah). All agree nothing is due for lote leaves or soap.^[Jaw p.153.] | Not stated |
+| Money belt fastened with a buckle | Abū Yūsuf is reported to dislike it.^[Jaw p.152.] | Not stated |
+| Tawaf going to the left (reversed) | It counts, with a sacrifice due; al-Shāfiʿī does not count it.^[Jaw p.153.] | Not stated |
+| Touching the Yemeni corner | Recommended in the well-known narration; sunnah according to Muḥammad.^[Jaw p.154.] | Recommended; it is the well-known narration (ẓāhir al-riwāyah).^[Jaw p.154] |
+| Count of the say | al-Ṣafā to al-Marwah is one lap. al-Ṭaḥāwī would end at al-Ṣafā, making fourteen crossings.^[Jaw p.154.] | One way is one lap; called correct.^[Jaw p.155] |
 
 ## Worked cases
 1. **Zayd in ihram has no sandals, only khuffs.** He cuts them below the middle-of-foot joint and wears them.^[Q p.66.]

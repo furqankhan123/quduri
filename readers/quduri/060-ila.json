@@ -12,8 +12,8 @@
      "gloss": "when",
      "irab": "ḥarf sharṭ (ghayr jāzim), mabnī ʿalā al-sukūn; its jawāb al-sharṭ is فَهُوَ مُولٍ.",
      "punct": false,
-     "flag": "In the standard manuals إِذَا is also parsed as a ẓarf for future time containing the sense of sharṭ, attached to its jawāb.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف شرط",
+     "alt": "In the standard manuals إِذَا is also parsed as a ẓarf for future time containing the sense of sharṭ, attached to its jawāb."
     },
     {
      "ar": "قَالَ",
@@ -1135,8 +1135,8 @@
      "gloss": "the one making īlāʾ",
      "irab": "Ism of كَانَ, marfūʿ by ḍamma muqaddara on the yāʾ.",
      "punct": false,
-     "flag": "The final undotted ى stands for yāʾ: read الْمُولِي, not الْمَوْلَى (master).",
-     "sentenceRole": "اسم كان"
+     "sentenceRole": "اسم كان",
+     "alt": "Spelled with a final undotted ى in the print; read al-mūlī, the man who swears īlāʾ, not al-mawlā (master)."
     },
     {
      "ar": "مَرِيضًا",

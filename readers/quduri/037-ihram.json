@@ -67,8 +67,8 @@
      "gloss": "when",
      "irab": "ḥarf sharṭ (ghayr jāzim); its jawāb is suppressed, indicated by the preceding sentence (وَجَبَ عَلَيْهِمُ الْحَجُّ).",
      "punct": false,
-     "flag": "Many grammarians parse it as a ẓarf for future time carrying the sense of sharṭ.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف شرط",
+     "alt": "Many grammarians parse it as a ẓarf for future time carrying the sense of sharṭ."
     },
     {
      "ar": "قَدَرُوا",
@@ -500,8 +500,8 @@
      "gloss": "suffice them",
      "irab": "jawāb al-sharṭ, muḍāriʿ majzūm by لَمْ with deletion of the yāʾ; fāʿil is a suppressed هُوَ (that Hajj); هُمَا is mafʿūl bihi.",
      "punct": false,
-     "flag": "It may be read يُجْزِهِمَا, from أَجْزَأَ with the hamza softened.",
-     "sentenceRole": "جواب الشرط"
+     "sentenceRole": "جواب الشرط",
+     "alt": "It may be read يُجْزِهِمَا, from أَجْزَأَ with the hamza softened."
     },
     {
      "ar": "عَنْ",
@@ -1355,8 +1355,8 @@
      "gloss": "truly",
      "irab": "ḥarf inna, for tawkīd and naṣb.",
      "punct": false,
-     "flag": "It may be read أَنَّ, giving the reason for the talbiyah with an implied lām.",
-     "sentenceRole": "حرف مشبه بالفعل"
+     "sentenceRole": "حرف مشبه بالفعل",
+     "alt": "It may be read أَنَّ, giving the reason for the talbiyah with an implied lām."
     },
     {
      "ar": "الْحَمْدَ",
@@ -1625,7 +1625,7 @@
      "gloss": "he kills",
      "irab": "muḍāriʿ marfūʿ by ḍamma; fāʿil is a suppressed هُوَ, the muḥrim; maʿṭūf on the whole clause of فَلْيَتَّقِ.",
      "punct": false,
-     "flag": "It may be read يَقْتُلْ, majzūm by لَا al-nāhiya."
+     "alt": "It may be read يَقْتُلْ, majzūm by لَا al-nāhiya."
     },
     {
      "ar": "صَيْدًا",

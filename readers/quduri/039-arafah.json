@@ -85,8 +85,8 @@
      "gloss": "then when",
      "irab": "fāʾ is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ (ghayr jāzim).",
      "punct": false,
-     "flag": "Most grammarians parse إِذَا as a ẓarf of future time containing the sense of condition.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف شرط",
+     "alt": "Most grammarians parse إِذَا as a ẓarf of future time containing the sense of condition."
     },
     {
      "ar": "كَانَ",
@@ -1444,8 +1444,8 @@
      "gloss": "it is valid",
      "irab": "jawāb al-sharṭ, muḍāriʿ majzūm by sukūn; fāʿil هُوَ, referring to that prayer.",
      "punct": false,
-     "flag": "It may be read يُجْزِ (it does not suffice), majzūm by deletion of the yāʾ.",
-     "sentenceRole": "جواب الشرط"
+     "sentenceRole": "جواب الشرط",
+     "alt": "It may be read يُجْزِ (it does not suffice), majzūm by deletion of the yāʾ."
     },
     {
      "ar": "عِنْدَ",
@@ -1720,8 +1720,8 @@
      "gloss": "and he begins",
      "irab": "fāʾ is ḥarf ʿaṭf; the verb is marfūʿ by ḍamma, fāʿil هُوَ (the imam); its clause is maʿṭūf on the whole clause of أَفَاضَ.",
      "punct": false,
-     "flag": "It may be read فَيَبْتَدِئَ, manṣūb in ʿaṭf on يَأْتُوا.",
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "حرف العطف",
+     "alt": "It may be read فَيَبْتَدِئَ, manṣūb in ʿaṭf on يَأْتُوا."
     },
     {
      "ar": "بِجَمْرَةِ",
@@ -1781,8 +1781,8 @@
      "gloss": "like",
      "irab": "ḥāl from حَصَيَاتٍ, manṣūb by fatḥa, muḍāf.",
      "punct": false,
-     "flag": "It may be read مِثْلِ, majrūr as naʿt of حَصَيَاتٍ.",
-     "sentenceRole": "حال"
+     "sentenceRole": "حال",
+     "alt": "It may be read مِثْلِ, majrūr as naʿt of حَصَيَاتٍ."
     },
     {
      "ar": "حَصَى",

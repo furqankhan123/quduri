@@ -371,8 +371,8 @@
      "gloss": "and when",
      "irab": "wāw is ḥarf ʿaṭf; إِذَا is ḥarf sharṭ ghayr jāzim.",
      "punct": false,
-     "flag": "إِذَا is commonly parsed as a ẓarf implying sharṭ.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف شرط",
+     "alt": "إِذَا is commonly parsed as a ẓarf implying sharṭ."
     },
     {
      "ar": "كَانَ",

@@ -120,13 +120,13 @@ Proposing to a woman in her waiting period is **forbidden**, although the matn o
 | Widow | yes (adult Muslim) | by day and part of night |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Inheriting divorcee | Abū Ḥanīfah and Muḥammad: the longer term. Abū Yūsuf: three periods. The first is judged correct.^[Lub 3:81.] |
-| Minor husband, existing pregnancy | Abū Ḥanīfah and Muḥammad: until birth. Abū Yūsuf: four months and ten days. The first is judged correct.^[Lub 3:83.] |
-| Travel with a revocably divorced wife | Zufar allows it, holding the travel to be a taking back.^[Lub 3:87.] |
-| Mourning | Al-Shāfiʿī: none for the irrevocably divorced, but it is due on a minor.^[Jaw 2:78; Jaw 2:79.] |
-| Meaning of aqrāʾ | The school: menses. Mālik and al-Shāfiʿī: clean intervals.^[Jaw 2:73.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Inheriting divorcee | Abū Ḥanīfah and Muḥammad: the longer term. Abū Yūsuf: three periods.^[Lub 3:81.] | Abū Ḥanīfah's and Muḥammad's; called sound and relied on.^[Lub 3:81.] |
+| Minor husband, existing pregnancy | Abū Ḥanīfah and Muḥammad: until birth. Abū Yūsuf: four months and ten days.^[Lub 3:83.] | Abū Ḥanīfah's and Muḥammad's; called sound and relied on.^[Lub 3:83.] |
+| Travel with a revocably divorced wife | Zufar allows it, holding the travel to be a taking back.^[Lub 3:87.] | Not stated |
+| Mourning | Al-Shāfiʿī: none for the irrevocably divorced, but it is due on a minor.^[Jaw 2:78; Jaw 2:79.] | Not stated |
+| Meaning of aqrāʾ | The school: menses. Mālik and al-Shāfiʿī: clean intervals.^[Jaw 2:73.] | Not stated |
 
 ## Worked cases
 1. **Hind is divorced during her menses.** That period is not counted; she needs three full ones.^[Lub 3:83.]

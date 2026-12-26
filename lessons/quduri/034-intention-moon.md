@@ -99,12 +99,12 @@ A kiss is allowed if one is safe from going further, and disliked if not.^[Q p.6
 | vomit that overcomes | mistake or force in eating |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Deliberate vomiting of less than a mouthful | Abū Yūsuf: does not break, called the sound view. Muḥammad: breaks.^[Lub p.166; Jaw p.139; Jaw p.140.] |
-| A mouthful of vomit that goes back by itself | Abū Yūsuf: breaks. Muḥammad: does not, which is called correct.^[Lub p.166; Jaw p.139.] |
-| A thirty-day fast on one witness with no crescent at the end | Abū Ḥanīfah and Abū Yūsuf are reported: fast one more day. Muḥammad: end the fast.^[Jaw p.137.] |
-| Witnesses with a clear sky | A report from Abū Ḥanīfah: two men, or a man and two women, suffice.^[Lub p.164.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Deliberate vomiting of less than a mouthful | Abū Yūsuf: does not break, called the sound view. Muḥammad: breaks.^[Lub p.166; Jaw p.139; Jaw p.140.] | Abū Yūsuf's; called sound and relied on, though the apparent transmitted view differs.^[Lub p.166.] |
+| A mouthful of vomit that goes back by itself | Abū Yūsuf: breaks. Muḥammad: does not, which is called correct.^[Lub p.166; Jaw p.139.] | Muḥammad's; called sound.^[Lub p.166; Jaw p.139.] |
+| A thirty-day fast on one witness with no crescent at the end | Abū Ḥanīfah and Abū Yūsuf are reported: fast one more day. Muḥammad: end the fast.^[Jaw p.137.] | Not stated |
+| Witnesses with a clear sky | A report from Abū Ḥanīfah: two men, or a man and two women, suffice.^[Lub p.164.] | No preference for this report had been seen, but one authority says it ought to be acted on in his time.^[Lub p.164.] |
 
 ## Worked cases
 1. **Salmā wakes in Ramadan having made no intention and has eaten nothing.** She may intend until midday of the legal day.^[Q p.62; Jaw p.136.]

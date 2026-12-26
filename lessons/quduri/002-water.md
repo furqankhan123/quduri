@@ -86,12 +86,12 @@ The hair, bones, sinews, hooves and horns of a dead animal are pure.^[Q p.13.] T
 | Hair, bone, sinew, hoof, horn of a dead animal | pure, except the pig |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| How the movement of a pool is tested | Abū Ḥanīfah: by bathing. Abū Yūsuf: by the hand. Muḥammad: by wudu.^[Jaw p.14.] |
-| When water counts as used | Abū Yūsuf (also reported from Abū Ḥanīfah): removing the state or intending worship. Muḥammad: only with the intention of worship.^[Lub p.24; Jaw p.15; Jaw p.16.] |
-| Hide of the dog | Pure by tanning with the Ḥanafīs; al-Shāfiʿī: not pure.^[Jaw p.16.] |
-| Hair and bone of a dead animal | al-Shāfiʿī: impure. Mālik: the bone is impure, the hair pure.^[Jaw p.16.] |
+| Point | Views | Selected view |
+|---|---|---|
+| How the movement of a pool is tested | Abū Ḥanīfah: by bathing. Abū Yūsuf: by the hand. Muḥammad: by wudu.^[Jaw p.14.] | Muḥammad's, called sound in one work.^[Jaw p.14.] |
+| When water counts as used | Abū Yūsuf (also reported from Abū Ḥanīfah): removing the state or intending worship. Muḥammad: only with the intention of worship.^[Lub p.24; Jaw p.15; Jaw p.16.] | Either cause (removing the state or worship), called the sound view of the school.^[Lub p.24.] |
+| Hide of the dog | Pure by tanning with the Ḥanafīs; al-Shāfiʿī: not pure.^[Jaw p.16.] | Pure by tanning: the relied-on view.^[Lub p.24.] |
+| Hair and bone of a dead animal | al-Shāfiʿī: impure. Mālik: the bone is impure, the hair pure.^[Jaw p.16.] | Pure: the well-known view.^[Lub p.24.] |
 
 ## Worked cases
 1. **Zayd has only rose water.** He may not make wudu with it.^[Q p.12.]

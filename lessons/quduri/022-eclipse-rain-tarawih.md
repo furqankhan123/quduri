@@ -19,25 +19,15 @@
 
 ثُمَّ يَدْعُو بَعْدَهَا حَتَّى تَنْجَلِيَ الشَّمْسُ.
 
-وَيُصَلِّي بِالنَّاسِ الْإِمَامُ الَّذِي يُصَلِّي بِهِمُ الْجُمُعَةَ.
+وَيُصَلِّي بِالنَّاسِ الْإِمَامُ الَّذِي يُصَلِّي بِهِمُ الْجُمُعَةَ فَإِنْ لَمْ يَجْمَعْ صَلَّاهَا النَّاسُ فُرَادَى.
 
-فَإِنْ لَمْ يُجَمِّعْ صَلَّاهَا النَّاسُ فُرَادَى.
-
-وَلَيْسَ فِي خُسُوفِ الْقَمَرِ جَمَاعَةٌ.
-
-وَإِنَّمَا يُصَلِّي كُلُّ وَاحِدٍ بِنَفْسِهِ.
+وَلَيْسَ فِي خُسُوفِ الْقَمَرِ جَمَاعَةٌ وَإِنَّمَا يُصَلِّي كُلُّ وَاحِدٍ بِنَفْسِهِ.
 
 وَلَيْسَ فِي الْكُسُوفِ خُطْبَةٌ.
 
-قَالَ أَبُو حَنِيفَةَ رَحِمَهُ اللَّهُ عَلَيْهِ: لَيْسَ فِي الِاسْتِسْقَاءِ صَلَاةٌ مَسْنُونَةٌ فِي جَمَاعَةٍ.
+قَالَ أَبُو حَنِيفَةَ رَحْمَةُ اللَّهِ عَلَيْهِ: لَيْسَ فِي الِاسْتِسْقَاءِ صَلَاةٌ مَسْنُونَةٌ فِي جَمَاعَةٍ فَإِنْ صَلَّى النَّاسُ وُحْدَانًا جَازَ وَإِنَّمَا الِاسْتِسْقَاءُ الدُّعَاءُ وَالِاسْتِغْفَارُ.
 
-فَإِنْ صَلَّى النَّاسُ وُحْدَانًا جَازَ.
-
-وَإِنَّمَا الِاسْتِسْقَاءُ الدُّعَاءُ وَالِاسْتِغْفَارُ.
-
-وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: يُصَلِّي الْإِمَامُ بِالنَّاسِ رَكْعَتَيْنِ يَجْهَرُ فِيهِمَا بِالْقِرَاءَةِ.
-
-ثُمَّ يَخْطُبُ وَيَسْتَقْبِلُ الْقِبْلَةَ بِالدُّعَاءِ.
+وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: يُصَلِّي الْإِمَامُ بِالنَّاسِ رَكْعَتَيْنِ يَجْهَرُ فِيهِمَا بِالْقِرَاءَةِ ثُمَّ يَخْطُبُ وَيَسْتَقْبِلُ الْقِبْلَةَ بِالدُّعَاءِ.
 
 وَيَقْلِبُ الْإِمَامُ رِدَاءَهُ وَلَا يَقْلِبُ الْقَوْمُ أَرْدِيَتَهُمْ.
 
@@ -45,11 +35,7 @@
 
 يُسْتَحَبُّ أَنْ يَجْتَمِعَ النَّاسُ فِي شَهْرِ رَمَضَانَ بَعْدَ الْعِشَاءِ.
 
-فَيُصَلِّيَ بِهِمْ إِمَامُهُمْ خَمْسَ تَرْوِيحَاتٍ فِي كُلِّ تَرْوِيحَةٍ تَسْلِيمَتَانِ.
-
-وَيَجْلِسَ بَيْنَ كُلِّ تَرْوِيحَتَيْنِ مِقْدَارَ تَرْوِيحَةٍ.
-
-ثُمَّ يُوتِرَ بِهِمْ.
+فَيُصَلِّي بِهِمْ إِمَامُهُمْ خَمْسَ تَرْوِيحَاتٍ فِي كُلِّ تَرْوِيحَةٍ تَسْلِيمَتَانِ وَيَجْلِسُ بَيْنَ كُلِّ تَرْوِيحَتَيْنِ مِقْدَارَ تَرْوِيحَةٍ ثُمَّ يُوتِرُ بِهِمْ.
 
 وَلَا يُصَلِّي الْوِتْرَ بِجَمَاعَةٍ فِي غَيْرِ شَهْرِ رَمَضَانَ.
 
@@ -90,12 +76,12 @@ Witr is not prayed in congregation outside Ramaḍān.^[Q p.45.] This means it i
 | Tarāwīḥ | recommended | |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Recitation in the eclipse prayer | Abū Ḥanīfah: silent (the sound view). Abū Yūsuf and Muḥammad: aloud.^[Q p.43; Lub p.119.] From Muḥammad there are two reports.^[Jaw p.96.] |
-| Bowings in each rakʿah | Ḥanafīs: one. Al-Shāfiʿī: two.^[Jaw p.96.] |
-| Prayer for rain | Abū Ḥanīfah: none set in congregation. His companions: two rakʿahs; one report puts Abū Yūsuf with Abū Ḥanīfah.^[Q p.44; Jaw p.97.] |
-| Khuṭbah for rain (companions) | Abū Yūsuf: one. Muḥammad: two.^[Lub p.121; Jaw p.97.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Recitation in the eclipse prayer | Abū Ḥanīfah: silent (the sound view). Abū Yūsuf and Muḥammad: aloud.^[Q p.43; Lub p.119.] From Muḥammad there are two reports.^[Jaw p.96.] | Abū Ḥanīfah's; called sound and relied on.^[Lub p.119.] |
+| Bowings in each rakʿah | Ḥanafīs: one. Al-Shāfiʿī: two.^[Jaw p.96.] | Not stated |
+| Prayer for rain | Abū Ḥanīfah: none set in congregation. His companions: two rakʿahs; one report puts Abū Yūsuf with Abū Ḥanīfah.^[Q p.44; Jaw p.97.] | Abū Ḥanīfah's; called the apparent and sound view, and relied on.^[Lub p.121.] |
+| Khuṭbah for rain (companions) | Abū Yūsuf: one. Muḥammad: two.^[Lub p.121; Jaw p.97.] | Not stated |
 
 ## Worked cases
 1. **The sun is eclipsed and the Friday imam does not attend.** People pray it singly.^[Q p.43.]

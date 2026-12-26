@@ -88,14 +88,13 @@ If the birth is denied during the waiting period, Abū Ḥanīfah requires two m
 | Birth after marriage | six months or more: his |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Dower after remarriage in the period | Abū Ḥanīfah and Abū Yūsuf: full dower, new period (judged correct). Muḥammad: half, and complete the first.^[Lub 3:87.] |
-| Widow's child after the death period | Zufar: not attributed if born six months or more after that period. The others: attributed up to two years.^[Lub 3:89.] |
-| Proof of birth | Abū Ḥanīfah: full testimony unless evident pregnancy or admission (relied on). The two companions: one woman.^[Lub 3:89; Lub 3:90.] |
-| Dhimmī woman's waiting period | Abū Ḥanīfah: none. Abū Yūsuf and Muḥammad: she must wait.^[Lub 3:91.] |
-| Marrying a woman pregnant from fornication | Abū Ḥanīfah and Muḥammad: the marriage is valid. Abū Yūsuf: it is not allowed.^[Lub 3:91.] |
-| The same, further view | Zufar sides with Abū Yūsuf.^[Jaw 2:83.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Dower after remarriage in the period | Abū Ḥanīfah and Abū Yūsuf: full dower, new period. Muḥammad: half, and complete the first.^[Lub 3:87.] | Abū Ḥanīfah's and Abū Yūsuf's; called sound and chosen.^[Lub 3:87.] |
+| Widow's child after the death period | Zufar: not attributed if born six months or more after that period. The others: attributed up to two years.^[Lub 3:89.] | Not stated |
+| Proof of birth | Abū Ḥanīfah: full testimony unless evident pregnancy or admission. The two companions: one woman.^[Lub 3:89; Lub 3:90.] | Abū Ḥanīfah's; relied on.^[Lub 3:90.] |
+| Dhimmī woman's waiting period | Abū Ḥanīfah: none. Abū Yūsuf and Muḥammad: she must wait.^[Lub 3:91.] | Abū Ḥanīfah's; called sound and relied on.^[Lub 3:91.] |
+| Marrying a woman pregnant from fornication | Abū Ḥanīfah and Muḥammad: the marriage is valid. Abū Yūsuf: it is not allowed.^[Lub 3:91.] Zufar sides with Abū Yūsuf.^[Jaw 2:83.] | Abū Ḥanīfah's and Muḥammad's; called sound.^[Lub 3:91.] |
 
 ## Worked cases
 1. **A widow gives birth eighteen months after the death, having admitted nothing.** The child is the dead man's.^[Lub 3:89.]

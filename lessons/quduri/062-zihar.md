@@ -74,10 +74,10 @@ Zihar is only from a wife. Zihar from a slave woman he owns does not count.^[Q p
 | Several wives | one expiation each |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| "Like my mother" with no intention | Abū Ḥanīfah and Abū Yūsuf: nothing. Muḥammad: zihar. The first is judged correct.^[Lub 3:69.] |
-| "Like my mother", meaning only to forbid her | Abū Ḥanīfah: ila. Abū Yūsuf: a prohibition, at least ila. Muḥammad: zihar.^[Jaw 2:64.] |
+| Point | Views | Selected view |
+|---|---|---|
+| "Like my mother" with no intention | Abū Ḥanīfah and Abū Yūsuf: nothing. Muḥammad: zihar.^[Lub 3:69.] | Abū Ḥanīfah's and Abū Yūsuf's; called sound and relied on.^[Lub 3:69.] |
+| "Like my mother", meaning only to forbid her | Abū Ḥanīfah: ila. Abū Yūsuf: a prohibition, at least ila. Muḥammad: zihar.^[Jaw 2:64.] | Not stated |
 
 ## Worked cases
 1. **Zayd says "Your face is to me like my sister's back."** It is zihar.^[Lub 3:68.]

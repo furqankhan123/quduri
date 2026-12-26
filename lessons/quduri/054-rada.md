@@ -114,12 +114,12 @@ Women's testimony alone is not accepted. It is proved by two men, or a man and t
 | Dominant milk in water or medicine | milk in food (Abū Ḥanīfah) |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Period | Abū Ḥanīfah: thirty months. The two: two years.^[Lub 3:31.] Zufar: three years.^[Jaw 2:27.] |
-| Milk in food | Abū Ḥanīfah: no. The two: yes if dominant and not cooked.^[Lub 3:34.] |
-| Two women's milk | Abū Ḥanīfah and Abū Yūsuf: the greater. Muḥammad: both (more cautious).^[Lub 3:35.] |
-| Recovery from the grown wife | Only if deliberate; Muḥammad: always.^[Jaw 2:30.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Period | Abū Ḥanīfah: thirty months. The two: two years.^[Lub 3:31.] Zufar: three years.^[Jaw 2:27.] | They differ. Abū Ḥanīfah's: fatwa is on it.^[Jaw 2:27.] The two companions': called soundest and taken for fatwa.^[Lub 3:31.] |
+| Milk in food | Abū Ḥanīfah: no. The two: yes if dominant and not cooked.^[Lub 3:34.] | Abū Ḥanīfah's; called sound.^[Lub 3:34.] |
+| Two women's milk | Abū Ḥanīfah and Abū Yūsuf: the greater. Muḥammad: both.^[Lub 3:35.] | Both are chosen: al-Maḥbūbī and al-Nasafī follow Abū Yūsuf; al-Ṭaḥāwī and some scholars prefer Muḥammad's, called the more cautious.^[Lub 3:35.] |
+| Recovery from the grown wife | Abū Ḥanīfah and Abū Yūsuf: only if deliberate. Muḥammad: always.^[Jaw 2:30.] | The first; called sound.^[Jaw 2:30.] |
 
 ## Worked cases
 1. **A baby of one year sucks once from a neighbour.** The prohibition is established.^[Q p.152.]

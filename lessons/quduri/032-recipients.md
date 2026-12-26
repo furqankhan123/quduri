@@ -108,12 +108,12 @@ It is disliked to move it; each people's charity is shared among them, unless it
 | brother and other relatives^[Jaw p.132.] | dhimmī, building works, shrouds |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Wife giving to husband | Abū Ḥanīfah: no, and this is preferred. Abū Yūsuf and Muḥammad: yes.^[Q p.59; Lub p.156.] |
-| Fī sabīl Allāh | Abū Yūsuf: the cut-off fighter (sound). Muḥammad: the cut-off pilgrim.^[Lub p.154.] |
-| Mistaken payment | Abū Ḥanīfah and Muḥammad: counts (the apparent view). Abū Yūsuf: repeat it.^[Q p.60; Lub p.156.] |
-| Fiṭr charity, vows and expiations to a dhimmī | Abū Ḥanīfah and Muḥammad: allowed, though Muslim poor are better. Abū Yūsuf: not allowed, like zakah.^[Jaw p.129.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Wife giving to husband | Abū Ḥanīfah: no, and this is preferred. Abū Yūsuf and Muḥammad: yes.^[Q p.59; Lub p.156.] | Abū Ḥanīfah's; preferred and relied on.^[Lub p.156.] |
+| Fī sabīl Allāh | Abū Yūsuf: the cut-off fighter (sound). Muḥammad: the cut-off pilgrim.^[Lub p.154.] | Abū Yūsuf's; called sound.^[Lub p.154.] |
+| Mistaken payment | Abū Ḥanīfah and Muḥammad: counts (the apparent view). Abū Yūsuf: repeat it.^[Q p.60; Lub p.156.] | Abū Ḥanīfah and Muḥammad's; the apparent transmitted view, followed by later authorities.^[Lub p.157.] |
+| Fiṭr charity, vows and expiations to a dhimmī | Abū Ḥanīfah and Muḥammad: allowed, though Muslim poor are better. Abū Yūsuf: not allowed, like zakah.^[Jaw p.129.] | Not stated |
 
 ## Worked cases
 1. **Nūr gives her zakah to her poor brother.** Valid, and relatives come first.^[Jaw p.132.]

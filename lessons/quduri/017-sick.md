@@ -78,11 +78,11 @@ If he is unconscious for five prayers or fewer, he makes them up on recovering. 
 | Cannot nod | delay |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Recovering while sitting | Abū Ḥanīfah and Abū Yūsuf: continue standing. Muḥammad: start again.^[Lub p.101; Jaw p.80.] |
-| Nodding with heart, eyes or brows | Not in our view. Zufar: with the heart, then repeat. Al-Ḥasan: brows and heart. Al-Shāfiʿī: eyes.^[Jaw p.80.] |
-| How "more than five" is counted | Muḥammad: by prayers. Abū Yūsuf, also narrated from Abū Ḥanīfah: by hours. The first is called sounder.^[Lub p.101; Lub p.102.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Recovering while sitting | Abū Ḥanīfah and Abū Yūsuf: continue standing. Muḥammad: start again.^[Lub p.101; Jaw p.80.] | Not stated |
+| Nodding with heart, eyes or brows | Not in our view. Zufar: with the heart, then repeat. Al-Ḥasan: brows and heart. Al-Shāfiʿī: eyes.^[Jaw p.80.] | Not stated |
+| How "more than five" is counted | Muḥammad: by prayers. Abū Yūsuf, also narrated from Abū Ḥanīfah: by hours.^[Lub p.101; Lub p.102.] | By prayers, called sounder.^[Lub p.101; Lub p.102.] |
 
 ## Worked cases
 1. **Saʿd can stand only while holding the wall.** He must stand holding it.^[Lub p.99.]

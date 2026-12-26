@@ -100,12 +100,12 @@ It is described as recommended, but the ranks differ: it is **obligatory** when 
 | Wrong about dawn or sunset | holds back | yes | no expiation |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Where iʿtikāf is valid | Abū Ḥanīfah: a mosque where the five prayers are held. Abū Yūsuf and Muḥammad: any mosque.^[Lub p.176.] |
-| Leaving without excuse | Abū Ḥanīfah: even a short exit voids it. The two: only more than half a day.^[Jaw p.146.] |
-| A vow of two days | Both nights are included; Abū Yūsuf leaves out the first.^[Jaw p.147.] |
-| Breaking a voluntary fast without excuse | One report forbids it; a report from Abū Yūsuf allows it.^[Lub p.171; Lub p.172.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Where iʿtikāf is valid | Abū Ḥanīfah: a mosque where the five prayers are held. Abū Yūsuf and Muḥammad: any mosque.^[Lub p.176.] | They differ: each view is called sound by some authority, and one says the two companions' is easier and ought to be relied on.^[Lub p.176.] |
+| Leaving without excuse | Abū Ḥanīfah: even a short exit voids it. The two: only more than half a day.^[Jaw p.146.] | Not stated |
+| A vow of two days | Both nights are included; Abū Yūsuf leaves out the first.^[Jaw p.147.] | Both nights; the apparent view, taken out of caution.^[Jaw p.147.] |
+| Breaking a voluntary fast without excuse | One report forbids it; a report from Abū Yūsuf allows it.^[Lub p.171; Lub p.172.] | Not stated |
 
 ## Worked cases
 1. **A girl reaches puberty at noon in Ramadan.** She holds back the rest of the day and does not make it up.^[Q p.64.]

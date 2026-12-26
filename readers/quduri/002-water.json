@@ -892,8 +892,8 @@
      "gloss": "when",
      "irab": "ḥarf sharṭ (ghayr jāzim). The whole conditional is khabar of الْمَاءُ.",
      "punct": false,
-     "flag": "A fāʾ is expected after أَمَّا; probably a copying omission for فَإِذَا.",
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف شرط",
+     "alt": "A fāʾ would be expected after أَمَّا; the Lubab prints the sentence without it too."
     },
     {
      "ar": "وَقَعَتْ",

@@ -104,14 +104,14 @@ In the last sitting he says the tashahhud, sends blessings on the Prophet, may A
 | taḥrīmah, standing, recitation, bowing, prostration, last sitting | al-Fātiḥah, added sūrah, first sitting, tashahhud of the last sitting | raising hands, opening praise, āmīn quietly, three glorifications |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Opening with other words of praise | Abū Ḥanīfah and Muḥammad: valid. Abū Yūsuf: only forms of the takbīr for one who can say it. The first is called sound.^[Lub p.67; Jaw p.51.] |
-| Prostration on the nose alone | Abū Ḥanīfah: valid. Two companions: only with excuse; fatwa on this.^[Lub p.70; Jaw p.53.] |
-| Who says the praises on rising | Abū Ḥanīfah: the imam says only "Allah hears...". Two companions: he adds the praise quietly.^[Lub p.69; Jaw p.52.] |
-| Sitting between rakʿahs | Not in our school; al-Shāfiʿī: a light sitting.^[Jaw p.54.] |
-| Raising the hands at bowing | Not in our school; al-Shāfiʿī: they are raised.^[Jaw p.54.] |
-| Pointing with the forefinger in the tashahhud | The well-known view in the school: no pointing. Later scholars relied on pointing, narrated from the three imams.^[Lub p.72.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Opening with other words of praise | Abū Ḥanīfah and Muḥammad: valid. Abū Yūsuf: only forms of the takbīr for one who can say it.^[Lub p.67; Jaw p.51.] | Abū Ḥanīfah and Muḥammad's, called sound and relied on.^[Lub p.67.] |
+| Prostration on the nose alone | Abū Ḥanīfah: valid. Two companions: only with excuse; fatwa on this.^[Lub p.70; Jaw p.53.] | The two companions'; fatwa is on it.^[Lub p.70; Jaw p.53.] |
+| Who says the praises on rising | Abū Ḥanīfah: the imam says only "Allah hears...". Two companions: he adds the praise quietly.^[Lub p.69; Jaw p.52.] | Divided. Some later scholars favour the two companions', but the matn books keep Abū Ḥanīfah's.^[Lub p.69; Lub p.70.] |
+| Sitting between rakʿahs | Not in our school; al-Shāfiʿī: a light sitting.^[Jaw p.54.] | Not stated |
+| Raising the hands at bowing | Not in our school; al-Shāfiʿī: they are raised.^[Jaw p.54.] | Not stated |
+| Pointing with the forefinger in the tashahhud | The well-known view in the school: no pointing. The other: pointing, narrated from the three imams.^[Lub p.72.] | Pointing, relied on by later scholars.^[Lub p.72.] |
 
 ## Worked cases
 1. **Aḥmad forgets the first sitting's tashahhud.** It is wājib, so forgetting it calls for the prostration of forgetfulness.^[Lub p.66.]

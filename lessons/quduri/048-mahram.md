@@ -96,14 +96,14 @@ A man or woman in iḥrām may marry, that is, make the contract.^[Q p.146; Lub 
 | During iḥrām | contract permitted |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Dhimmi witnesses for a Muslim's marriage to a dhimmiyyah | Abū Ḥanīfah and Abū Yūsuf: valid (sound). Muḥammad: not valid.^[Lub 3:4.] Zufar agrees with Muḥammad.^[Jaw 2:3.] |
-| Women as witnesses in marriage | Accepted with a man; al-Shāfiʿī does not accept them.^[Jaw 2:3.] |
-| Zina and in-law prohibition | Forbids her mother and daughter; al-Shāfiʿī says it does not.^[Lub 3:6.] |
-| Joining a woman and her former husband's daughter | Permitted; Zufar forbids it.^[Jaw 2:4.] |
-| Sabian women | The text ties it to their belief. The reported dispute between Abū Ḥanīfah and his two companions is about what the Sabians actually believe.^[Lub 3:7.] |
-| Contract in iḥrām | Permitted; al-Shāfiʿī forbids it.^[Jaw 2:6.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Dhimmi witnesses for a Muslim's marriage to a dhimmiyyah | Abū Ḥanīfah and Abū Yūsuf: valid (sound). Muḥammad: not valid.^[Lub 3:4.] Zufar agrees with Muḥammad.^[Jaw 2:3.] | Abū Ḥanīfah and Abū Yūsuf’s; called correct and followed by al-Maḥbūbī, al-Nasafī and others.^[Lub 3:4] |
+| Women as witnesses in marriage | Accepted with a man; al-Shāfiʿī does not accept them.^[Jaw 2:3.] | Not stated |
+| Zina and in-law prohibition | Forbids her mother and daughter; al-Shāfiʿī says it does not.^[Lub 3:6.] | Not stated |
+| Joining a woman and her former husband's daughter | Permitted; Zufar forbids it.^[Jaw 2:4.] | Not stated |
+| Sabian women | The text ties it to their belief. The reported dispute between Abū Ḥanīfah and his two companions is about what the Sabians actually believe.^[Lub 3:7.] | The test of belief, as in the text, is the correct position of the school.^[Lub 3:7] |
+| Contract in iḥrām | Permitted; al-Shāfiʿī forbids it.^[Jaw 2:6.] | Not stated |
 
 ## Worked cases
 1. **Khālid says "Marry me your daughter," and her father says "I have married her to you," before two adult Muslim men who hear both.** The marriage is contracted.^[Q p.145; Jaw 2:3.]

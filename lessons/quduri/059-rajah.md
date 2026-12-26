@@ -99,13 +99,13 @@ If a woman divorced thrice says her ʿiddah ended, she married, the marriage was
 | Three (two for slave) | only after another husband |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Taking back by deed | Valid; al-Shāfiʿī: only by word.^[Jaw 2:51.] |
-| Oath when she denies | Abū Ḥanīfah: none. The two: oath (fatwa).^[Lub 3:55.] |
-| Witnesses | Recommended; Mālik: required.^[Jaw 2:51.] |
-| Condition of taḥlīl | Abū Ḥanīfah, Zufar: valid, disliked, lawful (sound). Abū Yūsuf: marriage void. Muḥammad: valid but not lawful to the first.^[Lub 3:58.] |
-| Earlier divorces | Abū Ḥanīfah, Abū Yūsuf: wiped out. Muḥammad: not.^[Lub 3:59.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Taking back by deed | Valid; al-Shāfiʿī: only by word.^[Jaw 2:51.] | Not stated |
+| Oath when she denies | Abū Ḥanīfah: none. The two: oath.^[Lub 3:55.] | The two companions'; fatwa is on it.^[Lub 3:55.] |
+| Witnesses | Recommended; Mālik: required.^[Jaw 2:51.] | Not stated |
+| Condition of taḥlīl | Abū Ḥanīfah, Zufar: valid, disliked, lawful. Abū Yūsuf: marriage void. Muḥammad: valid but not lawful to the first.^[Lub 3:58.] | Abū Ḥanīfah's and Zufar's; called sound and relied on.^[Lub 3:58.] |
+| Earlier divorces | Abū Ḥanīfah, Abū Yūsuf: wiped out. Muḥammad: not.^[Lub 3:59.] | Abū Ḥanīfah's and Abū Yūsuf's; called sound.^[Lub 3:59.] |
 
 ## Worked cases
 1. **A man divorces once and kisses his wife with desire during ʿiddah.** She is taken back, though he should have said it.^[Q p.159; Lub 3:54.]

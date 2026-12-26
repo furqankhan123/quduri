@@ -70,12 +70,12 @@ Outside the town one may pray voluntary prayers on a mount in whatever direction
 | Spoiled voluntary prayer | made up |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Night voluntary, rakʿahs per salām | Abū Ḥanīfah: up to eight. Abū Yūsuf and Muḥammad: two.^[Q p.33.] |
-| Standing then sitting | Abū Ḥanīfah: allowed. Companions: only with excuse.^[Q p.33.] |
-| Voluntary on a mount inside town | Not allowed; Abū Yūsuf: allowed.^[Jaw p.74.] |
-| Spoiling a prayer intended as four before the third rakʿah | Two are made up; Abū Yūsuf has a view of four.^[Jaw p.74.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Night voluntary, rakʿahs per salām | Abū Ḥanīfah: up to eight. Abū Yūsuf and Muḥammad: two.^[Q p.33.] | Divided. Fatwa is reported on the two companions'.^[Lub p.92.] Leading authorities relied on Abū Ḥanīfah's.^[Lub p.92.] |
+| Standing then sitting | Abū Ḥanīfah: allowed. Companions: only with excuse.^[Q p.33.] | Abū Ḥanīfah's, chosen by leading authorities.^[Lub p.94.] |
+| Voluntary on a mount inside town | Not allowed; Abū Yūsuf: allowed.^[Jaw p.74.] | Not stated |
+| Spoiling a prayer intended as four before the third rakʿah | Two are made up; Abū Yūsuf has a view of four.^[Jaw p.74.] | Two, the school's apparent narration (ẓāhir al-riwāyah).^[Jaw p.72.] |
 
 ## Worked cases
 1. **Ḥasan prays two rakʿahs of voluntary prayer and breaks them off.** He makes up two.^[Q p.33; Lub p.93.]

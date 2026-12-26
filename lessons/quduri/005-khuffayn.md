@@ -101,12 +101,12 @@ One may wipe over splints even if they were tied without wudu.^[Q p.18.] This ap
 | If it comes off | wash the feet | void only if healed |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Stockings | Abū Ḥanīfah (the earlier view): only if leathered or soled. Abū Yūsuf and Muḥammad: if thick.^[Q p.18; Jaw p.28.] |
-| A small tear | Allowed; Zufar and al-Shāfiʿī: even a small one prevents.^[Jaw p.27.] |
-| Resident who then travels | Completes the traveller's period; al-Shāfiʿī: may not.^[Jaw p.28.] |
-| After the period ends | Wash the feet only; al-Shāfiʿī: repeat wudu.^[Jaw p.28.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Stockings | Abū Ḥanīfah (the earlier view): only if leathered or soled. Abū Yūsuf and Muḥammad: if thick.^[Q p.18; Jaw p.28.] | The two companions'; fatwa is on it.^[Jaw p.28.] |
+| A small tear | Allowed; Zufar and al-Shāfiʿī: even a small one prevents.^[Jaw p.27.] | Not stated |
+| Resident who then travels | Completes the traveller's period; al-Shāfiʿī: may not.^[Jaw p.28.] | Not stated |
+| After the period ends | Wash the feet only; al-Shāfiʿī: repeat wudu.^[Jaw p.28.] | Not stated |
 
 ## Worked cases
 1. **Zayd, resident, puts on socks with wudu at dawn and breaks wudu at noon.** His day and night run from noon.^[Q p.17.]

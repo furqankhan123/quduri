@@ -2382,5 +2382,45 @@
   "find": "على إحدهما",
   "replace": "على أحدهما",
   "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 492,
+  "para": 5,
+  "page": 1,
+  "find": "وغسل اليدين قبل",
+  "replace": "غسل اليدين قبل",
+  "why": "stray waw after the heading; the Lubab matn has none"
+ },
+ {
+  "id": 493,
+  "para": 42,
+  "page": 14,
+  "find": "الحسن رحمه الله عليه",
+  "replace": "الحسن رحمة الله عليه",
+  "why": "ta marbuta printed as ha; the Lubab has rahmat"
+ },
+ {
+  "id": 494,
+  "para": 250,
+  "page": 44,
+  "find": "أبو حنيفة رحمه الله عليه",
+  "replace": "أبو حنيفة رحمة الله عليه",
+  "why": "ta marbuta printed as ha"
+ },
+ {
+  "id": 495,
+  "para": 277,
+  "page": 49,
+  "find": "والارتثات",
+  "replace": "والارتثاث",
+  "why": "misprint of the final letter; Lubab and Jawharah commentary have tha"
+ },
+ {
+  "id": 496,
+  "para": 276,
+  "page": 49,
+  "find": "ويصلي",
+  "replace": "ويصلى",
+  "why": "passive; the Lubab and Jawharah print alif maqsura"
  }
 ]

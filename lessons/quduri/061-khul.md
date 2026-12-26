@@ -86,11 +86,11 @@ It is like saying "I am released from your marriage for a thousand", with her ac
 | Khul or mubāraʾah (Abū Ḥanīfah) | marital rights cancelled, except waiting-period maintenance unless named |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Three "on condition of" a thousand, one given | Abū Ḥanīfah: nothing owed, revocable. Abū Yūsuf and Muḥammad: a third owed, irrevocable. Abū Ḥanīfah's view is judged correct.^[Lub 3:66.] |
-| What khul is | The school: a divorce. Al-Shāfiʿī: an annulment.^[Jaw 2:59.] |
-| What is cancelled | Abū Ḥanīfah: both cancel all marital rights. Abū Yūsuf: mubāraʾah does, khul cancels only what is named. Muḥammad: neither cancels more than what is named. Abū Ḥanīfah's view is judged correct.^[Q p.164; Lub 3:67.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Three "on condition of" a thousand, one given | Abū Ḥanīfah: nothing owed, revocable. Abū Yūsuf and Muḥammad: a third owed, irrevocable.^[Lub 3:66.] | Abū Ḥanīfah's; called sound and relied on.^[Lub 3:66.] |
+| What khul is | The school: a divorce. Al-Shāfiʿī: an annulment.^[Jaw 2:59.] | Not stated |
+| What is cancelled | Abū Ḥanīfah: both cancel all marital rights. Abū Yūsuf: mubāraʾah does, khul cancels only what is named. Muḥammad: neither cancels more than what is named.^[Q p.164; Lub 3:67.] | Abū Ḥanīfah's; called sound.^[Lub 3:67.] |
 
 ## Worked cases
 1. **Zayd mistreats his wife and she offers money to be free.** Taking it is disliked for him.^[Lub 3:64.]

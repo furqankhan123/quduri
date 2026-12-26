@@ -71,11 +71,11 @@ Say the takbīr without raising the hands, prostrate, then say the takbīr and r
 | Same verse repeated in one sitting | one prostration |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Ruling of the prostration | Ḥanafīs: wājib. Mālik and al-Shāfiʿī: sunnah.^[Jaw p.81.] |
-| Al-Ḥajj and Ṣād | Al-Shāfiʿī counts two in al-Ḥajj and holds Ṣād to be a prostration of thanks.^[Jaw p.81.] |
-| The follower recites | Abū Ḥanīfah and Abū Yūsuf: no prostration at all. Muḥammad: they prostrate after the prayer.^[Jaw p.82.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Ruling of the prostration | Ḥanafīs: wājib. Mālik and al-Shāfiʿī: sunnah.^[Jaw p.81.] | Not stated |
+| Al-Ḥajj and Ṣād | Al-Shāfiʿī counts two in al-Ḥajj and holds Ṣād to be a prostration of thanks.^[Jaw p.81.] | Not stated |
+| The follower recites | Abū Ḥanīfah and Abū Yūsuf: no prostration at all. Muḥammad: they prostrate after the prayer.^[Jaw p.82.] | Not stated |
 
 ## Worked cases
 1. **Ḥasan walks past and hears a prostration verse without meaning to listen, and learns that it is one.** He owes the prostration.^[Q p.37; Lub p.103.]

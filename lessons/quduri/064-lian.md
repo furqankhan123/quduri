@@ -96,12 +96,12 @@ If the husband later admits he lied, he is punished for slander and may marry he
 | Result | the judge separates them |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Nature of the separation | Abū Ḥanīfah and Muḥammad: one irrevocable divorce. Abū Yūsuf: permanent prohibition. The first is judged correct.^[Q p.167; Lub 3:77.] |
-| Marrying her after he admits lying | Abū Ḥanīfah and Muḥammad: allowed. Abū Yūsuf: not.^[Jaw 2:72.] |
-| "Your pregnancy is not from me" | Abū Ḥanīfah and Zufar: no liʿān. Abū Yūsuf and Muḥammad: liʿān if she gives birth within less than six months. The school's authors follow Abū Ḥanīfah.^[Lub 3:78.] |
-| Time to deny a child | Abū Ḥanīfah: the signs above. Abū Yūsuf and Muḥammad: the period of post-natal bleeding. Abū Ḥanīfah's view is judged correct.^[Q p.168; Lub 3:79.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Nature of the separation | Abū Ḥanīfah and Muḥammad: one irrevocable divorce. Abū Yūsuf: permanent prohibition.^[Q p.167; Lub 3:77.] | Abū Ḥanīfah's and Muḥammad's; called sound.^[Lub 3:77.] |
+| Marrying her after he admits lying | Abū Ḥanīfah and Muḥammad: allowed. Abū Yūsuf: not.^[Jaw 2:72.] | Abū Ḥanīfah's and Muḥammad's; called sound.^[Lub 3:77.] |
+| "Your pregnancy is not from me" | Abū Ḥanīfah and Zufar: no liʿān. Abū Yūsuf and Muḥammad: liʿān if she gives birth within less than six months.^[Lub 3:78.] | Abū Ḥanīfah's; the school's authors follow it.^[Lub 3:78.] |
+| Time to deny a child | Abū Ḥanīfah: the signs above. Abū Yūsuf and Muḥammad: the period of post-natal bleeding.^[Q p.168; Lub 3:79.] | Abū Ḥanīfah's; called sound and relied on.^[Lub 3:79.] |
 
 ## Worked cases
 1. **Zayd accuses his wife, who does not ask for anything for a year.** Her right remains.^[Lub 3:75.]

@@ -78,11 +78,11 @@ A master must maintain his male and female slaves. If he refuses and they have e
 | Slaves | owned | not stated |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Father selling absent son's goods | Abū Ḥanīfah: movables, not land. Abū Yūsuf and Muḥammad: he may sell nothing.^[Lub 3:108.] |
-| Adult daughter and disabled son | One narration: thirds. Standard narration (fatwa): all on the father.^[Lub 3:106.] |
-| Who counts as having means | Abū Yūsuf: the niṣāb. Muḥammad: a surplus over a month's expense.^[Jaw 2:93.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Father selling absent son's goods | Abū Ḥanīfah: movables, not land. Abū Yūsuf and Muḥammad: he may sell nothing.^[Lub 3:108.] | Not stated |
+| Adult daughter and disabled son | One narration: thirds. Standard narration: all on the father.^[Lub 3:106.] | All on the father; fatwa is on it.^[Lub 3:106.] |
+| Who counts as having means | Abū Yūsuf: the niṣāb. Muḥammad: a surplus over a month's expense.^[Jaw 2:93.] | They differ. The niṣāb: fatwa is on it, and it is called sound.^[Lub 3:108.] The other commentator rejects the niṣāb and looks to ability to pay.^[Jaw 2:93.] |
 
 ## Worked cases
 1. **Zayd is well off and his poor father could still work.** Zayd must maintain him.^[Lub 3:104.]

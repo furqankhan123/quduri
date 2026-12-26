@@ -103,12 +103,12 @@ It is measured by her sisters, paternal aunts and paternal uncle's daughters, no
 | Condition broken | mahr al-mithl |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Free man's service | Mahr al-mithl; Muḥammad: the value of a year's service.^[Jaw 2:16.] |
-| Guardian of an insane woman | Abū Ḥanīfah, Abū Yūsuf: son (relied on). Muḥammad: father.^[Lub 3:19.] |
-| Fixed-term marriage | Void; Zufar: valid and the time limit void.^[Lub 3:20; Jaw 2:18.] |
-| Cousin marrying her to himself | Valid; Zufar: not.^[Jaw 2:19.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Free man's service | Mahr al-mithl; Muḥammad: the value of a year's service.^[Jaw 2:16.] | Not stated |
+| Guardian of an insane woman | Abū Ḥanīfah, Abū Yūsuf: son. Muḥammad: father.^[Lub 3:19.] | The son; relied on.^[Lub 3:19] |
+| Fixed-term marriage | Void; Zufar: valid and the time limit void.^[Lub 3:20; Jaw 2:18.] | Not stated |
+| Cousin marrying her to himself | Valid; Zufar: not.^[Jaw 2:19.] | Not stated |
 
 ## Worked cases
 1. **A free man offers to teach his bride Qurʾān as her dower.** She is owed the mahr al-mithl.^[Q p.147.]

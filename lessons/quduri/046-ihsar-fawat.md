@@ -93,12 +93,12 @@ Whoever is in ihram for Hajj and does not stand at ʿArafah before fajr of the d
 | Missed Hajj | tawaf and say | no | Hajj next year^[Q p.75.] |
 
 ## Differences among the imams
-| Point | Views |
-|---|---|
-| Time of the prevented person's sacrifice for Hajj | Abū Ḥanīfah: any time. The two companions: only on the day of sacrifice.^[Q p.75.] |
-| Prevention from Umrah | Ours: it applies. Mālik: it does not, as Umrah has no set time.^[Jaw p.179.] |
-| The ihram of one who missed Hajj | Abū Ḥanīfah and Muḥammad: it remains a Hajj ihram, ended by Umrah acts (sound). Abū Yūsuf: it becomes an Umrah ihram.^[Lub p.220.] |
-| Ruling of Umrah | Sunnah or wājib as above; al-Shāfiʿī: farḍ.^[Jaw p.180.] |
+| Point | Views | Selected view |
+|---|---|---|
+| Time of the prevented person's sacrifice for Hajj | Abū Ḥanīfah: any time. The two companions: only on the day of sacrifice.^[Q p.75.] | Abū Ḥanīfah’s; its evidence is preferred and it is chosen by al-Mawṣilī, Burhān al-Sharīʿah and others.^[Lub p.219] |
+| Prevention from Umrah | Ours: it applies. Mālik: it does not, as Umrah has no set time.^[Jaw p.179.] | Not stated |
+| The ihram of one who missed Hajj | Abū Ḥanīfah and Muḥammad: it remains a Hajj ihram, ended by Umrah acts. Abū Yūsuf: it becomes an Umrah ihram.^[Lub p.221.] | Abū Ḥanīfah and Muḥammad’s; called correct.^[Lub p.221] |
+| Ruling of Umrah | Sunnah or wājib as above; al-Shāfiʿī: farḍ.^[Jaw p.180.] | The commentators differ: sunnah muʾakkadah is called correct;^[Lub p.221.] wājib, like witr, is also called correct.^[Jaw p.180.] |
 
 ## Worked cases
 1. **Illness stops Daud on the road, in the ḥill.** He sends a sheep to the Sanctuary and is released on the agreed day.^[Q p.75.]
