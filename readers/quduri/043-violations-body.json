@@ -5,26 +5,25 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "When the muḥrim perfumes himself, he owes the expiation (kaffārah).",
+   "translation": "When the muḥrim (person in iḥrām) applies scent, he owes the expiation (kaffārah).",
    "words": [
     {
      "ar": "إِذَا",
      "gloss": "when",
-     "irab": "ḥarf sharṭ, ghayr jāzim, mabnī ʿalā al-sukūn.",
+     "irab": "ḥarf sharṭ ghayr jāzim, mabnī ʿalā al-sukūn.",
      "punct": false,
-     "flag": "In the standard parsing it is a ẓarf of future time containing the sense of the condition, attached to the jawāb.",
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "تَطَيَّبَ",
-     "gloss": "perfumes himself",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ.",
+     "gloss": "applies scent",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "الْمُحْرِمُ",
-     "gloss": "muḥrim (person in iḥrām)",
+     "gloss": "the muḥrim",
      "irab": "fāʿil of تَطَيَّبَ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
@@ -32,16 +31,16 @@
     {
      "ar": "فَعَلَيْهِ",
      "gloss": "then upon him",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَى is ḥarf jarr and the hāʾ is majrūr in the position of jarr; the phrase is a fronted khabar, attached to suppressed كَائِنَةٌ.",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَى is ḥarf jarr and the hāʾ is majrūr in position, the phrase being khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "الْكَفَّارَةُ",
      "gloss": "the expiation (kaffārah)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -52,19 +51,19 @@
    ]
   },
   {
-   "translation": "So if he perfumes a whole limb or more, he owes a sacrifice.",
+   "translation": "So if he scents a whole limb or more, he owes a sacrifice (dam).",
    "words": [
     {
      "ar": "فَإِذَا",
      "gloss": "so when",
-     "irab": "fāʾ is ḥarf ʿaṭf giving detail, joining this conditional sentence to the preceding one; إِذَا is ḥarf sharṭ, ghayr jāzim.",
+     "irab": "fāʾ is ḥarf ʿaṭf for detailing, joining this conditional sentence to the whole preceding one; إِذَا is ḥarf sharṭ ghayr jāzim.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "طَيَّبَ",
-     "gloss": "he perfumes",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ; the fāʿil is suppressed هُوَ, referring to الْمُحْرِمُ.",
+     "gloss": "he scents",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ; the fāʿil is a suppressed هُوَ referring to الْمُحْرِمُ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -84,7 +83,7 @@
     },
     {
      "ar": "فَمَا",
-     "gloss": "or whatever",
+     "gloss": "or what",
      "irab": "fāʾ is ḥarf ʿaṭf; مَا is ism mawṣūl, maʿṭūf on the word عُضْوًا, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "اسم موصول"
@@ -92,22 +91,22 @@
     {
      "ar": "زَادَ",
      "gloss": "exceeds that",
-     "irab": "fiʿl māḍī mabnī ʿalā al-fatḥ; fāʿil suppressed هُوَ, referring to مَا; the clause is the ṣila, with no position.",
+     "irab": "past verb, mabnī ʿalā al-fatḥ, fāʿil a suppressed هُوَ referring to مَا; the clause is ṣilat al-mawṣūl.",
      "punct": false
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is jār-majrūr, fronted khabar attached to suppressed كَائِنٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is jār-majrūr, khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "دَمٌ",
      "gloss": "a sacrifice (dam)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -118,56 +117,56 @@
    ]
   },
   {
-   "translation": "If he perfumes less than a limb, he owes charity (ṣadaqah).",
+   "translation": "If he scents less than a limb, he owes charity (ṣadaqah).",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf joining this conditional sentence to the preceding one; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining this conditional to the whole preceding one; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "طَيَّبَ",
-     "gloss": "he perfumes",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ (the muḥrim).",
+     "gloss": "he scents",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ referring to الْمُحْرِمُ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "أَقَلَّ",
      "gloss": "less",
-     "irab": "mafʿūl bihi, manṣūb by fatḥa; mamnūʿ min al-ṣarf.",
+     "irab": "mafʿūl bihi of طَيَّبَ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "مِنْ",
      "gloss": "than",
-     "irab": "ḥarf jarr.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- أَقَلَّ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "عُضْوٍ",
      "gloss": "a limb",
-     "irab": "majrūr by kasra; the phrase is attached to أَقَلَّ.",
+     "irab": "majrūr by مِنْ, with kasra.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "صَدَقَةٌ",
      "gloss": "charity (ṣadaqah)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ, in the position of jazm.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -178,26 +177,26 @@
    ]
   },
   {
-   "translation": "If he wears a sewn garment or covers his head for a whole day, he owes a sacrifice.",
+   "translation": "If he wears a sewn garment or covers his head for a whole day, he owes a sacrifice (dam).",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "لَبِسَ",
      "gloss": "he wears",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ referring to الْمُحْرِمُ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "ثَوْبًا",
      "gloss": "a garment",
-     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "irab": "mafʿūl bihi of لَبِسَ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
@@ -211,14 +210,14 @@
     {
      "ar": "أَوْ",
      "gloss": "or",
-     "irab": "ḥarf ʿaṭf.",
+     "irab": "ḥarf ʿaṭf, mabnī ʿalā al-sukūn.",
      "punct": false,
      "sentenceRole": "حرف العطف"
     },
     {
      "ar": "غَطَّى",
      "gloss": "covers",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, mabnī ʿalā fatḥ muqaddar; fāʿil suppressed هُوَ; the clause is maʿṭūf on the clause of لَبِسَ.",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the clause of لَبِسَ; past, mabnī ʿalā fatḥa muqaddara; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -231,8 +230,8 @@
     },
     {
      "ar": "يَوْمًا",
-     "gloss": "for a day",
-     "irab": "ẓarf zamān (mafʿūl fīhi), manṣūb by fatḥa, attached to both verbs.",
+     "gloss": "a day",
+     "irab": "ẓarf zamān (mafʿūl fīhi), manṣūb by fatḥa, mutaʿalliq bi- لَبِسَ and غَطَّى.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
@@ -245,17 +244,17 @@
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "دَمٌ",
      "gloss": "a sacrifice (dam)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -271,14 +270,14 @@
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "كَانَ",
      "gloss": "it is",
-     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; its ism is suppressed هُوَ, referring to the duration.",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; its ism is a suppressed هُوَ referring to the duration of wearing or covering.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -292,30 +291,30 @@
     {
      "ar": "مِنْ",
      "gloss": "than",
-     "irab": "ḥarf jarr.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- أَقَلَّ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "ذَلِكَ",
      "gloss": "that",
-     "irab": "ism ishāra, mabnī, in the position of jarr; the phrase is attached to أَقَلَّ.",
+     "irab": "ism ishāra, majrūr in position by مِنْ.",
      "punct": false,
      "sentenceRole": "اسم إشارة"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "صَدَقَةٌ",
      "gloss": "charity (ṣadaqah)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -326,19 +325,19 @@
    ]
   },
   {
-   "translation": "If he shaves a quarter of his head or more, he owes a sacrifice.",
+   "translation": "If he shaves a quarter of his head or more, he owes a sacrifice (dam).",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "حَلَقَ",
      "gloss": "he shaves",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -357,24 +356,24 @@
     },
     {
      "ar": "فَصَاعِدًا",
-     "gloss": "or more",
-     "irab": "fāʾ is ḥarf ʿaṭf; صَاعِدًا is ḥāl, manṣūb by fatḥa, of a suppressed ṣāḥib and verb, taqdīruhu فَذَهَبَ الْمَحْلُوقُ صَاعِدًا.",
+     "gloss": "or upwards",
+     "irab": "fāʾ is ḥarf ʿaṭf; صَاعِدًا is ḥāl, manṣūb by fatḥa, with a suppressed verb, taqdīruhu فَذَهَبَ الْمَحْلُوقُ صَاعِدًا; its ṣāḥib al-ḥāl is that suppressed fāʿil.",
      "punct": false,
      "sentenceRole": "حال"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "دَمٌ",
      "gloss": "a sacrifice (dam)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -390,51 +389,51 @@
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "حَلَقَ",
      "gloss": "he shaves",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "أَقَلَّ",
      "gloss": "less",
-     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "irab": "mafʿūl bihi of حَلَقَ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "مِنَ",
      "gloss": "than",
-     "irab": "ḥarf jarr; the nūn takes fatḥa before hamzat al-waṣl.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- أَقَلَّ; the fatḥa is for joining.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الرُّبُعِ",
      "gloss": "a quarter",
-     "irab": "majrūr by kasra; the phrase is attached to أَقَلَّ.",
+     "irab": "majrūr by مِنْ, with kasra.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "صَدَقَةٌ",
      "gloss": "charity (ṣadaqah)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -445,25 +444,25 @@
    ]
   },
   {
-   "translation": "If he shaves the sites of cupping, he owes a sacrifice according to Abu Hanifah, while Abu Yusuf and Muhammad said: he owes charity (ṣadaqah).",
+   "translation": "If he shaves the places of cupping, he owes a sacrifice (dam) according to Abū Ḥanīfah; Abū Yūsuf and Muḥammad said: he owes charity (ṣadaqah).",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "حَلَقَ",
      "gloss": "he shaves",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "مَوَاضِعَ",
-     "gloss": "the sites",
+     "gloss": "the places",
      "irab": "mafʿūl bihi, manṣūb by fatḥa, muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول به"
@@ -476,62 +475,62 @@
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "دَمٌ",
      "gloss": "a sacrifice (dam)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": "عِنْدَ",
      "gloss": "according to",
-     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf, attached to the suppressed khabar.",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf, mutaʿalliq bi- the suppressed khabar.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "أَبِي",
-     "gloss": "Abu",
+     "gloss": "Abū",
      "irab": "muḍāf ilayhi, majrūr by yāʾ (one of the five nouns), muḍāf.",
      "punct": false
     },
     {
      "ar": "حَنِيفَةَ",
-     "gloss": "Hanifah",
-     "irab": "muḍāf ilayhi, majrūr by fatḥa (mamnūʿ min al-ṣarf).",
+     "gloss": "Ḥanīfah",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "وَقَالَ",
-     "gloss": "but said",
-     "irab": "wāw is ḥarf ʿaṭf contrasting the two views; قَالَ is fiʿl al-qawl, māḍī mabnī ʿalā al-fatḥ.",
+     "gloss": "and said",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding ruling; قَالَ is fiʿl al-qawl, past, mabnī ʿalā al-fatḥ.",
      "punct": false
     },
     {
      "ar": "أَبُو",
-     "gloss": "Abu",
-     "irab": "fāʿil, marfūʿ by wāw (one of the five nouns), muḍāf.",
+     "gloss": "Abū",
+     "irab": "fāʿil of قَالَ, marfūʿ by wāw, muḍāf.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "يُوسُفَ",
-     "gloss": "Yusuf",
-     "irab": "muḍāf ilayhi, majrūr by fatḥa (mamnūʿ min al-ṣarf).",
+     "gloss": "Yūsuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "وَمُحَمَّدٌ",
-     "gloss": "and Muhammad",
-     "irab": "wāw is ḥarf ʿaṭf; مُحَمَّدٌ is maʿṭūf on the word أَبُو, marfūʿ by ḍamma.",
+     "gloss": "and Muḥammad",
+     "irab": "wāw is ḥarf ʿaṭf; the name is maʿṭūf on the word أَبُو, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "معطوف"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": ":",
@@ -541,17 +540,17 @@
     },
     {
      "ar": "عَلَيْهِ",
-     "gloss": "he owes",
-     "irab": "maqūl al-qawl (the whole clause); عَلَيْهِ is jār-majrūr, fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "upon him",
+     "irab": "jār-majrūr, khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ; maqūl al-qawl is the whole clause.",
      "punct": false,
-     "sentenceRole": "مقول القول"
+     "sentenceRole": "جار"
     },
     {
      "ar": "صَدَقَةٌ",
      "gloss": "charity (ṣadaqah)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is in the position of naṣb as maqūl al-qawl.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -562,19 +561,19 @@
    ]
   },
   {
-   "translation": "If he clips the nails of his hands and feet, he owes a sacrifice.",
+   "translation": "If he pares the nails of his hands and feet, he owes a sacrifice (dam).",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentences; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "قَصَّ",
-     "gloss": "he clips",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "gloss": "he pares",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -588,29 +587,29 @@
     {
      "ar": "يَدَيْهِ",
      "gloss": "of his hands",
-     "irab": "muḍāf ilayhi, majrūr by yāʾ (dual), muḍāf; the hāʾ is muḍāf ilayhi.",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ (dual, nūn dropped), muḍāf; the hāʾ is muḍāf ilayhi.",
      "punct": false
     },
     {
      "ar": "وَرِجْلَيْهِ",
      "gloss": "and his feet",
-     "irab": "wāw is ḥarf ʿaṭf; رِجْلَيْ is maʿṭūf on the word يَدَيْ, majrūr by yāʾ; the hāʾ is muḍāf ilayhi.",
+     "irab": "wāw is ḥarf ʿaṭf; رِجْلَيْ is maʿṭūf on the word يَدَيْهِ, majrūr by yāʾ; the hāʾ is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "دَمٌ",
      "gloss": "a sacrifice (dam)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -621,26 +620,26 @@
    ]
   },
   {
-   "translation": "If he clips [the nails of] one hand or one foot, he owes a sacrifice.",
+   "translation": "If he pares [the nails of] one hand or one foot, he owes a sacrifice (dam).",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "قَصَّ",
-     "gloss": "he clips",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "gloss": "he pares",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "يَدًا",
      "gloss": "a hand",
-     "irab": "mafʿūl bihi, manṣūb by fatḥa, on the sense of أَظَافِيرَ يَدٍ.",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa; a muḍāf is understood, taqdīruhu أَظَافِيرَ يَدٍ.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
@@ -660,17 +659,17 @@
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "دَمٌ",
      "gloss": "a sacrifice (dam)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -681,133 +680,133 @@
    ]
   },
   {
-   "translation": "If he clips fewer than five nails, scattered over his hands and feet, he owes charity (ṣadaqah) according to Abu Hanifah and Abu Yusuf, while Muhammad said: he owes a sacrifice.",
+   "translation": "If he pares fewer than five separate nails from his hands and feet, he owes charity (ṣadaqah) according to Abū Ḥanīfah and Abū Yūsuf; Muḥammad said: he owes a sacrifice (dam).",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "قَصَّ",
-     "gloss": "he clips",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "gloss": "he pares",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "أَقَلَّ",
      "gloss": "fewer",
-     "irab": "mafʿūl bihi, manṣūb by fatḥa.",
+     "irab": "mafʿūl bihi of قَصَّ, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
     },
     {
      "ar": "مِنْ",
      "gloss": "than",
-     "irab": "ḥarf jarr.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- أَقَلَّ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "خَمْسَةِ",
      "gloss": "five",
-     "irab": "majrūr by kasra, muḍāf; the phrase is attached to أَقَلَّ.",
+     "irab": "majrūr by مِنْ, with kasra, muḍāf.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "أَظَافِيرَ",
      "gloss": "nails",
-     "irab": "muḍāf ilayhi (tamyīz of the number), majrūr by fatḥa (mamnūʿ min al-ṣarf).",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "مُتَفَرِّقَةٍ",
-     "gloss": "scattered",
+     "gloss": "separate, scattered",
      "irab": "naʿt of the word أَظَافِيرَ, majrūr by kasra.",
      "punct": false,
-     "flag": "It may be read مُتَفَرِّقَةً, a ḥāl manṣūb by fatḥa.",
+     "alt": "It may be read مُتَفَرِّقَةً, manṣūb as ḥāl.",
      "sentenceRole": "صفة"
     },
     {
      "ar": "مِنْ",
      "gloss": "from",
-     "irab": "ḥarf jarr.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- a suppressed description of أَظَافِيرَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "يَدَيْهِ",
      "gloss": "his hands",
-     "irab": "majrūr by yāʾ (dual), muḍāf; the hāʾ is muḍāf ilayhi; attached to مُتَفَرِّقَةٍ.",
+     "irab": "majrūr by yāʾ (dual), muḍāf; the hāʾ is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "وَرِجْلَيْهِ",
      "gloss": "and his feet",
-     "irab": "wāw is ḥarf ʿaṭf; رِجْلَيْ is maʿṭūf on the word يَدَيْ, majrūr by yāʾ; the hāʾ is muḍāf ilayhi.",
+     "irab": "wāw is ḥarf ʿaṭf; رِجْلَيْ is maʿṭūf on the word يَدَيْهِ, majrūr by yāʾ; the hāʾ is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "صَدَقَةٌ",
      "gloss": "charity (ṣadaqah)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": "عِنْدَ",
      "gloss": "according to",
-     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf, attached to the suppressed khabar.",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa, muḍāf, mutaʿalliq bi- the suppressed khabar.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "أَبِي",
-     "gloss": "Abu",
+     "gloss": "Abū",
      "irab": "muḍāf ilayhi, majrūr by yāʾ, muḍāf.",
      "punct": false
     },
     {
      "ar": "حَنِيفَةَ",
-     "gloss": "Hanifah",
-     "irab": "muḍāf ilayhi, majrūr by fatḥa (mamnūʿ min al-ṣarf).",
+     "gloss": "Ḥanīfah",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "وَأَبِي",
-     "gloss": "and Abu",
+     "gloss": "and Abū",
      "irab": "wāw is ḥarf ʿaṭf; أَبِي is maʿṭūf on the first أَبِي, majrūr by yāʾ, muḍāf.",
      "punct": false,
      "sentenceRole": "معطوف"
     },
     {
      "ar": "يُوسُفَ",
-     "gloss": "Yusuf",
-     "irab": "muḍāf ilayhi, majrūr by fatḥa (mamnūʿ min al-ṣarf).",
+     "gloss": "Yūsuf",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "وَقَالَ",
-     "gloss": "but said",
-     "irab": "wāw is ḥarf ʿaṭf contrasting the views; قَالَ is fiʿl al-qawl, māḍī mabnī ʿalā al-fatḥ.",
+     "gloss": "and said",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding ruling; قَالَ is fiʿl al-qawl, past, mabnī ʿalā al-fatḥ.",
      "punct": false
     },
     {
      "ar": "مُحَمَّدٌ",
-     "gloss": "Muhammad",
+     "gloss": "Muḥammad",
      "irab": "fāʿil of قَالَ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
@@ -820,17 +819,17 @@
     },
     {
      "ar": "عَلَيْهِ",
-     "gloss": "he owes",
-     "irab": "maqūl al-qawl (the whole clause); عَلَيْهِ is jār-majrūr, fronted khabar attached to suppressed كَائِنٌ.",
+     "gloss": "upon him",
+     "irab": "jār-majrūr, khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ; maqūl al-qawl is the whole clause.",
      "punct": false,
-     "sentenceRole": "مقول القول"
+     "sentenceRole": "جار"
     },
     {
      "ar": "دَمٌ",
      "gloss": "a sacrifice (dam)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is maqūl al-qawl, in the position of naṣb.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -841,19 +840,19 @@
    ]
   },
   {
-   "translation": "If he perfumes himself, shaves or wears [sewn clothing] because of an excuse, he has a choice: if he wishes, he slaughters a sheep; if he wishes, he gives three ṣāʿs of food as charity to six poor people; and if he wishes, he fasts three days.",
+   "translation": "If he applies scent, shaves or wears [sewn clothing] because of an excuse, he has a choice: if he wishes, he slaughters a sheep; if he wishes, he gives three ṣāʿs of food in charity to six poor people; and if he wishes, he fasts three days.",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentences; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "تَطَيَّبَ",
-     "gloss": "he perfumes himself",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "gloss": "he applies scent",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -867,7 +866,7 @@
     {
      "ar": "حَلَقَ",
      "gloss": "shaves",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, maʿṭūf on the clause of تَطَيَّبَ; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the clause of تَطَيَّبَ; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -881,35 +880,35 @@
     {
      "ar": "لَبِسَ",
      "gloss": "wears",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, maʿṭūf on the clause of تَطَيَّبَ; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the clause of تَطَيَّبَ; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "مِنْ",
      "gloss": "because of",
-     "irab": "ḥarf jarr of causation.",
+     "irab": "ḥarf jarr for cause, mutaʿalliq bi- the three preceding verbs.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "عُذْرٍ",
      "gloss": "an excuse",
-     "irab": "majrūr by kasra; the phrase is attached to the preceding verbs.",
+     "irab": "majrūr by مِنْ, with kasra.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "فَهُوَ",
      "gloss": "then he",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); هُوَ is mubtadaʾ, mabnī, in the position of rafʿ.",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); هُوَ is mubtadaʾ, in the position of rafʿ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "مُخَيَّرٌ",
      "gloss": "is given a choice",
-     "irab": "khabar, marfūʿ by ḍamma; its nāʾib al-fāʿil is suppressed هُوَ; the clause is jawāb al-sharṭ.",
+     "irab": "khabar of هُوَ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
      "sentenceRole": "خبر"
     },
@@ -922,21 +921,21 @@
     {
      "ar": "إِنْ",
      "gloss": "if",
-     "irab": "ḥarf sharṭ jāzim; the clause details the choice.",
+     "irab": "ḥarf sharṭ jāzim; this conditional explains the choice.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "شَاءَ",
      "gloss": "he wishes",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "ذَبَحَ",
      "gloss": "he slaughters",
-     "irab": "fiʿl māḍī, jawāb al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "jawāb al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
@@ -950,89 +949,89 @@
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the previous conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the conditional of إِنْ شَاءَ; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "شَاءَ",
      "gloss": "he wishes",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "تَصَدَّقَ",
      "gloss": "he gives charity",
-     "irab": "fiʿl māḍī, jawāb al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "jawāb al-sharṭ, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "عَلَى",
      "gloss": "to",
-     "irab": "ḥarf jarr.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- تَصَدَّقَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "سِتَّةِ",
      "gloss": "six",
-     "irab": "majrūr by kasra, muḍāf; attached to تَصَدَّقَ.",
+     "irab": "majrūr by عَلَى, with kasra, muḍāf.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "مَسَاكِينَ",
      "gloss": "poor people",
-     "irab": "muḍāf ilayhi (tamyīz of the number), majrūr by fatḥa (mamnūʿ min al-ṣarf).",
+     "irab": "muḍāf ilayhi, majrūr by fatḥa as a diptote.",
      "punct": false
     },
     {
      "ar": "بِثَلَاثَةِ",
-     "gloss": "three",
-     "irab": "bāʾ is ḥarf jarr; ثَلَاثَةِ is majrūr by kasra, muḍāf; attached to تَصَدَّقَ.",
+     "gloss": "with three",
+     "irab": "bāʾ is ḥarf jarr, mutaʿalliq bi- تَصَدَّقَ; ثَلَاثَةِ is majrūr by kasra, muḍāf.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "أَصْوُعٍ",
      "gloss": "ṣāʿ measures",
-     "irab": "muḍāf ilayhi (tamyīz of the number), majrūr by kasra.",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
     {
      "ar": "مِنْ",
      "gloss": "of",
-     "irab": "ḥarf jarr of specification.",
+     "irab": "ḥarf jarr for explanation, mutaʿalliq bi- a suppressed description of أَصْوُعٍ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "طَعَامٍ",
      "gloss": "food",
-     "irab": "majrūr by kasra; the phrase is a naʿt of أَصْوُعٍ.",
+     "irab": "majrūr by مِنْ, with kasra.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the previous conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "شَاءَ",
      "gloss": "he wishes",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "صَامَ",
      "gloss": "he fasts",
-     "irab": "fiʿl māḍī, jawāb al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "jawāb al-sharṭ, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
@@ -1058,19 +1057,19 @@
    ]
   },
   {
-   "translation": "If he kisses or touches with desire, he owes a sacrifice.",
+   "translation": "If he kisses or touches with desire, he owes a sacrifice (dam).",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentences; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "قَبَّلَ",
      "gloss": "he kisses",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -1084,30 +1083,30 @@
     {
      "ar": "لَمَسَ",
      "gloss": "touches",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, maʿṭūf on the clause of قَبَّلَ; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, maʿṭūf on the clause of قَبَّلَ; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "بِشَهْوَةٍ",
      "gloss": "with desire",
-     "irab": "bāʾ is ḥarf jarr; شَهْوَةٍ is majrūr by kasra; attached to the two verbs.",
+     "irab": "bāʾ is ḥarf jarr; شَهْوَةٍ is majrūr by kasra; mutaʿalliq bi- the two verbs.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "دَمٌ",
      "gloss": "a sacrifice (dam)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -1118,46 +1117,46 @@
    ]
   },
   {
-   "translation": "Whoever has intercourse in either of the two passages before the standing (wuqūf) at ʿArafah, his Hajj is invalidated; he owes a sheep, and he continues with the Hajj just as one whose Hajj has not been invalidated continues, and he must make it up.",
+   "translation": "Whoever has intercourse in either of the two passages before the standing (wuqūf) at ʿArafah, his ḥajj is invalidated; he owes a sheep, continues with the ḥajj as one who has not invalidated his ḥajj continues, and must make it up (qaḍāʾ).",
    "words": [
     {
      "ar": "وَمَنْ",
      "gloss": "and whoever",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding sentence; مَنْ is ism sharṭ jāzim, mubtadaʾ in the position of rafʿ; its khabar is the clause of fiʿl al-sharṭ and jawāb al-sharṭ (جَامَعَ … حَجُّهُ).",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional sentences; مَنْ is ism sharṭ jāzim, mubtadaʾ; its khabar is the conditional clause, fiʿl and jawāb together (جَامَعَ … فَسَدَ حَجُّهُ).",
      "punct": false,
      "sentenceRole": "اسم شرط"
     },
     {
      "ar": "جَامَعَ",
      "gloss": "has intercourse",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ, referring to مَنْ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ referring to مَنْ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "فِي",
      "gloss": "in",
-     "irab": "ḥarf jarr.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- جَامَعَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "أَحَدِ",
      "gloss": "one of",
-     "irab": "majrūr by kasra, muḍāf; attached to جَامَعَ.",
+     "irab": "majrūr by فِي, with kasra, muḍāf.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "السَّبِيلَيْنِ",
      "gloss": "the two passages",
-     "irab": "muḍāf ilayhi, majrūr by yāʾ (dual).",
+     "irab": "muḍāf ilayhi, majrūr by yāʾ as a dual.",
      "punct": false
     },
     {
      "ar": "قَبْلَ",
      "gloss": "before",
-     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf, attached to جَامَعَ.",
+     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf, mutaʿalliq bi- جَامَعَ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
@@ -1170,114 +1169,113 @@
     {
      "ar": "بِعَرَفَةَ",
      "gloss": "at ʿArafah",
-     "irab": "bāʾ is ḥarf jarr; عَرَفَةَ is majrūr by fatḥa (mamnūʿ min al-ṣarf); attached to الْوُقُوفِ.",
+     "irab": "bāʾ is ḥarf jarr; عَرَفَةَ is majrūr by fatḥa as a diptote; mutaʿalliq bi- الْوُقُوفِ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "فَسَدَ",
      "gloss": "is invalidated",
-     "irab": "fiʿl māḍī, jawāb al-sharṭ, in the position of jazm.",
+     "irab": "jawāb al-sharṭ, past, in the position of jazm.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "حَجُّهُ",
-     "gloss": "his Hajj",
-     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
-     "punct": false,
-     "sentenceRole": "فاعل"
-    },
-    {
-     "ar": "وَعَلَيْهِ",
-     "gloss": "and he owes",
-     "irab": "wāw is ḥarf ʿaṭf; عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
-     "punct": false,
-     "sentenceRole": "حرف العطف"
-    },
-    {
-     "ar": "شَاةٌ",
-     "gloss": "a sheep",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is maʿṭūf on the clause of jawāb al-sharṭ.",
-     "punct": false,
-     "sentenceRole": "مبتدأ"
-    },
-    {
-     "ar": "وَيَمْضِي",
-     "gloss": "and he continues",
-     "irab": "wāw is ḥarf ʿaṭf; يَمْضِي is fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara; fāʿil suppressed هُوَ; maʿṭūf on the clause of jawāb al-sharṭ.",
-     "punct": false,
-     "sentenceRole": "جواب الشرط"
-    },
-    {
-     "ar": "فِي",
-     "gloss": "with",
-     "irab": "ḥarf jarr.",
-     "punct": false,
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "الْحَجِّ",
-     "gloss": "the Hajj",
-     "irab": "majrūr by kasra; attached to يَمْضِي.",
-     "punct": false,
-     "sentenceRole": "مجرور"
-    },
-    {
-     "ar": "كَمَا",
-     "gloss": "just as",
-     "irab": "kāf is ḥarf jarr; مَا is maṣdariyya; the maṣdar muʾawwal is majrūr, and the phrase is naʿt of a suppressed maṣdar (مُضِيًّا).",
-     "punct": false,
-     "alt": "مَا may be ism mawṣūl with a ṣila.",
-     "sentenceRole": "جار"
-    },
-    {
-     "ar": "يَمْضِي",
-     "gloss": "continues",
-     "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma muqaddara; ṣila of مَا.",
-     "punct": false
-    },
-    {
-     "ar": "مَنْ",
-     "gloss": "one who",
-     "irab": "ism mawṣūl, fāʿil of يَمْضِي, in the position of rafʿ.",
-     "punct": false,
-     "sentenceRole": "اسم موصول"
-    },
-    {
-     "ar": "لَمْ",
-     "gloss": "not",
-     "irab": "ḥarf nafy, jazm and qalb.",
-     "punct": false,
-     "sentenceRole": "حرف نفي"
-    },
-    {
-     "ar": "يَفْسُدْ",
-     "gloss": "become invalid",
-     "irab": "fiʿl muḍāriʿ, majzūm by sukūn; the clause is the ṣila of مَنْ.",
-     "punct": false,
-     "flag": "It may be read يُفْسِدْ حَجَّهُ (he has not invalidated his Hajj), with حَجَّهُ as mafʿūl bihi."
-    },
-    {
-     "ar": "حَجُّهُ",
-     "gloss": "his Hajj",
-     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi and the ʿāʾid.",
+     "gloss": "his ḥajj",
+     "irab": "fāʿil of فَسَدَ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "وَعَلَيْهِ",
      "gloss": "and upon him",
-     "irab": "wāw is ḥarf ʿaṭf; عَلَيْهِ is a fronted khabar attached to suppressed كَائِنٌ.",
+     "irab": "wāw is ḥarf ʿaṭf; عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "خبر مقدم"
+    },
+    {
+     "ar": "شَاةٌ",
+     "gloss": "a sheep",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is maʿṭūf on the clause فَسَدَ حَجُّهُ.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": "وَيَمْضِي",
+     "gloss": "and he continues",
+     "irab": "wāw is ḥarf ʿaṭf joining to the jawāb; يَمْضِي is jawāb al-sharṭ, muḍāriʿ marfūʿ by ḍamma muqaddara; fāʿil a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "فِي",
+     "gloss": "with",
+     "irab": "ḥarf jarr, mutaʿalliq bi- يَمْضِي.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْحَجِّ",
+     "gloss": "the ḥajj",
+     "irab": "majrūr by فِي, with kasra.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "كَمَا",
+     "gloss": "just as",
+     "irab": "kāf is ḥarf jarr; مَا is maṣdariyya; the maṣdar muʾawwal is majrūr and attaches to a suppressed mafʿūl muṭlaq of يَمْضِي.",
+     "punct": false,
+     "alt": "مَا may be ism mawṣūl with the following clause as its ṣila.",
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "يَمْضِي",
+     "gloss": "continues",
+     "irab": "muḍāriʿ marfūʿ by ḍamma muqaddara; the ṣila of مَا.",
+     "punct": false
+    },
+    {
+     "ar": "مَنْ",
+     "gloss": "one who",
+     "irab": "ism mawṣūl, fāʿil of the second يَمْضِي, in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "اسم موصول"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "has not",
+     "irab": "ḥarf nafy, jazm and qalb.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يُفْسِدْ",
+     "gloss": "invalidated",
+     "irab": "muḍāriʿ majzūm by sukūn; fāʿil a suppressed هُوَ referring to مَنْ; the clause is ṣilat al-mawṣūl.",
+     "punct": false
+    },
+    {
+     "ar": "حَجَّهُ",
+     "gloss": "his ḥajj",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَعَلَيْهِ",
+     "gloss": "and upon him",
+     "irab": "wāw is ḥarf ʿaṭf; عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنٌ.",
+     "punct": false,
+     "sentenceRole": "خبر مقدم"
     },
     {
      "ar": "الْقَضَاءُ",
      "gloss": "making up (qaḍāʾ)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is maʿṭūf on the clause of jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is maʿṭūf on the jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -1288,32 +1286,32 @@
    ]
   },
   {
-   "translation": "He is not obliged to separate from his wife when he performs Hajj with her in the making up (qaḍāʾ).",
+   "translation": "He is not obliged to separate from his wife when he performs ḥajj with her in the making up (qaḍāʾ).",
    "words": [
     {
      "ar": "وَلَيْسَ",
      "gloss": "and it is not",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding clause; لَيْسَ is fiʿl nāqiṣ, mabnī ʿalā al-fatḥ.",
+     "irab": "wāw is ḥarf ʿaṭf joining this clause to the preceding ruling; لَيْسَ is fiʿl nāqiṣ, mabnī ʿalā al-fatḥ.",
      "punct": false
     },
     {
      "ar": "عَلَيْهِ",
      "gloss": "upon him",
-     "irab": "jār-majrūr, fronted khabar of لَيْسَ, attached to suppressed وَاجِبًا.",
+     "irab": "jār-majrūr, khabar laysa muqaddam, mutaʿalliq bi- a suppressed كَائِنًا.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "أَنْ",
-     "gloss": "to",
+     "gloss": "that",
      "irab": "ḥarf maṣdarī and naṣb.",
      "punct": false,
      "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يُفَارِقَ",
-     "gloss": "separate from",
-     "irab": "fiʿl muḍāriʿ, manṣūb by fatḥa; fāʿil suppressed هُوَ; the maṣdar muʾawwal is the delayed ism of لَيْسَ.",
+     "gloss": "he separate from",
+     "irab": "muḍāriʿ manṣūb by fatḥa; fāʿil a suppressed هُوَ; the maṣdar muʾawwal is ism laysa muʾakhkhar, in the position of rafʿ.",
      "punct": false
     },
     {
@@ -1326,35 +1324,35 @@
     {
      "ar": "إِذَا",
      "gloss": "when",
-     "irab": "ẓarf of future time, without a conditional answer here, attached to يُفَارِقَ, muḍāf to the following clause.",
+     "irab": "ḥarf sharṭ ghayr jāzim; its jawāb is suppressed, indicated by the preceding words.",
      "punct": false,
-     "alt": "It may be taken as conditional, its jawāb suppressed and indicated by the preceding words.",
-     "sentenceRole": "مفعول فيه"
+     "sentenceRole": "حرف شرط"
     },
     {
      "ar": "حَجَّ",
-     "gloss": "he performs Hajj",
-     "irab": "fiʿl māḍī mabnī ʿalā al-fatḥ; fāʿil suppressed هُوَ; the clause is muḍāf ilayhi of إِذَا.",
-     "punct": false
+     "gloss": "he performs ḥajj",
+     "irab": "fiʿl al-sharṭ, past, mabnī ʿalā al-fatḥ; fāʿil a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "بِهَا",
      "gloss": "with her",
-     "irab": "bāʾ is ḥarf jarr; هَا is majrūr; attached to حَجَّ.",
+     "irab": "bāʾ is ḥarf jarr; هَا is majrūr in position; mutaʿalliq bi- حَجَّ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "فِي",
      "gloss": "in",
-     "irab": "ḥarf jarr.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- حَجَّ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْقَضَاءِ",
      "gloss": "the making up (qaḍāʾ)",
-     "irab": "majrūr by kasra; attached to حَجَّ.",
+     "irab": "majrūr by فِي, with kasra.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
@@ -1367,26 +1365,26 @@
    ]
   },
   {
-   "translation": "Whoever has intercourse after the standing (wuqūf) at ʿArafah, his Hajj is not invalidated, but he owes a camel or cow for sacrifice (badanah).",
+   "translation": "Whoever has intercourse after the standing (wuqūf) at ʿArafah, his ḥajj is not invalidated, and he owes a camel or cow for sacrifice (badanah).",
    "words": [
     {
      "ar": "وَمَنْ",
      "gloss": "and whoever",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; مَنْ is ism sharṭ, mubtadaʾ; its khabar is the clause of fiʿl al-sharṭ and jawāb al-sharṭ (جَامَعَ … حَجُّهُ).",
+     "irab": "wāw is ḥarf ʿaṭf joining to the earlier conditional of مَنْ; مَنْ is ism sharṭ jāzim, mubtadaʾ; its khabar is the whole conditional clause (جَامَعَ … لَمْ يَفْسُدْ).",
      "punct": false,
      "sentenceRole": "اسم شرط"
     },
     {
      "ar": "جَامَعَ",
      "gloss": "has intercourse",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "بَعْدَ",
      "gloss": "after",
-     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf, attached to جَامَعَ.",
+     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf, mutaʿalliq bi- جَامَعَ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
@@ -1399,7 +1397,7 @@
     {
      "ar": "بِعَرَفَةَ",
      "gloss": "at ʿArafah",
-     "irab": "bāʾ is ḥarf jarr; عَرَفَةَ is majrūr by fatḥa (mamnūʿ min al-ṣarf); attached to الْوُقُوفِ.",
+     "irab": "bāʾ is ḥarf jarr; عَرَفَةَ is majrūr by fatḥa as a diptote; mutaʿalliq bi- الْوُقُوفِ.",
      "punct": false,
      "sentenceRole": "جار"
     },
@@ -1412,31 +1410,31 @@
     },
     {
      "ar": "يَفْسُدْ",
-     "gloss": "become invalid",
-     "irab": "fiʿl muḍāriʿ, majzūm by sukūn, jawāb al-sharṭ.",
+     "gloss": "is invalidated",
+     "irab": "jawāb al-sharṭ, muḍāriʿ majzūm by sukūn.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "حَجُّهُ",
-     "gloss": "his Hajj",
-     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "gloss": "his ḥajj",
+     "irab": "fāʿil of يَفْسُدْ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
     {
      "ar": "وَعَلَيْهِ",
-     "gloss": "and he owes",
-     "irab": "wāw is ḥarf ʿaṭf; عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "and upon him",
+     "irab": "wāw is ḥarf ʿaṭf; عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "خبر مقدم"
     },
     {
      "ar": "بَدَنَةٌ",
-     "gloss": "camel or cow (badanah)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is maʿṭūf on the clause of jawāb al-sharṭ.",
+     "gloss": "a camel or cow (badanah)",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is maʿṭūf on the jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -1451,22 +1449,22 @@
    "words": [
     {
      "ar": "فَإِنْ",
-     "gloss": "so if",
-     "irab": "fāʾ is ḥarf ʿaṭf giving detail; إِنْ is ḥarf sharṭ jāzim.",
+     "gloss": "and if",
+     "irab": "fāʾ is ḥarf ʿaṭf for detailing, joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
-     "sentenceRole": "حرف شرط"
+     "sentenceRole": "حرف العطف"
     },
     {
      "ar": "جَامَعَ",
      "gloss": "he has intercourse",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "بَعْدَ",
      "gloss": "after",
-     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf, attached to جَامَعَ.",
+     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf, mutaʿalliq bi- جَامَعَ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
@@ -1478,17 +1476,17 @@
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "شَاةٌ",
      "gloss": "a sheep",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -1499,60 +1497,60 @@
    ]
   },
   {
-   "translation": "Whoever has intercourse during ʿumrah before performing four circuits of ṭawāf has invalidated it; he continues with it and makes it up, and he owes a sheep.",
+   "translation": "Whoever has intercourse during ʿumrah before making four circuits of ṭawāf has invalidated it; he continues with it, makes it up, and owes a sheep.",
    "words": [
     {
      "ar": "وَمَنْ",
      "gloss": "and whoever",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding sentence; مَنْ is ism sharṭ, mubtadaʾ; its khabar is the clause of fiʿl al-sharṭ and jawāb al-sharṭ (جَامَعَ … أَفْسَدَهَا).",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional; مَنْ is ism sharṭ jāzim, mubtadaʾ; its khabar is the whole conditional clause (جَامَعَ … أَفْسَدَهَا).",
      "punct": false,
      "sentenceRole": "اسم شرط"
     },
     {
      "ar": "جَامَعَ",
      "gloss": "has intercourse",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "فِي",
      "gloss": "during",
-     "irab": "ḥarf jarr.",
+     "irab": "ḥarf jarr, mutaʿalliq bi- جَامَعَ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "الْعُمْرَةِ",
      "gloss": "the ʿumrah",
-     "irab": "majrūr by kasra; attached to جَامَعَ.",
+     "irab": "majrūr by فِي, with kasra.",
      "punct": false,
      "sentenceRole": "مجرور"
     },
     {
      "ar": "قَبْلَ",
      "gloss": "before",
-     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf, attached to جَامَعَ.",
+     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf, mutaʿalliq bi- جَامَعَ.",
      "punct": false,
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "أَنْ",
      "gloss": "that",
-     "irab": "ḥarf maṣdarī and naṣb.",
+     "irab": "ḥarf maṣdarī and naṣb; the maṣdar muʾawwal is muḍāf ilayhi of قَبْلَ.",
      "punct": false,
      "sentenceRole": "حرف نصب"
     },
     {
      "ar": "يَطُوفَ",
      "gloss": "he circles",
-     "irab": "fiʿl muḍāriʿ, manṣūb by fatḥa; fāʿil suppressed هُوَ; the maṣdar muʾawwal is muḍāf ilayhi of قَبْلَ.",
+     "irab": "muḍāriʿ manṣūb by fatḥa; fāʿil a suppressed هُوَ.",
      "punct": false
     },
     {
      "ar": "أَرْبَعَةَ",
      "gloss": "four",
-     "irab": "nāʾib ʿan al-mafʿūl al-muṭlaq (number of circuits), manṣūb by fatḥa, muḍāf.",
+     "irab": "nāʾib of the mafʿūl muṭlaq (number of circuits), manṣūb by fatḥa, muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول مطلق"
     },
@@ -1565,42 +1563,44 @@
     {
      "ar": "أَفْسَدَهَا",
      "gloss": "has invalidated it",
-     "irab": "fiʿl māḍī, jawāb al-sharṭ; fāʿil suppressed هُوَ; هَا is mafʿūl bihi (the ʿumrah).",
+     "irab": "jawāb al-sharṭ, past, in the position of jazm, fāʿil a suppressed هُوَ; هَا is mafʿūl bihi.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "وَمَضَى",
      "gloss": "and continues",
-     "irab": "wāw is ḥarf ʿaṭf; مَضَى is fiʿl māḍī, mabnī ʿalā fatḥ muqaddar; fāʿil suppressed هُوَ; maʿṭūf on the clause of أَفْسَدَهَا.",
-     "punct": false
+     "irab": "wāw is ḥarf ʿaṭf; مَضَى is jawāb al-sharṭ, maʿṭūf on the clause أَفْسَدَهَا, mabnī ʿalā fatḥa muqaddara; fāʿil a suppressed هُوَ.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "فِيهَا",
      "gloss": "with it",
-     "irab": "فِي is ḥarf jarr; هَا is majrūr; attached to مَضَى.",
+     "irab": "فِي is ḥarf jarr; هَا is majrūr in position; mutaʿalliq bi- مَضَى.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "وَقَضَاهَا",
      "gloss": "and makes it up",
-     "irab": "wāw is ḥarf ʿaṭf; قَضَى is fiʿl māḍī, fāʿil suppressed هُوَ; هَا is mafʿūl bihi.",
-     "punct": false
+     "irab": "wāw is ḥarf ʿaṭf; قَضَى is jawāb al-sharṭ, maʿṭūf on أَفْسَدَهَا, fāʿil a suppressed هُوَ; هَا is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "وَعَلَيْهِ",
-     "gloss": "and he owes",
-     "irab": "wāw is ḥarf ʿaṭf; عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "and upon him",
+     "irab": "wāw is ḥarf ʿaṭf; عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
-     "sentenceRole": "حرف العطف"
+     "sentenceRole": "خبر مقدم"
     },
     {
      "ar": "شَاةٌ",
      "gloss": "a sheep",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is maʿṭūf on the clause of jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is maʿṭūf on the jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -1611,41 +1611,39 @@
    ]
   },
   {
-   "translation": "If he has intercourse after having performed four circuits, he owes a sheep.",
+   "translation": "If he has intercourse after making four circuits, he owes a sheep; his ʿumrah is not invalidated and he is not required to make it up.",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "وَطِئَ",
      "gloss": "he has intercourse",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
-     "ar": "بَعْدَهَا",
+     "ar": "بَعْدَمَا",
      "gloss": "after",
-     "irab": "ẓarf zamān, manṣūb by fatḥa, muḍāf; هَا is muḍāf ilayhi; attached to وَطِئَ.",
+     "irab": "بَعْدَ is ẓarf zamān, manṣūb by fatḥa, muḍāf, mutaʿalliq bi- وَطِئَ; مَا is maṣdariyya, its maṣdar muʾawwal being muḍāf ilayhi.",
      "punct": false,
-     "flag": "probably a copying error for بَعْدَمَا (after he had circled)",
      "sentenceRole": "مفعول فيه"
     },
     {
      "ar": "طَافَ",
-     "gloss": "having circled",
-     "irab": "fiʿl māḍī mabnī ʿalā al-fatḥ; fāʿil suppressed هُوَ; as printed, the clause is ḥāl of the fāʿil of وَطِئَ, with قَدْ implied.",
-     "punct": false,
-     "flag": "With the reading بَعْدَمَا, مَا is maṣdariyya and this clause is its ṣila."
+     "gloss": "he circled",
+     "irab": "past verb, mabnī ʿalā al-fatḥ, fāʿil a suppressed هُوَ; the ṣila of مَا.",
+     "punct": false
     },
     {
      "ar": "أَرْبَعَةَ",
      "gloss": "four",
-     "irab": "nāʾib ʿan al-mafʿūl al-muṭlaq, manṣūb by fatḥa, muḍāf.",
+     "irab": "nāʾib of the mafʿūl muṭlaq, manṣūb by fatḥa, muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول مطلق"
     },
@@ -1657,46 +1655,36 @@
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "شَاةٌ",
      "gloss": "a sheep",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
-    {
-     "ar": ".",
-     "gloss": "",
-     "irab": "",
-     "punct": true
-    }
-   ]
-  },
-  {
-   "translation": "His ʿumrah is not invalidated, and he is not required to make it up.",
-   "words": [
     {
      "ar": "وَلَا",
      "gloss": "and not",
-     "irab": "wāw is ḥarf ʿaṭf on the clause of jawāb al-sharṭ; لَا is nāfiya.",
+     "irab": "wāw is ḥarf ʿaṭf; لَا is nāfiya.",
      "punct": false,
      "sentenceRole": "حرف نفي"
     },
     {
      "ar": "تَفْسُدُ",
-     "gloss": "becomes invalid",
-     "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma.",
-     "punct": false
+     "gloss": "is invalidated",
+     "irab": "jawāb al-sharṭ, muḍāriʿ marfūʿ by ḍamma, maʿṭūf on the clause of the jawāb.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "عُمْرَتُهُ",
      "gloss": "his ʿumrah",
-     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
+     "irab": "fāʿil of تَفْسُدُ, marfūʿ by ḍamma, muḍāf; the hāʾ is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
@@ -1709,14 +1697,15 @@
     },
     {
      "ar": "يَلْزَمُهُ",
-     "gloss": "is required of him",
-     "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the hāʾ is mafʿūl bihi; the clause is maʿṭūf on the clause of تَفْسُدُ.",
-     "punct": false
+     "gloss": "is binding on him",
+     "irab": "jawāb al-sharṭ, muḍāriʿ marfūʿ by ḍamma, maʿṭūf on the clause لَا تَفْسُدُ; the hāʾ is mafʿūl bihi.",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
     },
     {
      "ar": "قَضَاؤُهَا",
-     "gloss": "making it up (qaḍāʾ)",
-     "irab": "fāʿil, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
+     "gloss": "making it up",
+     "irab": "fāʿil of يَلْزَمُهُ, marfūʿ by ḍamma, muḍāf; هَا is muḍāf ilayhi.",
      "punct": false,
      "sentenceRole": "فاعل"
     },
@@ -1734,40 +1723,40 @@
     {
      "ar": "وَمَنْ",
      "gloss": "and one who",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding sentence; مَنْ is mubtadaʾ, ism mawṣūl, in the position of rafʿ.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding rulings; مَنْ is ism mawṣūl, mubtadaʾ, in the position of rafʿ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "اسم موصول"
     },
     {
      "ar": "جَامَعَ",
      "gloss": "has intercourse",
-     "irab": "fiʿl māḍī; fāʿil suppressed هُوَ; the clause is the ṣila.",
+     "irab": "past verb, mabnī ʿalā al-fatḥ, fāʿil a suppressed هُوَ; ṣilat al-mawṣūl.",
      "punct": false
     },
     {
      "ar": "نَاسِيًا",
      "gloss": "forgetfully",
-     "irab": "ḥāl of the fāʿil of جَامَعَ, manṣūb by fatḥa.",
+     "irab": "ḥāl, manṣūb by fatḥa; ṣāḥib al-ḥāl is the pronoun in جَامَعَ.",
      "punct": false,
      "sentenceRole": "حال"
     },
     {
      "ar": "كَمَنْ",
-     "gloss": "is like one who",
-     "irab": "kāf is ḥarf jarr; مَنْ is ism mawṣūl in the position of jarr; the phrase is the khabar, attached to suppressed كَائِنٌ.",
+     "gloss": "like one who",
+     "irab": "kāf is ḥarf jarr; مَنْ is ism mawṣūl, majrūr in position; the phrase is khabar, mutaʿalliq bi- a suppressed كَائِنٌ.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "جَامَعَ",
      "gloss": "has intercourse",
-     "irab": "fiʿl māḍī; fāʿil suppressed هُوَ; ṣila of the second مَنْ.",
+     "irab": "past verb, mabnī ʿalā al-fatḥ, fāʿil a suppressed هُوَ; ṣilat al-mawṣūl.",
      "punct": false
     },
     {
      "ar": "عَامِدًا",
      "gloss": "deliberately",
-     "irab": "ḥāl of the fāʿil of the second جَامَعَ, manṣūb by fatḥa.",
+     "irab": "ḥāl, manṣūb by fatḥa; ṣāḥib al-ḥāl is the pronoun in the second جَامَعَ.",
      "punct": false,
      "sentenceRole": "حال"
     },
@@ -1780,19 +1769,19 @@
    ]
   },
   {
-   "translation": "Whoever performs the arrival ṭawāf without ritual purity owes charity (ṣadaqah).",
+   "translation": "Whoever performs the arrival ṭawāf without wuḍūʾ owes charity (ṣadaqah).",
    "words": [
     {
      "ar": "وَمَنْ",
      "gloss": "and whoever",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding text; مَنْ is ism sharṭ, mubtadaʾ; its khabar is the clause of fiʿl al-sharṭ and jawāb al-sharṭ (طَافَ … صَدَقَةٌ).",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding rulings; مَنْ is ism sharṭ jāzim, mubtadaʾ; its khabar is the whole conditional clause (طَافَ … فَعَلَيْهِ صَدَقَةٌ).",
      "punct": false,
      "sentenceRole": "اسم شرط"
     },
     {
      "ar": "طَافَ",
      "gloss": "performs ṭawāf",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -1811,24 +1800,24 @@
     },
     {
      "ar": "مُحْدِثًا",
-     "gloss": "in minor impurity",
-     "irab": "ḥāl of the fāʿil of طَافَ, manṣūb by fatḥa.",
+     "gloss": "without wuḍūʾ",
+     "irab": "ḥāl, manṣūb by fatḥa; ṣāḥib al-ḥāl is the pronoun in طَافَ.",
      "punct": false,
      "sentenceRole": "حال"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "صَدَقَةٌ",
      "gloss": "charity (ṣadaqah)",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -1839,42 +1828,42 @@
    ]
   },
   {
-   "translation": "If he performs ṭawāf in a state of major impurity, he owes a sheep.",
+   "translation": "If he performs the ṭawāf in a state of major ritual impurity, he owes a sheep.",
    "words": [
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "طَافَ",
      "gloss": "he performs ṭawāf",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
     {
      "ar": "جُنُبًا",
      "gloss": "in major impurity",
-     "irab": "ḥāl of the fāʿil of طَافَ, manṣūb by fatḥa.",
+     "irab": "ḥāl, manṣūb by fatḥa; ṣāḥib al-ḥāl is the pronoun in طَافَ.",
      "punct": false,
      "sentenceRole": "حال"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "شَاةٌ",
      "gloss": "a sheep",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -1885,19 +1874,19 @@
    ]
   },
   {
-   "translation": "Whoever performs the ṭawāf of visitation without ritual purity owes a sheep.",
+   "translation": "Whoever performs the ṭawāf of visitation (ziyārah) without wuḍūʾ owes a sheep.",
    "words": [
     {
      "ar": "وَمَنْ",
      "gloss": "and whoever",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding sentence; مَنْ is ism sharṭ, mubtadaʾ; its khabar is the clause of fiʿl al-sharṭ and jawāb al-sharṭ (طَافَ … شَاةٌ).",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional; مَنْ is ism sharṭ jāzim, mubtadaʾ; its khabar is the whole conditional clause (طَافَ … فَعَلَيْهِ شَاةٌ).",
      "punct": false,
      "sentenceRole": "اسم شرط"
     },
     {
      "ar": "طَافَ",
      "gloss": "performs ṭawāf",
-     "irab": "fiʿl māḍī, fiʿl al-sharṭ, in the position of jazm; fāʿil suppressed هُوَ.",
+     "irab": "fiʿl al-sharṭ, past, in the position of jazm; fāʿil a suppressed هُوَ.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },
@@ -1916,24 +1905,24 @@
     },
     {
      "ar": "مُحْدِثًا",
-     "gloss": "in minor impurity",
-     "irab": "ḥāl of the fāʿil of طَافَ, manṣūb by fatḥa.",
+     "gloss": "without wuḍūʾ",
+     "irab": "ḥāl, manṣūb by fatḥa; ṣāḥib al-ḥāl is the pronoun in طَافَ.",
      "punct": false,
      "sentenceRole": "حال"
     },
     {
      "ar": "فَعَلَيْهِ",
-     "gloss": "then he owes",
-     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is a fronted khabar attached to suppressed كَائِنَةٌ.",
+     "gloss": "then upon him",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa); عَلَيْهِ is khabar muqaddam, mutaʿalliq bi- a suppressed كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
     },
     {
      "ar": "شَاةٌ",
      "gloss": "a sheep",
-     "irab": "delayed mubtadaʾ, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; the clause is jawāb al-sharṭ.",
      "punct": false,
-     "sentenceRole": "مبتدأ"
+     "sentenceRole": "مبتدأ مؤخر"
     },
     {
      "ar": ".",
@@ -1949,14 +1938,14 @@
     {
      "ar": "وَإِنْ",
      "gloss": "and if",
-     "irab": "wāw is ḥarf ʿaṭf on the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
+     "irab": "wāw is ḥarf ʿaṭf joining to the preceding conditional; إِنْ is ḥarf sharṭ jāzim.",
      "punct": false,
      "sentenceRole": "حرف شرط"
     },
     {
      "ar": "كَانَ",
      "gloss": "he is",
-     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; its ism is suppressed هُوَ; its khabar lies beyond this passage.",
+     "irab": "fiʿl nāqiṣ, fiʿl al-sharṭ, in the position of jazm; its ism is a suppressed هُوَ; the khabar lies beyond this passage.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
     },

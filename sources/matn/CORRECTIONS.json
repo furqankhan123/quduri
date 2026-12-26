@@ -2302,5 +2302,85 @@
   "find": "إعاد ",
   "replace": "أعاد ",
   "why": "misprinted hamza"
+ },
+ {
+  "id": 482,
+  "para": 435,
+  "page": 72,
+  "find": "وطئ بعدها",
+  "replace": "وطئ بعدما",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 483,
+  "para": 545,
+  "page": 150,
+  "find": "وإذا أرتد",
+  "replace": "وإذا ارتد",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 484,
+  "para": 572,
+  "page": 154,
+  "find": "إن يطلقها ثلاثا",
+  "replace": "أن يطلقها ثلاثا",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 485,
+  "para": 574,
+  "page": 154,
+  "find": "طلقها آخرى",
+  "replace": "طلقها أخرى",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 486,
+  "para": 582,
+  "page": 155,
+  "find": "الثاني: والكنايات",
+  "replace": "الثاني: الكنايات",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 487,
+  "para": 658,
+  "page": 165,
+  "find": "فليس شيء",
+  "replace": "فليس بشيء",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 488,
+  "para": 759,
+  "page": 174,
+  "find": "فانفقا",
+  "replace": "فأنفقا",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 489,
+  "para": 379,
+  "page": 67,
+  "find": "غسلا لا ينفض",
+  "replace": "غسيلا لا ينفض",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 490,
+  "para": 382,
+  "page": 67,
+  "find": "آخذ عن يمينه",
+  "replace": "أخذ عن يمينه",
+  "why": "misprint; Lubab matn reads otherwise"
+ },
+ {
+  "id": 491,
+  "para": 460,
+  "page": 75,
+  "find": "على إحدهما",
+  "replace": "على أحدهما",
+  "why": "misprint; Lubab matn reads otherwise"
  }
 ]
