@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#6200EE"/>
+  <!-- eight-pointed star -->
+  <g fill="#FFC928">
+    <rect x="25.5" y="8.5" width="13" height="13"/>
+    <rect x="25.5" y="8.5" width="13" height="13" transform="rotate(45 32 15)"/>
+  </g>
+  <!-- open book -->
+  <path fill="#FFF" d="M30 30C23 25 15 25 8 27v24c7-2 15-2 22 3zM34 30c7-5 15-5 22-3v24c-7-2-15-2-22 3z"/>
+  <path fill="none" stroke="#B9A0F0" stroke-width="2.4" stroke-linecap="round" d="M13 34c4-.7 8-.3 12 1.500M13 41c4-.7 8-.3 12 1.500M51 34c-4-.7-8-.3-12 1.500M51 41c-4-.7-8-.3-12 1.500"/>
+</svg>
